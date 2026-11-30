@@ -22,6 +22,26 @@ interface Example {
   vi: string;
 }
 
+interface VerbFormGroup {
+  title: string;
+  affirmative: string;
+  negative: string;
+  question: string;
+  examples?: { tag: string; en: string; vi: string }[];
+}
+
+interface ComparisonItem {
+  en: string;
+  vi: string;
+  tense?: string;
+}
+
+interface AdverbsGuide {
+  rule: string;
+  items: { word: string; meaning: string }[];
+  examples: string[];
+}
+
 interface TenseItem {
   id: string;
   nameVi: string;
@@ -36,6 +56,9 @@ interface TenseItem {
     question: string;
     beFormula?: string;
   };
+  formulaGroups?: VerbFormGroup[];
+  comparisons?: ComparisonItem[];
+  adverbsGuide?: AdverbsGuide;
   usages: string[];
   signals: string[];
   examples: Example[];
@@ -229,48 +252,83 @@ export default function EnglishTensesPage({ navigate }: Props) {
       timeGroup: "present",
       type: "simple",
       color: "#0ea5e9",
-      shortFormula: "S + V(s/es)",
+      shortFormula: "S + V1/s/es | am/is/are",
       formula: {
-        affirmative:
-          "S + V(s/es)   (I/You/We/They + V_inf | He/She/It + V_s/es)",
-        negative: "S + do / does not + V_inf   (don't / doesn't)",
-        question: "Do / Does + S + V_inf ?",
-        beFormula:
-          "S + am / is / are + N / Adj   (Phủ định: + not | Nghi vấn: Am/Is/Are + S...?)",
+        affirmative: "S + V1 / V(s/es)   (Thêm -es với đuôi: o, s, ch, x, sh, z)",
+        negative: "S + don't / doesn't + V0",
+        question: "Do / Does + S + V0 ?",
+        beFormula: "S + am / is / are + ...   (Phủ định: + not | Nghi vấn: Am/Is/Are + S + ...?)",
       },
+      formulaGroups: [
+        {
+          title: "1. To be (am / is / are : thì, là, ở)",
+          affirmative: "S + am / is / are + ...",
+          negative: "S + am / is / are + not + ...",
+          question: "Am / Is / Are + S + ... ?",
+          examples: [
+            { tag: "(+)", en: "She is a student.", vi: "Cô ấy là học sinh." },
+            { tag: "(-)", en: "She is not a student.", vi: "Cô ấy không phải là học sinh." },
+            { tag: "(?)", en: "Is she a student?", vi: "Cô ấy có phải là học sinh không?" },
+          ],
+        },
+        {
+          title: "2. Động từ thường (V thường)",
+          affirmative: "S + V1 / s / es   (es: o, s, ch, x, sh, z)",
+          negative: "S + don't / doesn't + V0",
+          question: "Do / Does + S + V0 ?",
+          examples: [
+            { tag: "(+)", en: "He plays football every day.", vi: "Anh ấy chơi bóng đá mỗi ngày." },
+            { tag: "(-)", en: "He doesn't play football every day.", vi: "Anh ấy không chơi bóng đá mỗi ngày." },
+            { tag: "(?)", en: "Does he play football every day?", vi: "Anh ấy có chơi bóng đá mỗi ngày không?" },
+          ],
+        },
+      ],
+      comparisons: [
+        { en: "He lives in Hanoi.", vi: "Cố định – không đổi", tense: "Hiện tại đơn" },
+        { en: "He is living in Hanoi.", vi: "Tạm thời", tense: "Hiện tại tiếp diễn" },
+        { en: "He lived in Hanoi.", vi: "Đã từng", tense: "Quá khứ đơn" },
+        { en: "He has lived in Hanoi.", vi: "Từ trước đến nay", tense: "Hiện tại hoàn thành" },
+      ],
       usages: [
-        "Diễn tả thói quen, hành động lặp đi lặp lại hàng ngày (thói quen sinh hoạt).",
-        "Diễn tả một chân lý, sự thật hiển nhiên (quy luật tự nhiên, khoa học).",
-        "Lịch trình, thời gian biểu cố định đã lên sẵn (tàu xe, máy bay, giờ học, rạp phim).",
-        "Suy nghĩ, cảm xúc, cảm giác, trạng thái tại thời điểm nói.",
+        "Tình trạng cố định (nơi sống / công việc) — VD: I live in America. / He is a doctor.",
+        "Sự thật / sở thích — VD: The winter is cold. / The earth goes around the sun. / I have 4 dogs.",
+        "Thói quen – hành động lặp lại (kèm TTCTS) — VD: I get up at 6 o'clock every day. / They go shopping on weekends.",
+        "Thời gian biểu cố định (giờ + ngày) — VD: The school starts at 7 am. / The cinema opens on Saturdays every week.",
       ],
       signals: [
         "always",
         "usually",
-        "often",
-        "sometimes",
-        "rarely",
+        "often / normally",
+        "sometimes / occasionally",
+        "rarely / hardly ever / seldom",
         "never",
         "every day",
-        "every week",
-        "once a week",
-        "on Mondays",
+        "once / twice a week",
+        "on Saturdays",
       ],
+      adverbsGuide: {
+        rule: "Trạng từ chỉ tần suất đứng SAU to be, đứng TRƯỚC động từ thường.",
+        items: [
+          { word: "always", meaning: "luôn luôn" },
+          { word: "usually", meaning: "thường xuyên" },
+          { word: "often = normally", meaning: "thường" },
+          { word: "sometimes = occasionally", meaning: "đôi khi" },
+          { word: "rarely = hardly ever = seldom", meaning: "hiếm khi" },
+          { word: "never", meaning: "không bao giờ" },
+        ],
+        examples: [
+          "He is sometimes hardworking.",
+          "My mom often cooks dinner at 7 o'clock.",
+        ],
+      },
       examples: [
-        {
-          en: "She works at a software company in Hanoi.",
-          vi: "Cô ấy làm việc tại một công ty phần mềm ở Hà Nội.",
-        },
-        {
-          en: "The sun rises in the east and sets in the west.",
-          vi: "Mặt trời mọc ở hướng đông và lặn ở hướng tây.",
-        },
-        {
-          en: "The train leaves at 7:30 AM tomorrow.",
-          vi: "Chuyến tàu khởi hành lúc 7 giờ 30 sáng mai.",
-        },
+        { en: "I live in America. He is a doctor.", vi: "Tôi sống ở Mỹ. Anh ấy là bác sĩ." },
+        { en: "The earth goes around the sun.", vi: "Trái đất quay quanh mặt trời." },
+        { en: "I get up at 6 o'clock every day.", vi: "Tôi thức dậy lúc 6 giờ mỗi ngày." },
+        { en: "The cinema opens on Saturdays every week.", vi: "Rạp chiếu phim mở cửa vào thứ 7 hàng tuần." },
+        { en: "He is sometimes hardworking.", vi: "Anh ấy đôi khi chăm chỉ." },
+        { en: "My mom often cooks dinner at 7 o'clock.", vi: "Mẹ tôi thường nấu bữa tối lúc 7 giờ." },
       ],
-      note: 'Thêm "es" sau động từ tận cùng bằng: o, s, z, ch, x, sh ("O Sợ Zú Chẳng Xấu Sh").',
     },
     {
       id: "present-continuous",
@@ -777,107 +835,251 @@ export default function EnglishTensesPage({ navigate }: Props) {
             <div className="setup-section-block">
               <div className="setup-section-label" style={{ color: 'var(--primary-color)' }}>
                 <SlidersHorizontal size={15} color="var(--primary-color)" />
-                <span>1. CÔNG THỨC CHUẨN (TỪNG DẠNG CÂU XUỐNG DÒNG)</span>
+                <span>1. CÔNG THỨC CHUẨN (Ý CHÍNH)</span>
               </div>
 
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                {/* Khẳng định (+) */}
-                <div style={{
-                  padding: '0.85rem 1.15rem',
-                  borderRadius: '0.65rem',
-                  backgroundColor: 'rgba(16, 185, 129, 0.08)',
-                  border: '1.5px solid rgba(16, 185, 129, 0.35)',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '0.35rem'
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#10b981', textTransform: 'uppercase' }}>
-                      (+) Khẳng định:
-                    </span>
-                    <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                      {currentTense.formula.affirmative.split('(')[0].trim()}
-                    </code>
+              {currentTense.formulaGroups ? (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                  <div className="tense-usage-signals-grid">
+                    {currentTense.formulaGroups.map((group, gIdx) => (
+                      <div
+                        key={gIdx}
+                        style={{
+                          background: 'var(--neutral-bg)',
+                          borderRadius: '0.75rem',
+                          padding: '1rem 1.1rem',
+                          border: '1px solid var(--border-color)',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: '0.55rem'
+                        }}
+                      >
+                        <div style={{ fontSize: '0.92rem', fontWeight: 800, color: tableColor, paddingBottom: '0.45rem', borderBottom: '1px dashed var(--border-color)' }}>
+                          {group.title}
+                        </div>
+
+                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(16, 185, 129, 0.08)', border: '1px solid rgba(16, 185, 129, 0.32)' }}>
+                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#10b981', marginRight: '0.45rem' }}>(+)</span>
+                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                            {group.affirmative.split('(')[0].trim()}
+                          </code>
+                          {group.affirmative.includes('(') && (
+                            <div style={{ fontSize: '0.78rem', color: '#10b981', marginTop: '0.18rem', fontStyle: 'italic' }}>
+                              ({group.affirmative.split('(').slice(1).join('(')}
+                            </div>
+                          )}
+                        </div>
+
+                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.32)' }}>
+                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#ef4444', marginRight: '0.45rem' }}>(-)</span>
+                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                            {group.negative}
+                          </code>
+                        </div>
+
+                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(59, 130, 246, 0.08)', border: '1px solid rgba(59, 130, 246, 0.32)' }}>
+                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#3b82f6', marginRight: '0.45rem' }}>(?)</span>
+                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                            {group.question}
+                          </code>
+                        </div>
+
+                        {group.examples && group.examples.length > 0 && (
+                          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', marginTop: '0.25rem', paddingTop: '0.5rem', borderTop: '1px dashed var(--border-color)' }}>
+                            {group.examples.map((ex, eIdx) => (
+                              <div key={eIdx} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', fontSize: '0.84rem' }}>
+                                <div style={{ minWidth: 0 }}>
+                                  <strong style={{ color: ex.tag === '(+)' ? '#10b981' : ex.tag === '(-)' ? '#ef4444' : '#3b82f6', marginRight: '0.35rem' }}>{ex.tag}</strong>
+                                  <strong style={{ color: 'var(--text-primary)' }}>{ex.en}</strong>{' '}
+                                  <span style={{ color: 'var(--text-secondary)' }}>({ex.vi})</span>
+                                </div>
+                                <button
+                                  type="button"
+                                  onClick={() => speak(ex.en)}
+                                  style={{
+                                    width: '28px',
+                                    height: '28px',
+                                    borderRadius: '50%',
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    justifyContent: 'center',
+                                    flexShrink: 0,
+                                    color: activeSpeaking === ex.en ? '#fff' : 'var(--primary-color)',
+                                    backgroundColor: activeSpeaking === ex.en ? 'var(--primary-color)' : 'var(--surface-color)',
+                                    border: '1px solid var(--border-color)'
+                                  }}
+                                  title={`Nghe: ${ex.en}`}
+                                >
+                                  <Volume2 size={13} />
+                                </button>
+                              </div>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    ))}
                   </div>
-                  {currentTense.formula.affirmative.includes('(') && (
-                    <div style={{ fontSize: '0.82rem', color: '#10b981', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
-                      ({currentTense.formula.affirmative.split('(').slice(1).join('(')}
+
+                  {/* So sánh nhanh sắc thái 4 thì */}
+                  {currentTense.comparisons && currentTense.comparisons.length > 0 && (
+                    <div style={{
+                      background: 'var(--neutral-bg)',
+                      borderRadius: '0.75rem',
+                      padding: '0.85rem 1.1rem',
+                      border: '1px solid var(--border-color)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '0.5rem'
+                    }}>
+                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.03em' }}>
+                        ⚡ So sánh nhanh sắc thái
+                      </div>
+                      <div className="tense-usage-signals-grid" style={{ gap: '0.5rem' }}>
+                        {currentTense.comparisons.map((cmp, cIdx) => (
+                          <div
+                            key={cIdx}
+                            style={{
+                              padding: '0.55rem 0.75rem',
+                              borderRadius: '0.55rem',
+                              backgroundColor: cIdx === 0 ? `${tableColor}14` : 'var(--surface-color)',
+                              border: cIdx === 0 ? `1.5px solid ${tableColor}` : '1px solid var(--border-color)',
+                              display: 'flex',
+                              alignItems: 'center',
+                              justifyContent: 'space-between',
+                              gap: '0.5rem'
+                            }}
+                          >
+                            <div style={{ minWidth: 0 }}>
+                              <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-primary)' }}>{cmp.en}</div>
+                              <div style={{ fontSize: '0.78rem', color: cIdx === 0 ? tableColor : 'var(--text-secondary)', fontWeight: cIdx === 0 ? 700 : 500 }}>
+                                ➔ {cmp.vi}{cmp.tense ? ` (${cmp.tense})` : ''}
+                              </div>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => speak(cmp.en)}
+                              style={{
+                                width: '28px',
+                                height: '28px',
+                                borderRadius: '50%',
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                flexShrink: 0,
+                                color: activeSpeaking === cmp.en ? '#fff' : 'var(--text-secondary)',
+                                backgroundColor: activeSpeaking === cmp.en ? 'var(--primary-color)' : 'var(--neutral-bg)',
+                                border: '1px solid var(--border-color)'
+                              }}
+                              title={`Nghe: ${cmp.en}`}
+                            >
+                              <Volume2 size={13} />
+                            </button>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>
-
-                {/* Phủ định (-) */}
-                <div style={{
-                  padding: '0.85rem 1.15rem',
-                  borderRadius: '0.65rem',
-                  backgroundColor: 'rgba(239, 68, 68, 0.08)',
-                  border: '1.5px solid rgba(239, 68, 68, 0.35)',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '0.35rem'
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#ef4444', textTransform: 'uppercase' }}>
-                      (-) Phủ định:
-                    </span>
-                    <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                      {currentTense.formula.negative.split('(')[0].trim()}
-                    </code>
-                  </div>
-                  {currentTense.formula.negative.includes('(') && (
-                    <div style={{ fontSize: '0.82rem', color: '#ef4444', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
-                      ({currentTense.formula.negative.split('(').slice(1).join('(')}
-                    </div>
-                  )}
-                </div>
-
-                {/* Nghi vấn (?) */}
-                <div style={{
-                  padding: '0.85rem 1.15rem',
-                  borderRadius: '0.65rem',
-                  backgroundColor: 'rgba(59, 130, 246, 0.08)',
-                  border: '1.5px solid rgba(59, 130, 246, 0.35)',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '0.35rem'
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#3b82f6', textTransform: 'uppercase' }}>
-                      (?) Nghi vấn:
-                    </span>
-                    <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                      {currentTense.formula.question}
-                    </code>
-                  </div>
-                </div>
-
-                {/* Dạng To be (nếu có) */}
-                {currentTense.formula.beFormula && (
+              ) : (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  {/* Khẳng định (+) */}
                   <div style={{
                     padding: '0.85rem 1.15rem',
                     borderRadius: '0.65rem',
-                    backgroundColor: 'rgba(245, 158, 11, 0.1)',
-                    border: '1.5px solid rgba(245, 158, 11, 0.4)',
+                    backgroundColor: 'rgba(16, 185, 129, 0.08)',
+                    border: '1.5px solid rgba(16, 185, 129, 0.35)',
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '0.35rem'
                   }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
-                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#fbbf24', textTransform: 'uppercase' }}>
-                        (To be):
+                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#10b981', textTransform: 'uppercase' }}>
+                        (+) Khẳng định:
                       </span>
                       <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                        {currentTense.formula.beFormula.split('(')[0].trim()}
+                        {currentTense.formula.affirmative.split('(')[0].trim()}
                       </code>
                     </div>
-                    {currentTense.formula.beFormula.includes('(') && (
-                      <div style={{ fontSize: '0.82rem', color: '#f59e0b', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
-                        ({currentTense.formula.beFormula.split('(').slice(1).join('(')}
+                    {currentTense.formula.affirmative.includes('(') && (
+                      <div style={{ fontSize: '0.82rem', color: '#10b981', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
+                        ({currentTense.formula.affirmative.split('(').slice(1).join('(')}
                       </div>
                     )}
                   </div>
-                )}
-              </div>
+
+                  {/* Phủ định (-) */}
+                  <div style={{
+                    padding: '0.85rem 1.15rem',
+                    borderRadius: '0.65rem',
+                    backgroundColor: 'rgba(239, 68, 68, 0.08)',
+                    border: '1.5px solid rgba(239, 68, 68, 0.35)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.35rem'
+                  }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
+                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#ef4444', textTransform: 'uppercase' }}>
+                        (-) Phủ định:
+                      </span>
+                      <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                        {currentTense.formula.negative.split('(')[0].trim()}
+                      </code>
+                    </div>
+                    {currentTense.formula.negative.includes('(') && (
+                      <div style={{ fontSize: '0.82rem', color: '#ef4444', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
+                        ({currentTense.formula.negative.split('(').slice(1).join('(')}
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Nghi vấn (?) */}
+                  <div style={{
+                    padding: '0.85rem 1.15rem',
+                    borderRadius: '0.65rem',
+                    backgroundColor: 'rgba(59, 130, 246, 0.08)',
+                    border: '1.5px solid rgba(59, 130, 246, 0.35)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.35rem'
+                  }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
+                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#3b82f6', textTransform: 'uppercase' }}>
+                        (?) Nghi vấn:
+                      </span>
+                      <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                        {currentTense.formula.question}
+                      </code>
+                    </div>
+                  </div>
+
+                  {/* Dạng To be (nếu có) */}
+                  {currentTense.formula.beFormula && (
+                    <div style={{
+                      padding: '0.85rem 1.15rem',
+                      borderRadius: '0.65rem',
+                      backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                      border: '1.5px solid rgba(245, 158, 11, 0.4)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '0.35rem'
+                    }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
+                        <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#fbbf24', textTransform: 'uppercase' }}>
+                          (To be):
+                        </span>
+                        <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                          {currentTense.formula.beFormula.split('(')[0].trim()}
+                        </code>
+                      </div>
+                      {currentTense.formula.beFormula.includes('(') && (
+                        <div style={{ fontSize: '0.82rem', color: '#f59e0b', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
+                          ({currentTense.formula.beFormula.split('(').slice(1).join('(')}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
 
             {/* 2. CÁCH DÙNG & DẤU HIỆU NHẬN BIẾT */}
@@ -961,6 +1163,45 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       </span>
                     ))}
                   </div>
+
+                  {currentTense.adverbsGuide && (
+                    <div style={{
+                      marginTop: '0.4rem',
+                      padding: '0.75rem 0.9rem',
+                      borderRadius: '0.6rem',
+                      backgroundColor: 'var(--surface-color)',
+                      border: '1px solid var(--border-color)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '0.5rem'
+                    }}>
+                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-primary)' }}>
+                        📌 Trạng từ chỉ tần suất (TTCTS):
+                      </div>
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '0.35rem 0.65rem', fontSize: '0.8rem' }}>
+                        {currentTense.adverbsGuide.items.map((adv, aIdx) => (
+                          <div key={aIdx} style={{ display: 'flex', alignItems: 'baseline', gap: '0.3rem' }}>
+                            <strong style={{ color: tableColor }}>{adv.word}:</strong>
+                            <span style={{ color: 'var(--text-secondary)' }}>{adv.meaning}</span>
+                          </div>
+                        ))}
+                      </div>
+                      <div style={{
+                        padding: '0.5rem 0.65rem',
+                        borderRadius: '0.45rem',
+                        backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                        border: '1px solid rgba(245, 158, 11, 0.3)',
+                        fontSize: '0.8rem',
+                        color: '#f59e0b',
+                        lineHeight: 1.45
+                      }}>
+                        <div><strong>Vị trí:</strong> {currentTense.adverbsGuide.rule}</div>
+                        <div style={{ marginTop: '0.25rem', color: 'var(--text-primary)', fontWeight: 600 }}>
+                          {currentTense.adverbsGuide.examples.join('  •  ')}
+                        </div>
+                      </div>
+                    </div>
+                  )}
 
                   {currentTense.note && (
                     <div style={{
