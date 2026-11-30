@@ -793,6 +793,33 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
       </div>
       </div>
 
+      {/* Mobile Sticky Bottom Action Bar (<= 768px) */}
+      <div className="mobile-quiz-bottom-bar">
+        <button
+          type="button"
+          className="btn btn-neutral mobile-quiz-nav-btn"
+          disabled={currentQIndex === 0}
+          onClick={() => changeQuestion(currentQIndex - 1)}
+        >
+          <ChevronLeft size={18} /> Trước
+        </button>
+        <button
+          type="button"
+          className="btn btn-primary mobile-quiz-submit-btn"
+          onClick={() => handleSubmit(false)}
+        >
+          Nộp bài <Send size={15} />
+        </button>
+        <button
+          type="button"
+          className="btn btn-neutral mobile-quiz-nav-btn"
+          disabled={currentQIndex === totalQuestions - 1}
+          onClick={() => changeQuestion(currentQIndex + 1)}
+        >
+          Tiếp <ChevronRight size={18} />
+        </button>
+      </div>
+
       {/* Submit Confirm Modal */}
       {showSubmitConfirm && (
         <div style={{

@@ -27,7 +27,7 @@ export default function QuizReview({ progress, navigate }: Props) {
 
   return (
     <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-      <div style={{ 
+      <div className="quiz-review-sticky-bar" style={{ 
         display: 'flex', 
         justifyContent: 'space-between', 
         alignItems: 'center', 

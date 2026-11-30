@@ -8,7 +8,8 @@ import {
   ArrowRight,
   Sparkles,
   Layers,
-  SlidersHorizontal
+  SlidersHorizontal,
+  X
 } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
@@ -705,7 +706,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                   ({currentTense.nameEn})
                 </span>
               </h2>
-              <div className="setup-header-badge" style={{ gap: '0.55rem' }}>
+              <div className="setup-header-badge tense-header-badge" style={{ gap: '0.55rem' }}>
                 <span style={{ color: tableColor, fontWeight: 700 }}>● {tableTitle}</span>
                 <span>•</span>
                 <span style={{ color: 'var(--text-primary)', fontWeight: 600 }}>
@@ -728,7 +729,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
           </div>
 
           {/* Thanh chuyển nhanh 12 thì (Pills Bar) */}
-          <div style={{
+          <div className="tense-pills-bar" style={{
             display: 'flex',
             alignItems: 'center',
             gap: '0.45rem',
@@ -886,7 +887,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                 <span>2. CÁCH DÙNG CHÍNH & TỪ KHÓA DẤU HIỆU NHẬN BIẾT</span>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1rem' }}>
+              <div className="tense-usage-signals-grid">
                 {/* Cột 1: Cách dùng chính */}
                 <div style={{
                   background: 'var(--neutral-bg)',
@@ -1064,10 +1065,10 @@ export default function EnglishTensesPage({ navigate }: Props) {
               </div>
             </div>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
+            <div className="tense-footer-actions" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
               <button 
                 type="button"
-                className="btn btn-neutral"
+                className="btn btn-neutral tense-nav-btn"
                 onClick={goToPrevTense}
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.55rem 0.85rem', fontSize: '0.85rem', fontWeight: 600 }}
                 title="Xem thì phía trước (Phím ←)"
@@ -1076,7 +1077,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
               </button>
               <button 
                 type="button"
-                className="btn btn-neutral"
+                className="btn btn-neutral tense-nav-btn"
                 onClick={goToNextTense}
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.55rem 0.85rem', fontSize: '0.85rem', fontWeight: 600 }}
                 title="Xem thì kế tiếp (Phím →)"
@@ -1085,7 +1086,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
               </button>
               <button 
                 type="button"
-                className="btn btn-primary"
+                className="btn btn-primary tense-back-list-btn"
                 onClick={handleBackToList}
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.55rem 1.15rem', fontSize: '0.9rem', fontWeight: 700 }}
               >
@@ -1131,25 +1132,46 @@ export default function EnglishTensesPage({ navigate }: Props) {
           />
           <input
             type="text"
-            className="input"
-            placeholder="Tra nhanh Dấu hiệu (yesterday, since, ago, by the time...) hoặc Công thức (had+V3, was/were, will have...)"
+            className="input tense-search-input"
+            placeholder="Tra dấu hiệu (yesterday, since...) hoặc công thức (had+V3...)"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             style={{
               paddingLeft: '2.75rem',
+              paddingRight: searchQuery ? '2.5rem' : '1rem',
               height: '48px',
               fontSize: '0.98rem',
               borderRadius: '0.65rem'
             }}
           />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              aria-label="Xóa tìm kiếm"
+              style={{
+                position: 'absolute',
+                right: '0.75rem',
+                top: '50%',
+                transform: 'translateY(-50%)',
+                color: 'var(--text-secondary)',
+                padding: '0.25rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+            >
+              <X size={17} />
+            </button>
+          )}
         </div>
 
         {/* Các nút bấm tra nhanh từ khóa phổ biến */}
-        <div style={{ marginTop: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-          <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+        <div className="tense-quick-chips-row" style={{ marginTop: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+          <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.3rem', flexShrink: 0 }}>
             <Sparkles size={14} color="var(--primary-color)" /> Tra nhanh:
           </span>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
+          <div className="tense-quick-chips" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
             {quickFilterChips.map((item, idx) => {
               const isSelected = item.query === '' ? !searchQuery.trim() : searchQuery.toLowerCase().includes(item.query.toLowerCase());
               return (
@@ -1227,7 +1249,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
           return (
             <div key={table.id} className="tense-table-section">
               {/* Tiêu đề của Bảng mốc thời gian */}
-              <div style={{ 
+              <div className="tense-table-header" style={{ 
                 display: 'flex', 
                 alignItems: 'center', 
                 justifyContent: 'space-between', 
@@ -1237,17 +1259,18 @@ export default function EnglishTensesPage({ navigate }: Props) {
                 flexWrap: 'wrap',
                 gap: '0.5rem'
               }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
                   <div style={{ 
                     width: '12px', 
                     height: '24px', 
                     backgroundColor: table.color, 
-                    borderRadius: '4px' 
+                    borderRadius: '4px',
+                    flexShrink: 0
                   }} />
-                  <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: 0, color: 'var(--text-primary)' }}>
+                  <h2 className="tense-table-title" style={{ fontSize: '1.35rem', fontWeight: 800, margin: 0, color: 'var(--text-primary)' }}>
                     {table.title}
                   </h2>
-                  <span style={{ fontSize: '0.92rem', color: table.color, fontWeight: 600 }}>
+                  <span className="tense-table-subtitle" style={{ fontSize: '0.92rem', color: table.color, fontWeight: 600 }}>
                     ({table.subtitle})
                   </span>
                 </div>
@@ -1318,7 +1341,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         </div>
 
                         {/* Tiêu đề thì đồng đều chiều cao tuyệt đối */}
-                        <div style={{ minHeight: '4.75rem', marginBottom: '0.75rem', display: 'flex', flexDirection: 'column', justifyContent: 'flex-start' }}>
+                        <div className="tense-card-title-box" style={{ minHeight: '4.75rem', marginBottom: '0.75rem', display: 'flex', flexDirection: 'column', justifyContent: 'flex-start' }}>
                           <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0', lineHeight: 1.3 }}>
                             {tense.nameVi}
                           </h3>
@@ -1340,7 +1363,8 @@ export default function EnglishTensesPage({ navigate }: Props) {
                             color: matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#6366f1' : '#0ea5e9',
                             display: 'flex',
                             alignItems: 'center',
-                            gap: '0.35rem'
+                            gap: '0.35rem',
+                            flexWrap: 'wrap'
                           }}>
                             {matchInfo.type === 'signal' && <>🔑 Khớp dấu hiệu: "{matchInfo.text}"</>}
                             {matchInfo.type === 'formula' && <>📐 Khớp công thức: <code>{matchInfo.text}</code></>}
@@ -1350,7 +1374,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         )}
 
                         {/* Hộp tóm tắt công thức chính căn đều chiều cao ngang bằng nhau */}
-                        <div style={{ 
+                        <div className="tense-card-formula-box" style={{ 
                           backgroundColor: 'var(--neutral-bg)', 
                           padding: '0.75rem 0.85rem', 
                           borderRadius: '0.55rem', 

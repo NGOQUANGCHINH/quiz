@@ -187,8 +187,8 @@ export default function IrregularVerbsTable({ navigate }: Props) {
             <input
               ref={searchInputRef}
               type="text"
-              className="input"
-              placeholder="Tìm kiếm từ bất quy tắc (ví dụ: break, broke, làm vỡ, uống, go...)"
+              className="input verbs-search-input"
+              placeholder="Tìm từ bất quy tắc (break, broke, làm vỡ...)"
               value={searchQuery}
               onChange={e => setSearchQuery(e.target.value)}
               onKeyDown={(e) => {
@@ -240,6 +240,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
               )}
 
               <kbd
+                className="desktop-shortcut"
                 onClick={() => {
                   searchInputRef.current?.focus();
                   searchInputRef.current?.select();
@@ -269,7 +270,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
           {/* Nút 3 gạch mở / đóng phần tiện ích & bộ lọc */}
           <button
             type="button"
-            className={`btn ${showTools ? 'btn-primary' : 'btn-neutral'}`}
+            className={`btn verbs-tools-btn ${showTools ? 'btn-primary' : 'btn-neutral'}`}
             onClick={() => {
               setShowTools(prev => {
                 const next = !prev;
@@ -446,7 +447,9 @@ export default function IrregularVerbsTable({ navigate }: Props) {
           </button>
         </div>
       ) : (
-        <div className="card" style={{ padding: 0, overflow: 'hidden', border: '1px solid var(--border-color)' }}>
+        <>
+        {/* Desktop Table View (> 768px) */}
+        <div className="card verbs-desktop-table" style={{ padding: 0, overflow: 'hidden', border: '1px solid var(--border-color)' }}>
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', tableLayout: 'fixed', textAlign: 'left', fontSize: '0.95rem' }}>
               <thead>
@@ -633,6 +636,84 @@ export default function IrregularVerbsTable({ navigate }: Props) {
             </table>
           </div>
         </div>
+
+        {/* Mobile Card View (<= 768px) */}
+        <div className="verbs-mobile-cards">
+          {filteredVerbs.map(item => {
+            const isRowSpeaking = activePronouncing === `${item.stt}-all`;
+            const isV1Speaking = activePronouncing === `${item.stt}-v1`;
+            const isV2Speaking = activePronouncing === `${item.stt}-v2`;
+            const isV3Speaking = activePronouncing === `${item.stt}-v3`;
+
+            return (
+              <div key={`m-${item.stt}`} className="verb-mobile-card">
+                <div className="verb-mobile-card-header">
+                  <div className="verb-mobile-title-row">
+                    <span className="verb-mobile-stt">#{item.stt}</span>
+                    <span className="verb-mobile-meaning">{item.meaning}</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => speakVerb(item)}
+                    className={`verb-mobile-speak-all ${isRowSpeaking ? 'speaking' : ''}`}
+                    aria-label={`Nghe phát âm ${item.v1} ${item.v2} ${item.v3}`}
+                    title={`Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3}`}
+                  >
+                    <Volume2 size={17} />
+                  </button>
+                </div>
+
+                <div className="verb-mobile-forms-grid">
+                  <button
+                    type="button"
+                    className={`verb-form-pill v1 ${isV1Speaking ? 'speaking' : ''}`}
+                    onClick={(e) => speakSingle(e, item, 'v1')}
+                  >
+                    <div className="verb-form-pill-top">
+                      <span className="verb-form-tag">V1</span>
+                      <Volume2 size={12} className="verb-form-mini-audio" />
+                    </div>
+                    <div className="verb-form-word">{item.v1}</div>
+                    {item.ipa1 && <div className="verb-form-ipa">{item.ipa1}</div>}
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`verb-form-pill v2 ${isV2Speaking ? 'speaking' : ''}`}
+                    onClick={(e) => speakSingle(e, item, 'v2')}
+                  >
+                    <div className="verb-form-pill-top">
+                      <span className="verb-form-tag">V2</span>
+                      <Volume2 size={12} className="verb-form-mini-audio" />
+                    </div>
+                    <div className="verb-form-word">{item.v2}</div>
+                    {item.ipa2 && <div className="verb-form-ipa">{item.ipa2}</div>}
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`verb-form-pill v3 ${isV3Speaking ? 'speaking' : ''}`}
+                    onClick={(e) => speakSingle(e, item, 'v3')}
+                  >
+                    <div className="verb-form-pill-top">
+                      <span className="verb-form-tag">V3</span>
+                      <Volume2 size={12} className="verb-form-mini-audio" />
+                    </div>
+                    <div className="verb-form-word">{item.v3}</div>
+                    {item.ipa3 && <div className="verb-form-ipa">{item.ipa3}</div>}
+                  </button>
+                </div>
+
+                {item.pronunciationNote && (
+                  <div className="verb-mobile-note">
+                    💡 {item.pronunciationNote}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+        </>
       )}
     </div>
   );

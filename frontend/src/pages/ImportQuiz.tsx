@@ -58,7 +58,7 @@ export default function ImportQuiz({ navigate }: Props) {
         
         {!previewQuiz ? (
           <div>
-            <div style={{
+            <div className="import-dropzone" style={{
               border: '2px dashed var(--border-color)',
               padding: '3rem 2rem',
               textAlign: 'center',
@@ -139,7 +139,7 @@ export default function ImportQuiz({ navigate }: Props) {
               })()}
             </div>
 
-            <div style={{ display: 'flex', gap: '1rem' }}>
+            <div className="import-actions" style={{ display: 'flex', gap: '1rem' }}>
               <button className="btn btn-neutral" style={{ flex: 1 }} onClick={() => setPreviewQuiz(null)}>
                 Hủy / Chọn file khác
               </button>

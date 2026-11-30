@@ -12,7 +12,8 @@ import {
   Languages,
   Search,
   Sparkles,
-  Clock
+  Clock,
+  X
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -57,7 +58,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
 }) => {
   const handleItemClick = (fn: () => void) => {
     fn();
-    if (window.innerWidth <= 768 && isExpanded) {
+    if (window.innerWidth <= 1023 && isExpanded) {
       onToggleExpand();
     }
   };
@@ -209,7 +210,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
         <div className="mega-sidebar-header">
           <div 
             className="mega-sidebar-brand"
-            onClick={() => { if (currentPage !== 'dashboard') onNavigate('dashboard'); }}
+            onClick={() => handleItemClick(() => { if (currentPage !== 'dashboard') onNavigate('dashboard'); })}
             title="Quiz Local - Về trang chủ"
           >
             <span className="brand-title">Quiz Local</span>
@@ -222,7 +223,8 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
               title={isExpanded ? "Thu gọn menu" : "Mở rộng menu"}
               aria-label={isExpanded ? "Thu gọn menu" : "Mở rộng menu"}
             >
-              <Menu size={20} />
+              <Menu size={20} className="sidebar-icon-desktop" />
+              <X size={20} className="sidebar-icon-mobile" />
             </button>
           </div>
         </div>
@@ -247,7 +249,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
                         <IconComp size={19} className="item-icon" />
                         <span className="item-label">{item.label}</span>
                         {item.badge && (
-                          <span className="item-badge">{item.badge}</span>
+                          <span className="item-badge desktop-shortcut">{item.badge}</span>
                         )}
                       </button>
                     </div>

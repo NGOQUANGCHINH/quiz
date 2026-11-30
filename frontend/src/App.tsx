@@ -8,10 +8,11 @@ import QuizReview from './pages/QuizReview';
 import IrregularVerbsTable from './pages/IrregularVerbsTable';
 import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
-import type {  ProgressData  } from './types';
-import { Menu, Moon, Sun, RotateCcw } from 'lucide-react';
+import type { ProgressData } from './types';
+import { Menu, Moon, Sun, Search } from 'lucide-react';
 
 import SidebarNav from './components/SidebarNav';
+import MobileBottomNav from './components/MobileBottomNav';
 
 function App() {
   const [currentPage, setCurrentPage] = useState<string>(() => sessionStorage.getItem('quiz-current-page') || 'dashboard');
@@ -25,6 +26,9 @@ function App() {
     return (saved === 'english' || saved === 'materials') ? saved : 'materials';
   });
   const [isSidebarExpanded, setIsSidebarExpanded] = useState<boolean>(() => {
+    if (typeof window !== 'undefined' && window.innerWidth <= 1023) {
+      return false;
+    }
     const saved = localStorage.getItem('sidebar_expanded');
     return saved === 'true';
   });
@@ -32,10 +36,29 @@ function App() {
   const toggleSidebar = () => {
     setIsSidebarExpanded(prev => {
       const next = !prev;
-      localStorage.setItem('sidebar_expanded', String(next));
+      if (window.innerWidth > 1023) {
+        localStorage.setItem('sidebar_expanded', String(next));
+      }
       return next;
     });
   };
+
+  // Khóa cuộn nền khi mở menu ngăn kéo trên điện thoại / máy tính bảng
+  useEffect(() => {
+    const syncLock = () => {
+      if (window.innerWidth <= 1023 && isSidebarExpanded) {
+        document.body.style.overflow = 'hidden';
+      } else {
+        document.body.style.overflow = '';
+      }
+    };
+    syncLock();
+    window.addEventListener('resize', syncLock);
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('resize', syncLock);
+    };
+  }, [isSidebarExpanded]);
 
   const handleTabChange = (tab: 'materials' | 'english') => {
     setActiveTab(tab);
@@ -140,10 +163,40 @@ function App() {
 
     setCurrentPage(page);
     sessionStorage.setItem('quiz-current-page', page);
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    }
   };
 
+  const getMobileHeaderTitle = () => {
+    switch (currentPage) {
+      case 'dashboard':
+        return activeTab === 'english' ? 'Tài liệu Tiếng Anh' : 'Quiz Local';
+      case 'tenses':
+        return '12 Thì Tiếng Anh';
+      case 'irregular-verbs':
+        return 'Động từ BQT';
+      case 'ed-rules':
+        return 'Quy tắc đuôi -ed';
+      case 'setup':
+        return 'Cấu hình bài thi';
+      case 'taking':
+        return 'Làm bài thi';
+      case 'result':
+        return 'Kết quả bài thi';
+      case 'review':
+        return 'Xem lại bài làm';
+      case 'import':
+        return 'Thêm bộ đề';
+      default:
+        return 'Quiz Local';
+    }
+  };
+
+  const showMobileBottomNav = currentPage !== 'taking';
+
   return (
-    <div className={`app ${isSidebarExpanded ? 'sidebar-expanded' : 'sidebar-collapsed'} ${currentPage === 'setup' ? 'app-setup-page' : ''}`}>
+    <div className={`app ${isSidebarExpanded ? 'sidebar-expanded' : 'sidebar-collapsed'} ${currentPage === 'setup' ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
       {/* Thân ứng dụng chứa Sidebar Mega Nav chiếm 100vh và nội dung chính */}
       <div className="app-layout">
         <SidebarNav 
@@ -161,24 +214,47 @@ function App() {
 
         {/* Mobile Top Header (only visible on mobile <= 768px) */}
         <header className="mobile-header">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+          <div className="mobile-header-left">
             <button 
+              type="button"
               className="mobile-hamburger-btn"
               onClick={toggleSidebar}
               aria-label="Mở menu điều hướng"
             >
               <Menu size={20} />
             </button>
-            <span 
-              className="mobile-header-logo" 
+            <div 
+              className="mobile-header-title-wrap"
               onClick={() => { if (currentPage !== 'dashboard') navigate('dashboard'); }}
             >
-              Quiz Local
-            </span>
+              <span className="mobile-header-logo">
+                {getMobileHeaderTitle()}
+              </span>
+              {currentPage !== 'dashboard' && (
+                <span className="mobile-header-brand-sub">Quiz Local</span>
+              )}
+            </div>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <div className="mobile-header-actions">
+            {currentPage !== 'irregular-verbs' && currentPage !== 'taking' && (
+              <button
+                type="button"
+                className="mobile-theme-btn"
+                onClick={() => {
+                  navigate('irregular-verbs');
+                  setTimeout(() => {
+                    window.dispatchEvent(new CustomEvent('focus-irregular-search'));
+                  }, 120);
+                }}
+                aria-label="Tra cứu nhanh động từ bất quy tắc"
+                title="Tra cứu động từ BQT"
+              >
+                <Search size={18} />
+              </button>
+            )}
             <button 
+              type="button"
               className="mobile-theme-btn"
               onClick={toggleTheme}
               aria-label="Đổi giao diện sáng tối"
@@ -199,6 +275,18 @@ function App() {
           {currentPage === 'ed-rules' && <PronunciationEdPage navigate={navigate} />}
           {currentPage === 'tenses' && <EnglishTensesPage navigate={navigate} />}
         </main>
+
+        {/* Thanh điều hướng dưới đáy cho điện thoại (ẩn khi đang làm bài thi) */}
+        {showMobileBottomNav && (
+          <MobileBottomNav
+            currentPage={currentPage}
+            activeTab={activeTab}
+            isSidebarOpen={isSidebarExpanded}
+            onNavigate={navigate}
+            onTabChange={handleTabChange}
+            onToggleMenu={toggleSidebar}
+          />
+        )}
       </div>
     </div>
   );
