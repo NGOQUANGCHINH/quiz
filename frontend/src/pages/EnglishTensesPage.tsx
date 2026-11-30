@@ -465,17 +465,76 @@ export default function EnglishTensesPage({ navigate }: Props) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [selectedTenseId, currentIndex]);
 
-  // Helper lọc khi tìm kiếm
+  // Hàm chuẩn hóa chuỗi để tìm kiếm không dấu, loại bỏ ký tự khoảng cách/phân cách
+  const cleanStr = (str: string) => {
+    return (str || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[\s\+\/\-_()]+/g, ' ')
+      .trim();
+  };
+
+  // Tra cứu thông minh: xác định xem thì khớp từ khóa ở Dấu hiệu nhận biết, Công thức hay Tên thì
+  const getSearchMatchInfo = (item: TenseItem, query: string) => {
+    if (!query.trim()) return null;
+    const rawQ = query.trim().toLowerCase();
+    const cleanQ = cleanStr(query);
+
+    // 1. Khớp Dấu hiệu nhận biết (Signal Words) - Ưu tiên hàng đầu
+    const matchedSignal = item.signals.find(s => {
+      const sRaw = s.toLowerCase();
+      const sClean = cleanStr(s);
+      return sRaw.includes(rawQ) || sClean.includes(cleanQ) || rawQ.includes(sClean);
+    });
+    if (matchedSignal) {
+      return { type: 'signal' as const, text: matchedSignal };
+    }
+
+    // 2. Khớp Công thức cốt lõi hoặc công thức thành phần (Formulas)
+    const formulas = [
+      item.shortFormula,
+      item.formula.affirmative,
+      item.formula.negative,
+      item.formula.question,
+      item.formula.beFormula || ''
+    ];
+    const matchedFormula = formulas.find(f => {
+      if (!f) return false;
+      const fRaw = f.toLowerCase();
+      const fClean = cleanStr(f);
+      return fRaw.includes(rawQ) || fClean.includes(cleanQ);
+    });
+    if (matchedFormula) {
+      return { type: 'formula' as const, text: item.shortFormula };
+    }
+
+    // 3. Khớp Tên thì (Việt hoặc Anh)
+    const nameViClean = cleanStr(item.nameVi);
+    const nameEnClean = cleanStr(item.nameEn);
+    if (
+      item.nameVi.toLowerCase().includes(rawQ) ||
+      nameViClean.includes(cleanQ) ||
+      item.nameEn.toLowerCase().includes(rawQ) ||
+      nameEnClean.includes(cleanQ)
+    ) {
+      return { type: 'name' as const, text: item.nameVi };
+    }
+
+    // 4. Khớp Cách dùng (Usages)
+    const matchedUsage = item.usages.find(u => {
+      return u.toLowerCase().includes(rawQ) || cleanStr(u).includes(cleanQ);
+    });
+    if (matchedUsage) {
+      return { type: 'usage' as const, text: matchedUsage };
+    }
+
+    return null;
+  };
+
   const matchesSearch = (item: TenseItem) => {
     if (!searchQuery.trim()) return true;
-    const q = searchQuery.trim().toLowerCase();
-    return (
-      item.nameVi.toLowerCase().includes(q) ||
-      item.nameEn.toLowerCase().includes(q) ||
-      item.shortFormula.toLowerCase().includes(q) ||
-      item.signals.some(s => s.toLowerCase().includes(q)) ||
-      item.usages.some(u => u.toLowerCase().includes(q))
-    );
+    return getSearchMatchInfo(item, searchQuery) !== null;
   };
 
   // ================= VIEW 1: TRANG CHI TIẾT TỪNG THÌ (KHI NGƯỜI DÙNG BẤM VÀO XEM THÌ) =================
@@ -541,14 +600,6 @@ export default function EnglishTensesPage({ navigate }: Props) {
               title="Thì sau (Phím mũi tên phải)"
             >
               Thì sau <ArrowRight size={16} />
-            </button>
-
-            <button
-              className="btn btn-primary"
-              onClick={() => navigate('setup', { quizId: 'english-12-tenses' })}
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.55rem 1.1rem', fontSize: '0.88rem', borderRadius: '0.55rem' }}
-            >
-              <Play size={16} /> Luyện trắc nghiệm
             </button>
           </div>
         </div>
@@ -941,34 +992,29 @@ export default function EnglishTensesPage({ navigate }: Props) {
   }
 
   // ================= VIEW 2: TRANG TỔNG QUAN 12 THÌ (CÁC BẢNG QUÁ KHỨ, HIỆN TẠI, TƯƠNG LAI) =================
+  const totalMatches = useMemo(() => {
+    if (!searchQuery.trim()) return 12;
+    return tensesList.filter(matchesSearch).length;
+  }, [searchQuery, tensesList]);
+
   return (
     <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', paddingBottom: '3.5rem' }}>
-      {/* Header Banner */}
-      <div className="card" style={{ marginBottom: '2rem', padding: '1.5rem' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
-          <div>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.88rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.35rem' }}>
-              <Clock size={16} /> CẨM NANG NGỮ PHÁP TIẾNG ANH
-            </div>
-            <h1 style={{ fontSize: '1.8rem', fontWeight: 900, margin: '0 0 0.45rem 0', color: 'var(--text-primary)' }}>
-              12 Thì trong Tiếng Anh (English Tenses)
-            </h1>
-            <p style={{ color: 'var(--text-secondary)', fontSize: '0.96rem', margin: 0, lineHeight: 1.6, maxWidth: '850px' }}>
-              Các thì được sắp xếp thành các ô thẻ theo từng bảng <strong>Quá khứ</strong>, <strong>Hiện tại</strong> và <strong>Tương lai</strong>. Bấm vào ô bất kỳ để mở xem đầy đủ công thức, ví dụ có loa và từ khóa dấu hiệu nhận biết.
-            </p>
+      {/* Header Banner Tra Cứu Lý Thuyết (Đã bỏ nút luyện tập) */}
+      <div className="card" style={{ marginBottom: '1.75rem', padding: '1.5rem' }}>
+        <div style={{ marginBottom: '1rem' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.88rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.35rem' }}>
+            <Clock size={16} /> CẨM NANG NGỮ PHÁP TIẾNG ANH
           </div>
-
-          <button
-            className="btn btn-primary"
-            onClick={() => navigate('setup', { quizId: 'english-12-tenses' })}
-            style={{ padding: '0.65rem 1.25rem', fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', borderRadius: '0.6rem', flexShrink: 0 }}
-          >
-            <Play size={17} /> Luyện trắc nghiệm 12 thì (20 câu)
-          </button>
+          <h1 style={{ fontSize: '1.85rem', fontWeight: 900, margin: '0 0 0.45rem 0', color: 'var(--text-primary)' }}>
+            12 Thì trong Tiếng Anh (English Tenses)
+          </h1>
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.96rem', margin: 0, lineHeight: 1.6, maxWidth: '950px' }}>
+            Hệ thống toàn bộ 12 thì tiếng Anh. Tra cứu nhanh theo <strong>Dấu hiệu nhận biết</strong> (yesterday, since, ago, by the time...), <strong>Công thức</strong> (had+V3, was/were, have+V3...) hoặc <strong>Tên thì</strong>. Bấm vào ô bất kỳ để xem toàn bộ cấu trúc câu và ví dụ phát âm chuẩn.
+          </p>
         </div>
 
-        {/* Thanh tìm kiếm nhanh */}
-        <div style={{ position: 'relative', marginTop: '1.25rem' }}>
+        {/* Thanh tìm kiếm tra cứu nhanh */}
+        <div style={{ position: 'relative' }}>
           <Search 
             size={18} 
             color="var(--text-secondary)" 
@@ -977,13 +1023,136 @@ export default function EnglishTensesPage({ navigate }: Props) {
           <input
             type="text"
             className="input"
-            placeholder="Tìm kiếm thì theo tên hoặc từ khóa (ví dụ: hiện tại đơn, since, yesterday, always, will, by the time...)"
+            placeholder="Tra nhanh Dấu hiệu (yesterday, since, ago, by the time...) hoặc Công thức (had+V3, was/were, will have...)"
             value={searchQuery}
             onChange={e => setSearchQuery(e.target.value)}
-            style={{ paddingLeft: '2.75rem', height: '46px', fontSize: '0.95rem', borderRadius: '0.6rem' }}
+            onKeyDown={e => {
+              if (e.key === 'Enter') {
+                const first = tensesList.find(matchesSearch);
+                if (first) handleOpenTense(first.id);
+              } else if (e.key === 'Escape') {
+                setSearchQuery('');
+              }
+            }}
+            style={{ paddingLeft: '2.75rem', paddingRight: searchQuery ? '2.75rem' : '1rem', height: '48px', fontSize: '0.96rem', borderRadius: '0.6rem' }}
           />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              style={{
+                position: 'absolute',
+                right: '0.85rem',
+                top: '50%',
+                transform: 'translateY(-50%)',
+                background: 'none',
+                border: 'none',
+                color: 'var(--text-secondary)',
+                cursor: 'pointer',
+                padding: '0.25rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center'
+              }}
+              title="Xóa tìm kiếm (Esc)"
+            >
+              <X size={18} />
+            </button>
+          )}
+        </div>
+
+        {/* Gợi ý tra cứu nhanh Dấu hiệu & Công thức phổ biến */}
+        <div style={{ marginTop: '0.85rem' }}>
+          <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', fontWeight: 700, marginBottom: '0.45rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+            <span>⚡ Bấm để tra nhanh dấu hiệu hoặc công thức:</span>
+          </div>
+
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+            {[
+              { label: 'yesterday / ago', query: 'yesterday', type: 'signal' },
+              { label: 'since / for', query: 'since', type: 'signal' },
+              { label: 'now / at the moment', query: 'now', type: 'signal' },
+              { label: 'by the time', query: 'by the time', type: 'signal' },
+              { label: 'already / yet / just', query: 'already', type: 'signal' },
+              { label: 'tomorrow / next', query: 'tomorrow', type: 'signal' },
+              { label: 'when / while', query: 'while', type: 'signal' },
+              { label: 'had + V3', query: 'had + V3', type: 'formula' },
+              { label: 'have/has + V3', query: 'have + V3', type: 'formula' },
+              { label: 'was/were + V-ing', query: 'was/were', type: 'formula' },
+              { label: 'am/is/are + V-ing', query: 'am/is/are', type: 'formula' },
+              { label: 'will have + V3', query: 'will have', type: 'formula' }
+            ].map(item => {
+              const isSelected = searchQuery.toLowerCase() === item.query.toLowerCase();
+              return (
+                <button
+                  key={item.label}
+                  type="button"
+                  onClick={() => setSearchQuery(isSelected ? '' : item.query)}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem',
+                    padding: '0.3rem 0.7rem',
+                    borderRadius: '2rem',
+                    fontSize: '0.82rem',
+                    fontWeight: isSelected ? 800 : 600,
+                    cursor: 'pointer',
+                    border: isSelected 
+                      ? '1.5px solid var(--primary-color)' 
+                      : '1px solid var(--border-color)',
+                    backgroundColor: isSelected 
+                      ? 'var(--primary-color)' 
+                      : 'var(--neutral-bg)',
+                    color: isSelected 
+                      ? '#fff' 
+                      : item.type === 'formula' ? 'var(--primary-color)' : 'var(--text-primary)',
+                    transition: 'all 0.15s ease'
+                  }}
+                >
+                  {item.type === 'formula' ? '📐' : '🔑'} {item.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
       </div>
+
+      {/* Thông báo kết quả tìm kiếm */}
+      {searchQuery.trim() && (
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.5rem', padding: '0.75rem 1.25rem', backgroundColor: 'var(--neutral-bg)', borderRadius: '0.65rem', border: '1px solid var(--border-color)', flexWrap: 'wrap', gap: '0.5rem' }}>
+          <div style={{ fontSize: '0.94rem', color: 'var(--text-primary)' }}>
+            Tìm thấy <strong>{totalMatches}</strong> / 12 thì phù hợp với: "<strong>{searchQuery}</strong>"
+          </div>
+          <button 
+            type="button" 
+            className="btn btn-neutral"
+            onClick={() => setSearchQuery('')}
+            style={{ padding: '0.3rem 0.75rem', fontSize: '0.84rem' }}
+          >
+            Xóa tìm kiếm (Xem tất cả 12 thì)
+          </button>
+        </div>
+      )}
+
+      {/* Trường hợp không tìm thấy thì nào */}
+      {searchQuery.trim() && totalMatches === 0 && (
+        <div className="card" style={{ textAlign: 'center', padding: '3.5rem 1.5rem' }}>
+          <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>🔍</div>
+          <h3 style={{ fontSize: '1.25rem', fontWeight: 800, margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>
+            Không tìm thấy thì nào khớp với "{searchQuery}"
+          </h3>
+          <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', margin: '0 0 1.25rem 0' }}>
+            Bạn có thể thử tra các từ khóa như: <code>yesterday</code>, <code>since</code>, <code>had + v3</code>, <code>was/were</code>, <code>by the time</code>...
+          </p>
+          <button 
+            className="btn btn-primary"
+            onClick={() => setSearchQuery('')}
+            style={{ padding: '0.55rem 1.25rem', fontSize: '0.9rem' }}
+          >
+            Xem lại tất cả 12 thì
+          </button>
+        </div>
+      )}
 
       {/* DANH SÁCH CÁC BẢNG (QUÁ KHỨ, HIỆN TẠI, TƯƠNG LAI) */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
@@ -1033,103 +1202,128 @@ export default function EnglishTensesPage({ navigate }: Props) {
 
               {/* LƯỚI 4 Ô THẺ (GIỐNG CARD TRÊN BẢN VẼ / ẢNH MẪU) */}
               <div className="dashboard-cards-grid">
-                {visibleTenses.map(tense => (
-                  <div 
-                    key={tense.id} 
-                    className="card dashboard-quiz-card"
-                    onClick={() => handleOpenTense(tense.id)}
-                    style={{ 
-                      cursor: 'pointer',
-                      border: '1.5px solid var(--border-color)',
-                      borderRadius: '0.85rem',
-                      padding: '1.5rem',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      justifyContent: 'space-between',
-                      backgroundColor: 'var(--card-bg, #fff)',
-                      boxShadow: '0 2px 10px rgba(0,0,0,0.04)',
-                      transition: 'transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease'
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.transform = 'translateY(-3px)';
-                      e.currentTarget.style.borderColor = table.color;
-                      e.currentTarget.style.boxShadow = `0 6px 20px ${table.color}25`;
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.transform = 'translateY(0)';
-                      e.currentTarget.style.borderColor = 'var(--border-color)';
-                      e.currentTarget.style.boxShadow = '0 2px 10px rgba(0,0,0,0.04)';
-                    }}
-                  >
-                    <div>
-                      {/* Huy hiệu loại thì */}
-                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
-                        <span style={{ 
-                          fontSize: '0.75rem', 
-                          fontWeight: 700, 
-                          padding: '0.25rem 0.6rem', 
-                          borderRadius: '0.35rem',
-                          backgroundColor: `${table.color}15`,
-                          color: table.color,
-                          textTransform: 'uppercase',
-                          letterSpacing: '0.02em'
-                        }}>
-                          {tense.type === 'simple' ? 'Dạng Đơn' : tense.type === 'continuous' ? 'Tiếp diễn' : tense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
-                        </span>
-                        
-                        <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
-                          {tense.signals.length} dấu hiệu
-                        </span>
-                      </div>
-
-                      {/* Tiêu đề thì */}
-                      <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
-                        {tense.nameVi}
-                      </h3>
-                      <div style={{ fontSize: '0.88rem', color: table.color, fontWeight: 600, marginBottom: '1.15rem' }}>
-                        {tense.nameEn}
-                      </div>
-
-                      {/* Hộp tóm tắt công thức chính */}
-                      <div style={{ 
-                        backgroundColor: 'var(--neutral-bg)', 
-                        padding: '0.65rem 0.85rem', 
-                        borderRadius: '0.55rem', 
-                        marginBottom: '1.5rem',
-                        border: '1px solid var(--border-color)'
-                      }}>
-                        <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: 600, marginBottom: '0.25rem' }}>
-                          Công thức cốt lõi:
-                        </div>
-                        <code style={{ fontSize: '0.95rem', fontWeight: 700, color: table.color, fontFamily: 'monospace' }}>
-                          {tense.shortFormula}
-                        </code>
-                      </div>
-                    </div>
-
-                    {/* Nút màu đỏ nổi bật (Bắt đầu làm / Xem chi tiết) đúng chuẩn ảnh mẫu */}
-                    <button 
-                      className="btn btn-primary" 
+                {visibleTenses.map(tense => {
+                  const matchInfo = getSearchMatchInfo(tense, searchQuery);
+                  return (
+                    <div 
+                      key={tense.id} 
+                      className="card dashboard-quiz-card"
+                      onClick={() => handleOpenTense(tense.id)}
                       style={{ 
-                        width: '100%', 
-                        display: 'inline-flex', 
-                        alignItems: 'center', 
-                        justifyContent: 'center', 
-                        gap: '0.45rem',
-                        fontWeight: 600,
-                        padding: '0.75rem 1rem',
-                        borderRadius: '0.55rem',
-                        fontSize: '0.92rem'
+                        cursor: 'pointer',
+                        border: matchInfo ? `2px solid ${table.color}` : '1.5px solid var(--border-color)',
+                        borderRadius: '0.85rem',
+                        padding: '1.5rem',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        justifyContent: 'space-between',
+                        backgroundColor: 'var(--card-bg, #fff)',
+                        boxShadow: matchInfo ? `0 6px 20px ${table.color}20` : '0 2px 10px rgba(0,0,0,0.04)',
+                        transition: 'transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease'
                       }}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        handleOpenTense(tense.id);
+                      onMouseEnter={(e) => {
+                        e.currentTarget.style.transform = 'translateY(-3px)';
+                        e.currentTarget.style.borderColor = table.color;
+                        e.currentTarget.style.boxShadow = `0 6px 20px ${table.color}25`;
+                      }}
+                      onMouseLeave={(e) => {
+                        e.currentTarget.style.transform = 'translateY(0)';
+                        e.currentTarget.style.borderColor = matchInfo ? table.color : 'var(--border-color)';
+                        e.currentTarget.style.boxShadow = matchInfo ? `0 6px 20px ${table.color}20` : '0 2px 10px rgba(0,0,0,0.04)';
                       }}
                     >
-                      <Play size={16} /> Xem chi tiết
-                    </button>
-                  </div>
-                ))}
+                      <div>
+                        {/* Huy hiệu loại thì */}
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+                          <span style={{ 
+                            fontSize: '0.75rem', 
+                            fontWeight: 700, 
+                            padding: '0.25rem 0.6rem', 
+                            borderRadius: '0.35rem',
+                            backgroundColor: `${table.color}15`,
+                            color: table.color,
+                            textTransform: 'uppercase',
+                            letterSpacing: '0.02em'
+                          }}>
+                            {tense.type === 'simple' ? 'Dạng Đơn' : tense.type === 'continuous' ? 'Tiếp diễn' : tense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
+                          </span>
+                          
+                          <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
+                            {tense.signals.length} dấu hiệu
+                          </span>
+                        </div>
+
+                        {/* Tiêu đề thì */}
+                        <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
+                          {tense.nameVi}
+                        </h3>
+                        <div style={{ fontSize: '0.88rem', color: table.color, fontWeight: 600, marginBottom: '0.85rem' }}>
+                          {tense.nameEn}
+                        </div>
+
+                        {/* Điểm nhấn khi khớp từ khóa tìm kiếm */}
+                        {matchInfo && (
+                          <div style={{
+                            marginBottom: '0.85rem',
+                            padding: '0.4rem 0.65rem',
+                            borderRadius: '0.45rem',
+                            backgroundColor: matchInfo.type === 'signal' ? 'rgba(16, 185, 129, 0.12)' : matchInfo.type === 'formula' ? 'rgba(99, 102, 241, 0.12)' : 'rgba(14, 165, 233, 0.12)',
+                            border: `1px solid ${matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#6366f1' : '#0ea5e9'}45`,
+                            fontSize: '0.8rem',
+                            fontWeight: 700,
+                            color: matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#6366f1' : '#0ea5e9',
+                            display: 'flex',
+                            alignItems: 'center',
+                            gap: '0.35rem'
+                          }}>
+                            {matchInfo.type === 'signal' && <>🔑 Khớp dấu hiệu: "{matchInfo.text}"</>}
+                            {matchInfo.type === 'formula' && <>📐 Khớp công thức: <code>{matchInfo.text}</code></>}
+                            {matchInfo.type === 'name' && <>✨ Khớp tên thì</>}
+                            {matchInfo.type === 'usage' && <>🎯 Khớp cách dùng: {matchInfo.text.slice(0, 40)}...</>}
+                          </div>
+                        )}
+
+                        {/* Hộp tóm tắt công thức chính */}
+                        <div style={{ 
+                          backgroundColor: 'var(--neutral-bg)', 
+                          padding: '0.65rem 0.85rem', 
+                          borderRadius: '0.55rem', 
+                          marginBottom: '1.25rem',
+                          border: '1px solid var(--border-color)'
+                        }}>
+                          <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: 600, marginBottom: '0.25rem' }}>
+                            Công thức cốt lõi:
+                          </div>
+                          <code style={{ fontSize: '0.95rem', fontWeight: 700, color: table.color, fontFamily: 'monospace' }}>
+                            {tense.shortFormula}
+                          </code>
+                        </div>
+                      </div>
+
+                      {/* Nút Xem chi tiết lý thuyết & công thức */}
+                      <button 
+                        className="btn btn-primary" 
+                        style={{ 
+                          width: '100%', 
+                          display: 'inline-flex', 
+                          alignItems: 'center', 
+                          justifyContent: 'center', 
+                          gap: '0.45rem',
+                          fontWeight: 600,
+                          padding: '0.75rem 1rem',
+                          borderRadius: '0.55rem',
+                          fontSize: '0.92rem'
+                        }}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          handleOpenTense(tense.id);
+                        }}
+                      >
+                        <BookOpen size={16} /> Tra cứu chi tiết
+                      </button>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           );
