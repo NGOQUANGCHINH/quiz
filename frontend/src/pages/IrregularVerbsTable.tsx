@@ -111,7 +111,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
   }, [verbs]);
 
   return (
-    <div style={{ maxWidth: '1100px', margin: '0 auto', paddingBottom: '3rem' }}>
+    <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3rem' }}>
       {/* Top Navigation */}
       <div style={{ marginBottom: '1.25rem' }}>
         <button 
@@ -254,7 +254,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
       ) : (
         <div className="card" style={{ padding: 0, overflow: 'hidden', border: '1px solid var(--border-color)' }}>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.95rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', tableLayout: 'fixed', textAlign: 'left', fontSize: '0.95rem' }}>
               <thead>
                 <tr style={{ 
                   backgroundColor: 'var(--neutral-bg)', 
@@ -265,18 +265,18 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                   textTransform: 'uppercase',
                   letterSpacing: '0.04em'
                 }}>
-                  <th style={{ padding: '0.85rem 1rem', width: '60px', textAlign: 'center' }}>STT</th>
-                  <th style={{ padding: '0.85rem 1rem', width: '180px' }}>
+                  <th style={{ padding: '0.85rem 0.5rem', width: '6%', minWidth: '50px', textAlign: 'center' }}>STT</th>
+                  <th style={{ padding: '0.85rem 1rem', width: '22%' }}>
                     Nguyên mẫu <span style={{ color: 'var(--primary-color)' }}>(V1)</span>
                   </th>
-                  <th style={{ padding: '0.85rem 1rem', width: '180px' }}>
+                  <th style={{ padding: '0.85rem 1rem', width: '22%' }}>
                     Quá khứ <span style={{ color: '#0ea5e9' }}>(V2)</span>
                   </th>
-                  <th style={{ padding: '0.85rem 1rem', width: '180px' }}>
+                  <th style={{ padding: '0.85rem 1rem', width: '22%' }}>
                     Quá khứ PT <span style={{ color: '#10b981' }}>(V3)</span>
                   </th>
-                  <th style={{ padding: '0.85rem 1rem' }}>Ý nghĩa tiếng Việt</th>
-                  <th style={{ padding: '0.85rem 1rem', width: '70px', textAlign: 'center' }}>Nghe</th>
+                  <th style={{ padding: '0.85rem 1rem', width: '22%' }}>Ý nghĩa tiếng Việt</th>
+                  <th style={{ padding: '0.85rem 0.5rem', width: '6%', minWidth: '55px', textAlign: 'center' }}>Nghe</th>
                 </tr>
               </thead>
               <tbody>
@@ -292,7 +292,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                       }}
                       className="verb-table-row"
                     >
-                      <td style={{ padding: '0.85rem 1rem', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
+                      <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
                         {item.stt}
                       </td>
                       <td style={{ padding: '0.85rem 1rem', fontWeight: 600, color: 'var(--primary-color)' }}>
@@ -307,7 +307,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                       <td style={{ padding: '0.85rem 1rem', color: 'var(--text-primary)' }}>
                         {item.meaning}
                       </td>
-                      <td style={{ padding: '0.85rem 1rem', textAlign: 'center' }}>
+                      <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center' }}>
                         <button
                           onClick={() => speakVerb(item.v1, item.v2, item.v3)}
                           className="btn btn-neutral"
