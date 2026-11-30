@@ -99,42 +99,76 @@ export default function EnglishTensesPage({ navigate }: Props) {
       timeGroup: "past",
       type: "simple",
       color: "#f97316",
-      shortFormula: "S + V2/ed",
+      shortFormula: "S + V2/ed | was/were",
       formula: {
-        affirmative:
-          "S + V2/ed   (Động từ có quy tắc thêm -ed | Bất quy tắc tra cột V2)",
-        negative: "S + did not (didn't) + V_inf",
-        question: "Did + S + V_inf ?",
-        beFormula:
-          "S + was / were + N / Adj   (I/He/She/It + was | You/We/They + were)",
+        affirmative: "S + V2/ed   (Động từ có quy tắc thêm -ed | Bất quy tắc tra cột V2)",
+        negative: "S + didn't + V0",
+        question: "(Wh) + Did + S + V0 ?",
+        beFormula: "S + was / were + ...   (I/He/She/It + was | You/We/They + were | wasn't / weren't)",
       },
+      formulaGroups: [
+        {
+          title: "1. To be (was / were)",
+          affirmative: "S + was / were + ...   (I/He/She/It + was | You/We/They + were)",
+          negative: "S + was / were + not + ...   (wasn't / weren't)",
+          question: "(Wh) + Was / Were + S + ... ?",
+          examples: [
+            { tag: "(+)", en: "He was a student.", vi: "Anh ấy từng là học sinh." },
+            { tag: "(-)", en: "He was not a student.", vi: "Anh ấy không phải là học sinh." },
+            { tag: "(?)", en: "Was he a student?", vi: "Anh ấy có phải là học sinh không?" },
+          ],
+        },
+        {
+          title: "2. Động từ thường (V thường)",
+          affirmative: "S + V2/ed",
+          negative: "S + didn't + V0",
+          question: "(Wh) + Did + S + V0 ?",
+          examples: [
+            { tag: "(+)", en: "He ate a hamburger.", vi: "Anh ấy đã ăn một cái hamburger." },
+            { tag: "(-)", en: "He didn't eat a hamburger.", vi: "Anh ấy đã không ăn hamburger." },
+            { tag: "(?)", en: "Did he eat a hamburger?", vi: "Anh ấy có ăn hamburger không?" },
+          ],
+        },
+      ],
+      comparisons: [
+        { en: "He ate a hamburger.", vi: "Đã ăn xong trong quá khứ", tense: "Quá khứ đơn" },
+        { en: "He eats a hamburger every day.", vi: "Thói quen lặp lại", tense: "Hiện tại đơn" },
+        { en: "He has eaten a hamburger.", vi: "Từ nãy đến giờ", tense: "Hiện tại hoàn thành" },
+        { en: "He has just eaten a hamburger.", vi: "Vừa mới ăn xong", tense: "HTHT + just" },
+      ],
       usages: [
-        "Hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ, có thời gian xác định rõ ràng.",
-        "Kể lại một chuỗi các hành động liên tiếp xảy ra trong quá khứ.",
-        "Thói quen hoặc trạng thái trong quá khứ nay không còn nữa (tương đương used to).",
+        "Hành động xảy ra trong quá khứ – đã kết thúc — VD: I lived in Ho Chi Minh City 2 years ago. / I made a chocolate cake yesterday.",
+        "Thói quen trong quá khứ (used to / when I was young, a child, a kid) — VD: I used to get up at 6 o'clock. / When I was young, I often went fishing with my dad.",
+        "Một loạt hành động xảy ra liên tiếp trong quá khứ — VD: Last night I got home, I opened the door, I took off my jacket, I drank some water, I ate dinner.",
       ],
       signals: [
         "yesterday",
-        "ago (2 days ago)",
-        "last night",
-        "last week",
-        "last year",
-        "in 1995",
-        "when I was young",
+        "ago (2 years ago)",
+        "last (last night / week / year)",
+        "in + năm quá khứ (in 1995)",
+        "when I was young / a child / a kid",
+        "used to",
       ],
+      adverbsGuide: {
+        title: "📌 Phân biệt cấu trúc Used to:",
+        items: [
+          { word: "used to + V0", meaning: "hồi trước đã từng (I used to cook every morning.)" },
+          { word: "be (am/is/are) + used to + V-ing/N", meaning: "đã quen với (I am used to eating out.)" },
+          { word: "get + used to + V-ing/N", meaning: "đang dần quen với (I get used to working on the farm.)" },
+        ],
+        rule: "To be ở quá khứ: I / He / She / It + was (wasn't); You / We / They + were (weren't). Phủ định & câu hỏi V thường nhớ trả về V0 sau did/didn't.",
+        examples: [
+          "I was at home.",
+          "I used to ride a bike to work every day.",
+        ],
+      },
       examples: [
-        {
-          en: "I bought a new laptop yesterday.",
-          vi: "Tôi đã mua một chiếc laptop mới ngày hôm qua.",
-        },
-        {
-          en: "She opened the door, turned on the light, and sat down.",
-          vi: "Cô ấy mở cửa, bật đèn rồi ngồi xuống.",
-        },
-        {
-          en: "They were in Paris last summer.",
-          vi: "Mùa hè năm ngoái họ đã ở Paris.",
-        },
+        { en: "I was at home.", vi: "Tôi đã ở nhà." },
+        { en: "I lived in Ho Chi Minh City 2 years ago.", vi: "Tôi đã sống ở TP.HCM cách đây 2 năm." },
+        { en: "I made a chocolate cake yesterday.", vi: "Hôm qua tôi đã làm một chiếc bánh sô-cô-la." },
+        { en: "When I was young, I often went fishing with my dad.", vi: "Khi còn nhỏ, tôi thường đi câu cá với bố." },
+        { en: "I used to ride a bike to work every day.", vi: "Hồi trước tôi từng đạp xe đi làm mỗi ngày." },
+        { en: "Last night I got home, I opened the door, I took off my jacket, I drank some water, I ate dinner.", vi: "Tối qua tôi về nhà, mở cửa, cởi áo khoác, uống chút nước rồi ăn tối." },
       ],
     },
     {
@@ -912,8 +946,13 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.32)' }}>
                           <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#ef4444', marginRight: '0.45rem' }}>(-)</span>
                           <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                            {group.negative}
+                            {group.negative.split('   (')[0].trim()}
                           </code>
+                          {group.negative.includes('   (') && (
+                            <div style={{ fontSize: '0.78rem', color: '#ef4444', marginTop: '0.18rem', fontStyle: 'italic' }}>
+                              ({group.negative.split('   (').slice(1).join('   (')}
+                            </div>
+                          )}
                         </div>
 
                         <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(59, 130, 246, 0.08)', border: '1px solid rgba(59, 130, 246, 0.32)' }}>
