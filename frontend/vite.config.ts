@@ -6,6 +6,7 @@ export default defineConfig({
   base: '/quiz/',
   plugins: [react()],
   server: {
+    host: true,
     allowedHosts: true,
     proxy: {
       '/api': {

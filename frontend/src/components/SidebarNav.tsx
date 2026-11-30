@@ -5,8 +5,6 @@ import {
   RotateCcw, 
   Plus, 
   RefreshCw, 
-  Moon, 
-  Sun, 
   Home, 
   Menu,
   Languages,
@@ -24,8 +22,6 @@ interface SidebarNavProps {
   selectedQuizId?: string | null;
   onNavigate: (page: string, params?: any) => void;
   onTabChange: (tab: 'materials' | 'english') => void;
-  currentTheme: 'light' | 'dark';
-  onToggleTheme: () => void;
 }
 
 interface NavItem {
@@ -51,9 +47,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
   hasProgress,
   selectedQuizId,
   onNavigate,
-  onTabChange,
-  currentTheme,
-  onToggleTheme
+  onTabChange
 }) => {
   const handleItemClick = (fn: () => void) => {
     fn();
@@ -177,16 +171,6 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
             onTabChange('materials');
             if (currentPage !== 'dashboard') onNavigate('dashboard');
           })
-        },
-        {
-          id: 'theme',
-          label: currentTheme === 'light' ? 'Chế độ Tối' : 'Chế độ Sáng',
-          desc: currentTheme === 'light' ? 'Chuyển sang nền tối dịu mắt' : 'Chuyển sang nền sáng tiêu chuẩn',
-          icon: currentTheme === 'light' ? Moon : Sun,
-          isActive: false,
-          onClick: () => {
-            onToggleTheme();
-          }
         }
       ]
     }

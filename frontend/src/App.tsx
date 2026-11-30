@@ -9,7 +9,7 @@ import IrregularVerbsTable from './pages/IrregularVerbsTable';
 import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
 import type {  ProgressData  } from './types';
-import { Menu, Moon, Sun, RotateCcw } from 'lucide-react';
+import { Menu, RotateCcw } from 'lucide-react';
 
 import SidebarNav from './components/SidebarNav';
 
@@ -52,15 +52,12 @@ function App() {
       sessionStorage.setItem('quiz-current-page', 'dashboard');
     }
   }, [currentPage, progressData]);
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
-    const saved = localStorage.getItem('quiz-theme');
-    return (saved === 'dark' || saved === 'light') ? saved : 'light';
-  });
 
+  // Luôn áp dụng chế độ Sáng (Light mode) chuẩn nét, dễ nhìn
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('quiz-theme', theme);
-  }, [theme]);
+    document.documentElement.setAttribute('data-theme', 'light');
+    localStorage.setItem('quiz-theme', 'light');
+  }, []);
 
   const [hasSavedProgress, setHasSavedProgress] = useState<boolean>(() => {
     try {
@@ -116,10 +113,6 @@ function App() {
     return () => window.removeEventListener('keydown', handleGlobalKeyDown);
   }, [currentPage]);
 
-  const toggleTheme = () => {
-    setTheme(prev => prev === 'light' ? 'dark' : 'light');
-  };
-
   const navigate = (page: string, params?: any) => {
     if (params?.quizId) {
       setSelectedQuizId(params.quizId);
@@ -154,8 +147,6 @@ function App() {
           selectedQuizId={selectedQuizId}
           onNavigate={navigate}
           onTabChange={handleTabChange}
-          currentTheme={theme}
-          onToggleTheme={toggleTheme}
         />
 
         {/* Mobile Top Header (only visible on mobile <= 768px) */}
@@ -174,16 +165,6 @@ function App() {
             >
               Quiz Local
             </span>
-          </div>
-
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <button 
-              className="mobile-theme-btn"
-              onClick={toggleTheme}
-              aria-label="Đổi giao diện sáng tối"
-            >
-              {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
-            </button>
           </div>
         </header>
 
