@@ -407,48 +407,34 @@ export default function EnglishTensesPage({ navigate }: Props) {
     return tensesList.findIndex(t => t.id === selectedTenseId);
   }, [selectedTenseId, tensesList]);
 
-  const handleToggleTense = (id: string) => {
-    if (selectedTenseId === id) {
-      setSelectedTenseId(null);
-    } else {
-      setSelectedTenseId(id);
-      setTimeout(() => {
-        const el = document.getElementById(`tense-detail-box-${id}`);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-      }, 60);
-    }
+  const handleOpenTense = (id: string) => {
+    setSelectedTenseId(id);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleSelectTense = (id: string) => {
-    setSelectedTenseId(id);
-    setTimeout(() => {
-      const el = document.getElementById(`tense-detail-box-${id}`);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
-    }, 60);
+  const handleBackToList = () => {
+    setSelectedTenseId(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const goToPrevTense = () => {
     if (currentIndex === -1) return;
     const prevIdx = (currentIndex - 1 + tensesList.length) % tensesList.length;
-    handleSelectTense(tensesList[prevIdx].id);
+    handleOpenTense(tensesList[prevIdx].id);
   };
 
   const goToNextTense = () => {
     if (currentIndex === -1) return;
     const nextIdx = (currentIndex + 1) % tensesList.length;
-    handleSelectTense(tensesList[nextIdx].id);
+    handleOpenTense(tensesList[nextIdx].id);
   };
 
-  // Phím tắt bàn phím: Esc để thu gọn, mũi tên trái / phải để chuyển thì kế tiếp
+  // Phím tắt bàn phím: Esc để quay lại danh sách, mũi tên trái / phải để chuyển thì kế tiếp
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (!selectedTenseId) return;
       if (e.key === 'Escape') {
-        setSelectedTenseId(null);
+        handleBackToList();
       } else if (e.key === 'ArrowLeft') {
         goToPrevTense();
       } else if (e.key === 'ArrowRight') {
@@ -531,372 +517,468 @@ export default function EnglishTensesPage({ navigate }: Props) {
     return getSearchMatchInfo(item, searchQuery) !== null;
   };
 
-  // ================= RENDER HỘP CHI TIẾT TRỰC TIẾP NGAY TRONG BẢNG (KHÔNG MỞ TRANG MỚI) =================
-  const renderDetailPanel = (tense: TenseItem, tableColor: string, tableTitle: string) => {
-    const tenseIdx = tensesList.findIndex(t => t.id === tense.id);
+  // ================= VIEW 1: TRANG CHI TIẾT TỪNG THÌ (FULL GIAO DIỆN CÓ NÚT QUAY LẠI NHƯ ÔN THI) =================
+  if (currentTense) {
     return (
-      <div 
-        id={`tense-detail-box-${tense.id}`}
-        className="card" 
-        style={{ 
-          marginTop: '1.25rem',
-          padding: '1.75rem', 
-          borderRadius: '1rem', 
-          border: `2px solid ${tableColor}40`, 
-          borderLeft: `8px solid ${tableColor}`,
-          boxShadow: `0 8px 30px ${tableColor}15`,
-          backgroundColor: 'var(--card-bg)',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '1.75rem',
-          animation: 'fadeIn 0.22s ease'
-        }}
-      >
-        {/* Header Thông tin cơ bản */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '1.25rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <span style={{ 
-              width: '46px', 
-              height: '46px', 
-              borderRadius: '50%', 
-              backgroundColor: `${tableColor}20`, 
-              color: tableColor, 
-              fontWeight: 900, 
-              fontSize: '1.35rem',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              border: `2px solid ${tableColor}50`
-            }}>
-              {tenseIdx + 1}
-            </span>
-
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', marginBottom: '0.2rem', flexWrap: 'wrap' }}>
-                <span style={{ 
-                  fontSize: '0.75rem', 
-                  fontWeight: 800, 
-                  textTransform: 'uppercase',
-                  backgroundColor: `${tableColor}15`, 
-                  color: tableColor, 
-                  padding: '0.2rem 0.55rem', 
-                  borderRadius: '0.35rem' 
-                }}>
-                  {tableTitle}
-                </span>
-
-                <span style={{ 
-                  fontSize: '0.75rem', 
-                  fontWeight: 800, 
-                  textTransform: 'uppercase',
-                  backgroundColor: 'var(--neutral-bg)', 
-                  color: 'var(--text-secondary)', 
-                  padding: '0.2rem 0.55rem', 
-                  borderRadius: '0.35rem',
-                  border: '1px solid var(--border-color)'
-                }}>
-                  {tense.type === 'simple' ? 'Dạng Đơn' : tense.type === 'continuous' ? 'Tiếp diễn' : tense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
-                </span>
-              </div>
-
-              <h2 style={{ fontSize: '1.75rem', fontWeight: 900, margin: '0 0 0.2rem 0', color: 'var(--text-primary)' }}>
-                {tense.nameVi}
-              </h2>
-              <div style={{ color: tableColor, fontSize: '1.05rem', fontWeight: 700 }}>
-                {tense.nameEn}
-              </div>
-            </div>
-          </div>
-
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+      <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', paddingBottom: '3.5rem' }}>
+        {/* THANH ĐIỀU HƯỚNG TRÊN CÙNG: Nút quay lại chuẩn như phần ôn thi + Breadcrumbs + Nút chuyển thì */}
+        <div style={{ 
+          display: 'flex', 
+          alignItems: 'center', 
+          justifyContent: 'space-between', 
+          flexWrap: 'wrap', 
+          gap: '1rem',
+          marginBottom: '1.25rem' 
+        }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
             <button
-              type="button"
-              onClick={goToPrevTense}
-              className="btn btn-neutral"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.45rem 0.8rem', fontSize: '0.85rem' }}
-              title="Thì trước (Phím mũi tên trái)"
-            >
-              <ArrowLeft size={15} /> Thì trước
-            </button>
-            
-            <button
-              type="button"
-              onClick={goToNextTense}
-              className="btn btn-neutral"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.45rem 0.8rem', fontSize: '0.85rem' }}
-              title="Thì sau (Phím mũi tên phải)"
-            >
-              Thì sau <ArrowRight size={15} />
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setSelectedTenseId(null)}
+              onClick={handleBackToList}
               className="btn btn-neutral"
               style={{ 
                 display: 'inline-flex', 
                 alignItems: 'center', 
-                gap: '0.35rem', 
-                padding: '0.45rem 0.9rem', 
-                fontSize: '0.85rem',
-                fontWeight: 700,
-                color: 'var(--text-primary)',
-                border: '1.5px solid var(--border-color)'
+                gap: '0.5rem', 
+                fontWeight: 700, 
+                padding: '0.6rem 1.15rem', 
+                borderRadius: '0.6rem',
+                border: '1.5px solid var(--border-color)',
+                fontSize: '0.92rem'
               }}
-              title="Thu gọn bảng chi tiết này (Esc)"
             >
-              <X size={16} /> Thu gọn
+              <ArrowLeft size={18} /> Quay lại danh sách 12 thì
+            </button>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.92rem', color: 'var(--text-secondary)' }}>
+              <span style={{ cursor: 'pointer', color: 'var(--primary-color)', fontWeight: 600 }} onClick={handleBackToList}>
+                12 Thì Tiếng Anh
+              </span>
+              <span>/</span>
+              <span style={{ fontWeight: 700, color: currentTense.color }}>
+                {currentTense.timeGroup === 'past' ? 'Quá khứ' : currentTense.timeGroup === 'present' ? 'Hiện tại' : 'Tương lai'}
+              </span>
+              <span>/</span>
+              <strong style={{ color: 'var(--text-primary)' }}>{currentTense.nameVi}</strong>
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+            <button
+              className="btn btn-neutral"
+              onClick={goToPrevTense}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.5rem 0.85rem', fontSize: '0.88rem' }}
+              title="Thì trước (Phím mũi tên trái)"
+            >
+              <ArrowLeft size={16} /> Thì trước
+            </button>
+            
+            <span style={{ fontSize: '0.88rem', fontWeight: 800, color: 'var(--text-secondary)', padding: '0 0.35rem' }}>
+              {currentIndex + 1} / 12
+            </span>
+
+            <button
+              className="btn btn-neutral"
+              onClick={goToNextTense}
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.5rem 0.85rem', fontSize: '0.88rem' }}
+              title="Thì sau (Phím mũi tên phải)"
+            >
+              Thì sau <ArrowRight size={16} />
             </button>
           </div>
         </div>
 
-        {/* 1. CÔNG THỨC CHUẨN */}
-        <div style={{ 
-          backgroundColor: 'var(--neutral-bg)', 
-          border: '1px solid var(--border-color)', 
-          borderRadius: '0.85rem', 
-          padding: '1.35rem' 
-        }}>
-          <div style={{ fontSize: '0.92rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '1rem', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <BookOpen size={18} color={tableColor} /> CÔNG THỨC CHUẨN (TỪNG DẠNG CÂU XUỐNG DÒNG)
+        {/* THANH CHUYỂN NHANH 12 THÌ (Quick Switcher Pill Bar) */}
+        <div 
+          className="card"
+          style={{ 
+            padding: '0.75rem 1rem', 
+            marginBottom: '1.5rem', 
+            display: 'flex', 
+            gap: '0.5rem', 
+            overflowX: 'auto',
+            scrollbarWidth: 'thin'
+          }}
+        >
+          {tensesList.map((t, idx) => {
+            const isActive = t.id === currentTense.id;
+            return (
+              <button
+                key={t.id}
+                onClick={() => handleOpenTense(t.id)}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.4rem',
+                  padding: '0.45rem 0.85rem',
+                  borderRadius: '0.55rem',
+                  fontSize: '0.88rem',
+                  fontWeight: isActive ? 800 : 600,
+                  whiteSpace: 'nowrap',
+                  border: isActive ? `2px solid ${t.color}` : '1px solid var(--border-color)',
+                  backgroundColor: isActive ? `${t.color}20` : 'var(--neutral-bg)',
+                  color: isActive ? t.color : 'var(--text-secondary)',
+                  cursor: 'pointer',
+                  transition: 'all 0.15s ease'
+                }}
+              >
+                <span style={{ 
+                  width: '20px', 
+                  height: '20px', 
+                  borderRadius: '50%', 
+                  backgroundColor: isActive ? t.color : 'var(--border-color)', 
+                  color: isActive ? '#fff' : 'var(--text-secondary)',
+                  fontSize: '0.72rem',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontWeight: 700
+                }}>
+                  {idx + 1}
+                </span>
+                <span>{t.nameVi}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* NỘI DUNG CHÍNH CỦA TRANG CHI TIẾT THÌ */}
+        <div 
+          className="card" 
+          style={{ 
+            padding: '2rem', 
+            borderRadius: '1rem', 
+            border: `2px solid ${currentTense.color}35`, 
+            borderLeft: `8px solid ${currentTense.color}`,
+            boxShadow: `0 8px 30px ${currentTense.color}10`,
+            backgroundColor: 'var(--card-bg)',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '2rem'
+          }}
+        >
+          {/* Header Thông tin cơ bản */}
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem', borderBottom: '1px solid var(--border-color)', paddingBottom: '1.25rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              <span style={{ 
+                width: '48px', 
+                height: '48px', 
+                borderRadius: '50%', 
+                backgroundColor: `${currentTense.color}20`, 
+                color: currentTense.color, 
+                fontWeight: 900, 
+                fontSize: '1.4rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                border: `2px solid ${currentTense.color}50`
+              }}>
+                {currentIndex + 1}
+              </span>
+
+              <div>
+                <h1 style={{ fontSize: '2rem', fontWeight: 900, margin: '0 0 0.35rem 0', color: 'var(--text-primary)' }}>
+                  {currentTense.nameVi}
+                </h1>
+                <div style={{ color: currentTense.color, fontSize: '1.15rem', fontWeight: 700 }}>
+                  {currentTense.nameEn}
+                </div>
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+              <span style={{ 
+                fontSize: '0.88rem', 
+                fontWeight: 800, 
+                textTransform: 'uppercase',
+                backgroundColor: `${currentTense.color}15`, 
+                color: currentTense.color, 
+                padding: '0.4rem 0.95rem', 
+                borderRadius: '0.45rem',
+                border: `1.5px solid ${currentTense.color}30`
+              }}>
+                {currentTense.timeGroup === 'past' ? 'Quá khứ' : currentTense.timeGroup === 'present' ? 'Hiện tại' : 'Tương lai'}
+              </span>
+
+              <span style={{ 
+                fontSize: '0.88rem', 
+                fontWeight: 800, 
+                textTransform: 'uppercase',
+                backgroundColor: 'var(--neutral-bg)', 
+                color: 'var(--text-secondary)', 
+                padding: '0.4rem 0.95rem', 
+                borderRadius: '0.45rem',
+                border: '1px solid var(--border-color)'
+              }}>
+                {currentTense.type === 'simple' ? 'Dạng Đơn' : currentTense.type === 'continuous' ? 'Tiếp diễn' : currentTense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
+              </span>
+            </div>
           </div>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
-            {/* (+) Khẳng định */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '1rem', 
-              padding: '0.9rem 1.2rem', 
-              backgroundColor: 'rgba(16, 185, 129, 0.08)', 
-              border: '1.5px solid rgba(16, 185, 129, 0.28)', 
-              borderRadius: '0.65rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#10b981', fontWeight: 800, fontSize: '0.98rem', minWidth: '140px' }}>
-                (+) Khẳng định:
-              </span>
-              <code style={{ color: '#10b981', fontWeight: 700, fontSize: '1.08rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.affirmative}
-              </code>
+          {/* 1. CÔNG THỨC CHUẨN */}
+          <div style={{ 
+            backgroundColor: 'var(--neutral-bg)', 
+            border: '1px solid var(--border-color)', 
+            borderRadius: '0.85rem', 
+            padding: '1.5rem' 
+          }}>
+            <div style={{ fontSize: '0.95rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '1.15rem', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <BookOpen size={20} color={currentTense.color} /> CÔNG THỨC CHUẨN (TỪNG DẠNG CÂU XUỐNG DÒNG)
             </div>
 
-            {/* (-) Phủ định */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '1rem', 
-              padding: '0.9rem 1.2rem', 
-              backgroundColor: 'rgba(239, 68, 68, 0.08)', 
-              border: '1.5px solid rgba(239, 68, 68, 0.28)', 
-              borderRadius: '0.65rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#ef4444', fontWeight: 800, fontSize: '0.98rem', minWidth: '140px' }}>
-                (-) Phủ định:
-              </span>
-              <code style={{ color: '#ef4444', fontWeight: 700, fontSize: '1.08rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.negative}
-              </code>
-            </div>
-
-            {/* (?) Nghi vấn */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '1rem', 
-              padding: '0.9rem 1.2rem', 
-              backgroundColor: 'rgba(14, 165, 233, 0.08)', 
-              border: '1.5px solid rgba(14, 165, 233, 0.28)', 
-              borderRadius: '0.65rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#0ea5e9', fontWeight: 800, fontSize: '0.98rem', minWidth: '140px' }}>
-                (?) Nghi vấn:
-              </span>
-              <code style={{ color: '#0ea5e9', fontWeight: 700, fontSize: '1.08rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.question}
-              </code>
-            </div>
-
-            {/* (To be) */}
-            {tense.formula.beFormula && (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+              {/* (+) Khẳng định */}
               <div style={{ 
                 display: 'flex', 
                 alignItems: 'baseline', 
                 gap: '1rem', 
-                padding: '0.9rem 1.2rem', 
-                backgroundColor: 'rgba(139, 92, 246, 0.08)', 
-                border: '1.5px solid rgba(139, 92, 246, 0.28)', 
+                padding: '1rem 1.25rem', 
+                backgroundColor: 'rgba(16, 185, 129, 0.08)', 
+                border: '1.5px solid rgba(16, 185, 129, 0.28)', 
                 borderRadius: '0.65rem',
                 flexWrap: 'wrap'
               }}>
-                <span style={{ color: '#8b5cf6', fontWeight: 800, fontSize: '0.98rem', minWidth: '140px' }}>
-                  (To be):
+                <span style={{ color: '#10b981', fontWeight: 800, fontSize: '1.02rem', minWidth: '150px' }}>
+                  (+) Khẳng định:
                 </span>
-                <code style={{ color: '#8b5cf6', fontWeight: 700, fontSize: '1.08rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                  {tense.formula.beFormula}
+                <code style={{ color: '#10b981', fontWeight: 700, fontSize: '1.12rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                  {currentTense.formula.affirmative}
                 </code>
               </div>
-            )}
-          </div>
-        </div>
 
-        {/* 2. CÁCH DÙNG CHÍNH */}
-        <div>
-          <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.75rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            🎯 Cách dùng chính:
-          </h3>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-            {tense.usages.map((u, uIdx) => (
-              <div 
-                key={uIdx} 
-                style={{ 
-                  display: 'flex', 
-                  alignItems: 'flex-start', 
-                  gap: '0.65rem',
-                  padding: '0.8rem 1.1rem',
-                  backgroundColor: 'var(--neutral-bg)',
-                  borderRadius: '0.6rem',
-                  border: '1px solid var(--border-color)',
-                  color: 'var(--text-primary)',
-                  fontSize: '0.96rem',
-                  lineHeight: 1.6
-                }}
-              >
-                <CheckCircle2 size={19} color={tableColor} style={{ flexShrink: 0, marginTop: '0.12rem' }} />
-                <span>{u}</span>
+              {/* (-) Phủ định */}
+              <div style={{ 
+                display: 'flex', 
+                alignItems: 'baseline', 
+                gap: '1rem', 
+                padding: '1rem 1.25rem', 
+                backgroundColor: 'rgba(239, 68, 68, 0.08)', 
+                border: '1.5px solid rgba(239, 68, 68, 0.28)', 
+                borderRadius: '0.65rem',
+                flexWrap: 'wrap'
+              }}>
+                <span style={{ color: '#ef4444', fontWeight: 800, fontSize: '1.02rem', minWidth: '150px' }}>
+                  (-) Phủ định:
+                </span>
+                <code style={{ color: '#ef4444', fontWeight: 700, fontSize: '1.12rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                  {currentTense.formula.negative}
+                </code>
               </div>
-            ))}
-          </div>
-        </div>
 
-        {/* 3. TỪ KHÓA DẤU HIỆU NHẬN BIẾT */}
-        <div>
-          <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.75rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            🔑 Từ khóa dấu hiệu nhận biết (Signal Words):
-          </h3>
-          <div style={{ display: 'flex', gap: '0.55rem', flexWrap: 'wrap' }}>
-            {tense.signals.map((s, sIdx) => (
-              <span 
-                key={sIdx} 
-                style={{ 
-                  fontSize: '0.9rem', 
-                  fontWeight: 700, 
-                  color: tableColor, 
-                  backgroundColor: `${tableColor}15`, 
-                  border: `1.5px solid ${tableColor}35`,
-                  padding: '0.35rem 0.8rem', 
-                  borderRadius: '0.5rem' 
-                }}
-              >
-                {s}
-              </span>
-            ))}
-          </div>
-        </div>
+              {/* (?) Nghi vấn */}
+              <div style={{ 
+                display: 'flex', 
+                alignItems: 'baseline', 
+                gap: '1rem', 
+                padding: '1rem 1.25rem', 
+                backgroundColor: 'rgba(14, 165, 233, 0.08)', 
+                border: '1.5px solid rgba(14, 165, 233, 0.28)', 
+                borderRadius: '0.65rem',
+                flexWrap: 'wrap'
+              }}>
+                <span style={{ color: '#0ea5e9', fontWeight: 800, fontSize: '1.02rem', minWidth: '150px' }}>
+                  (?) Nghi vấn:
+                </span>
+                <code style={{ color: '#0ea5e9', fontWeight: 700, fontSize: '1.12rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                  {currentTense.formula.question}
+                </code>
+              </div>
 
-        {/* 4. VÍ DỤ MINH HỌA CÓ PHÁT ÂM */}
-        <div>
-          <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.75rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            🗣️ Câu ví dụ thực tế (Bấm loa để nghe phát âm):
-          </h3>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '0.8rem' }}>
-            {tense.examples.map((ex, exIdx) => {
-              const isSpeaking = activeSpeaking === ex.en;
-              return (
-                <div 
-                  key={exIdx}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.8rem 1.1rem',
-                    borderRadius: '0.65rem',
-                    backgroundColor: 'var(--neutral-bg)',
-                    border: '1px solid var(--border-color)',
-                    gap: '0.8rem'
-                  }}
-                >
-                  <div>
-                    <div style={{ fontSize: '0.98rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-                      {ex.en}
-                    </div>
-                    <div style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
-                      ➔ {ex.vi}
-                    </div>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => speak(ex.en)}
-                    className="btn btn-neutral"
-                    style={{
-                      padding: '0.4rem',
-                      borderRadius: '50%',
-                      width: '36px',
-                      height: '36px',
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      flexShrink: 0,
-                      backgroundColor: isSpeaking ? tableColor : undefined,
-                      color: isSpeaking ? '#fff' : tableColor,
-                      border: `1.5px solid ${tableColor}50`
-                    }}
-                    title="Nghe phát âm chuẩn"
-                  >
-                    <Volume2 size={17} />
-                  </button>
+              {/* (To be) */}
+              {currentTense.formula.beFormula && (
+                <div style={{ 
+                  display: 'flex', 
+                  alignItems: 'baseline', 
+                  gap: '1rem', 
+                  padding: '1rem 1.25rem', 
+                  backgroundColor: 'rgba(139, 92, 246, 0.08)', 
+                  border: '1.5px solid rgba(139, 92, 246, 0.28)', 
+                  borderRadius: '0.65rem',
+                  flexWrap: 'wrap'
+                }}>
+                  <span style={{ color: '#8b5cf6', fontWeight: 800, fontSize: '1.02rem', minWidth: '150px' }}>
+                    (To be):
+                  </span>
+                  <code style={{ color: '#8b5cf6', fontWeight: 700, fontSize: '1.12rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                    {currentTense.formula.beFormula}
+                  </code>
                 </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* 5. LƯU Ý ĐẶC BIỆT */}
-        {tense.note && (
-          <div style={{ 
-            fontSize: '0.92rem', 
-            color: '#f59e0b', 
-            backgroundColor: 'rgba(245, 158, 11, 0.08)', 
-            border: '1.5px solid rgba(245, 158, 11, 0.35)',
-            padding: '0.9rem 1.15rem', 
-            borderRadius: '0.65rem',
-            lineHeight: 1.6,
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: '0.75rem'
-          }}>
-            <AlertCircle size={20} style={{ flexShrink: 0, marginTop: '0.1rem' }} />
-            <div>
-              <strong>Lưu ý quan trọng:</strong> {tense.note}
+              )}
             </div>
           </div>
-        )}
 
-        {/* Chân trang panel: nút thu gọn */}
-        <div style={{ textAlign: 'center', paddingTop: '0.5rem', borderTop: '1px solid var(--border-color)' }}>
-          <button
-            type="button"
-            onClick={() => setSelectedTenseId(null)}
-            className="btn btn-neutral"
-            style={{ 
-              display: 'inline-flex', 
-              alignItems: 'center', 
-              gap: '0.45rem', 
-              fontWeight: 700, 
-              padding: '0.6rem 1.35rem', 
-              borderRadius: '0.6rem',
-              color: 'var(--text-secondary)'
-            }}
-          >
-            <X size={16} /> Thu gọn chi tiết thì này
-          </button>
+          {/* 2. CÁCH DÙNG CHÍNH */}
+          <div>
+            <h2 style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.85rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              🎯 Cách dùng chính:
+            </h2>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+              {currentTense.usages.map((u, uIdx) => (
+                <div 
+                  key={uIdx} 
+                  style={{ 
+                    display: 'flex', 
+                    alignItems: 'flex-start', 
+                    gap: '0.65rem',
+                    padding: '0.85rem 1.15rem',
+                    backgroundColor: 'var(--neutral-bg)',
+                    borderRadius: '0.6rem',
+                    border: '1px solid var(--border-color)',
+                    color: 'var(--text-primary)',
+                    fontSize: '0.98rem',
+                    lineHeight: 1.65
+                  }}
+                >
+                  <CheckCircle2 size={20} color={currentTense.color} style={{ flexShrink: 0, marginTop: '0.12rem' }} />
+                  <span>{u}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* 3. TỪ KHÓA DẤU HIỆU NHẬN BIẾT */}
+          <div>
+            <h2 style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.85rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              🔑 Từ khóa dấu hiệu nhận biết (Signal Words):
+            </h2>
+            <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+              {currentTense.signals.map((s, sIdx) => (
+                <span 
+                  key={sIdx} 
+                  style={{ 
+                    fontSize: '0.92rem', 
+                    fontWeight: 700, 
+                    color: currentTense.color, 
+                    backgroundColor: `${currentTense.color}15`, 
+                    border: `1.5px solid ${currentTense.color}35`,
+                    padding: '0.4rem 0.85rem', 
+                    borderRadius: '0.5rem' 
+                  }}
+                >
+                  {s}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* 4. VÍ DỤ MINH HỌA CÓ LOA PHÁT ÂM */}
+          <div>
+            <h2 style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', margin: '0 0 0.85rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              🗣️ Câu ví dụ thực tế (Bấm loa để nghe phát âm):
+            </h2>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))', gap: '0.85rem' }}>
+              {currentTense.examples.map((ex, exIdx) => {
+                const isSpeaking = activeSpeaking === ex.en;
+                return (
+                  <div 
+                    key={exIdx}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      padding: '0.85rem 1.15rem',
+                      borderRadius: '0.65rem',
+                      backgroundColor: 'var(--neutral-bg)',
+                      border: '1px solid var(--border-color)',
+                      gap: '0.85rem'
+                    }}
+                  >
+                    <div>
+                      <div style={{ fontSize: '1.02rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                        {ex.en}
+                      </div>
+                      <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', marginTop: '0.2rem' }}>
+                        ➔ {ex.vi}
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => speak(ex.en)}
+                      className="btn btn-neutral"
+                      style={{
+                        padding: '0.45rem',
+                        borderRadius: '50%',
+                        width: '38px',
+                        height: '38px',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexShrink: 0,
+                        backgroundColor: isSpeaking ? currentTense.color : undefined,
+                        color: isSpeaking ? '#fff' : currentTense.color,
+                        border: `1.5px solid ${currentTense.color}50`
+                      }}
+                      title="Nghe phát âm chuẩn"
+                    >
+                      <Volume2 size={18} />
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* 5. LƯU Ý ĐẶC BIỆT */}
+          {currentTense.note && (
+            <div style={{ 
+              fontSize: '0.95rem', 
+              color: '#f59e0b', 
+              backgroundColor: 'rgba(245, 158, 11, 0.08)', 
+              border: '1.5px solid rgba(245, 158, 11, 0.35)',
+              padding: '1rem 1.25rem', 
+              borderRadius: '0.65rem',
+              lineHeight: 1.6,
+              display: 'flex',
+              alignItems: 'flex-start',
+              gap: '0.75rem'
+            }}>
+              <AlertCircle size={22} style={{ flexShrink: 0, marginTop: '0.1rem' }} />
+              <div>
+                <strong>Lưu ý quan trọng:</strong> {currentTense.note}
+              </div>
+            </div>
+          )}
+
+          {/* Navigation chân trang */}
+          <div style={{ 
+            display: 'flex', 
+            justifyContent: 'space-between', 
+            alignItems: 'center', 
+            borderTop: '1px solid var(--border-color)', 
+            paddingTop: '1.5rem',
+            flexWrap: 'wrap',
+            gap: '1rem'
+          }}>
+            <button
+              type="button"
+              onClick={goToPrevTense}
+              className="btn btn-neutral"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.65rem 1.25rem', fontWeight: 600 }}
+            >
+              <ArrowLeft size={17} /> {tensesList[(currentIndex - 1 + tensesList.length) % tensesList.length].nameVi}
+            </button>
+
+            <button
+              type="button"
+              onClick={handleBackToList}
+              className="btn btn-primary"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.65rem 1.5rem', fontWeight: 700 }}
+            >
+              <ArrowLeft size={17} /> Quay lại danh sách 12 thì
+            </button>
+
+            <button
+              type="button"
+              onClick={goToNextTense}
+              className="btn btn-neutral"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.65rem 1.25rem', fontWeight: 600 }}
+            >
+              {tensesList[(currentIndex + 1) % tensesList.length].nameVi} <ArrowRight size={17} />
+            </button>
+          </div>
         </div>
       </div>
     );
-  };
+  }
 
   // ================= VIEW 2: TRANG TỔNG QUAN 12 THÌ (CÁC BẢNG QUÁ KHỨ, HIỆN TẠI, TƯƠNG LAI) =================
   const totalMatches = useMemo(() => {
@@ -924,7 +1006,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
             onKeyDown={e => {
               if (e.key === 'Enter') {
                 const first = tensesList.find(matchesSearch);
-                if (first) handleSelectTense(first.id);
+                if (first) handleOpenTense(first.id);
               } else if (e.key === 'Escape') {
                 setSearchQuery('');
               }
@@ -1104,7 +1186,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                     <div 
                       key={tense.id} 
                       className="card dashboard-quiz-card"
-                      onClick={() => handleToggleTense(tense.id)}
+                      onClick={() => handleOpenTense(tense.id)}
                       style={{ 
                         cursor: 'pointer',
                         border: isSelected 
@@ -1227,7 +1309,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       {/* Nút Xem chi tiết lý thuyết & công thức */}
                       <button 
                         type="button"
-                        className={isSelected ? "btn" : "btn btn-primary"}
+                        className="btn btn-primary" 
                         style={{ 
                           width: '100%', 
                           display: 'inline-flex', 
@@ -1237,29 +1319,21 @@ export default function EnglishTensesPage({ navigate }: Props) {
                           fontWeight: 700,
                           padding: '0.75rem 1rem',
                           borderRadius: '0.55rem',
-                          fontSize: '0.92rem',
-                          backgroundColor: isSelected ? `${table.color}18` : undefined,
-                          color: isSelected ? table.color : undefined,
-                          border: isSelected ? `1.5px solid ${table.color}` : undefined
+                          fontSize: '0.92rem'
                         }}
                         onClick={(e) => {
                           e.stopPropagation();
-                          handleToggleTense(tense.id);
+                          handleOpenTense(tense.id);
                         }}
                       >
-                        {isSelected ? (
-                          <><X size={16} /> Thu gọn chi tiết</>
-                        ) : (
-                          <><BookOpen size={16} /> Tra cứu chi tiết</>
-                        )}
+                        <BookOpen size={16} /> Tra cứu chi tiết
                       </button>
                     </div>
                   );
                 })}
               </div>
 
-              {/* HỘP CHI TIẾT HIỂN THỊ TRỰC TIẾP NGAY BÊN DƯỚI LƯỚI CARD CỦA BẢNG NÀY */}
-              {currentTense && currentTense.timeGroup === table.id && renderDetailPanel(currentTense, table.color, table.title)}
+
             </div>
           );
         })}
