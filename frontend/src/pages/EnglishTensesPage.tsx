@@ -37,6 +37,7 @@ interface ComparisonItem {
 }
 
 interface AdverbsGuide {
+  title?: string;
   rule: string;
   items: { word: string; meaning: string }[];
   examples: string[];
@@ -382,43 +383,64 @@ export default function EnglishTensesPage({ navigate }: Props) {
       color: "#0ea5e9",
       shortFormula: "have/has + V3/ed",
       formula: {
-        affirmative: "S + have / has + V3/ed",
-        negative: "S + have / has + not + V3/ed   (haven't / hasn't)",
-        question: "Have / Has + S + V3/ed ?",
+        affirmative: "S + have / has + V3/ed   (VD: They have stayed here for a week.)",
+        negative: "S + have / has + not + V3/ed   (haven't / hasn't — VD: They haven't stayed here for a week.)",
+        question: "(Wh) + Have / Has + S + V3/ed ?   (VD: Have they stayed here for a week?)",
       },
+      comparisons: [
+        { en: "I have waited for you at the airport.", vi: "Từ nãy giờ vẫn còn đang đợi", tense: "HTHT" },
+        { en: "I waited for you at the airport.", vi: "Đã bỏ đi rồi", tense: "QKĐ" },
+        { en: "I have just eaten dinner.", vi: "Vừa mới ăn xong (chưa lâu)", tense: "HTHT + just" },
+        { en: "I have eaten dinner.", vi: "Từ nãy đến giờ vẫn còn đang ăn", tense: "HTHT" },
+        { en: "I ate dinner.", vi: "Đã ăn lâu rồi / xong rồi", tense: "QKĐ" },
+        { en: "I cooked lunch. ≠ I have cooked lunch.", vi: "Đã nấu xong ≠ Nấu từ nãy giờ chưa xong", tense: "QKĐ vs HTHT" },
+      ],
       usages: [
-        "Hành động xảy ra trong quá khứ kéo dài đến hiện tại và có thể tiếp tục trong tương lai.",
-        'Hành động vừa mới xảy ra (thường đi kèm "just", "recently", "lately").',
-        'Trải nghiệm, kinh nghiệm sống tính tới thời điểm hiện tại ("ever", "never").',
-        "Hành động đã xảy ra không rõ thời gian nhưng kết quả còn lưu lại ở hiện tại.",
+        "Từ quá khứ đến hiện tại, từ nãy giờ — VD: I have waited for you at the airport (còn đợi) ≠ I waited (bỏ đi rồi).",
+        "Số lần (once, twice, 3 times...) — VD: I have been to New York three times. / She has played this video game 5 times.",
+        "Kinh nghiệm, trải nghiệm (so sánh nhất the most / the best, the first/second/last time, ever, never) — VD: This is the most amazing book I have ever read. / I have never been to America.",
+        "Hành động vừa xảy ra (just) — VD: I have just eaten dinner (vừa mới ăn xong).",
+        "Kết quả của hành động (câu hỏi) — VD: Has he got married? (có hoặc không) / Have you done your homework yet?",
       ],
       signals: [
-        "since + mốc thời gian",
-        "for + khoảng thời gian",
-        "already",
-        "yet",
-        "just",
-        "recently",
-        "ever",
-        "never",
         "so far",
         "up to now",
+        "yet (cuối câu)",
+        "already (giữa câu)",
+        "since + mốc thời gian",
+        "for + khoảng thời gian",
+        "just",
+        "ever",
+        "never",
+        "once / twice / ... times",
+        "the most / the best",
+        "the first / last time",
       ],
+      adverbsGuide: {
+        title: "📌 Phân biệt nhanh các từ khóa dễ nhầm:",
+        items: [
+          { word: "so far = up to now", meaning: "cho tới bây giờ (How have you been so far?)" },
+          { word: "since + mốc thời gian", meaning: "since I was 3 years old" },
+          { word: "for + khoảng thời gian", meaning: "for 4 years" },
+          { word: "already (giữa have & V3/ed)", meaning: "rồi — I have already done my homework." },
+          { word: "yet (cuối câu HTHT)", meaning: "rồi / chưa — Have you done your homework yet?" },
+          { word: "yet = however (đầu/giữa câu)", meaning: "tuy nhiên — He has no money, and yet he decides to buy a new house." },
+        ],
+        rule: "Already đứng giữa have/has và V3/ed; Yet đứng cuối câu trong HTHT (còn đứng đầu/giữa câu mang nghĩa 'tuy nhiên' = however).",
+        examples: [
+          "I have already done my homework.",
+          "Have you done your homework yet?",
+        ],
+      },
       examples: [
-        {
-          en: "I have lived in this city for 10 years.",
-          vi: "Tôi đã sống ở thành phố này được 10 năm rồi.",
-        },
-        {
-          en: "She has just finished her project.",
-          vi: "Cô ấy vừa mới hoàn thành xong dự án của mình.",
-        },
-        {
-          en: "Have you ever visited Tokyo?",
-          vi: "Bạn đã từng đến thăm Tokyo bao giờ chưa?",
-        },
+        { en: "They have stayed here for a week.", vi: "Họ đã ở đây được một tuần rồi." },
+        { en: "How have you been so far?", vi: "Cho tới bây giờ bạn thế nào?" },
+        { en: "I have learned English since I was 3 years old.", vi: "Tôi đã học tiếng Anh từ khi 3 tuổi. (since + mốc)" },
+        { en: "I have learned English for 4 years.", vi: "Tôi đã học tiếng Anh được 4 năm. (for + khoảng)" },
+        { en: "This is the most amazing book I have ever read.", vi: "Đây là cuốn sách tuyệt vời nhất tôi từng đọc." },
+        { en: "I have been to New York three times.", vi: "Tôi đã đến New York 3 lần." },
+        { en: "Has he got married?", vi: "Anh ấy đã kết hôn chưa? (hỏi kết quả)" },
       ],
-      note: "Since + Mốc thời gian (since 2015, since yesterday); For + Khoảng thời gian (for 3 days, for 5 hours).",
     },
     {
       id: "present-perfect-continuous",
@@ -919,66 +941,6 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       </div>
                     ))}
                   </div>
-
-                  {/* So sánh nhanh sắc thái 4 thì */}
-                  {currentTense.comparisons && currentTense.comparisons.length > 0 && (
-                    <div style={{
-                      background: 'var(--neutral-bg)',
-                      borderRadius: '0.75rem',
-                      padding: '0.85rem 1.1rem',
-                      border: '1px solid var(--border-color)',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: '0.5rem'
-                    }}>
-                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.03em' }}>
-                        ⚡ So sánh nhanh sắc thái
-                      </div>
-                      <div className="tense-usage-signals-grid" style={{ gap: '0.5rem' }}>
-                        {currentTense.comparisons.map((cmp, cIdx) => (
-                          <div
-                            key={cIdx}
-                            style={{
-                              padding: '0.55rem 0.75rem',
-                              borderRadius: '0.55rem',
-                              backgroundColor: cIdx === 0 ? `${tableColor}14` : 'var(--surface-color)',
-                              border: cIdx === 0 ? `1.5px solid ${tableColor}` : '1px solid var(--border-color)',
-                              display: 'flex',
-                              alignItems: 'center',
-                              justifyContent: 'space-between',
-                              gap: '0.5rem'
-                            }}
-                          >
-                            <div style={{ minWidth: 0 }}>
-                              <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-primary)' }}>{cmp.en}</div>
-                              <div style={{ fontSize: '0.78rem', color: cIdx === 0 ? tableColor : 'var(--text-secondary)', fontWeight: cIdx === 0 ? 700 : 500 }}>
-                                ➔ {cmp.vi}{cmp.tense ? ` (${cmp.tense})` : ''}
-                              </div>
-                            </div>
-                            <button
-                              type="button"
-                              onClick={() => speak(cmp.en)}
-                              style={{
-                                width: '28px',
-                                height: '28px',
-                                borderRadius: '50%',
-                                display: 'inline-flex',
-                                alignItems: 'center',
-                                justifyContent: 'center',
-                                flexShrink: 0,
-                                color: activeSpeaking === cmp.en ? '#fff' : 'var(--text-secondary)',
-                                backgroundColor: activeSpeaking === cmp.en ? 'var(--primary-color)' : 'var(--neutral-bg)',
-                                border: '1px solid var(--border-color)'
-                              }}
-                              title={`Nghe: ${cmp.en}`}
-                            >
-                              <Volume2 size={13} />
-                            </button>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
                 </div>
               ) : (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
@@ -1047,9 +1009,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         (?) Nghi vấn:
                       </span>
                       <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                        {currentTense.formula.question}
+                        {currentTense.formula.question.split('   (')[0].trim()}
                       </code>
                     </div>
+                    {currentTense.formula.question.includes('   (') && (
+                      <div style={{ fontSize: '0.82rem', color: '#3b82f6', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
+                        ({currentTense.formula.question.split('   (').slice(1).join('   (')}
+                      </div>
+                    )}
                   </div>
 
                   {/* Dạng To be (nếu có) */}
@@ -1078,6 +1045,67 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       )}
                     </div>
                   )}
+                </div>
+              )}
+
+              {/* So sánh nhanh sắc thái giữa các thì (nếu có) */}
+              {currentTense.comparisons && currentTense.comparisons.length > 0 && (
+                <div style={{
+                  marginTop: '0.85rem',
+                  background: 'var(--neutral-bg)',
+                  borderRadius: '0.75rem',
+                  padding: '0.85rem 1.1rem',
+                  border: '1px solid var(--border-color)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '0.5rem'
+                }}>
+                  <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.03em' }}>
+                    ⚡ So sánh nhanh sắc thái
+                  </div>
+                  <div className="tense-usage-signals-grid" style={{ gap: '0.5rem' }}>
+                    {currentTense.comparisons.map((cmp, cIdx) => (
+                      <div
+                        key={cIdx}
+                        style={{
+                          padding: '0.55rem 0.75rem',
+                          borderRadius: '0.55rem',
+                          backgroundColor: cIdx === 0 ? `${tableColor}14` : 'var(--surface-color)',
+                          border: cIdx === 0 ? `1.5px solid ${tableColor}` : '1px solid var(--border-color)',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          gap: '0.5rem'
+                        }}
+                      >
+                        <div style={{ minWidth: 0 }}>
+                          <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-primary)' }}>{cmp.en}</div>
+                          <div style={{ fontSize: '0.78rem', color: cIdx === 0 ? tableColor : 'var(--text-secondary)', fontWeight: cIdx === 0 ? 700 : 500 }}>
+                            ➔ {cmp.vi}{cmp.tense ? ` (${cmp.tense})` : ''}
+                          </div>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => speak(cmp.en.split('≠')[0].trim())}
+                          style={{
+                            width: '28px',
+                            height: '28px',
+                            borderRadius: '50%',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            flexShrink: 0,
+                            color: activeSpeaking === cmp.en.split('≠')[0].trim() ? '#fff' : 'var(--text-secondary)',
+                            backgroundColor: activeSpeaking === cmp.en.split('≠')[0].trim() ? 'var(--primary-color)' : 'var(--neutral-bg)',
+                            border: '1px solid var(--border-color)'
+                          }}
+                          title={`Nghe: ${cmp.en}`}
+                        >
+                          <Volume2 size={13} />
+                        </button>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               )}
             </div>
@@ -1176,11 +1204,11 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       gap: '0.5rem'
                     }}>
                       <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-primary)' }}>
-                        📌 Trạng từ chỉ tần suất (TTCTS):
+                        {currentTense.adverbsGuide.title || '📌 Trạng từ chỉ tần suất (TTCTS):'}
                       </div>
-                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '0.35rem 0.65rem', fontSize: '0.8rem' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', fontSize: '0.81rem' }}>
                         {currentTense.adverbsGuide.items.map((adv, aIdx) => (
-                          <div key={aIdx} style={{ display: 'flex', alignItems: 'baseline', gap: '0.3rem' }}>
+                          <div key={aIdx} style={{ display: 'flex', alignItems: 'baseline', gap: '0.35rem', flexWrap: 'wrap' }}>
                             <strong style={{ color: tableColor }}>{adv.word}:</strong>
                             <span style={{ color: 'var(--text-secondary)' }}>{adv.meaning}</span>
                           </div>
@@ -1195,7 +1223,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         color: '#f59e0b',
                         lineHeight: 1.45
                       }}>
-                        <div><strong>Vị trí:</strong> {currentTense.adverbsGuide.rule}</div>
+                        <div><strong>Lưu ý:</strong> {currentTense.adverbsGuide.rule}</div>
                         <div style={{ marginTop: '0.25rem', color: 'var(--text-primary)', fontWeight: 600 }}>
                           {currentTense.adverbsGuide.examples.join('  •  ')}
                         </div>
