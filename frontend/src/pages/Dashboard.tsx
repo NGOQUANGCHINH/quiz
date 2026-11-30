@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, FileText } from 'lucide-react';
 
 interface Props {
   navigate: (page: string, params?: any) => void;
@@ -244,9 +244,21 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
 
                 <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
                   {topic.questionCount && topic.questionCount > 0 ? (
-                    <button className="btn btn-primary" style={{ flex: 1 }} onClick={() => navigate('setup', { quizId: topic.id })}>
-                      <Play /> Bắt đầu làm
-                    </button>
+                    <>
+                      <button className="btn btn-primary" style={{ flex: 1 }} onClick={() => navigate('setup', { quizId: topic.id })}>
+                        <Play /> Bắt đầu làm
+                      </button>
+                      {topic.id === 'english-irregular-verbs' && (
+                        <button 
+                          className="btn btn-outline" 
+                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
+                          title="Mở PDF bảng 100 động từ bất quy tắc"
+                          onClick={() => window.open(`${import.meta.env.BASE_URL || '/'}data/bang-100-dong-tu-bat-quy-tac.pdf`, '_blank')}
+                        >
+                          <FileText size={16} /> PDF
+                        </button>
+                      )}
+                    </>
                   ) : (
                     <button 
                       className="btn btn-neutral" 

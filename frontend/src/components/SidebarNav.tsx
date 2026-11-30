@@ -8,7 +8,8 @@ import {
   Moon, 
   Sun, 
   Home, 
-  Menu
+  Menu,
+  Languages
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -17,6 +18,7 @@ interface SidebarNavProps {
   currentPage: string;
   activeTab: 'materials' | 'english';
   hasProgress?: boolean;
+  selectedQuizId?: string | null;
   onNavigate: (page: string, params?: any) => void;
   onTabChange: (tab: 'materials' | 'english') => void;
   currentTheme: 'light' | 'dark';
@@ -44,6 +46,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
   currentPage,
   activeTab,
   hasProgress,
+  selectedQuizId,
   onNavigate,
   onTabChange,
   currentTheme,
@@ -80,6 +83,17 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           onClick: () => handleItemClick(() => {
             onTabChange('english');
             if (currentPage !== 'dashboard') onNavigate('dashboard');
+          })
+        },
+        {
+          id: 'english-irregular-verbs',
+          label: '100 Động từ bất quy tắc',
+          desc: '100 động từ V1 - V2 - V3 thông dụng & trắc nghiệm',
+          icon: Languages,
+          isActive: (currentPage === 'setup' || currentPage === 'taking' || currentPage === 'review') && selectedQuizId === 'english-irregular-verbs',
+          onClick: () => handleItemClick(() => {
+            onTabChange('english');
+            onNavigate('setup', { quizId: 'english-irregular-verbs' });
           })
         }
       ]

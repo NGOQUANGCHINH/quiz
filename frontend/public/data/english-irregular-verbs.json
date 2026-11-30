@@ -1,0 +1,5108 @@
+{
+  "id": "english-irregular-verbs",
+  "title": "100 Động từ bất quy tắc thông dụng",
+  "category": "english",
+  "description": "Bảng 100 động từ bất quy tắc V1 - V2 - V3 thông dụng nhất kèm ý nghĩa và bài tập trắc nghiệm.",
+  "questions": [
+    {
+      "id": "57fecb48-4e74-439f-8add-4ae5d99876c3",
+      "stt": 1,
+      "nhan": "Câu 1",
+      "term": "be (was/were - been)",
+      "v1": "be",
+      "v2": "was/were",
+      "v3": "been",
+      "ipa": "",
+      "definition": "là, thì, bị, ở",
+      "question": "be (was/were - been)",
+      "answers": [
+        {
+          "id": "36f77300-d021-465e-95f4-b7755bae37b1",
+          "text": "ngồi"
+        },
+        {
+          "id": "d5932d1d-3482-4538-a46c-1b2235ecc883",
+          "text": "đặt để"
+        },
+        {
+          "id": "4f884bc1-489b-4fc9-a615-6cbc3a2f2d32",
+          "text": "là, thì, bị, ở"
+        },
+        {
+          "id": "f55a9e08-349c-41a5-b8f1-1e59161db553",
+          "text": "làm đau"
+        }
+      ],
+      "correctAnswerId": "4f884bc1-489b-4fc9-a615-6cbc3a2f2d32",
+      "enAnswers": [
+        {
+          "id": "9052300a-845f-4375-bc1a-742150e43be2",
+          "text": "sit (sat - sat)"
+        },
+        {
+          "id": "d916a56a-b2e4-487d-8bb9-771acd1ea36f",
+          "text": "hurt (hurt - hurt)"
+        },
+        {
+          "id": "9268d422-183d-4df9-9eb1-1c095004f16f",
+          "text": "be (was/were - been)"
+        },
+        {
+          "id": "fd770a20-70e1-4fd9-aba7-4ffe76f83656",
+          "text": "put (put - put)"
+        }
+      ],
+      "correctEnAnswerId": "9268d422-183d-4df9-9eb1-1c095004f16f",
+      "hint": "V1: be | V2: was/were | V3: been — Nghĩa: là, thì, bị, ở"
+    },
+    {
+      "id": "4ad4a4be-6f2d-483f-ad00-31b2e64c5fa0",
+      "stt": 2,
+      "nhan": "Câu 2",
+      "term": "become (became - become)",
+      "v1": "become",
+      "v2": "became",
+      "v3": "become",
+      "ipa": "",
+      "definition": "trở thành",
+      "question": "become (became - become)",
+      "answers": [
+        {
+          "id": "b8ea89aa-fbda-4daf-b600-b90184423455",
+          "text": "vẽ"
+        },
+        {
+          "id": "f2eb892e-6c18-49e9-be94-314fc63a3dca",
+          "text": "cho"
+        },
+        {
+          "id": "c05628b5-a50d-4972-b308-e94ad581a544",
+          "text": "trở thành"
+        },
+        {
+          "id": "677ebbe6-f0a4-4be8-9c6e-abf25deb0f07",
+          "text": "hát"
+        }
+      ],
+      "correctAnswerId": "c05628b5-a50d-4972-b308-e94ad581a544",
+      "enAnswers": [
+        {
+          "id": "226f4329-60ea-4b5a-9cdc-12a1217622ca",
+          "text": "give (gave - given)"
+        },
+        {
+          "id": "84957d1a-d2b2-41a6-a161-9ba64a9bbfc4",
+          "text": "draw (drew - drawn)"
+        },
+        {
+          "id": "a0551b72-155b-45df-8356-ede9211dbd65",
+          "text": "become (became - become)"
+        },
+        {
+          "id": "fa58c3a3-e991-4377-8e8b-ab04f83cf423",
+          "text": "sing (sang - sung)"
+        }
+      ],
+      "correctEnAnswerId": "a0551b72-155b-45df-8356-ede9211dbd65",
+      "hint": "V1: become | V2: became | V3: become — Nghĩa: trở thành"
+    },
+    {
+      "id": "24bed791-31b1-45a5-a2a1-65ee1572cb31",
+      "stt": 3,
+      "nhan": "Câu 3",
+      "term": "begin (began - begun)",
+      "v1": "begin",
+      "v2": "began",
+      "v3": "begun",
+      "ipa": "",
+      "definition": "bắt đầu",
+      "question": "begin (began - begun)",
+      "answers": [
+        {
+          "id": "ca671386-c181-4395-bc09-9ced732985f0",
+          "text": "vẽ"
+        },
+        {
+          "id": "7aa18da9-ec70-4910-9cbd-31512fd6ad10",
+          "text": "bắt đầu"
+        },
+        {
+          "id": "e2332c90-a57d-4120-89a0-844286980cf8",
+          "text": "nghĩ"
+        },
+        {
+          "id": "078b572a-2cb8-49b6-b097-6ffa5eead391",
+          "text": "ngủ"
+        }
+      ],
+      "correctAnswerId": "7aa18da9-ec70-4910-9cbd-31512fd6ad10",
+      "enAnswers": [
+        {
+          "id": "814a5b30-fec6-473c-9146-c25e379ea407",
+          "text": "draw (drew - drawn)"
+        },
+        {
+          "id": "f36e546c-3e58-465a-b69d-45b688758e84",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "c2231f57-734f-4fb6-bb40-97e3a03f6728",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "ccad2a1a-73ad-423e-9e9c-60d6845b6c9a",
+          "text": "begin (began - begun)"
+        }
+      ],
+      "correctEnAnswerId": "ccad2a1a-73ad-423e-9e9c-60d6845b6c9a",
+      "hint": "V1: begin | V2: began | V3: begun — Nghĩa: bắt đầu"
+    },
+    {
+      "id": "120d8d16-9202-4b05-b984-69db79a53322",
+      "stt": 4,
+      "nhan": "Câu 4",
+      "term": "break (broke - broken)",
+      "v1": "break",
+      "v2": "broke",
+      "v3": "broken",
+      "ipa": "",
+      "definition": "làm vỡ",
+      "question": "break (broke - broken)",
+      "answers": [
+        {
+          "id": "06915dd5-a2e3-4ce3-9398-c97c309356c0",
+          "text": "bắn"
+        },
+        {
+          "id": "dd54d42a-f35c-44aa-ae28-a5419928c8a2",
+          "text": "làm vỡ"
+        },
+        {
+          "id": "ec6a8afb-17dd-4c96-8bcc-b8e6b8e43e7f",
+          "text": "nói chuyện"
+        },
+        {
+          "id": "fb926cdd-7f20-43c9-a5fb-6a30b9cbd9fd",
+          "text": "cấm"
+        }
+      ],
+      "correctAnswerId": "dd54d42a-f35c-44aa-ae28-a5419928c8a2",
+      "enAnswers": [
+        {
+          "id": "f9bcf18e-2844-41b1-ae4a-9b1fdafa53ba",
+          "text": "break (broke - broken)"
+        },
+        {
+          "id": "09751e55-3f98-441b-8a42-3f791c68d6a1",
+          "text": "speak (spoke - spoken)"
+        },
+        {
+          "id": "ee70afdd-caf7-4356-9ef5-188ef4b8066c",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "efbcc3cc-83f5-4a73-8817-4f31e57c1746",
+          "text": "forbid (forbade - forbidden)"
+        }
+      ],
+      "correctEnAnswerId": "f9bcf18e-2844-41b1-ae4a-9b1fdafa53ba",
+      "hint": "V1: break | V2: broke | V3: broken — Nghĩa: làm vỡ"
+    },
+    {
+      "id": "51e51e1e-532a-4161-9428-4c57d32cd11b",
+      "stt": 5,
+      "nhan": "Câu 5",
+      "term": "bring (brought - brought)",
+      "v1": "bring",
+      "v2": "brought",
+      "v3": "brought",
+      "ipa": "",
+      "definition": "mang đến",
+      "question": "bring (brought - brought)",
+      "answers": [
+        {
+          "id": "38ab1b1a-07b3-400b-bff9-82bd6d8322c2",
+          "text": "hát"
+        },
+        {
+          "id": "0a2b6d56-1a68-4d09-906e-a56d6cf077ab",
+          "text": "mang đến"
+        },
+        {
+          "id": "83e6cfda-9ff3-4cbb-b7ee-55552af3772a",
+          "text": "gửi"
+        },
+        {
+          "id": "4ff52123-30c9-4131-8d2f-b7bd4bae4f78",
+          "text": "thức dậy"
+        }
+      ],
+      "correctAnswerId": "0a2b6d56-1a68-4d09-906e-a56d6cf077ab",
+      "enAnswers": [
+        {
+          "id": "86b81eb6-f664-46f6-a143-b97b568e9e21",
+          "text": "wake (woke - woken)"
+        },
+        {
+          "id": "868bd5de-811d-4961-b002-f3f4a908ce71",
+          "text": "send (sent - sent)"
+        },
+        {
+          "id": "483f3291-fac2-46cb-8f98-3ed4098c27f5",
+          "text": "sing (sang - sung)"
+        },
+        {
+          "id": "93e8f02c-4372-4de9-9912-f432de8edbc1",
+          "text": "bring (brought - brought)"
+        }
+      ],
+      "correctEnAnswerId": "93e8f02c-4372-4de9-9912-f432de8edbc1",
+      "hint": "V1: bring | V2: brought | V3: brought — Nghĩa: mang đến"
+    },
+    {
+      "id": "ee03dc2c-8d66-4d97-b2ff-5a72352e1807",
+      "stt": 6,
+      "nhan": "Câu 6",
+      "term": "build (built - built)",
+      "v1": "build",
+      "v2": "built",
+      "v3": "built",
+      "ipa": "",
+      "definition": "xây dựng",
+      "question": "build (built - built)",
+      "answers": [
+        {
+          "id": "9bb1018e-d4e9-41e5-9ebd-8e7b1b2328aa",
+          "text": "bắt đầu"
+        },
+        {
+          "id": "9f2254d3-f15f-4d3e-8b51-f61a89065f49",
+          "text": "ngã, rơi"
+        },
+        {
+          "id": "497514ea-5d2b-4c28-98f9-ca23cdeeba80",
+          "text": "xây dựng"
+        },
+        {
+          "id": "9f7c456d-c302-4b18-9f04-acc164e7c874",
+          "text": "ném"
+        }
+      ],
+      "correctAnswerId": "497514ea-5d2b-4c28-98f9-ca23cdeeba80",
+      "enAnswers": [
+        {
+          "id": "e9678d54-5145-4982-b5ca-9109fd0dfe26",
+          "text": "begin (began - begun)"
+        },
+        {
+          "id": "4ea79aa7-9c88-4583-a4da-e3f6af5a2f1e",
+          "text": "fall (fell - fallen)"
+        },
+        {
+          "id": "6153cb5e-da2f-4be9-b000-8da5d2b8aac5",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "59a677a8-9133-4ab7-a4c0-d5c9fe0ee669",
+          "text": "build (built - built)"
+        }
+      ],
+      "correctEnAnswerId": "59a677a8-9133-4ab7-a4c0-d5c9fe0ee669",
+      "hint": "V1: build | V2: built | V3: built — Nghĩa: xây dựng"
+    },
+    {
+      "id": "4812d9fe-d25e-4d51-ad22-4141c9783d23",
+      "stt": 7,
+      "nhan": "Câu 7",
+      "term": "buy (bought - bought)",
+      "v1": "buy",
+      "v2": "bought",
+      "v3": "bought",
+      "ipa": "",
+      "definition": "mua",
+      "question": "buy (bought - bought)",
+      "answers": [
+        {
+          "id": "d186857d-1dcd-4047-b1df-08dae80a8f07",
+          "text": "phát triển, trồng"
+        },
+        {
+          "id": "f185eb66-7523-4c2a-aea2-5fb9a77bbce7",
+          "text": "mua"
+        },
+        {
+          "id": "997b7ced-e078-413d-a25f-9b594f90ccbc",
+          "text": "chiến thắng"
+        },
+        {
+          "id": "9e83a90d-1d08-406a-b4ad-aa4b409557d3",
+          "text": "trả tiền"
+        }
+      ],
+      "correctAnswerId": "f185eb66-7523-4c2a-aea2-5fb9a77bbce7",
+      "enAnswers": [
+        {
+          "id": "1db44605-6c2b-4a92-b950-2fceb8ef8e71",
+          "text": "buy (bought - bought)"
+        },
+        {
+          "id": "38f6ae84-c287-41b9-9a98-08f6f48dc872",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "37aab00d-4703-47f4-b6d2-347c2a32846d",
+          "text": "grow (grew - grown)"
+        },
+        {
+          "id": "605c24fb-96b7-4a39-8225-764c2f305a18",
+          "text": "pay (paid - paid)"
+        }
+      ],
+      "correctEnAnswerId": "1db44605-6c2b-4a92-b950-2fceb8ef8e71",
+      "hint": "V1: buy | V2: bought | V3: bought — Nghĩa: mua"
+    },
+    {
+      "id": "bcefeb91-cf21-46a2-90b8-e4fee7c410b8",
+      "stt": 8,
+      "nhan": "Câu 8",
+      "term": "catch (caught - caught)",
+      "v1": "catch",
+      "v2": "caught",
+      "v3": "caught",
+      "ipa": "",
+      "definition": "bắt lấy",
+      "question": "catch (caught - caught)",
+      "answers": [
+        {
+          "id": "df8769b0-4c4e-45d1-8550-02dc357e63cc",
+          "text": "bắn"
+        },
+        {
+          "id": "986641ca-4d59-49ef-9fe2-bdda2c1f1598",
+          "text": "làm, chế tạo"
+        },
+        {
+          "id": "99a1f167-31a0-4413-b541-51ca540af806",
+          "text": "thiết lập"
+        },
+        {
+          "id": "e7a48a98-dcd1-4f1b-af0b-eeb90e4534f5",
+          "text": "bắt lấy"
+        }
+      ],
+      "correctAnswerId": "e7a48a98-dcd1-4f1b-af0b-eeb90e4534f5",
+      "enAnswers": [
+        {
+          "id": "0b937c3c-835d-4bff-8c92-7dcf0bd986d4",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "8471666f-968a-49b4-ae92-66b78828045f",
+          "text": "catch (caught - caught)"
+        },
+        {
+          "id": "3c1fa149-73a6-4e17-99cc-6b835310882e",
+          "text": "set (set - set)"
+        },
+        {
+          "id": "0bdc61f0-d940-4610-b5c7-cd346116b91e",
+          "text": "make (made - made)"
+        }
+      ],
+      "correctEnAnswerId": "8471666f-968a-49b4-ae92-66b78828045f",
+      "hint": "V1: catch | V2: caught | V3: caught — Nghĩa: bắt lấy"
+    },
+    {
+      "id": "d8743325-30f0-4786-a13b-9d0c4066d18a",
+      "stt": 9,
+      "nhan": "Câu 9",
+      "term": "choose (chose - chosen)",
+      "v1": "choose",
+      "v2": "chose",
+      "v3": "chosen",
+      "ipa": "",
+      "definition": "chọn lựa",
+      "question": "choose (chose - chosen)",
+      "answers": [
+        {
+          "id": "ebc11b30-8f7c-4148-bcc0-f987fc837a94",
+          "text": "hiểu"
+        },
+        {
+          "id": "98aeccd0-f0c9-47cf-9500-69128c8426f3",
+          "text": "lắc"
+        },
+        {
+          "id": "420b7ef1-bdae-42c6-8e48-a7840d6aa8cb",
+          "text": "chọn lựa"
+        },
+        {
+          "id": "220332b6-497a-4ae4-b0cf-5a27a8d988ee",
+          "text": "bỏ cuộc, từ bỏ"
+        }
+      ],
+      "correctAnswerId": "420b7ef1-bdae-42c6-8e48-a7840d6aa8cb",
+      "enAnswers": [
+        {
+          "id": "f8cfcd2b-4dcd-40b4-8404-21901bb4a91a",
+          "text": "choose (chose - chosen)"
+        },
+        {
+          "id": "bdb7ed9d-90be-46c7-aa8c-43ec68b6a152",
+          "text": "understand (understood - understood)"
+        },
+        {
+          "id": "ede0fa05-3c38-4b00-907f-7116f658eb81",
+          "text": "shake (shook - shaken)"
+        },
+        {
+          "id": "143fd661-bac5-43ab-b4a3-7eea4254b1ec",
+          "text": "quit (quit - quit)"
+        }
+      ],
+      "correctEnAnswerId": "f8cfcd2b-4dcd-40b4-8404-21901bb4a91a",
+      "hint": "V1: choose | V2: chose | V3: chosen — Nghĩa: chọn lựa"
+    },
+    {
+      "id": "f0f77e30-e320-4069-99b5-5f892790153b",
+      "stt": 10,
+      "nhan": "Câu 10",
+      "term": "come (came - come)",
+      "v1": "come",
+      "v2": "came",
+      "v3": "come",
+      "ipa": "",
+      "definition": "đến",
+      "question": "come (came - come)",
+      "answers": [
+        {
+          "id": "1769854a-80fe-4a27-8187-c527a44239bb",
+          "text": "trộm"
+        },
+        {
+          "id": "bfb9c4fb-f891-45cb-bdff-79e1a043797c",
+          "text": "nghĩ"
+        },
+        {
+          "id": "e967be0c-8d53-477f-97d9-9d8a9fd84d17",
+          "text": "đến"
+        },
+        {
+          "id": "c25c61cd-3e86-4d89-b29e-fc4d6d56a9c2",
+          "text": "đi"
+        }
+      ],
+      "correctAnswerId": "e967be0c-8d53-477f-97d9-9d8a9fd84d17",
+      "enAnswers": [
+        {
+          "id": "a37982a8-225d-47c9-8608-b92ffa690040",
+          "text": "come (came - come)"
+        },
+        {
+          "id": "872e248d-32d6-4ea5-ad58-d5a2165503a3",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "e149c8e7-d3df-423b-9cc1-c83ef13f0094",
+          "text": "go (went - gone)"
+        },
+        {
+          "id": "e8a47508-17b8-40a7-b8ef-74d897364d50",
+          "text": "steal (stole - stolen)"
+        }
+      ],
+      "correctEnAnswerId": "a37982a8-225d-47c9-8608-b92ffa690040",
+      "hint": "V1: come | V2: came | V3: come — Nghĩa: đến"
+    },
+    {
+      "id": "88eb0587-495a-4546-b636-f56a966aca83",
+      "stt": 11,
+      "nhan": "Câu 11",
+      "term": "cost (cost - cost)",
+      "v1": "cost",
+      "v2": "cost",
+      "v3": "cost",
+      "ipa": "",
+      "definition": "có giá",
+      "question": "cost (cost - cost)",
+      "answers": [
+        {
+          "id": "f9a3ea80-90cf-424a-a5a1-9629e63ba9b7",
+          "text": "mất"
+        },
+        {
+          "id": "2b57f76c-5995-4797-981d-b06c630e2c4a",
+          "text": "chiếu sáng"
+        },
+        {
+          "id": "d880b1e6-ce02-4832-ac0c-ea24117996df",
+          "text": "rung chuông"
+        },
+        {
+          "id": "78ab007f-9d69-4e8a-ae23-c5698ebb8a0d",
+          "text": "có giá"
+        }
+      ],
+      "correctAnswerId": "78ab007f-9d69-4e8a-ae23-c5698ebb8a0d",
+      "enAnswers": [
+        {
+          "id": "06a55b37-5b40-428e-8312-325919b55612",
+          "text": "shine (shone - shone)"
+        },
+        {
+          "id": "05b80d54-3fd9-425c-a2e4-01df6d158279",
+          "text": "ring (rang - rung)"
+        },
+        {
+          "id": "e76365b6-d291-45b6-aa2c-a31cf1bd9564",
+          "text": "cost (cost - cost)"
+        },
+        {
+          "id": "9c0a29d6-c9da-44f2-9b94-4e40b87cc4ac",
+          "text": "lose (lost - lost)"
+        }
+      ],
+      "correctEnAnswerId": "e76365b6-d291-45b6-aa2c-a31cf1bd9564",
+      "hint": "V1: cost | V2: cost | V3: cost — Nghĩa: có giá"
+    },
+    {
+      "id": "5442f119-6424-4328-82c4-8d7031210d45",
+      "stt": 12,
+      "nhan": "Câu 12",
+      "term": "cut (cut - cut)",
+      "v1": "cut",
+      "v2": "cut",
+      "v3": "cut",
+      "ipa": "",
+      "definition": "cắt",
+      "question": "cut (cut - cut)",
+      "answers": [
+        {
+          "id": "2b266a4d-6f55-4e49-a91c-9aa5c751083c",
+          "text": "có được"
+        },
+        {
+          "id": "c598314a-a521-4e70-9343-33795dde2b65",
+          "text": "cắt"
+        },
+        {
+          "id": "f991e0ac-33e0-4554-bc6c-0f6c10048d66",
+          "text": "cầm, giữ"
+        },
+        {
+          "id": "1398077d-e169-4612-87da-1de6d91f183a",
+          "text": "gặp"
+        }
+      ],
+      "correctAnswerId": "c598314a-a521-4e70-9343-33795dde2b65",
+      "enAnswers": [
+        {
+          "id": "f3a0d4bc-8dc7-4ae8-9775-8c6f14012603",
+          "text": "cut (cut - cut)"
+        },
+        {
+          "id": "b7894026-ee9b-4508-b053-2a13dec42ef4",
+          "text": "hold (held - held)"
+        },
+        {
+          "id": "24a5aee3-a646-4342-b3c2-803d59da7f3a",
+          "text": "meet (met - met)"
+        },
+        {
+          "id": "18480c07-afc9-4ae3-a9c5-e44999cd96f1",
+          "text": "get (got - got/gotten)"
+        }
+      ],
+      "correctEnAnswerId": "f3a0d4bc-8dc7-4ae8-9775-8c6f14012603",
+      "hint": "V1: cut | V2: cut | V3: cut — Nghĩa: cắt"
+    },
+    {
+      "id": "8a4222cd-691f-439f-8dcf-7ff89ab1dc15",
+      "stt": 13,
+      "nhan": "Câu 13",
+      "term": "do (did - done)",
+      "v1": "do",
+      "v2": "did",
+      "v3": "done",
+      "ipa": "",
+      "definition": "làm",
+      "question": "do (did - done)",
+      "answers": [
+        {
+          "id": "6371f3af-6272-417c-bc58-57cc1e2a97c2",
+          "text": "nghĩ"
+        },
+        {
+          "id": "2a186a17-bed8-4bfa-b0e9-6d45294e0756",
+          "text": "trượt"
+        },
+        {
+          "id": "ffa8af59-9e81-45b9-9376-796cdbe3cd63",
+          "text": "làm"
+        },
+        {
+          "id": "0edf703b-1677-4004-af45-0e67ab786aa0",
+          "text": "dạy"
+        }
+      ],
+      "correctAnswerId": "ffa8af59-9e81-45b9-9376-796cdbe3cd63",
+      "enAnswers": [
+        {
+          "id": "f62bcefb-52d9-4403-acef-ae1270a99f21",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "7f067201-3888-44a2-9711-928fc94617d4",
+          "text": "do (did - done)"
+        },
+        {
+          "id": "96425635-4bf9-480b-a31c-3941cba4f467",
+          "text": "slide (slid - slid)"
+        },
+        {
+          "id": "1029c0bf-ae45-449b-a664-77776a867221",
+          "text": "teach (taught - taught)"
+        }
+      ],
+      "correctEnAnswerId": "7f067201-3888-44a2-9711-928fc94617d4",
+      "hint": "V1: do | V2: did | V3: done — Nghĩa: làm"
+    },
+    {
+      "id": "d24fc2d1-d783-41e0-bc11-6e7f64865de2",
+      "stt": 14,
+      "nhan": "Câu 14",
+      "term": "draw (drew - drawn)",
+      "v1": "draw",
+      "v2": "drew",
+      "v3": "drawn",
+      "ipa": "",
+      "definition": "vẽ",
+      "question": "draw (drew - drawn)",
+      "answers": [
+        {
+          "id": "00edc007-4616-4d24-b488-6125002c705e",
+          "text": "bắt đầu"
+        },
+        {
+          "id": "b1d4f4c0-c676-4a14-ae01-a0c4a512821f",
+          "text": "mặc"
+        },
+        {
+          "id": "74fd8c13-e249-4b45-9a93-d7797e237a60",
+          "text": "mọc, tăng lên"
+        },
+        {
+          "id": "5b201faf-f67c-4fb8-a910-eb876cc68848",
+          "text": "vẽ"
+        }
+      ],
+      "correctAnswerId": "5b201faf-f67c-4fb8-a910-eb876cc68848",
+      "enAnswers": [
+        {
+          "id": "ca4ba7ca-0cc7-4309-b566-ef7acfb79e52",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "e17703ed-51a9-4b8a-93ec-4f705af6a7ad",
+          "text": "begin (began - begun)"
+        },
+        {
+          "id": "23cb2a7b-7dd4-4bbf-a814-fe7e2602eb66",
+          "text": "rise (rose - risen)"
+        },
+        {
+          "id": "f38a7b15-fcdd-46ca-8e89-681513593872",
+          "text": "draw (drew - drawn)"
+        }
+      ],
+      "correctEnAnswerId": "f38a7b15-fcdd-46ca-8e89-681513593872",
+      "hint": "V1: draw | V2: drew | V3: drawn — Nghĩa: vẽ"
+    },
+    {
+      "id": "5efa066c-427a-4239-bacd-d55b71b11757",
+      "stt": 15,
+      "nhan": "Câu 15",
+      "term": "drink (drank - drunk)",
+      "v1": "drink",
+      "v2": "drank",
+      "v3": "drunk",
+      "ipa": "",
+      "definition": "uống",
+      "question": "drink (drank - drunk)",
+      "answers": [
+        {
+          "id": "24d12f10-eafd-428f-ad98-046736751e75",
+          "text": "gặp"
+        },
+        {
+          "id": "eb19de3e-3ae4-4bfa-94af-63e0d55d6397",
+          "text": "chạy"
+        },
+        {
+          "id": "d392501e-e849-4dd8-9e51-3a663dde579a",
+          "text": "rời đi"
+        },
+        {
+          "id": "ad4c560c-f128-431f-9d0c-0ded16a9bd8c",
+          "text": "uống"
+        }
+      ],
+      "correctAnswerId": "ad4c560c-f128-431f-9d0c-0ded16a9bd8c",
+      "enAnswers": [
+        {
+          "id": "f5f87120-645a-4044-b7f6-776d93cb9c04",
+          "text": "run (ran - run)"
+        },
+        {
+          "id": "3d4a7335-e9ca-48e5-9f08-b45fae2798a8",
+          "text": "drink (drank - drunk)"
+        },
+        {
+          "id": "f4ff8f06-3038-44bd-a795-e11c24e02d29",
+          "text": "leave (left - left)"
+        },
+        {
+          "id": "8c537038-3973-4075-9748-5c640b57a7b5",
+          "text": "meet (met - met)"
+        }
+      ],
+      "correctEnAnswerId": "3d4a7335-e9ca-48e5-9f08-b45fae2798a8",
+      "hint": "V1: drink | V2: drank | V3: drunk — Nghĩa: uống"
+    },
+    {
+      "id": "2ba4c830-846d-4c53-9a7b-235e966ad77d",
+      "stt": 16,
+      "nhan": "Câu 16",
+      "term": "drive (drove - driven)",
+      "v1": "drive",
+      "v2": "drove",
+      "v3": "driven",
+      "ipa": "",
+      "definition": "lái xe",
+      "question": "drive (drove - driven)",
+      "answers": [
+        {
+          "id": "0ef8e3f4-dc05-46fe-a009-c7d3cdc1d749",
+          "text": "nói"
+        },
+        {
+          "id": "ad91fd8f-9b22-4fca-8411-71a240fe72e7",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "c61d3b9c-f3d5-4c84-979e-7d59d79e129a",
+          "text": "có được"
+        },
+        {
+          "id": "e7f3a261-8124-4fdd-afb5-686392f90a09",
+          "text": "lái xe"
+        }
+      ],
+      "correctAnswerId": "e7f3a261-8124-4fdd-afb5-686392f90a09",
+      "enAnswers": [
+        {
+          "id": "80fb4e86-742b-4850-9d4f-037357038a7a",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "ba42c06e-91df-48b9-abeb-a5e293fb431c",
+          "text": "get (got - got/gotten)"
+        },
+        {
+          "id": "ccb42d0a-d425-4641-a3e4-bc331c2fbcc9",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "d9494863-8241-4550-a7cb-1eaa91c879d2",
+          "text": "drive (drove - driven)"
+        }
+      ],
+      "correctEnAnswerId": "d9494863-8241-4550-a7cb-1eaa91c879d2",
+      "hint": "V1: drive | V2: drove | V3: driven — Nghĩa: lái xe"
+    },
+    {
+      "id": "f014ae5e-bca1-4863-a231-a8d1d09d69d4",
+      "stt": 17,
+      "nhan": "Câu 17",
+      "term": "eat (ate - eaten)",
+      "v1": "eat",
+      "v2": "ate",
+      "v3": "eaten",
+      "ipa": "",
+      "definition": "ăn",
+      "question": "eat (ate - eaten)",
+      "answers": [
+        {
+          "id": "e7c27e1a-e6de-488f-bf2c-cb86668ee30c",
+          "text": "ăn"
+        },
+        {
+          "id": "4b300bc1-e16e-46de-bc97-d6fc5c171e3a",
+          "text": "biết"
+        },
+        {
+          "id": "361a20c7-c858-4c69-902c-3c4e5be8bb5a",
+          "text": "nằm"
+        },
+        {
+          "id": "a72348cb-66f3-4a36-aaee-56bfc01f370f",
+          "text": "đặt để"
+        }
+      ],
+      "correctAnswerId": "e7c27e1a-e6de-488f-bf2c-cb86668ee30c",
+      "enAnswers": [
+        {
+          "id": "6ce266a5-875c-4fae-b020-b7e330090943",
+          "text": "lie (lay - lain)"
+        },
+        {
+          "id": "faf27a0a-a4c5-49d6-930b-4820a1dd2a27",
+          "text": "put (put - put)"
+        },
+        {
+          "id": "e699282d-0d5b-4890-ab2b-160c0a0d59b8",
+          "text": "know (knew - known)"
+        },
+        {
+          "id": "559aa2ca-aa5a-4656-9c36-7f6515532fea",
+          "text": "eat (ate - eaten)"
+        }
+      ],
+      "correctEnAnswerId": "559aa2ca-aa5a-4656-9c36-7f6515532fea",
+      "hint": "V1: eat | V2: ate | V3: eaten — Nghĩa: ăn"
+    },
+    {
+      "id": "753e9ff3-92fd-41fc-bb2e-bb645aea3d35",
+      "stt": 18,
+      "nhan": "Câu 18",
+      "term": "fall (fell - fallen)",
+      "v1": "fall",
+      "v2": "fell",
+      "v3": "fallen",
+      "ipa": "",
+      "definition": "ngã, rơi",
+      "question": "fall (fell - fallen)",
+      "answers": [
+        {
+          "id": "21ffd31b-19f0-4a6c-a7bc-66b96b6c5360",
+          "text": "ngã, rơi"
+        },
+        {
+          "id": "6e1602d2-3c05-4bd3-86ab-4cfc5112ff74",
+          "text": "viết"
+        },
+        {
+          "id": "7a8399b0-14d2-4c6c-a6ea-17ae5ade0040",
+          "text": "có giá"
+        },
+        {
+          "id": "0857f767-55c5-4618-95ab-8e338fbeb082",
+          "text": "hiểu"
+        }
+      ],
+      "correctAnswerId": "21ffd31b-19f0-4a6c-a7bc-66b96b6c5360",
+      "enAnswers": [
+        {
+          "id": "d1cd7280-ab46-4662-ad5b-3d8431be745e",
+          "text": "understand (understood - understood)"
+        },
+        {
+          "id": "0e59ffb1-6361-40c7-8a82-18b518998d74",
+          "text": "cost (cost - cost)"
+        },
+        {
+          "id": "d435c555-6552-4a13-bf77-f099c252ee64",
+          "text": "write (wrote - written)"
+        },
+        {
+          "id": "f9e9548b-71cb-4edd-8bc0-48c3f4e49693",
+          "text": "fall (fell - fallen)"
+        }
+      ],
+      "correctEnAnswerId": "f9e9548b-71cb-4edd-8bc0-48c3f4e49693",
+      "hint": "V1: fall | V2: fell | V3: fallen — Nghĩa: ngã, rơi"
+    },
+    {
+      "id": "6c86ade9-e540-4305-9aad-4342fcbacfc5",
+      "stt": 19,
+      "nhan": "Câu 19",
+      "term": "feel (felt - felt)",
+      "v1": "feel",
+      "v2": "felt",
+      "v3": "felt",
+      "ipa": "",
+      "definition": "cảm thấy",
+      "question": "feel (felt - felt)",
+      "answers": [
+        {
+          "id": "1207b699-5743-42e2-806f-b8a3e6c837e0",
+          "text": "có"
+        },
+        {
+          "id": "6d7813b7-3bfc-4577-9a41-8b8f7f4767a9",
+          "text": "cảm thấy"
+        },
+        {
+          "id": "d1280a4d-7413-4c1a-9cd3-9099965c2cbd",
+          "text": "nghĩ"
+        },
+        {
+          "id": "0c1921f6-1733-4f50-bab7-90f140864409",
+          "text": "chiến thắng"
+        }
+      ],
+      "correctAnswerId": "6d7813b7-3bfc-4577-9a41-8b8f7f4767a9",
+      "enAnswers": [
+        {
+          "id": "56425927-913b-4955-9b83-fd34de4aea9a",
+          "text": "have (had - had)"
+        },
+        {
+          "id": "3a82ce90-5412-4813-8fa2-7d6d14364b77",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "b98ca4ca-89e1-4591-9680-29f3636c9031",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "09aa325c-1153-48e3-b665-1be78c4e7620",
+          "text": "feel (felt - felt)"
+        }
+      ],
+      "correctEnAnswerId": "09aa325c-1153-48e3-b665-1be78c4e7620",
+      "hint": "V1: feel | V2: felt | V3: felt — Nghĩa: cảm thấy"
+    },
+    {
+      "id": "f76b0ebe-97fc-4759-b412-1f4a041acef7",
+      "stt": 20,
+      "nhan": "Câu 20",
+      "term": "find (found - found)",
+      "v1": "find",
+      "v2": "found",
+      "v3": "found",
+      "ipa": "",
+      "definition": "tìm thấy",
+      "question": "find (found - found)",
+      "answers": [
+        {
+          "id": "2fd56090-7587-4197-acec-de5eb5894827",
+          "text": "ngủ"
+        },
+        {
+          "id": "85f368b1-5748-473a-aeeb-f430ba59ebf0",
+          "text": "đông cứng"
+        },
+        {
+          "id": "2b57bf85-53b4-4d4f-838b-230e67f9c521",
+          "text": "tìm thấy"
+        },
+        {
+          "id": "c69d4160-b700-475f-a8b4-2b8ecc17199a",
+          "text": "bắt lấy"
+        }
+      ],
+      "correctAnswerId": "2b57bf85-53b4-4d4f-838b-230e67f9c521",
+      "enAnswers": [
+        {
+          "id": "48a3df02-ffe8-4d97-aa3c-f3b468b064f3",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "05d39f18-6500-4691-9198-b5869f84ef67",
+          "text": "catch (caught - caught)"
+        },
+        {
+          "id": "5768a52a-d428-426b-8d8d-d121d1a23102",
+          "text": "freeze (froze - frozen)"
+        },
+        {
+          "id": "430f077b-dc51-439e-adcc-e04cb54813cf",
+          "text": "find (found - found)"
+        }
+      ],
+      "correctEnAnswerId": "430f077b-dc51-439e-adcc-e04cb54813cf",
+      "hint": "V1: find | V2: found | V3: found — Nghĩa: tìm thấy"
+    },
+    {
+      "id": "7923b29b-b6e7-4fdc-8547-f6870a890300",
+      "stt": 21,
+      "nhan": "Câu 21",
+      "term": "fly (flew - flown)",
+      "v1": "fly",
+      "v2": "flew",
+      "v3": "flown",
+      "ipa": "",
+      "definition": "bay",
+      "question": "fly (flew - flown)",
+      "answers": [
+        {
+          "id": "db0cc1d5-d1b0-4a8f-b8d0-2dbefeaf473b",
+          "text": "cầm, giữ"
+        },
+        {
+          "id": "34470b2a-13c8-4d7e-ae1a-14c4b09c4851",
+          "text": "rời đi"
+        },
+        {
+          "id": "9c3b3a5c-21ad-44a2-b996-c05288db7001",
+          "text": "nghĩ"
+        },
+        {
+          "id": "74374ca6-960b-4262-8e7c-eb39e516bb42",
+          "text": "bay"
+        }
+      ],
+      "correctAnswerId": "74374ca6-960b-4262-8e7c-eb39e516bb42",
+      "enAnswers": [
+        {
+          "id": "bf155e3d-0a7c-4743-b051-decd099a818a",
+          "text": "hold (held - held)"
+        },
+        {
+          "id": "f0641fc6-6f98-4c3a-b7b4-0bafe1c206b8",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "ae911eb5-2993-413a-bb91-02583217be85",
+          "text": "fly (flew - flown)"
+        },
+        {
+          "id": "919c4f50-e2c9-4762-955d-fc75ed1d9206",
+          "text": "leave (left - left)"
+        }
+      ],
+      "correctEnAnswerId": "ae911eb5-2993-413a-bb91-02583217be85",
+      "hint": "V1: fly | V2: flew | V3: flown — Nghĩa: bay"
+    },
+    {
+      "id": "20dd2f3d-56e6-49ee-baf1-a3fbae1b7b7c",
+      "stt": 22,
+      "nhan": "Câu 22",
+      "term": "forget (forgot - forgotten)",
+      "v1": "forget",
+      "v2": "forgot",
+      "v3": "forgotten",
+      "ipa": "",
+      "definition": "quên",
+      "question": "forget (forgot - forgotten)",
+      "answers": [
+        {
+          "id": "2ae217a4-f0a2-4cc2-871f-3f385c441a6e",
+          "text": "cắn"
+        },
+        {
+          "id": "78c998b2-3509-4df3-ab82-9663f59e0d24",
+          "text": "chạy"
+        },
+        {
+          "id": "a378ce80-2bb0-49d4-97c9-83c55978e929",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "c5480b70-da68-4278-8929-f13bee51540c",
+          "text": "quên"
+        }
+      ],
+      "correctAnswerId": "c5480b70-da68-4278-8929-f13bee51540c",
+      "enAnswers": [
+        {
+          "id": "f724bf39-84de-459b-8dcd-8b6273c16a43",
+          "text": "forget (forgot - forgotten)"
+        },
+        {
+          "id": "023be0e7-4296-4a47-8650-11c1c9584847",
+          "text": "bite (bit - bitten)"
+        },
+        {
+          "id": "23378951-33f0-4ea7-bf4a-cc792a96b3a1",
+          "text": "run (ran - run)"
+        },
+        {
+          "id": "86882ff4-099f-4586-83f9-ff10d8ab35dd",
+          "text": "wear (wore - worn)"
+        }
+      ],
+      "correctEnAnswerId": "f724bf39-84de-459b-8dcd-8b6273c16a43",
+      "hint": "V1: forget | V2: forgot | V3: forgotten — Nghĩa: quên"
+    },
+    {
+      "id": "b1d713da-f3c3-4dcb-a2fa-876721bcc68b",
+      "stt": 23,
+      "nhan": "Câu 23",
+      "term": "get (got - got/gotten)",
+      "v1": "get",
+      "v2": "got",
+      "v3": "got/gotten",
+      "ipa": "",
+      "definition": "có được",
+      "question": "get (got - got/gotten)",
+      "answers": [
+        {
+          "id": "2d62f007-063c-4bf0-9d71-3fb59c3daca6",
+          "text": "tiêu, dành (thời gian)"
+        },
+        {
+          "id": "9d262a23-d513-42bc-82c2-42cee9e0b991",
+          "text": "trở thành"
+        },
+        {
+          "id": "7b9b1b9c-7cec-48dc-914c-13a937c82d20",
+          "text": "làm"
+        },
+        {
+          "id": "9412d890-5bac-4235-93fd-8e9bcbab44f4",
+          "text": "có được"
+        }
+      ],
+      "correctAnswerId": "9412d890-5bac-4235-93fd-8e9bcbab44f4",
+      "enAnswers": [
+        {
+          "id": "61ab8964-e801-4ca0-a236-be9e96e1cebe",
+          "text": "do (did - done)"
+        },
+        {
+          "id": "f974689c-7ece-4d8d-8c7e-4418cfbc19e4",
+          "text": "spend (spent - spent)"
+        },
+        {
+          "id": "abdfed04-196e-464e-bc1f-1e4fa835b348",
+          "text": "become (became - become)"
+        },
+        {
+          "id": "d9444f0a-7927-46d9-916b-df3fd054b1d6",
+          "text": "get (got - got/gotten)"
+        }
+      ],
+      "correctEnAnswerId": "d9444f0a-7927-46d9-916b-df3fd054b1d6",
+      "hint": "V1: get | V2: got | V3: got/gotten — Nghĩa: có được"
+    },
+    {
+      "id": "e0b0d438-e74a-4c6a-ae30-926416c5249b",
+      "stt": 24,
+      "nhan": "Câu 24",
+      "term": "give (gave - given)",
+      "v1": "give",
+      "v2": "gave",
+      "v3": "given",
+      "ipa": "",
+      "definition": "cho",
+      "question": "give (gave - given)",
+      "answers": [
+        {
+          "id": "1dc84f64-035e-4253-8c85-517c06e45839",
+          "text": "ngồi"
+        },
+        {
+          "id": "98d89b87-7a6f-4f1f-988b-ac0a1969a4a9",
+          "text": "cho"
+        },
+        {
+          "id": "789a2358-3364-4fd4-b8cc-67c58e28e433",
+          "text": "có"
+        },
+        {
+          "id": "9297a948-977c-4018-a111-00aadb072b1d",
+          "text": "đu đưa"
+        }
+      ],
+      "correctAnswerId": "98d89b87-7a6f-4f1f-988b-ac0a1969a4a9",
+      "enAnswers": [
+        {
+          "id": "d1c4cd21-e441-435a-ad14-9728743542f3",
+          "text": "sit (sat - sat)"
+        },
+        {
+          "id": "eae38866-a5eb-4bff-8c3a-0c1fede874b1",
+          "text": "give (gave - given)"
+        },
+        {
+          "id": "2e3a5b5a-7dc8-4a04-aceb-5661f47f0a73",
+          "text": "swing (swung - swung)"
+        },
+        {
+          "id": "360d2f21-77ed-4385-a07a-b5b5cf83e2f6",
+          "text": "have (had - had)"
+        }
+      ],
+      "correctEnAnswerId": "eae38866-a5eb-4bff-8c3a-0c1fede874b1",
+      "hint": "V1: give | V2: gave | V3: given — Nghĩa: cho"
+    },
+    {
+      "id": "9490933b-ad04-4b9d-8274-f814c3c93ba1",
+      "stt": 25,
+      "nhan": "Câu 25",
+      "term": "go (went - gone)",
+      "v1": "go",
+      "v2": "went",
+      "v3": "gone",
+      "ipa": "",
+      "definition": "đi",
+      "question": "go (went - gone)",
+      "answers": [
+        {
+          "id": "501e3481-3605-4b7a-9e23-ab465d06697f",
+          "text": "đi"
+        },
+        {
+          "id": "1986c20b-562b-4ca4-a3af-8767fd5da77b",
+          "text": "tiêu, dành (thời gian)"
+        },
+        {
+          "id": "515888b4-8617-49f5-b028-cea8851a108e",
+          "text": "bơi"
+        },
+        {
+          "id": "5b517b78-1c73-4d4f-8d71-4361d8201cd3",
+          "text": "chiếu sáng"
+        }
+      ],
+      "correctAnswerId": "501e3481-3605-4b7a-9e23-ab465d06697f",
+      "enAnswers": [
+        {
+          "id": "5f085c9b-99bd-49df-880c-625f80dbd0da",
+          "text": "swim (swam - swum)"
+        },
+        {
+          "id": "2ee8b023-cbd5-451c-a797-aad3a3aac100",
+          "text": "shine (shone - shone)"
+        },
+        {
+          "id": "7b792a83-6970-46cf-bda7-dc21cd5a8c1f",
+          "text": "go (went - gone)"
+        },
+        {
+          "id": "21ff2c34-1139-4224-8676-4e16fa1d33a5",
+          "text": "spend (spent - spent)"
+        }
+      ],
+      "correctEnAnswerId": "7b792a83-6970-46cf-bda7-dc21cd5a8c1f",
+      "hint": "V1: go | V2: went | V3: gone — Nghĩa: đi"
+    },
+    {
+      "id": "5ca26cf6-a91e-4671-be62-d524c1840b50",
+      "stt": 26,
+      "nhan": "Câu 26",
+      "term": "grow (grew - grown)",
+      "v1": "grow",
+      "v2": "grew",
+      "v3": "grown",
+      "ipa": "",
+      "definition": "phát triển, trồng",
+      "question": "grow (grew - grown)",
+      "answers": [
+        {
+          "id": "35b0651e-f003-42a4-9d74-eaf565b04e1d",
+          "text": "chiếu sáng"
+        },
+        {
+          "id": "a6415839-7e27-42c4-b5a0-0a442c4aeb69",
+          "text": "phát triển, trồng"
+        },
+        {
+          "id": "8225dbe0-49c4-4cf7-b658-ab2ca5cdd127",
+          "text": "ngủ"
+        },
+        {
+          "id": "738f10af-187f-432e-a371-48d95d93e5bc",
+          "text": "trả tiền"
+        }
+      ],
+      "correctAnswerId": "a6415839-7e27-42c4-b5a0-0a442c4aeb69",
+      "enAnswers": [
+        {
+          "id": "af9d646b-47fc-40c5-a742-540c1ea3cb2e",
+          "text": "grow (grew - grown)"
+        },
+        {
+          "id": "13ed5fc1-3c21-40ac-b68f-af2a6a8082bc",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "549cfe32-4633-47aa-ba2a-ffdb0b93fdd8",
+          "text": "pay (paid - paid)"
+        },
+        {
+          "id": "00d21a5f-5a51-490d-ab86-a38a6b0568d1",
+          "text": "shine (shone - shone)"
+        }
+      ],
+      "correctEnAnswerId": "af9d646b-47fc-40c5-a742-540c1ea3cb2e",
+      "hint": "V1: grow | V2: grew | V3: grown — Nghĩa: phát triển, trồng"
+    },
+    {
+      "id": "56609349-58c5-4013-a1f6-47f8b0cd0378",
+      "stt": 27,
+      "nhan": "Câu 27",
+      "term": "have (had - had)",
+      "v1": "have",
+      "v2": "had",
+      "v3": "had",
+      "ipa": "",
+      "definition": "có",
+      "question": "have (had - had)",
+      "answers": [
+        {
+          "id": "73fb2ec0-103f-4d06-ba3e-50c5ba04adc0",
+          "text": "có"
+        },
+        {
+          "id": "6f6c8d76-db61-4c41-a078-87da83913015",
+          "text": "đứng"
+        },
+        {
+          "id": "9bfb895e-7838-4fa3-b8c3-c76b62991b2c",
+          "text": "nghĩ"
+        },
+        {
+          "id": "b5cd2c65-195f-4126-9e23-ce2cdefeec28",
+          "text": "ngủ"
+        }
+      ],
+      "correctAnswerId": "73fb2ec0-103f-4d06-ba3e-50c5ba04adc0",
+      "enAnswers": [
+        {
+          "id": "48e7d9bd-3e63-4520-8c30-d2844f703bde",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "5fd22331-d6d9-4800-bf79-1b6b7e0f890d",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "6bfae4d4-9dce-4e7e-aa18-982ea60ab104",
+          "text": "stand (stood - stood)"
+        },
+        {
+          "id": "73ec0524-5267-4f66-b872-b7364f75ca59",
+          "text": "have (had - had)"
+        }
+      ],
+      "correctEnAnswerId": "73ec0524-5267-4f66-b872-b7364f75ca59",
+      "hint": "V1: have | V2: had | V3: had — Nghĩa: có"
+    },
+    {
+      "id": "53983b92-9dad-470b-95e1-57b09f933188",
+      "stt": 28,
+      "nhan": "Câu 28",
+      "term": "hear (heard - heard)",
+      "v1": "hear",
+      "v2": "heard",
+      "v3": "heard",
+      "ipa": "",
+      "definition": "nghe thấy",
+      "question": "hear (heard - heard)",
+      "answers": [
+        {
+          "id": "a3d0c56b-866c-49ac-b8a3-bca55f9e3857",
+          "text": "nói"
+        },
+        {
+          "id": "396e300a-dd2c-4c34-af24-0d45b295b65c",
+          "text": "mang đến"
+        },
+        {
+          "id": "c29591f1-afbc-4135-8cce-2ca0ac842dd3",
+          "text": "nghe thấy"
+        },
+        {
+          "id": "9f79b63f-e6ac-45e5-ba3f-e46a15c15e78",
+          "text": "bay"
+        }
+      ],
+      "correctAnswerId": "c29591f1-afbc-4135-8cce-2ca0ac842dd3",
+      "enAnswers": [
+        {
+          "id": "6b46ef3b-ec74-4cd2-9982-b6f19209840d",
+          "text": "bring (brought - brought)"
+        },
+        {
+          "id": "2bddfff4-b404-40e7-a4d3-d53b0048fba4",
+          "text": "fly (flew - flown)"
+        },
+        {
+          "id": "dd84af1a-fc01-42b1-bb0f-c79de9ff45d3",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "93047f2f-25bf-4a57-aaf5-9768fc6ea751",
+          "text": "hear (heard - heard)"
+        }
+      ],
+      "correctEnAnswerId": "93047f2f-25bf-4a57-aaf5-9768fc6ea751",
+      "hint": "V1: hear | V2: heard | V3: heard — Nghĩa: nghe thấy"
+    },
+    {
+      "id": "730be3d7-c2cb-42dc-89cf-5c4735cd32b5",
+      "stt": 29,
+      "nhan": "Câu 29",
+      "term": "hold (held - held)",
+      "v1": "hold",
+      "v2": "held",
+      "v3": "held",
+      "ipa": "",
+      "definition": "cầm, giữ",
+      "question": "hold (held - held)",
+      "answers": [
+        {
+          "id": "6c25c708-fc0c-41dd-a28d-3e5e97fd8a88",
+          "text": "rời đi"
+        },
+        {
+          "id": "cace6c51-607d-4ada-9ff9-149b30f27f13",
+          "text": "ngửi thấy"
+        },
+        {
+          "id": "2aac106a-783d-4c2e-ac50-8a467476ef1e",
+          "text": "bắn"
+        },
+        {
+          "id": "a76fdfb9-b32c-4cd2-9f49-78a859cf8564",
+          "text": "cầm, giữ"
+        }
+      ],
+      "correctAnswerId": "a76fdfb9-b32c-4cd2-9f49-78a859cf8564",
+      "enAnswers": [
+        {
+          "id": "6f79f9a6-2e55-4f19-902b-bb949e1acb43",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "b5cc9fc7-8855-4222-b77e-b0bc31d046a5",
+          "text": "smell (smelt - smelt)"
+        },
+        {
+          "id": "09cc4042-3e1d-4a70-a9e8-8aafc8e18e59",
+          "text": "leave (left - left)"
+        },
+        {
+          "id": "899f147c-4091-4752-8a52-3e5f82a04011",
+          "text": "hold (held - held)"
+        }
+      ],
+      "correctEnAnswerId": "899f147c-4091-4752-8a52-3e5f82a04011",
+      "hint": "V1: hold | V2: held | V3: held — Nghĩa: cầm, giữ"
+    },
+    {
+      "id": "e76fd0c1-0417-4aaa-8f0c-62e802aebd75",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "term": "hurt (hurt - hurt)",
+      "v1": "hurt",
+      "v2": "hurt",
+      "v3": "hurt",
+      "ipa": "",
+      "definition": "làm đau",
+      "question": "hurt (hurt - hurt)",
+      "answers": [
+        {
+          "id": "30efb1fb-6892-4b97-859a-95c3b0b056ee",
+          "text": "trộm"
+        },
+        {
+          "id": "9afb10ff-1e6c-4b09-b89b-0a6ab3b843d6",
+          "text": "làm đau"
+        },
+        {
+          "id": "e9eb16de-089d-422d-9538-381d98edeb3c",
+          "text": "có được"
+        },
+        {
+          "id": "6c9c1930-4ce6-454f-9bc2-b7b2ebef68d7",
+          "text": "tách ra"
+        }
+      ],
+      "correctAnswerId": "9afb10ff-1e6c-4b09-b89b-0a6ab3b843d6",
+      "enAnswers": [
+        {
+          "id": "b1424c35-9fc3-4907-bb18-6d6ab643e3db",
+          "text": "split (split - split)"
+        },
+        {
+          "id": "2438b98a-d8a3-47d5-a954-1cbcfe3ce27e",
+          "text": "get (got - got/gotten)"
+        },
+        {
+          "id": "1ace2590-e73d-4617-b27a-5d00ed442dc1",
+          "text": "steal (stole - stolen)"
+        },
+        {
+          "id": "afbbcd15-18dd-4e91-a632-a5ef6d708fa9",
+          "text": "hurt (hurt - hurt)"
+        }
+      ],
+      "correctEnAnswerId": "afbbcd15-18dd-4e91-a632-a5ef6d708fa9",
+      "hint": "V1: hurt | V2: hurt | V3: hurt — Nghĩa: làm đau"
+    },
+    {
+      "id": "7ab310a5-4923-4eb6-bbcd-b136f84ff40f",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "term": "keep (kept - kept)",
+      "v1": "keep",
+      "v2": "kept",
+      "v3": "kept",
+      "ipa": "",
+      "definition": "giữ",
+      "question": "keep (kept - kept)",
+      "answers": [
+        {
+          "id": "a1e36a67-e3ea-4f77-8a35-04d20b774669",
+          "text": "giữ"
+        },
+        {
+          "id": "9478e209-386c-4da4-9771-0d55d3dbed9c",
+          "text": "đặt để"
+        },
+        {
+          "id": "d0488589-6948-4e30-b201-5ca6d8359df7",
+          "text": "xé rách"
+        },
+        {
+          "id": "c0046db0-f4d0-4665-9579-dd6b87abcf6c",
+          "text": "châm, đốt"
+        }
+      ],
+      "correctAnswerId": "a1e36a67-e3ea-4f77-8a35-04d20b774669",
+      "enAnswers": [
+        {
+          "id": "fe383e30-7e06-42e0-a7c7-d575ce8261af",
+          "text": "sting (stung - stung)"
+        },
+        {
+          "id": "2d472699-8434-4a9d-bcbe-868ac2095ad7",
+          "text": "put (put - put)"
+        },
+        {
+          "id": "c411b347-1614-487a-93a7-59fe6b52b537",
+          "text": "keep (kept - kept)"
+        },
+        {
+          "id": "beaf6430-84fc-4cae-9795-820cd8ec6562",
+          "text": "tear (tore - torn)"
+        }
+      ],
+      "correctEnAnswerId": "c411b347-1614-487a-93a7-59fe6b52b537",
+      "hint": "V1: keep | V2: kept | V3: kept — Nghĩa: giữ"
+    },
+    {
+      "id": "e1e7c2a7-b42b-4579-aaaf-40519936da2c",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "term": "know (knew - known)",
+      "v1": "know",
+      "v2": "knew",
+      "v3": "known",
+      "ipa": "",
+      "definition": "biết",
+      "question": "know (knew - known)",
+      "answers": [
+        {
+          "id": "6c455e74-bb57-426d-b545-4d528739034f",
+          "text": "mọc, tăng lên"
+        },
+        {
+          "id": "6537cea6-fc8e-4014-b98f-14c3726d764b",
+          "text": "trả tiền"
+        },
+        {
+          "id": "27bab812-45a7-4d88-bc05-3ead1814d4fd",
+          "text": "thề"
+        },
+        {
+          "id": "63a0aad7-bb24-4f45-abe1-c56c54b08b02",
+          "text": "biết"
+        }
+      ],
+      "correctAnswerId": "63a0aad7-bb24-4f45-abe1-c56c54b08b02",
+      "enAnswers": [
+        {
+          "id": "cb49e550-32ed-4a99-95fd-f6eabda88354",
+          "text": "know (knew - known)"
+        },
+        {
+          "id": "4a9e83f0-c7fc-4758-b328-cd355fd374c9",
+          "text": "pay (paid - paid)"
+        },
+        {
+          "id": "aaf02556-dded-4642-a8db-7f8c99635379",
+          "text": "swear (swore - sworn)"
+        },
+        {
+          "id": "8965fad2-e1f4-4536-9924-ecd3be19b4cd",
+          "text": "rise (rose - risen)"
+        }
+      ],
+      "correctEnAnswerId": "cb49e550-32ed-4a99-95fd-f6eabda88354",
+      "hint": "V1: know | V2: knew | V3: known — Nghĩa: biết"
+    },
+    {
+      "id": "ff9df798-bea4-41e1-8fbb-466f690c25bf",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "term": "learn (learned - learned)",
+      "v1": "learn",
+      "v2": "learned",
+      "v3": "learned",
+      "ipa": "",
+      "definition": "học",
+      "question": "learn (learned - learned)",
+      "answers": [
+        {
+          "id": "90f66b45-1fd8-483c-beea-d4784f9203a2",
+          "text": "đánh"
+        },
+        {
+          "id": "2de8af38-5498-4f05-ba5b-824a214b529b",
+          "text": "học"
+        },
+        {
+          "id": "606a6faa-992c-4190-8647-6a6683715e0a",
+          "text": "cho phép"
+        },
+        {
+          "id": "2090e9c8-48c3-4531-9292-bd5c0423d83e",
+          "text": "cắn"
+        }
+      ],
+      "correctAnswerId": "2de8af38-5498-4f05-ba5b-824a214b529b",
+      "enAnswers": [
+        {
+          "id": "4d127b4d-ba37-435a-974f-77516890eb5c",
+          "text": "bite (bit - bitten)"
+        },
+        {
+          "id": "e2319a4b-11f8-4703-9a01-63f4a85cc3ee",
+          "text": "let (let - let)"
+        },
+        {
+          "id": "16e500a6-21c8-461d-af48-55f49a04ec99",
+          "text": "learn (learned - learned)"
+        },
+        {
+          "id": "c0e40ae9-8ac3-4039-818d-e660d8355611",
+          "text": "strike (struck - struck)"
+        }
+      ],
+      "correctEnAnswerId": "16e500a6-21c8-461d-af48-55f49a04ec99",
+      "hint": "V1: learn | V2: learned | V3: learned — Nghĩa: học"
+    },
+    {
+      "id": "2eae8a25-616c-4f79-82b3-cac24c664c21",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "term": "leave (left - left)",
+      "v1": "leave",
+      "v2": "left",
+      "v3": "left",
+      "ipa": "",
+      "definition": "rời đi",
+      "question": "leave (left - left)",
+      "answers": [
+        {
+          "id": "92593e50-24db-4df0-afde-3275ed95d8a0",
+          "text": "bay"
+        },
+        {
+          "id": "2c66e6e7-4779-48f5-a85c-254f0c637efa",
+          "text": "nói, kể"
+        },
+        {
+          "id": "686a091b-e400-4501-9e13-2400b4541baa",
+          "text": "bắt đầu"
+        },
+        {
+          "id": "bec56f8d-bf4d-40d7-b272-2e20c4930876",
+          "text": "rời đi"
+        }
+      ],
+      "correctAnswerId": "bec56f8d-bf4d-40d7-b272-2e20c4930876",
+      "enAnswers": [
+        {
+          "id": "94663cfc-a809-442a-bf5f-c526d58c955d",
+          "text": "leave (left - left)"
+        },
+        {
+          "id": "da65d741-5919-40e3-b9c2-c25415ef45b1",
+          "text": "tell (told - told)"
+        },
+        {
+          "id": "17d644a2-7fd1-455d-a82e-4e15a9901f7c",
+          "text": "begin (began - begun)"
+        },
+        {
+          "id": "665b1a31-f864-4ec6-9637-46b019b097ba",
+          "text": "fly (flew - flown)"
+        }
+      ],
+      "correctEnAnswerId": "94663cfc-a809-442a-bf5f-c526d58c955d",
+      "hint": "V1: leave | V2: left | V3: left — Nghĩa: rời đi"
+    },
+    {
+      "id": "de8c6142-e713-4536-af89-4585e4c6a313",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "term": "let (let - let)",
+      "v1": "let",
+      "v2": "let",
+      "v3": "let",
+      "ipa": "",
+      "definition": "cho phép",
+      "question": "let (let - let)",
+      "answers": [
+        {
+          "id": "275ae7bb-8404-4c61-b588-8c9dfeb4fe3f",
+          "text": "đến"
+        },
+        {
+          "id": "6f3a3bb3-3020-4600-8df1-7c8fa16eacc2",
+          "text": "mất"
+        },
+        {
+          "id": "9c088434-3b96-4127-be94-885f765edf07",
+          "text": "cho phép"
+        },
+        {
+          "id": "eacb64fb-e95b-4ed1-a490-28bc48c1bb19",
+          "text": "ngồi"
+        }
+      ],
+      "correctAnswerId": "9c088434-3b96-4127-be94-885f765edf07",
+      "enAnswers": [
+        {
+          "id": "c323fe49-e1a3-4f56-8daa-949295e4b44f",
+          "text": "let (let - let)"
+        },
+        {
+          "id": "43e6fde4-8062-43ed-af29-55f47e99b4b2",
+          "text": "come (came - come)"
+        },
+        {
+          "id": "b15cdd83-a8bc-4238-95f6-9d5523f06b70",
+          "text": "sit (sat - sat)"
+        },
+        {
+          "id": "412754d5-a915-4b4f-9053-32600f82d5a1",
+          "text": "lose (lost - lost)"
+        }
+      ],
+      "correctEnAnswerId": "c323fe49-e1a3-4f56-8daa-949295e4b44f",
+      "hint": "V1: let | V2: let | V3: let — Nghĩa: cho phép"
+    },
+    {
+      "id": "4400c248-c8ca-4de2-93bf-110e041b3b05",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "term": "lie (lay - lain)",
+      "v1": "lie",
+      "v2": "lay",
+      "v3": "lain",
+      "ipa": "",
+      "definition": "nằm",
+      "question": "lie (lay - lain)",
+      "answers": [
+        {
+          "id": "bed8e4ce-429f-4db3-be4e-eaab2692e428",
+          "text": "mang đến"
+        },
+        {
+          "id": "d81b508c-15ae-4fa9-976a-2ae7685ee200",
+          "text": "hiểu"
+        },
+        {
+          "id": "3696bb63-5412-43c0-b2f5-425fbda15642",
+          "text": "chiếu sáng"
+        },
+        {
+          "id": "58334029-b62c-4cb8-82a1-673cb53adafa",
+          "text": "nằm"
+        }
+      ],
+      "correctAnswerId": "58334029-b62c-4cb8-82a1-673cb53adafa",
+      "enAnswers": [
+        {
+          "id": "3ad450b9-5a7b-4f4b-8061-9427cb8145f0",
+          "text": "shine (shone - shone)"
+        },
+        {
+          "id": "60f44461-369a-4971-98e2-9de56ae888cf",
+          "text": "understand (understood - understood)"
+        },
+        {
+          "id": "9a21bf55-514f-4cd4-ba85-0b425ed0ffc8",
+          "text": "lie (lay - lain)"
+        },
+        {
+          "id": "49f1a01a-6a9a-413e-9edf-5510d0aad472",
+          "text": "bring (brought - brought)"
+        }
+      ],
+      "correctEnAnswerId": "9a21bf55-514f-4cd4-ba85-0b425ed0ffc8",
+      "hint": "V1: lie | V2: lay | V3: lain — Nghĩa: nằm"
+    },
+    {
+      "id": "4074bd81-aa64-4579-805d-eda542f2bcaf",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "term": "lose (lost - lost)",
+      "v1": "lose",
+      "v2": "lost",
+      "v3": "lost",
+      "ipa": "",
+      "definition": "mất",
+      "question": "lose (lost - lost)",
+      "answers": [
+        {
+          "id": "3378ae1f-1258-40f1-96cf-14d69219ba53",
+          "text": "làm"
+        },
+        {
+          "id": "c915e3f0-1305-48a6-8488-b14527c76877",
+          "text": "ném"
+        },
+        {
+          "id": "055dfaf7-06b7-4de2-8ff6-d92a17f3684a",
+          "text": "thắng"
+        },
+        {
+          "id": "cdf469b7-8b04-4cbb-b772-803c2957014e",
+          "text": "mất"
+        }
+      ],
+      "correctAnswerId": "cdf469b7-8b04-4cbb-b772-803c2957014e",
+      "enAnswers": [
+        {
+          "id": "340ade18-1222-4a29-94b4-491221e2daeb",
+          "text": "lose (lost - lost)"
+        },
+        {
+          "id": "cc69b8b2-92cf-4964-9d62-958b1e3bae3a",
+          "text": "do (did - done)"
+        },
+        {
+          "id": "4b48edb6-1599-417e-9c95-a74c58e65330",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "023aeace-a593-4cc3-a4ff-40b79d617dd0",
+          "text": "throw (threw - thrown)"
+        }
+      ],
+      "correctEnAnswerId": "340ade18-1222-4a29-94b4-491221e2daeb",
+      "hint": "V1: lose | V2: lost | V3: lost — Nghĩa: mất"
+    },
+    {
+      "id": "7b2df74f-4af2-4029-aa83-50a574e31262",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "term": "make (made - made)",
+      "v1": "make",
+      "v2": "made",
+      "v3": "made",
+      "ipa": "",
+      "definition": "làm, chế tạo",
+      "question": "make (made - made)",
+      "answers": [
+        {
+          "id": "703e4ab4-f74e-44fe-8907-6015ed9d0d15",
+          "text": "vẽ"
+        },
+        {
+          "id": "372d6aa5-aa31-47a9-a141-babf426ffcd9",
+          "text": "viết"
+        },
+        {
+          "id": "742ffd4d-30a6-4cb2-90fe-8cabb0692e9a",
+          "text": "bơi"
+        },
+        {
+          "id": "5e9b9d53-0b8f-4fc6-9633-52745322590c",
+          "text": "làm, chế tạo"
+        }
+      ],
+      "correctAnswerId": "5e9b9d53-0b8f-4fc6-9633-52745322590c",
+      "enAnswers": [
+        {
+          "id": "65b33838-54bd-463d-938b-e3193363bd89",
+          "text": "make (made - made)"
+        },
+        {
+          "id": "31e440ce-7e0d-45cb-839c-7364bfa746c7",
+          "text": "write (wrote - written)"
+        },
+        {
+          "id": "03f0d760-b26e-4ad3-abb2-bba86601a687",
+          "text": "draw (drew - drawn)"
+        },
+        {
+          "id": "cf31ff51-5eb1-4bcf-96d4-4d687db83faa",
+          "text": "swim (swam - swum)"
+        }
+      ],
+      "correctEnAnswerId": "65b33838-54bd-463d-938b-e3193363bd89",
+      "hint": "V1: make | V2: made | V3: made — Nghĩa: làm, chế tạo"
+    },
+    {
+      "id": "2d8e1ac3-395e-4a42-af78-13a1e02f26cd",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "term": "mean (meant - meant)",
+      "v1": "mean",
+      "v2": "meant",
+      "v3": "meant",
+      "ipa": "",
+      "definition": "có ý nghĩa",
+      "question": "mean (meant - meant)",
+      "answers": [
+        {
+          "id": "67a5283d-440f-4c3e-997c-e7ea9ac0224d",
+          "text": "chiếu sáng"
+        },
+        {
+          "id": "cf9710b2-0a6d-4295-b762-29500e7ee867",
+          "text": "có ý nghĩa"
+        },
+        {
+          "id": "bae1e855-991d-4ce2-93fc-542667a9e82a",
+          "text": "trở thành"
+        },
+        {
+          "id": "12a736a9-3179-40d1-9e75-6a65bd2a6e16",
+          "text": "dẫn dắt"
+        }
+      ],
+      "correctAnswerId": "cf9710b2-0a6d-4295-b762-29500e7ee867",
+      "enAnswers": [
+        {
+          "id": "facf6e8e-bb8d-4f97-a5c5-20b78dcdcbe6",
+          "text": "lead (led - led)"
+        },
+        {
+          "id": "f7608eca-c558-4b6a-b464-851c2b22aa88",
+          "text": "shine (shone - shone)"
+        },
+        {
+          "id": "315bf758-8877-4bd8-aa9f-b4280c5ab3ba",
+          "text": "mean (meant - meant)"
+        },
+        {
+          "id": "d63c2601-9d34-4dec-9bac-282372952f60",
+          "text": "become (became - become)"
+        }
+      ],
+      "correctEnAnswerId": "315bf758-8877-4bd8-aa9f-b4280c5ab3ba",
+      "hint": "V1: mean | V2: meant | V3: meant — Nghĩa: có ý nghĩa"
+    },
+    {
+      "id": "00caf35a-7b70-4b55-9348-3a7a39d10896",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "term": "meet (met - met)",
+      "v1": "meet",
+      "v2": "met",
+      "v3": "met",
+      "ipa": "",
+      "definition": "gặp",
+      "question": "meet (met - met)",
+      "answers": [
+        {
+          "id": "d590e2cc-8374-4c1f-9150-14e7f26a93e3",
+          "text": "rung chuông"
+        },
+        {
+          "id": "8808700d-10f9-4bfe-bebc-840414dc71ba",
+          "text": "gặp"
+        },
+        {
+          "id": "e2f5f91f-a24d-4079-ab30-f4279145c083",
+          "text": "thức dậy"
+        },
+        {
+          "id": "01ef7097-f70a-4a35-9281-2a9bf2b152f7",
+          "text": "cấm"
+        }
+      ],
+      "correctAnswerId": "8808700d-10f9-4bfe-bebc-840414dc71ba",
+      "enAnswers": [
+        {
+          "id": "d41da6fb-3380-48eb-bc24-0e82bfaded35",
+          "text": "meet (met - met)"
+        },
+        {
+          "id": "3aa98de4-6764-47a3-8c08-59b9d2056b37",
+          "text": "ring (rang - rung)"
+        },
+        {
+          "id": "bc60a001-8472-40cf-9f9f-5a30fb1619ad",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "72816567-3db5-4b31-ba25-2038c247c4f0",
+          "text": "wake (woke - woken)"
+        }
+      ],
+      "correctEnAnswerId": "d41da6fb-3380-48eb-bc24-0e82bfaded35",
+      "hint": "V1: meet | V2: met | V3: met — Nghĩa: gặp"
+    },
+    {
+      "id": "9a172aef-0955-4eeb-bdfa-453545bc7cd0",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "term": "pay (paid - paid)",
+      "v1": "pay",
+      "v2": "paid",
+      "v3": "paid",
+      "ipa": "",
+      "definition": "trả tiền",
+      "question": "pay (paid - paid)",
+      "answers": [
+        {
+          "id": "fd3b4d24-807d-4242-ac23-ca9e789d702e",
+          "text": "trả tiền"
+        },
+        {
+          "id": "cb18172c-ba39-4d50-bbf4-db8549bfd46f",
+          "text": "chiến thắng"
+        },
+        {
+          "id": "099cc8bd-5b44-4005-9db3-74c5567937bb",
+          "text": "vẽ"
+        },
+        {
+          "id": "0c6c7d6c-aee2-4609-98bf-c93d138a449c",
+          "text": "phát triển, trồng"
+        }
+      ],
+      "correctAnswerId": "fd3b4d24-807d-4242-ac23-ca9e789d702e",
+      "enAnswers": [
+        {
+          "id": "fc9edd8d-798d-45d6-90d3-1fcdcd2d8696",
+          "text": "draw (drew - drawn)"
+        },
+        {
+          "id": "581569f3-eefc-4b93-b209-4884721ca92e",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "0b6fda6c-2cf8-4f0e-ac73-5e4689fb3c8f",
+          "text": "grow (grew - grown)"
+        },
+        {
+          "id": "c0bfa1ad-4688-4cff-9bbb-12d391b1d86a",
+          "text": "pay (paid - paid)"
+        }
+      ],
+      "correctEnAnswerId": "c0bfa1ad-4688-4cff-9bbb-12d391b1d86a",
+      "hint": "V1: pay | V2: paid | V3: paid — Nghĩa: trả tiền"
+    },
+    {
+      "id": "1aa4d395-deba-4642-9f4f-c43d9d56ad0b",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "term": "put (put - put)",
+      "v1": "put",
+      "v2": "put",
+      "v3": "put",
+      "ipa": "",
+      "definition": "đặt để",
+      "question": "put (put - put)",
+      "answers": [
+        {
+          "id": "3e288d35-789b-4d6b-8577-6375c861e112",
+          "text": "đặt để"
+        },
+        {
+          "id": "65d6538d-3089-478e-951d-0192bc022ac6",
+          "text": "mọc, tăng lên"
+        },
+        {
+          "id": "512237d7-f6c1-4497-8029-7b754bc03408",
+          "text": "nói, kể"
+        },
+        {
+          "id": "1f0891a1-e71b-4103-85f7-2b752c77ea3b",
+          "text": "đi"
+        }
+      ],
+      "correctAnswerId": "3e288d35-789b-4d6b-8577-6375c861e112",
+      "enAnswers": [
+        {
+          "id": "691fd2a3-ff8e-45ec-8ceb-86fea330f2e4",
+          "text": "rise (rose - risen)"
+        },
+        {
+          "id": "a1ffddfa-736e-42a3-9ff8-90ddbf507e3b",
+          "text": "put (put - put)"
+        },
+        {
+          "id": "bb801483-d379-4f5c-9ad2-25193d96e90c",
+          "text": "go (went - gone)"
+        },
+        {
+          "id": "1a4ba7bb-a978-40ef-ba2e-71f70e32447c",
+          "text": "tell (told - told)"
+        }
+      ],
+      "correctEnAnswerId": "a1ffddfa-736e-42a3-9ff8-90ddbf507e3b",
+      "hint": "V1: put | V2: put | V3: put — Nghĩa: đặt để"
+    },
+    {
+      "id": "5ca19ba9-39c1-497d-8a6a-eed86ef910ee",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "term": "read (read - read)",
+      "v1": "read",
+      "v2": "read",
+      "v3": "read",
+      "ipa": "",
+      "definition": "đọc",
+      "question": "read (read - read)",
+      "answers": [
+        {
+          "id": "fe9da974-6440-41b1-9c8e-4c1906ed7fcb",
+          "text": "ném"
+        },
+        {
+          "id": "66e1429d-1d68-4ea1-9bbc-99b351c4ae7b",
+          "text": "trượt"
+        },
+        {
+          "id": "487ba24d-4da2-4b09-994d-4ba6c59bce82",
+          "text": "đọc"
+        },
+        {
+          "id": "d2c1b508-f5a5-47bd-8fc5-5cb0d18af708",
+          "text": "cấm"
+        }
+      ],
+      "correctAnswerId": "487ba24d-4da2-4b09-994d-4ba6c59bce82",
+      "enAnswers": [
+        {
+          "id": "25eb1310-ed3e-433a-97c5-637b4e75477e",
+          "text": "read (read - read)"
+        },
+        {
+          "id": "61ba24fe-84be-4914-9abd-4b2470258a59",
+          "text": "slide (slid - slid)"
+        },
+        {
+          "id": "6992cc82-5273-4bf3-a5fe-9002ec13a4b9",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "2e81083a-18df-4a29-a468-939513340176",
+          "text": "throw (threw - thrown)"
+        }
+      ],
+      "correctEnAnswerId": "25eb1310-ed3e-433a-97c5-637b4e75477e",
+      "hint": "V1: read | V2: read | V3: read — Nghĩa: đọc"
+    },
+    {
+      "id": "156ea34a-2651-4b67-b785-0cba5ec5f7f3",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "term": "ride (rode - ridden)",
+      "v1": "ride",
+      "v2": "rode",
+      "v3": "ridden",
+      "ipa": "",
+      "definition": "cưỡi",
+      "question": "ride (rode - ridden)",
+      "answers": [
+        {
+          "id": "7a3613de-508d-4f95-ba53-7ae70cf323ae",
+          "text": "thổi"
+        },
+        {
+          "id": "cfd738f5-c5e7-44ed-a495-cef8cf27b9a0",
+          "text": "quên"
+        },
+        {
+          "id": "aea79913-9a5d-4a7d-8185-60f0a934e987",
+          "text": "trở thành"
+        },
+        {
+          "id": "1ae8da1f-f66a-4428-9311-eb17e41db2aa",
+          "text": "cưỡi"
+        }
+      ],
+      "correctAnswerId": "1ae8da1f-f66a-4428-9311-eb17e41db2aa",
+      "enAnswers": [
+        {
+          "id": "c936a50f-a41c-4c14-a9ee-b6d5d03ca574",
+          "text": "become (became - become)"
+        },
+        {
+          "id": "68e421ec-afd6-4276-b105-231b85993859",
+          "text": "forget (forgot - forgotten)"
+        },
+        {
+          "id": "54f1b4eb-8c34-4671-b32a-f97dffe58580",
+          "text": "blow (blew - blown)"
+        },
+        {
+          "id": "afb5c767-8eb2-484c-8d1b-8fd7fe4b6d37",
+          "text": "ride (rode - ridden)"
+        }
+      ],
+      "correctEnAnswerId": "afb5c767-8eb2-484c-8d1b-8fd7fe4b6d37",
+      "hint": "V1: ride | V2: rode | V3: ridden — Nghĩa: cưỡi"
+    },
+    {
+      "id": "8b3653ce-a875-4b9a-a2e0-72feadfaff15",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "term": "ring (rang - rung)",
+      "v1": "ring",
+      "v2": "rang",
+      "v3": "rung",
+      "ipa": "",
+      "definition": "rung chuông",
+      "question": "ring (rang - rung)",
+      "answers": [
+        {
+          "id": "bb3250da-bbcc-4d0f-ba51-1da8ad20b72c",
+          "text": "thiết lập"
+        },
+        {
+          "id": "05514ff7-61a5-4a9e-b83d-f3f7a2dde55e",
+          "text": "rung chuông"
+        },
+        {
+          "id": "3f1e9ec7-39a0-40cb-9ae0-66121453bb8e",
+          "text": "viết"
+        },
+        {
+          "id": "b6e7f8de-6b47-4529-ae5d-29d86c44851f",
+          "text": "gặp"
+        }
+      ],
+      "correctAnswerId": "05514ff7-61a5-4a9e-b83d-f3f7a2dde55e",
+      "enAnswers": [
+        {
+          "id": "774b26fd-79ed-4d04-9e61-66cd21ebba8b",
+          "text": "meet (met - met)"
+        },
+        {
+          "id": "7b61e7cf-dd30-4c24-bcc4-c08348d91ab4",
+          "text": "ring (rang - rung)"
+        },
+        {
+          "id": "d10dd414-c3a1-46ba-8e4c-f3c2ac81dc3f",
+          "text": "set (set - set)"
+        },
+        {
+          "id": "9a5d8697-6eda-4034-89e0-d14539d723ed",
+          "text": "write (wrote - written)"
+        }
+      ],
+      "correctEnAnswerId": "7b61e7cf-dd30-4c24-bcc4-c08348d91ab4",
+      "hint": "V1: ring | V2: rang | V3: rung — Nghĩa: rung chuông"
+    },
+    {
+      "id": "546ed083-c78f-4385-9e3c-16d29a5a700a",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "term": "rise (rose - risen)",
+      "v1": "rise",
+      "v2": "rose",
+      "v3": "risen",
+      "ipa": "",
+      "definition": "mọc, tăng lên",
+      "question": "rise (rose - risen)",
+      "answers": [
+        {
+          "id": "f1caf612-8596-4a96-9243-2c98c138a337",
+          "text": "ngã, rơi"
+        },
+        {
+          "id": "2b256331-939e-4cf2-8d28-045c40e6b56c",
+          "text": "tiêu, dành (thời gian)"
+        },
+        {
+          "id": "123d8de3-370b-45f7-bbda-68037a96b433",
+          "text": "mọc, tăng lên"
+        },
+        {
+          "id": "93cd0e7a-1852-4dcd-9fe6-3f98e5f2aa48",
+          "text": "thức dậy"
+        }
+      ],
+      "correctAnswerId": "123d8de3-370b-45f7-bbda-68037a96b433",
+      "enAnswers": [
+        {
+          "id": "8159f3fa-dcbb-4262-a6a8-07f090b7d82d",
+          "text": "fall (fell - fallen)"
+        },
+        {
+          "id": "08d45bfa-49fe-4bcd-8f34-1e2199202a97",
+          "text": "spend (spent - spent)"
+        },
+        {
+          "id": "1fb64a80-31de-4a95-b544-0bf532cccc24",
+          "text": "wake (woke - woken)"
+        },
+        {
+          "id": "646095c7-678b-4299-92e5-380162f94142",
+          "text": "rise (rose - risen)"
+        }
+      ],
+      "correctEnAnswerId": "646095c7-678b-4299-92e5-380162f94142",
+      "hint": "V1: rise | V2: rose | V3: risen — Nghĩa: mọc, tăng lên"
+    },
+    {
+      "id": "6382df95-aa47-4cfa-9f64-91b2c6687c51",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "term": "run (ran - run)",
+      "v1": "run",
+      "v2": "ran",
+      "v3": "run",
+      "ipa": "",
+      "definition": "chạy",
+      "question": "run (ran - run)",
+      "answers": [
+        {
+          "id": "45c921f9-eec2-4429-ba5d-d50960cac462",
+          "text": "thức dậy"
+        },
+        {
+          "id": "97e6b534-fde5-470b-8cd9-a2b830f26192",
+          "text": "giải quyết"
+        },
+        {
+          "id": "54f040dd-22cc-4e11-828b-01433949d6c9",
+          "text": "ngửi thấy"
+        },
+        {
+          "id": "4224ebb5-bba3-4860-9d59-7c12f3f4b9d6",
+          "text": "chạy"
+        }
+      ],
+      "correctAnswerId": "4224ebb5-bba3-4860-9d59-7c12f3f4b9d6",
+      "enAnswers": [
+        {
+          "id": "6c27fc42-d3e6-4c49-b182-5d68c645beda",
+          "text": "deal (dealt - dealt)"
+        },
+        {
+          "id": "26c36a5e-ac4f-49aa-99d8-18eac05a33f2",
+          "text": "run (ran - run)"
+        },
+        {
+          "id": "20af7325-0756-4716-a6d3-349bd56cee97",
+          "text": "smell (smelt - smelt)"
+        },
+        {
+          "id": "b437423d-39e3-41b1-9212-9e76ee8c2a0b",
+          "text": "wake (woke - woken)"
+        }
+      ],
+      "correctEnAnswerId": "26c36a5e-ac4f-49aa-99d8-18eac05a33f2",
+      "hint": "V1: run | V2: ran | V3: run — Nghĩa: chạy"
+    },
+    {
+      "id": "e937f826-2170-4fed-876b-bc758f5829b1",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "term": "say (said - said)",
+      "v1": "say",
+      "v2": "said",
+      "v3": "said",
+      "ipa": "",
+      "definition": "nói",
+      "question": "say (said - said)",
+      "answers": [
+        {
+          "id": "f6f76682-0edc-4c02-9deb-f108b3c5c469",
+          "text": "nói"
+        },
+        {
+          "id": "5a387876-f46c-446e-8990-bc1cc3a02191",
+          "text": "cắn"
+        },
+        {
+          "id": "41f05787-7d9e-4f42-bf50-3d5819679af4",
+          "text": "bơi"
+        },
+        {
+          "id": "b71c815f-43a6-4e33-b883-6a0d5f83a2a0",
+          "text": "trả tiền"
+        }
+      ],
+      "correctAnswerId": "f6f76682-0edc-4c02-9deb-f108b3c5c469",
+      "enAnswers": [
+        {
+          "id": "0bea887e-50db-4215-a5e3-55bbb12b8e28",
+          "text": "swim (swam - swum)"
+        },
+        {
+          "id": "b49a3be7-b84e-4dac-ac73-4df1e66dfc2e",
+          "text": "bite (bit - bitten)"
+        },
+        {
+          "id": "5d4d58b5-a83d-44eb-9ed1-913bcac5e4bf",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "527c56de-7d73-4055-958e-e9baa2e1118b",
+          "text": "pay (paid - paid)"
+        }
+      ],
+      "correctEnAnswerId": "5d4d58b5-a83d-44eb-9ed1-913bcac5e4bf",
+      "hint": "V1: say | V2: said | V3: said — Nghĩa: nói"
+    },
+    {
+      "id": "a157eb16-5b63-41de-95b7-7aa55b7f0643",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "term": "see (saw - seen)",
+      "v1": "see",
+      "v2": "saw",
+      "v3": "seen",
+      "ipa": "",
+      "definition": "nhìn thấy",
+      "question": "see (saw - seen)",
+      "answers": [
+        {
+          "id": "f23320a6-5cf1-4c51-93a2-101bce76f192",
+          "text": "chiến thắng"
+        },
+        {
+          "id": "e8285150-943e-4308-9c69-e798c6d48dd0",
+          "text": "nhìn thấy"
+        },
+        {
+          "id": "1e4989e8-43ac-4991-8be9-36b10f6ac673",
+          "text": "trộm"
+        },
+        {
+          "id": "239bc809-69fe-4775-8c03-db3f6c80b2ea",
+          "text": "bỏ cuộc, từ bỏ"
+        }
+      ],
+      "correctAnswerId": "e8285150-943e-4308-9c69-e798c6d48dd0",
+      "enAnswers": [
+        {
+          "id": "705e7323-85fc-4658-b9e2-0f18a5daabb7",
+          "text": "see (saw - seen)"
+        },
+        {
+          "id": "c6e470e2-c0dd-4d97-83eb-aa79d67e7397",
+          "text": "quit (quit - quit)"
+        },
+        {
+          "id": "bae5b4bd-3b22-4666-a759-8fd2b8896c97",
+          "text": "steal (stole - stolen)"
+        },
+        {
+          "id": "80f16c76-f543-436e-a279-2c6a4bb38d8f",
+          "text": "win (won - won)"
+        }
+      ],
+      "correctEnAnswerId": "705e7323-85fc-4658-b9e2-0f18a5daabb7",
+      "hint": "V1: see | V2: saw | V3: seen — Nghĩa: nhìn thấy"
+    },
+    {
+      "id": "1e009abd-2ef8-46cf-91d0-5bc25273e09a",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "term": "sell (sold - sold)",
+      "v1": "sell",
+      "v2": "sold",
+      "v3": "sold",
+      "ipa": "",
+      "definition": "bán",
+      "question": "sell (sold - sold)",
+      "answers": [
+        {
+          "id": "7ea06076-fb0a-4315-a5fb-fb45ad55a0ce",
+          "text": "cưỡi"
+        },
+        {
+          "id": "8444dc84-1893-465f-a903-8bb089b2c53f",
+          "text": "bán"
+        },
+        {
+          "id": "e9c574e6-bd53-4ef0-b8cb-e7966cb134be",
+          "text": "làm, chế tạo"
+        },
+        {
+          "id": "bd6093f6-4513-49f2-aeba-b39dcca0c94f",
+          "text": "chiếu sáng"
+        }
+      ],
+      "correctAnswerId": "8444dc84-1893-465f-a903-8bb089b2c53f",
+      "enAnswers": [
+        {
+          "id": "d0c8686e-4121-44e3-a53e-fb4215a60a31",
+          "text": "ride (rode - ridden)"
+        },
+        {
+          "id": "7ba08639-1a62-4111-990e-13b80a49e39e",
+          "text": "sell (sold - sold)"
+        },
+        {
+          "id": "788c1f08-3f1e-4f00-b978-cfb694e5249b",
+          "text": "make (made - made)"
+        },
+        {
+          "id": "ae5eea0c-f3d0-4271-8330-142fab88eb5e",
+          "text": "shine (shone - shone)"
+        }
+      ],
+      "correctEnAnswerId": "7ba08639-1a62-4111-990e-13b80a49e39e",
+      "hint": "V1: sell | V2: sold | V3: sold — Nghĩa: bán"
+    },
+    {
+      "id": "88966d94-b645-49b2-a2c6-17240b346d03",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "term": "send (sent - sent)",
+      "v1": "send",
+      "v2": "sent",
+      "v3": "sent",
+      "ipa": "",
+      "definition": "gửi",
+      "question": "send (sent - sent)",
+      "answers": [
+        {
+          "id": "ce71465a-f2ab-46d8-bc0e-3c920d981161",
+          "text": "gửi"
+        },
+        {
+          "id": "79059bc9-9c86-4e4c-a928-aac85f4a510b",
+          "text": "đứng"
+        },
+        {
+          "id": "b9784d6e-df81-4fe4-9357-65776c84753b",
+          "text": "xé rách"
+        },
+        {
+          "id": "2b9a3ddd-c21a-408c-adf1-40eb4c09f72f",
+          "text": "ném"
+        }
+      ],
+      "correctAnswerId": "ce71465a-f2ab-46d8-bc0e-3c920d981161",
+      "enAnswers": [
+        {
+          "id": "a827f93e-6a16-40ed-8423-49080f6a8693",
+          "text": "stand (stood - stood)"
+        },
+        {
+          "id": "73d44083-1fe9-441b-b2e4-55f0ce7e9523",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "e8a25130-3702-476d-af4c-ce1fd015c49c",
+          "text": "send (sent - sent)"
+        },
+        {
+          "id": "b8d6e40d-b75d-45b0-a31b-d595a3705eb9",
+          "text": "tear (tore - torn)"
+        }
+      ],
+      "correctEnAnswerId": "e8a25130-3702-476d-af4c-ce1fd015c49c",
+      "hint": "V1: send | V2: sent | V3: sent — Nghĩa: gửi"
+    },
+    {
+      "id": "954b8035-60b3-4d42-b377-f6709035c25f",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "term": "set (set - set)",
+      "v1": "set",
+      "v2": "set",
+      "v3": "set",
+      "ipa": "",
+      "definition": "thiết lập",
+      "question": "set (set - set)",
+      "answers": [
+        {
+          "id": "2a0983b1-2714-4888-bcbd-237ca891fb71",
+          "text": "nghĩ"
+        },
+        {
+          "id": "b9bc7029-68d0-478e-833d-18f344e329cb",
+          "text": "thiết lập"
+        },
+        {
+          "id": "9e7bcd52-acb8-4173-99d4-4b5e84f9dfce",
+          "text": "ngủ"
+        },
+        {
+          "id": "a3d5caa3-d24f-49cd-8ef5-347a044524a7",
+          "text": "bán"
+        }
+      ],
+      "correctAnswerId": "b9bc7029-68d0-478e-833d-18f344e329cb",
+      "enAnswers": [
+        {
+          "id": "163311d1-5a4e-4065-8851-e338dc778cbd",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "1b6c3cca-306b-45c6-a49c-7f238711f32b",
+          "text": "sell (sold - sold)"
+        },
+        {
+          "id": "fab6c798-f8e9-435a-8872-b87eb3745535",
+          "text": "set (set - set)"
+        },
+        {
+          "id": "5091fc23-c6ef-46ca-ba14-36fc7a0a3c60",
+          "text": "sleep (slept - slept)"
+        }
+      ],
+      "correctEnAnswerId": "fab6c798-f8e9-435a-8872-b87eb3745535",
+      "hint": "V1: set | V2: set | V3: set — Nghĩa: thiết lập"
+    },
+    {
+      "id": "c7c36bde-bb31-464a-8c54-4786cc530232",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "term": "shake (shook - shaken)",
+      "v1": "shake",
+      "v2": "shook",
+      "v3": "shaken",
+      "ipa": "",
+      "definition": "lắc",
+      "question": "shake (shook - shaken)",
+      "answers": [
+        {
+          "id": "93bb2a4a-6d9f-4e02-a69a-1a6641509d92",
+          "text": "ngã, rơi"
+        },
+        {
+          "id": "f15d2a81-d523-437a-afe0-bf6b47eb88a5",
+          "text": "bắt lấy"
+        },
+        {
+          "id": "abe7b1be-4118-4abc-bc7a-d3fb8de9cc18",
+          "text": "lắc"
+        },
+        {
+          "id": "c6e4ecfa-a2ab-4ad2-a149-7069007f8f58",
+          "text": "chiếu sáng"
+        }
+      ],
+      "correctAnswerId": "abe7b1be-4118-4abc-bc7a-d3fb8de9cc18",
+      "enAnswers": [
+        {
+          "id": "bba2a379-2aeb-406b-bad7-c6fba8dea1a2",
+          "text": "fall (fell - fallen)"
+        },
+        {
+          "id": "e846954e-9458-4d64-9072-66e34f6aaad7",
+          "text": "shake (shook - shaken)"
+        },
+        {
+          "id": "54a44a5e-d170-42aa-9cfb-51a31052788e",
+          "text": "shine (shone - shone)"
+        },
+        {
+          "id": "82e41f76-f680-479d-beb1-ce333b6e6628",
+          "text": "catch (caught - caught)"
+        }
+      ],
+      "correctEnAnswerId": "e846954e-9458-4d64-9072-66e34f6aaad7",
+      "hint": "V1: shake | V2: shook | V3: shaken — Nghĩa: lắc"
+    },
+    {
+      "id": "117c6005-93ee-4bdd-a955-da223e02b85b",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "term": "shine (shone - shone)",
+      "v1": "shine",
+      "v2": "shone",
+      "v3": "shone",
+      "ipa": "",
+      "definition": "chiếu sáng",
+      "question": "shine (shone - shone)",
+      "answers": [
+        {
+          "id": "1ce8e20f-83a9-4b2e-83c6-d14f2c08be87",
+          "text": "cấm"
+        },
+        {
+          "id": "75a1d70d-8f76-46b1-9c46-c1b20b0218f4",
+          "text": "chiếu sáng"
+        },
+        {
+          "id": "eda6b753-cb4e-4abd-85cc-415832f38fee",
+          "text": "cho phép"
+        },
+        {
+          "id": "20e91787-37d8-4cbd-9b3c-ccad1ae25e32",
+          "text": "chảy máu"
+        }
+      ],
+      "correctAnswerId": "75a1d70d-8f76-46b1-9c46-c1b20b0218f4",
+      "enAnswers": [
+        {
+          "id": "6fc81a3f-be20-46c3-8fc6-7ddd4efce200",
+          "text": "let (let - let)"
+        },
+        {
+          "id": "14cd06c4-4567-4c3b-9353-5532ed39f1fe",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "09097fe7-ddf8-4b38-b157-3c379ab66886",
+          "text": "bleed (bled - bled)"
+        },
+        {
+          "id": "efb6764a-880c-4326-9398-0212ee892845",
+          "text": "shine (shone - shone)"
+        }
+      ],
+      "correctEnAnswerId": "efb6764a-880c-4326-9398-0212ee892845",
+      "hint": "V1: shine | V2: shone | V3: shone — Nghĩa: chiếu sáng"
+    },
+    {
+      "id": "d774540d-c512-4563-94e5-2d4fa52e7084",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "term": "shoot (shot - shot)",
+      "v1": "shoot",
+      "v2": "shot",
+      "v3": "shot",
+      "ipa": "",
+      "definition": "bắn",
+      "question": "shoot (shot - shot)",
+      "answers": [
+        {
+          "id": "6316be57-deaf-4371-bd5b-0d7ecc2f90f0",
+          "text": "đứng"
+        },
+        {
+          "id": "a2701e56-280f-487f-b798-653e9ffa454d",
+          "text": "bắn"
+        },
+        {
+          "id": "97b907e1-e826-4f75-96c1-fed52cf2a0c9",
+          "text": "mất"
+        },
+        {
+          "id": "8934a90e-f498-4b0a-9e97-c0365af77cec",
+          "text": "xây dựng"
+        }
+      ],
+      "correctAnswerId": "a2701e56-280f-487f-b798-653e9ffa454d",
+      "enAnswers": [
+        {
+          "id": "e9ee1a2b-f6ae-4aa9-b9cf-7e4c94b8c24c",
+          "text": "stand (stood - stood)"
+        },
+        {
+          "id": "2eba2292-5c18-42d2-99f6-94beb0404950",
+          "text": "build (built - built)"
+        },
+        {
+          "id": "8ae091cd-8a6d-4171-9d26-37b068bacfb9",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "0691458c-b36b-4049-a1db-0e68d2329921",
+          "text": "lose (lost - lost)"
+        }
+      ],
+      "correctEnAnswerId": "8ae091cd-8a6d-4171-9d26-37b068bacfb9",
+      "hint": "V1: shoot | V2: shot | V3: shot — Nghĩa: bắn"
+    },
+    {
+      "id": "b8f7d398-f4a4-4b6a-b3d0-94b943c74d2f",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "term": "show (showed - shown)",
+      "v1": "show",
+      "v2": "showed",
+      "v3": "shown",
+      "ipa": "",
+      "definition": "cho thấy",
+      "question": "show (showed - shown)",
+      "answers": [
+        {
+          "id": "e4809572-0bf8-489b-aee6-1494e8776051",
+          "text": "cho thấy"
+        },
+        {
+          "id": "cc0aa88c-432d-495c-8017-391b2b4a8409",
+          "text": "trộm"
+        },
+        {
+          "id": "c886b1f0-5857-4368-945b-b6f6079e4339",
+          "text": "ném"
+        },
+        {
+          "id": "eee1214e-a1f1-41a0-bc62-3e21a00c77a8",
+          "text": "xé rách"
+        }
+      ],
+      "correctAnswerId": "e4809572-0bf8-489b-aee6-1494e8776051",
+      "enAnswers": [
+        {
+          "id": "2ae611fc-bb00-49cf-a814-92b6543c2cac",
+          "text": "show (showed - shown)"
+        },
+        {
+          "id": "9abacddc-47d6-4c6f-9313-5466c9eff0e2",
+          "text": "steal (stole - stolen)"
+        },
+        {
+          "id": "7b4eaea0-27d0-448a-a01a-48753c6cf2e7",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "a3e8aa8a-b7d7-410b-ad98-436947258a01",
+          "text": "tear (tore - torn)"
+        }
+      ],
+      "correctEnAnswerId": "2ae611fc-bb00-49cf-a814-92b6543c2cac",
+      "hint": "V1: show | V2: showed | V3: shown — Nghĩa: cho thấy"
+    },
+    {
+      "id": "e7d410b7-cc1b-47bc-98f2-4034dc27cadc",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "term": "sing (sang - sung)",
+      "v1": "sing",
+      "v2": "sang",
+      "v3": "sung",
+      "ipa": "",
+      "definition": "hát",
+      "question": "sing (sang - sung)",
+      "answers": [
+        {
+          "id": "88a2bf28-4b19-4e4a-b862-baf77d14b30d",
+          "text": "làm đau"
+        },
+        {
+          "id": "43d5fc84-4606-4b38-9c6e-2db233b8b158",
+          "text": "cắt"
+        },
+        {
+          "id": "fde74c09-214b-4b36-86c0-4b356e354cf2",
+          "text": "hát"
+        },
+        {
+          "id": "aea22a4f-991b-4cbf-ac23-473342c542e3",
+          "text": "mang đến"
+        }
+      ],
+      "correctAnswerId": "fde74c09-214b-4b36-86c0-4b356e354cf2",
+      "enAnswers": [
+        {
+          "id": "b7e82218-01cc-42b4-82d0-a28cf69fd226",
+          "text": "hurt (hurt - hurt)"
+        },
+        {
+          "id": "fe5f8806-6e09-4c82-9953-4606cfc8fd0b",
+          "text": "bring (brought - brought)"
+        },
+        {
+          "id": "0ac2ee3f-0b93-4562-a472-d09db53cbdc9",
+          "text": "cut (cut - cut)"
+        },
+        {
+          "id": "e8aff583-ecb4-4b94-a68d-9268891d5e1d",
+          "text": "sing (sang - sung)"
+        }
+      ],
+      "correctEnAnswerId": "e8aff583-ecb4-4b94-a68d-9268891d5e1d",
+      "hint": "V1: sing | V2: sang | V3: sung — Nghĩa: hát"
+    },
+    {
+      "id": "1f50e5b5-7a21-4011-add0-b7234c9df710",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "term": "sit (sat - sat)",
+      "v1": "sit",
+      "v2": "sat",
+      "v3": "sat",
+      "ipa": "",
+      "definition": "ngồi",
+      "question": "sit (sat - sat)",
+      "answers": [
+        {
+          "id": "02738e22-d89e-4cf3-b82d-1e80a79edb4f",
+          "text": "ăn"
+        },
+        {
+          "id": "8e5c21e6-9776-4b21-a51f-c2f1f4a73e8d",
+          "text": "ngồi"
+        },
+        {
+          "id": "dff2692d-fa79-4e1e-8ee1-a448835b8294",
+          "text": "hát"
+        },
+        {
+          "id": "08c48e31-c6a0-46e9-860e-f9d2f65e7e02",
+          "text": "nói"
+        }
+      ],
+      "correctAnswerId": "8e5c21e6-9776-4b21-a51f-c2f1f4a73e8d",
+      "enAnswers": [
+        {
+          "id": "b374f5cb-53c7-4a84-9052-a143d4cb1591",
+          "text": "eat (ate - eaten)"
+        },
+        {
+          "id": "3729f796-d7ac-46e5-afdd-7052d40f58b1",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "5993b2a2-adf0-4c09-88a7-b36326c28cdf",
+          "text": "sing (sang - sung)"
+        },
+        {
+          "id": "686fe7ee-ce2a-42db-8782-83b107298b69",
+          "text": "sit (sat - sat)"
+        }
+      ],
+      "correctEnAnswerId": "686fe7ee-ce2a-42db-8782-83b107298b69",
+      "hint": "V1: sit | V2: sat | V3: sat — Nghĩa: ngồi"
+    },
+    {
+      "id": "d0e5b8d5-d317-44ff-be0b-435a770d2f56",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "term": "sleep (slept - slept)",
+      "v1": "sleep",
+      "v2": "slept",
+      "v3": "slept",
+      "ipa": "",
+      "definition": "ngủ",
+      "question": "sleep (slept - slept)",
+      "answers": [
+        {
+          "id": "54197d36-77ec-4b42-b3d3-49e84981cc70",
+          "text": "phát triển, trồng"
+        },
+        {
+          "id": "8383d330-34c5-45bd-aa68-0176df818bb1",
+          "text": "xé rách"
+        },
+        {
+          "id": "9079922c-73c9-4568-a1c0-0b6821aa42d3",
+          "text": "là, thì, bị, ở"
+        },
+        {
+          "id": "1bdd48f2-e9b3-4cfc-956a-a43b7edce5a8",
+          "text": "ngủ"
+        }
+      ],
+      "correctAnswerId": "1bdd48f2-e9b3-4cfc-956a-a43b7edce5a8",
+      "enAnswers": [
+        {
+          "id": "4714ff0a-2430-4449-b6ea-6bb300eab036",
+          "text": "be (was/were - been)"
+        },
+        {
+          "id": "92f87190-0f82-43a1-8bd2-088139d8579e",
+          "text": "tear (tore - torn)"
+        },
+        {
+          "id": "301eff97-35fa-41d2-9d42-98d73ba1e96f",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "2d1dd0dc-2f72-4b96-818a-1ae30c300ce2",
+          "text": "grow (grew - grown)"
+        }
+      ],
+      "correctEnAnswerId": "301eff97-35fa-41d2-9d42-98d73ba1e96f",
+      "hint": "V1: sleep | V2: slept | V3: slept — Nghĩa: ngủ"
+    },
+    {
+      "id": "2d179cf7-9885-41f5-8d25-e7f3a0f1c1bd",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "term": "speak (spoke - spoken)",
+      "v1": "speak",
+      "v2": "spoke",
+      "v3": "spoken",
+      "ipa": "",
+      "definition": "nói chuyện",
+      "question": "speak (spoke - spoken)",
+      "answers": [
+        {
+          "id": "c7cd5c77-f3bd-488e-a3fb-cacaf7e53427",
+          "text": "nói"
+        },
+        {
+          "id": "3abb3f25-5660-4d11-bd78-17baf687ddbb",
+          "text": "nói chuyện"
+        },
+        {
+          "id": "0ca040f7-5b31-4da8-833f-88e4c31408a4",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "b7846bc1-19dd-4380-b6b2-b4136b9735fb",
+          "text": "chọn lựa"
+        }
+      ],
+      "correctAnswerId": "3abb3f25-5660-4d11-bd78-17baf687ddbb",
+      "enAnswers": [
+        {
+          "id": "939832da-6f12-47bf-b187-3dc05c9111e5",
+          "text": "choose (chose - chosen)"
+        },
+        {
+          "id": "b3cbb70f-7b60-40ea-8f60-1141541f9f02",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "13a3888b-c3d1-412e-a6d6-7a0960c3f14e",
+          "text": "speak (spoke - spoken)"
+        },
+        {
+          "id": "f0bf26d3-14dc-466a-9d0e-d5f0266783e6",
+          "text": "say (said - said)"
+        }
+      ],
+      "correctEnAnswerId": "13a3888b-c3d1-412e-a6d6-7a0960c3f14e",
+      "hint": "V1: speak | V2: spoke | V3: spoken — Nghĩa: nói chuyện"
+    },
+    {
+      "id": "1460ae2a-ac51-49a0-938e-c523fb1bf2a1",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "term": "spend (spent - spent)",
+      "v1": "spend",
+      "v2": "spent",
+      "v3": "spent",
+      "ipa": "",
+      "definition": "tiêu, dành (thời gian)",
+      "question": "spend (spent - spent)",
+      "answers": [
+        {
+          "id": "e6d2b3f8-9b2c-4c38-b020-bcb18660cbe5",
+          "text": "có giá"
+        },
+        {
+          "id": "4f04700f-e994-4eeb-a6ec-0361e4d8a204",
+          "text": "ngửi thấy"
+        },
+        {
+          "id": "e00c915f-5e8f-4402-a492-4c8c78790937",
+          "text": "lấy"
+        },
+        {
+          "id": "760d8d51-b2eb-49ff-93b4-8a48dcb30b20",
+          "text": "tiêu, dành (thời gian)"
+        }
+      ],
+      "correctAnswerId": "760d8d51-b2eb-49ff-93b4-8a48dcb30b20",
+      "enAnswers": [
+        {
+          "id": "fd489b1b-5614-426e-91ad-716ed4d50c85",
+          "text": "take (took - taken)"
+        },
+        {
+          "id": "663ae27e-a6e9-4770-8a36-9a019868eebf",
+          "text": "spend (spent - spent)"
+        },
+        {
+          "id": "d1731057-d8b2-4d1a-9a82-65258d92feb3",
+          "text": "cost (cost - cost)"
+        },
+        {
+          "id": "a7918a2f-6e3b-48bc-90e7-4782f064a96a",
+          "text": "smell (smelt - smelt)"
+        }
+      ],
+      "correctEnAnswerId": "663ae27e-a6e9-4770-8a36-9a019868eebf",
+      "hint": "V1: spend | V2: spent | V3: spent — Nghĩa: tiêu, dành (thời gian)"
+    },
+    {
+      "id": "2189d027-83d5-4847-aaea-365e445d838d",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "term": "stand (stood - stood)",
+      "v1": "stand",
+      "v2": "stood",
+      "v3": "stood",
+      "ipa": "",
+      "definition": "đứng",
+      "question": "stand (stood - stood)",
+      "answers": [
+        {
+          "id": "436de337-7a02-4278-8fd7-fc82ebfe20ae",
+          "text": "nói chuyện"
+        },
+        {
+          "id": "8758139f-a0c8-4ad9-a3ba-260831f6adb6",
+          "text": "cắt"
+        },
+        {
+          "id": "ab4cbe22-7752-411d-946d-6b7788ac425d",
+          "text": "đứng"
+        },
+        {
+          "id": "0560b2c3-34ef-46c9-96f7-9d3713f88726",
+          "text": "hiểu"
+        }
+      ],
+      "correctAnswerId": "ab4cbe22-7752-411d-946d-6b7788ac425d",
+      "enAnswers": [
+        {
+          "id": "022c8de7-b309-41b6-83ed-96aec6323c7d",
+          "text": "cut (cut - cut)"
+        },
+        {
+          "id": "dad45c18-4e2a-4435-9f43-d3c0fb94fcc2",
+          "text": "speak (spoke - spoken)"
+        },
+        {
+          "id": "dcf6084d-1f69-4b60-8230-233bab1a226c",
+          "text": "stand (stood - stood)"
+        },
+        {
+          "id": "4f136ac1-fdc7-4c71-8963-a9595e94a94a",
+          "text": "understand (understood - understood)"
+        }
+      ],
+      "correctEnAnswerId": "dcf6084d-1f69-4b60-8230-233bab1a226c",
+      "hint": "V1: stand | V2: stood | V3: stood — Nghĩa: đứng"
+    },
+    {
+      "id": "cf091f70-08fc-484e-a010-5717e949291d",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "term": "steal (stole - stolen)",
+      "v1": "steal",
+      "v2": "stole",
+      "v3": "stolen",
+      "ipa": "",
+      "definition": "trộm",
+      "question": "steal (stole - stolen)",
+      "answers": [
+        {
+          "id": "2f89fdb3-52ea-4e32-9561-b34742d0fa3c",
+          "text": "nhìn thấy"
+        },
+        {
+          "id": "c8f7a802-815b-4a0e-bfc1-fa1607cf1d65",
+          "text": "trộm"
+        },
+        {
+          "id": "82f009a7-5df2-4db8-810d-52406e006faf",
+          "text": "hát"
+        },
+        {
+          "id": "bf086052-9296-403f-99ab-1ae632afd4c2",
+          "text": "là, thì, bị, ở"
+        }
+      ],
+      "correctAnswerId": "c8f7a802-815b-4a0e-bfc1-fa1607cf1d65",
+      "enAnswers": [
+        {
+          "id": "75b7ba3e-3488-48b7-a34e-7e026bf25d55",
+          "text": "sing (sang - sung)"
+        },
+        {
+          "id": "4b2f3489-f3bb-4243-8382-84346e88dddb",
+          "text": "steal (stole - stolen)"
+        },
+        {
+          "id": "b6925cb5-9089-40df-833b-30e215fd1646",
+          "text": "be (was/were - been)"
+        },
+        {
+          "id": "6e7d706f-769d-48e0-89a9-d63867cb48ea",
+          "text": "see (saw - seen)"
+        }
+      ],
+      "correctEnAnswerId": "4b2f3489-f3bb-4243-8382-84346e88dddb",
+      "hint": "V1: steal | V2: stole | V3: stolen — Nghĩa: trộm"
+    },
+    {
+      "id": "760087f3-ed12-42a9-af83-7d94019a64f4",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "term": "swim (swam - swum)",
+      "v1": "swim",
+      "v2": "swam",
+      "v3": "swum",
+      "ipa": "",
+      "definition": "bơi",
+      "question": "swim (swam - swum)",
+      "answers": [
+        {
+          "id": "7e8dd7f1-60ae-4b84-ad95-135d16b358b5",
+          "text": "cho thấy"
+        },
+        {
+          "id": "1b4981d3-5ef1-4321-87a1-7e4d78bae697",
+          "text": "bơi"
+        },
+        {
+          "id": "b46fef2b-5ea5-425e-b815-e8939c1fdc81",
+          "text": "đi"
+        },
+        {
+          "id": "aaf4f600-bcf0-4177-816c-58d456da6779",
+          "text": "trở thành"
+        }
+      ],
+      "correctAnswerId": "1b4981d3-5ef1-4321-87a1-7e4d78bae697",
+      "enAnswers": [
+        {
+          "id": "47df5fd7-4dc9-4387-85eb-7be598cfbcd6",
+          "text": "swim (swam - swum)"
+        },
+        {
+          "id": "63cf65b0-5991-4480-a2cd-9d06b6277a2e",
+          "text": "show (showed - shown)"
+        },
+        {
+          "id": "5ba2734b-d284-45d4-9d72-a7b5f92b3577",
+          "text": "become (became - become)"
+        },
+        {
+          "id": "631e7460-e7e2-4513-9ef4-ffd538f7c64b",
+          "text": "go (went - gone)"
+        }
+      ],
+      "correctEnAnswerId": "47df5fd7-4dc9-4387-85eb-7be598cfbcd6",
+      "hint": "V1: swim | V2: swam | V3: swum — Nghĩa: bơi"
+    },
+    {
+      "id": "174185d2-9ec8-4291-8bd3-1041b54b3aad",
+      "stt": 65,
+      "nhan": "Câu 65",
+      "term": "take (took - taken)",
+      "v1": "take",
+      "v2": "took",
+      "v3": "taken",
+      "ipa": "",
+      "definition": "lấy",
+      "question": "take (took - taken)",
+      "answers": [
+        {
+          "id": "475c0a6e-60d2-4d20-b023-f320e37ff853",
+          "text": "lái xe"
+        },
+        {
+          "id": "1492744f-6efc-4013-b042-71f740ab2fea",
+          "text": "mua"
+        },
+        {
+          "id": "3f6e2ed6-f065-4acc-909f-2f6aecd5c857",
+          "text": "lấy"
+        },
+        {
+          "id": "02e9670a-a8bf-4a7e-b653-854568bce7e3",
+          "text": "đu đưa"
+        }
+      ],
+      "correctAnswerId": "3f6e2ed6-f065-4acc-909f-2f6aecd5c857",
+      "enAnswers": [
+        {
+          "id": "b71c956b-f378-4b93-84e7-0dfbf826de97",
+          "text": "take (took - taken)"
+        },
+        {
+          "id": "e6c5cfca-0af7-44ad-8e02-4be66cc8c071",
+          "text": "buy (bought - bought)"
+        },
+        {
+          "id": "ab6647d9-b5f1-41b0-99e7-6608598d0775",
+          "text": "swing (swung - swung)"
+        },
+        {
+          "id": "bb25280a-8999-40eb-8252-1280439cf7e0",
+          "text": "drive (drove - driven)"
+        }
+      ],
+      "correctEnAnswerId": "b71c956b-f378-4b93-84e7-0dfbf826de97",
+      "hint": "V1: take | V2: took | V3: taken — Nghĩa: lấy"
+    },
+    {
+      "id": "3e3095b7-4c52-4f22-89cc-facf06eac67b",
+      "stt": 66,
+      "nhan": "Câu 66",
+      "term": "teach (taught - taught)",
+      "v1": "teach",
+      "v2": "taught",
+      "v3": "taught",
+      "ipa": "",
+      "definition": "dạy",
+      "question": "teach (taught - taught)",
+      "answers": [
+        {
+          "id": "61207b82-8de7-4014-a8d3-7b725883c4de",
+          "text": "là, thì, bị, ở"
+        },
+        {
+          "id": "21f3406d-2996-4b8b-8796-7adaf7d131f8",
+          "text": "dạy"
+        },
+        {
+          "id": "aa50b071-577b-413b-9556-7e026d4653f0",
+          "text": "ném"
+        },
+        {
+          "id": "386db6e6-f8e1-403c-b095-66016590099b",
+          "text": "học"
+        }
+      ],
+      "correctAnswerId": "21f3406d-2996-4b8b-8796-7adaf7d131f8",
+      "enAnswers": [
+        {
+          "id": "dbde9d66-9316-452b-b029-d17bcd93f6ca",
+          "text": "learn (learned - learned)"
+        },
+        {
+          "id": "3389c240-aa20-4490-9a35-196da77cdfd5",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "2247dfa2-ec97-4aaf-87fd-bbe9a605235c",
+          "text": "be (was/were - been)"
+        },
+        {
+          "id": "751ac857-fffa-48d7-a37a-34373a4c8153",
+          "text": "teach (taught - taught)"
+        }
+      ],
+      "correctEnAnswerId": "751ac857-fffa-48d7-a37a-34373a4c8153",
+      "hint": "V1: teach | V2: taught | V3: taught — Nghĩa: dạy"
+    },
+    {
+      "id": "70b1b8d5-243f-4721-973b-68e507780a69",
+      "stt": 67,
+      "nhan": "Câu 67",
+      "term": "tell (told - told)",
+      "v1": "tell",
+      "v2": "told",
+      "v3": "told",
+      "ipa": "",
+      "definition": "kể",
+      "question": "tell (told - told)",
+      "answers": [
+        {
+          "id": "7fea2cf6-ca13-4dfb-937c-725b19bfa226",
+          "text": "nói chuyện"
+        },
+        {
+          "id": "eb0a857a-b501-42cf-802c-07788cda52d0",
+          "text": "giữ"
+        },
+        {
+          "id": "6d3aafe0-060b-4ceb-9858-1eefa0af254c",
+          "text": "kể"
+        },
+        {
+          "id": "7ec40e4a-8eb2-436a-9619-7a60eacf03d3",
+          "text": "ăn"
+        }
+      ],
+      "correctAnswerId": "6d3aafe0-060b-4ceb-9858-1eefa0af254c",
+      "enAnswers": [
+        {
+          "id": "8e51846b-85eb-4d4b-beea-edf98ed5fa7c",
+          "text": "eat (ate - eaten)"
+        },
+        {
+          "id": "9d64bed4-cac3-422f-bf09-ba4b91055b56",
+          "text": "tell (told - told)"
+        },
+        {
+          "id": "382b249c-5ce4-438e-8665-22de5bf7d773",
+          "text": "speak (spoke - spoken)"
+        },
+        {
+          "id": "0db385f0-d3d4-418f-bc8f-f3939739ee03",
+          "text": "keep (kept - kept)"
+        }
+      ],
+      "correctEnAnswerId": "9d64bed4-cac3-422f-bf09-ba4b91055b56",
+      "hint": "V1: tell | V2: told | V3: told — Nghĩa: kể"
+    },
+    {
+      "id": "19a4395c-1c98-445c-8501-7226d2325c0f",
+      "stt": 68,
+      "nhan": "Câu 68",
+      "term": "think (thought - thought)",
+      "v1": "think",
+      "v2": "thought",
+      "v3": "thought",
+      "ipa": "",
+      "definition": "nghĩ",
+      "question": "think (thought - thought)",
+      "answers": [
+        {
+          "id": "aa392c67-0b37-4d1c-8fb1-4d0a05cc1daa",
+          "text": "nghĩ"
+        },
+        {
+          "id": "a6d91d72-387a-4793-beee-27ffffe4b61c",
+          "text": "đứng"
+        },
+        {
+          "id": "ce8b5d6d-8725-49f8-91cb-368e2ec7d9ed",
+          "text": "quên"
+        },
+        {
+          "id": "54b697f5-87a2-4be1-aa9e-5ff7cd64db09",
+          "text": "phát triển, trồng"
+        }
+      ],
+      "correctAnswerId": "aa392c67-0b37-4d1c-8fb1-4d0a05cc1daa",
+      "enAnswers": [
+        {
+          "id": "00cad482-c5e3-40f8-a0ec-2870b8ae35bc",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "81ba6b7b-431d-4c2f-aa4c-48ba691972f8",
+          "text": "grow (grew - grown)"
+        },
+        {
+          "id": "20924f33-fb59-4b35-836c-5a9e476c7e66",
+          "text": "forget (forgot - forgotten)"
+        },
+        {
+          "id": "ae4718fb-5998-4c94-bd5d-d845e6bc1a49",
+          "text": "stand (stood - stood)"
+        }
+      ],
+      "correctEnAnswerId": "00cad482-c5e3-40f8-a0ec-2870b8ae35bc",
+      "hint": "V1: think | V2: thought | V3: thought — Nghĩa: nghĩ"
+    },
+    {
+      "id": "5e651c40-ad0b-4fea-bc01-381e9a6a21ff",
+      "stt": 69,
+      "nhan": "Câu 69",
+      "term": "throw (threw - thrown)",
+      "v1": "throw",
+      "v2": "threw",
+      "v3": "thrown",
+      "ipa": "",
+      "definition": "ném",
+      "question": "throw (threw - thrown)",
+      "answers": [
+        {
+          "id": "a346cbb7-46ec-41f5-8615-638ed6caaaa7",
+          "text": "ném"
+        },
+        {
+          "id": "91cf9d4c-9751-439f-a472-6d23921db420",
+          "text": "tiêu, dành (thời gian)"
+        },
+        {
+          "id": "35ffe6ca-5f11-41d9-abf0-47d5ee79f69d",
+          "text": "bơi"
+        },
+        {
+          "id": "70ea7cbb-7445-4e53-8799-ad57cff9c995",
+          "text": "mọc, tăng lên"
+        }
+      ],
+      "correctAnswerId": "a346cbb7-46ec-41f5-8615-638ed6caaaa7",
+      "enAnswers": [
+        {
+          "id": "6ac096a4-d154-4c25-a79e-e4cf70d185e6",
+          "text": "rise (rose - risen)"
+        },
+        {
+          "id": "40d6e776-7a13-4715-873c-e7fa5705db25",
+          "text": "spend (spent - spent)"
+        },
+        {
+          "id": "87394667-717f-4058-9fc9-3cb778aa0bf7",
+          "text": "swim (swam - swum)"
+        },
+        {
+          "id": "31835995-0a7d-4564-a2bb-7bec379ca11b",
+          "text": "throw (threw - thrown)"
+        }
+      ],
+      "correctEnAnswerId": "31835995-0a7d-4564-a2bb-7bec379ca11b",
+      "hint": "V1: throw | V2: threw | V3: thrown — Nghĩa: ném"
+    },
+    {
+      "id": "729275ff-d5ad-4e13-916f-aa223288fdce",
+      "stt": 70,
+      "nhan": "Câu 70",
+      "term": "understand (understood - understood)",
+      "v1": "understand",
+      "v2": "understood",
+      "v3": "understood",
+      "ipa": "",
+      "definition": "hiểu",
+      "question": "understand (understood - understood)",
+      "answers": [
+        {
+          "id": "69337678-02e4-4572-9641-7f7c10ee0b5f",
+          "text": "hiểu"
+        },
+        {
+          "id": "baecb5a1-1ef7-4635-8140-8c32e533c8a8",
+          "text": "có"
+        },
+        {
+          "id": "86d14de8-b2ad-43d6-a43b-c5a38a89e02c",
+          "text": "rời đi"
+        },
+        {
+          "id": "5c640c4f-e2db-4c9f-8be2-535c58cafcd9",
+          "text": "dạy"
+        }
+      ],
+      "correctAnswerId": "69337678-02e4-4572-9641-7f7c10ee0b5f",
+      "enAnswers": [
+        {
+          "id": "4edc92e4-f913-4421-a683-72ac9a8edbec",
+          "text": "understand (understood - understood)"
+        },
+        {
+          "id": "3945d10c-59fa-4d15-a1c9-2f6831ecf756",
+          "text": "teach (taught - taught)"
+        },
+        {
+          "id": "576d3a04-3f0f-4940-a56f-482f4423f174",
+          "text": "leave (left - left)"
+        },
+        {
+          "id": "1a7a5f89-4545-4b23-82b4-b4bbbe36df3c",
+          "text": "have (had - had)"
+        }
+      ],
+      "correctEnAnswerId": "4edc92e4-f913-4421-a683-72ac9a8edbec",
+      "hint": "V1: understand | V2: understood | V3: understood — Nghĩa: hiểu"
+    },
+    {
+      "id": "04c9d5a1-9c12-47ea-853c-1968a769bc13",
+      "stt": 71,
+      "nhan": "Câu 71",
+      "term": "wake (woke - woken)",
+      "v1": "wake",
+      "v2": "woke",
+      "v3": "woken",
+      "ipa": "",
+      "definition": "thức dậy",
+      "question": "wake (woke - woken)",
+      "answers": [
+        {
+          "id": "8a11b961-2fa9-4e05-9dab-bb961ec9e591",
+          "text": "biết"
+        },
+        {
+          "id": "1c60e686-b752-48aa-bdb5-964c9b9fbbc9",
+          "text": "cấm"
+        },
+        {
+          "id": "2cb54572-7d8f-434d-8018-9d2d4380eba3",
+          "text": "thức dậy"
+        },
+        {
+          "id": "418c71e9-13a2-4085-afc3-c65412c86e4e",
+          "text": "cho phép"
+        }
+      ],
+      "correctAnswerId": "2cb54572-7d8f-434d-8018-9d2d4380eba3",
+      "enAnswers": [
+        {
+          "id": "6aed2f42-5fd4-4447-8aa2-856a448193b2",
+          "text": "let (let - let)"
+        },
+        {
+          "id": "37a96e60-9175-4457-9dd0-b8e92edd97cd",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "57b341b3-f227-402e-ab5d-6658fffed609",
+          "text": "know (knew - known)"
+        },
+        {
+          "id": "8897d6bd-a1ae-497f-90e4-386e9e590853",
+          "text": "wake (woke - woken)"
+        }
+      ],
+      "correctEnAnswerId": "8897d6bd-a1ae-497f-90e4-386e9e590853",
+      "hint": "V1: wake | V2: woke | V3: woken — Nghĩa: thức dậy"
+    },
+    {
+      "id": "7d86ad26-5412-4e8c-9abb-770eca17b95c",
+      "stt": 72,
+      "nhan": "Câu 72",
+      "term": "wear (wore - worn)",
+      "v1": "wear",
+      "v2": "wore",
+      "v3": "worn",
+      "ipa": "",
+      "definition": "mặc, đeo",
+      "question": "wear (wore - worn)",
+      "answers": [
+        {
+          "id": "72674ac1-bb04-417e-958c-15a7d63b50b9",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "fd886f14-e61f-4195-b5ee-4c0dcdb77800",
+          "text": "đi"
+        },
+        {
+          "id": "3e7b39d1-0818-4573-96e6-a2373cdbc01e",
+          "text": "cảm thấy"
+        },
+        {
+          "id": "ea68521e-379a-4e9c-bde4-100faabef6ae",
+          "text": "ném"
+        }
+      ],
+      "correctAnswerId": "72674ac1-bb04-417e-958c-15a7d63b50b9",
+      "enAnswers": [
+        {
+          "id": "6d1d72f2-7684-486f-9908-41e57976c5ca",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "c29606b1-baf8-4642-ab11-2b59ffada62f",
+          "text": "feel (felt - felt)"
+        },
+        {
+          "id": "79637d96-a5b7-4b4b-b03c-4e7d48a349b0",
+          "text": "go (went - gone)"
+        },
+        {
+          "id": "078dca42-31bd-4505-a541-ca7195e10926",
+          "text": "throw (threw - thrown)"
+        }
+      ],
+      "correctEnAnswerId": "6d1d72f2-7684-486f-9908-41e57976c5ca",
+      "hint": "V1: wear | V2: wore | V3: worn — Nghĩa: mặc, đeo"
+    },
+    {
+      "id": "5c63da8f-efb1-48bb-8a87-303e4a705228",
+      "stt": 73,
+      "nhan": "Câu 73",
+      "term": "win (won - won)",
+      "v1": "win",
+      "v2": "won",
+      "v3": "won",
+      "ipa": "",
+      "definition": "chiến thắng",
+      "question": "win (won - won)",
+      "answers": [
+        {
+          "id": "26a495e4-a525-4167-a772-25e0719d2e26",
+          "text": "ăn"
+        },
+        {
+          "id": "b4619291-e820-4e18-803d-f648a85fc324",
+          "text": "thiết lập"
+        },
+        {
+          "id": "8aff8f1f-3986-4a2d-92f9-6c84b1d2c406",
+          "text": "cho thấy"
+        },
+        {
+          "id": "8c4081e9-cbdf-4a9f-9ab8-9d6bd033f0f4",
+          "text": "chiến thắng"
+        }
+      ],
+      "correctAnswerId": "8c4081e9-cbdf-4a9f-9ab8-9d6bd033f0f4",
+      "enAnswers": [
+        {
+          "id": "1143e5b8-0602-492d-bf9c-3f8c996c6256",
+          "text": "set (set - set)"
+        },
+        {
+          "id": "86a3894b-5e7a-401e-8002-e072d7f4c61f",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "0db4a06c-70b8-40b1-a6da-e66ad176a5bf",
+          "text": "show (showed - shown)"
+        },
+        {
+          "id": "adf0696d-442c-44e3-afbb-9e5110852b25",
+          "text": "eat (ate - eaten)"
+        }
+      ],
+      "correctEnAnswerId": "86a3894b-5e7a-401e-8002-e072d7f4c61f",
+      "hint": "V1: win | V2: won | V3: won — Nghĩa: chiến thắng"
+    },
+    {
+      "id": "ed6f86ee-3beb-4ab4-87a8-8a5b78938eb4",
+      "stt": 74,
+      "nhan": "Câu 74",
+      "term": "write (wrote - written)",
+      "v1": "write",
+      "v2": "wrote",
+      "v3": "written",
+      "ipa": "",
+      "definition": "viết",
+      "question": "write (wrote - written)",
+      "answers": [
+        {
+          "id": "d96e0dc5-55ce-47c9-9bd4-a493f101643c",
+          "text": "đọc"
+        },
+        {
+          "id": "790bcf81-4faa-42e3-a392-da9cad129c90",
+          "text": "có giá"
+        },
+        {
+          "id": "aa0dbef6-12a4-4efd-99f0-04c433ae1557",
+          "text": "mọc, tăng lên"
+        },
+        {
+          "id": "5059c932-a971-4e31-adf2-c4192788ddfa",
+          "text": "viết"
+        }
+      ],
+      "correctAnswerId": "5059c932-a971-4e31-adf2-c4192788ddfa",
+      "enAnswers": [
+        {
+          "id": "cc8b8ba4-d9ab-4504-882f-23e0906248f3",
+          "text": "cost (cost - cost)"
+        },
+        {
+          "id": "f03bd10d-9793-4228-8f6a-6b6fcf87208b",
+          "text": "read (read - read)"
+        },
+        {
+          "id": "d2cb168e-7c6e-4512-b7f5-3dd184dc53f6",
+          "text": "write (wrote - written)"
+        },
+        {
+          "id": "4f3a2700-1160-4cf4-a522-4732533f54ed",
+          "text": "rise (rose - risen)"
+        }
+      ],
+      "correctEnAnswerId": "d2cb168e-7c6e-4512-b7f5-3dd184dc53f6",
+      "hint": "V1: write | V2: wrote | V3: written — Nghĩa: viết"
+    },
+    {
+      "id": "ebc14084-0359-4a03-9f45-a9d434df947a",
+      "stt": 75,
+      "nhan": "Câu 75",
+      "term": "bite (bit - bitten)",
+      "v1": "bite",
+      "v2": "bit",
+      "v3": "bitten",
+      "ipa": "",
+      "definition": "cắn",
+      "question": "bite (bit - bitten)",
+      "answers": [
+        {
+          "id": "df331aa9-5655-46ed-956e-1fca39e0768f",
+          "text": "cắn"
+        },
+        {
+          "id": "edcb4540-0399-4033-bab0-f12215422957",
+          "text": "cắt"
+        },
+        {
+          "id": "4c98af06-325f-4217-ac0c-e92a65da4a39",
+          "text": "cầm, giữ"
+        },
+        {
+          "id": "5ea9b1a1-d12c-498a-8dfa-df958c5f5d25",
+          "text": "biết"
+        }
+      ],
+      "correctAnswerId": "df331aa9-5655-46ed-956e-1fca39e0768f",
+      "enAnswers": [
+        {
+          "id": "9abc1bcc-51e3-46ad-8c9f-f36fd8a205c2",
+          "text": "cut (cut - cut)"
+        },
+        {
+          "id": "8e6958ef-69ec-461b-9f54-d3a18c8cebd2",
+          "text": "know (knew - known)"
+        },
+        {
+          "id": "f3bba2de-57d4-43c4-ad63-90adcd0f1748",
+          "text": "hold (held - held)"
+        },
+        {
+          "id": "3361192a-5023-44ee-8e89-5310a1253ca5",
+          "text": "bite (bit - bitten)"
+        }
+      ],
+      "correctEnAnswerId": "3361192a-5023-44ee-8e89-5310a1253ca5",
+      "hint": "V1: bite | V2: bit | V3: bitten — Nghĩa: cắn"
+    },
+    {
+      "id": "5c7d3cb1-8d46-42cc-9867-670a3adaaba3",
+      "stt": 76,
+      "nhan": "Câu 76",
+      "term": "bleed (bled - bled)",
+      "v1": "bleed",
+      "v2": "bled",
+      "v3": "bled",
+      "ipa": "",
+      "definition": "chảy máu",
+      "question": "bleed (bled - bled)",
+      "answers": [
+        {
+          "id": "270c1f4d-8297-486e-b4b3-3b449b03cda4",
+          "text": "chảy máu"
+        },
+        {
+          "id": "8aaaf2c0-4daf-476b-a792-358ae26c6c37",
+          "text": "chiến thắng"
+        },
+        {
+          "id": "17bf86bf-ede7-451c-aa60-d2a77c754b1d",
+          "text": "nghĩ"
+        },
+        {
+          "id": "f10f6829-0036-44e5-aa1b-5b12c4d1a7b2",
+          "text": "giữ"
+        }
+      ],
+      "correctAnswerId": "270c1f4d-8297-486e-b4b3-3b449b03cda4",
+      "enAnswers": [
+        {
+          "id": "f49b8043-a4df-4eef-ba01-d89c2f02d821",
+          "text": "bleed (bled - bled)"
+        },
+        {
+          "id": "25391790-c88e-40fc-885c-36ec6038bde4",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "ff92b504-2ac4-4644-9dc1-b3b2a423a4d6",
+          "text": "win (won - won)"
+        },
+        {
+          "id": "b5def2e5-1c18-4dc3-8732-700aa0778e9f",
+          "text": "keep (kept - kept)"
+        }
+      ],
+      "correctEnAnswerId": "f49b8043-a4df-4eef-ba01-d89c2f02d821",
+      "hint": "V1: bleed | V2: bled | V3: bled — Nghĩa: chảy máu"
+    },
+    {
+      "id": "693e7d46-523c-40ae-a935-9cb0ebde1dbd",
+      "stt": 77,
+      "nhan": "Câu 77",
+      "term": "blow (blew - blown)",
+      "v1": "blow",
+      "v2": "blew",
+      "v3": "blown",
+      "ipa": "",
+      "definition": "thổi",
+      "question": "blow (blew - blown)",
+      "answers": [
+        {
+          "id": "2a3296b8-1cab-4e01-9645-deb63f75a082",
+          "text": "giải quyết"
+        },
+        {
+          "id": "1b58165b-64a1-47d4-9d53-35a4a05c259e",
+          "text": "cầm, giữ"
+        },
+        {
+          "id": "ba29ba70-dfd1-45b7-af45-06a01021325e",
+          "text": "thổi"
+        },
+        {
+          "id": "79605bef-7f7e-483f-b1c0-fb29d45e6ff9",
+          "text": "viết"
+        }
+      ],
+      "correctAnswerId": "ba29ba70-dfd1-45b7-af45-06a01021325e",
+      "enAnswers": [
+        {
+          "id": "ba3181ae-8fdc-4608-9950-2564a939b2e2",
+          "text": "hold (held - held)"
+        },
+        {
+          "id": "c54e2d4e-3955-4e7f-96e4-68b3b111c6d8",
+          "text": "deal (dealt - dealt)"
+        },
+        {
+          "id": "3457895d-f324-4dc8-920c-e01c4dba02dc",
+          "text": "blow (blew - blown)"
+        },
+        {
+          "id": "dade32c2-19d7-4ecd-ad75-5899271eb319",
+          "text": "write (wrote - written)"
+        }
+      ],
+      "correctEnAnswerId": "3457895d-f324-4dc8-920c-e01c4dba02dc",
+      "hint": "V1: blow | V2: blew | V3: blown — Nghĩa: thổi"
+    },
+    {
+      "id": "ff4c0a7b-0fbf-4268-b792-e4fdd814dfc5",
+      "stt": 78,
+      "nhan": "Câu 78",
+      "term": "deal (dealt - dealt)",
+      "v1": "deal",
+      "v2": "dealt",
+      "v3": "dealt",
+      "ipa": "",
+      "definition": "giải quyết",
+      "question": "deal (dealt - dealt)",
+      "answers": [
+        {
+          "id": "960ed8f1-a3fe-4ae4-9a65-e82a168e5c6a",
+          "text": "giải quyết"
+        },
+        {
+          "id": "42fa1420-ca51-402b-8a17-e5918da58025",
+          "text": "cấm"
+        },
+        {
+          "id": "6afc074e-2657-4aea-80ae-a0ba7ed34414",
+          "text": "nghĩ"
+        },
+        {
+          "id": "a518cd71-6992-4ca4-8ce1-ad81bce32efa",
+          "text": "có"
+        }
+      ],
+      "correctAnswerId": "960ed8f1-a3fe-4ae4-9a65-e82a168e5c6a",
+      "enAnswers": [
+        {
+          "id": "1e094941-c823-415b-afa3-8e241aeae8fb",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "1bfbe48e-f074-4c08-b152-4c8b502a0004",
+          "text": "have (had - had)"
+        },
+        {
+          "id": "bf10326b-c7f0-481a-8ca6-ef11746ffb41",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "f41a71cf-098c-49e7-aac8-d04b472ca0f3",
+          "text": "deal (dealt - dealt)"
+        }
+      ],
+      "correctEnAnswerId": "f41a71cf-098c-49e7-aac8-d04b472ca0f3",
+      "hint": "V1: deal | V2: dealt | V3: dealt — Nghĩa: giải quyết"
+    },
+    {
+      "id": "a41d3f22-a64b-4ec5-8e2b-059d98edfe6b",
+      "stt": 79,
+      "nhan": "Câu 79",
+      "term": "forbid (forbade - forbidden)",
+      "v1": "forbid",
+      "v2": "forbade",
+      "v3": "forbidden",
+      "ipa": "",
+      "definition": "cấm",
+      "question": "forbid (forbade - forbidden)",
+      "answers": [
+        {
+          "id": "5d055cb9-0568-47ed-a90c-0fbb0525ac73",
+          "text": "mang đến"
+        },
+        {
+          "id": "4918738c-2540-4354-bf95-f723bc35da63",
+          "text": "cấm"
+        },
+        {
+          "id": "a37f8041-4d8e-41eb-ba06-6ba42198e6cf",
+          "text": "đông cứng"
+        },
+        {
+          "id": "d43c8e19-a8c3-4383-a8cf-995408152c6c",
+          "text": "đu đưa"
+        }
+      ],
+      "correctAnswerId": "4918738c-2540-4354-bf95-f723bc35da63",
+      "enAnswers": [
+        {
+          "id": "0264355f-98d5-4ad5-8419-df0a64d07104",
+          "text": "forbid (forbade - forbidden)"
+        },
+        {
+          "id": "405fcf4a-1517-4466-8e20-7624425320a6",
+          "text": "bring (brought - brought)"
+        },
+        {
+          "id": "cb4563db-8a2a-499d-ad3c-6ba78f653347",
+          "text": "swing (swung - swung)"
+        },
+        {
+          "id": "0ae32254-27c4-4650-95f6-6ad5b5099dec",
+          "text": "freeze (froze - frozen)"
+        }
+      ],
+      "correctEnAnswerId": "0264355f-98d5-4ad5-8419-df0a64d07104",
+      "hint": "V1: forbid | V2: forbade | V3: forbidden — Nghĩa: cấm"
+    },
+    {
+      "id": "fc966fd8-cb46-46a6-9e7f-50d07f93e8d8",
+      "stt": 80,
+      "nhan": "Câu 80",
+      "term": "freeze (froze - frozen)",
+      "v1": "freeze",
+      "v2": "froze",
+      "v3": "frozen",
+      "ipa": "",
+      "definition": "đông cứng",
+      "question": "freeze (froze - frozen)",
+      "answers": [
+        {
+          "id": "a2b0218f-f49a-46d5-a05c-9763129c409d",
+          "text": "cho thấy"
+        },
+        {
+          "id": "00e165e1-8ca1-49e5-addd-ef286b564760",
+          "text": "làm hỏng"
+        },
+        {
+          "id": "cef38dfa-f670-4c4e-a65d-33223898c3c6",
+          "text": "làm vỡ"
+        },
+        {
+          "id": "1fb7ec2b-c1b4-456a-9fce-303a0c07c07f",
+          "text": "đông cứng"
+        }
+      ],
+      "correctAnswerId": "1fb7ec2b-c1b4-456a-9fce-303a0c07c07f",
+      "enAnswers": [
+        {
+          "id": "631b2057-39b7-4668-a133-bada18db6673",
+          "text": "freeze (froze - frozen)"
+        },
+        {
+          "id": "933328b1-0b7f-4787-81d0-be6ffad0f4d8",
+          "text": "break (broke - broken)"
+        },
+        {
+          "id": "bb6c5d6d-1f63-4a02-9866-04bade785a7e",
+          "text": "spoil (spoilt - spoilt)"
+        },
+        {
+          "id": "6d1aed60-4a05-4912-beb4-000e5f703f39",
+          "text": "show (showed - shown)"
+        }
+      ],
+      "correctEnAnswerId": "631b2057-39b7-4668-a133-bada18db6673",
+      "hint": "V1: freeze | V2: froze | V3: frozen — Nghĩa: đông cứng"
+    },
+    {
+      "id": "c7b5eeef-ed6e-41b3-88e1-193d4b7430fb",
+      "stt": 81,
+      "nhan": "Câu 81",
+      "term": "hide (hid - hidden)",
+      "v1": "hide",
+      "v2": "hid",
+      "v3": "hidden",
+      "ipa": "",
+      "definition": "giấu",
+      "question": "hide (hid - hidden)",
+      "answers": [
+        {
+          "id": "1feba1db-f0b4-4339-82b5-eaccd23d11e1",
+          "text": "cảm thấy"
+        },
+        {
+          "id": "fe81b5e7-9a24-4a60-96b2-a072eab6fa47",
+          "text": "châm, đốt"
+        },
+        {
+          "id": "b8965da2-9740-47b3-a263-be5d10d6aa0d",
+          "text": "thổi"
+        },
+        {
+          "id": "09af50a6-f8b1-4352-81b6-7f55afb484f1",
+          "text": "giấu"
+        }
+      ],
+      "correctAnswerId": "09af50a6-f8b1-4352-81b6-7f55afb484f1",
+      "enAnswers": [
+        {
+          "id": "a8b6a658-908b-4333-997d-0ad9b2c8dc4f",
+          "text": "blow (blew - blown)"
+        },
+        {
+          "id": "dc072db8-14ee-4968-9c75-bd782c4d9c24",
+          "text": "hide (hid - hidden)"
+        },
+        {
+          "id": "9463dc75-8886-4f6b-874f-6f6e97e80ffa",
+          "text": "feel (felt - felt)"
+        },
+        {
+          "id": "20bb07c0-7379-4782-a10b-15d67b04e890",
+          "text": "sting (stung - stung)"
+        }
+      ],
+      "correctEnAnswerId": "dc072db8-14ee-4968-9c75-bd782c4d9c24",
+      "hint": "V1: hide | V2: hid | V3: hidden — Nghĩa: giấu"
+    },
+    {
+      "id": "e7457f26-e7d6-4a83-8fd6-c882d390fdc4",
+      "stt": 82,
+      "nhan": "Câu 82",
+      "term": "lead (led - led)",
+      "v1": "lead",
+      "v2": "led",
+      "v3": "led",
+      "ipa": "",
+      "definition": "dẫn dắt",
+      "question": "lead (led - led)",
+      "answers": [
+        {
+          "id": "a5f200ea-52af-4a55-90b0-f43819526beb",
+          "text": "dẫn dắt"
+        },
+        {
+          "id": "3935b2d0-94e7-4380-bc46-78439f64075d",
+          "text": "chảy máu"
+        },
+        {
+          "id": "82d7be11-3d66-4431-8ad8-ebad6db45993",
+          "text": "nghĩ"
+        },
+        {
+          "id": "d7362e11-a44d-4b96-aa65-c9f610e9c8eb",
+          "text": "vẽ"
+        }
+      ],
+      "correctAnswerId": "a5f200ea-52af-4a55-90b0-f43819526beb",
+      "enAnswers": [
+        {
+          "id": "0ad425e4-66f7-4ed7-969c-b909f6b9a32e",
+          "text": "bleed (bled - bled)"
+        },
+        {
+          "id": "092bb37b-6786-4d01-b1cc-8bbea565832b",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "c80b0cdd-b2ea-4cff-b80d-3a6e82204dea",
+          "text": "draw (drew - drawn)"
+        },
+        {
+          "id": "1fef43c0-cf82-4de9-b931-35e101a0d9b6",
+          "text": "lead (led - led)"
+        }
+      ],
+      "correctEnAnswerId": "1fef43c0-cf82-4de9-b931-35e101a0d9b6",
+      "hint": "V1: lead | V2: led | V3: led — Nghĩa: dẫn dắt"
+    },
+    {
+      "id": "e2d5f27c-7b78-4599-a3e6-09a155c07763",
+      "stt": 83,
+      "nhan": "Câu 83",
+      "term": "quit (quit - quit)",
+      "v1": "quit",
+      "v2": "quit",
+      "v3": "quit",
+      "ipa": "",
+      "definition": "bỏ cuộc, từ bỏ",
+      "question": "quit (quit - quit)",
+      "answers": [
+        {
+          "id": "6ab880ea-964a-47e0-a14d-b7563da5874c",
+          "text": "mua"
+        },
+        {
+          "id": "3a1d595f-19fe-43c1-8de9-d111146d4c11",
+          "text": "bắn"
+        },
+        {
+          "id": "38baf77e-ddc0-401a-aabb-a28f3ba1f0f9",
+          "text": "bỏ cuộc, từ bỏ"
+        },
+        {
+          "id": "6fbf5a05-2cec-4683-9e81-eb99e505f04b",
+          "text": "làm"
+        }
+      ],
+      "correctAnswerId": "38baf77e-ddc0-401a-aabb-a28f3ba1f0f9",
+      "enAnswers": [
+        {
+          "id": "e8de593e-5f57-4bda-b3b2-67dee16fec37",
+          "text": "buy (bought - bought)"
+        },
+        {
+          "id": "3b193b69-ff3e-43d3-862a-cb8d95da7182",
+          "text": "do (did - done)"
+        },
+        {
+          "id": "5e97f387-cf36-4193-a626-b626321abbb1",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "2bf6dc4e-e1e8-4f9d-b784-abf8961a4fd4",
+          "text": "quit (quit - quit)"
+        }
+      ],
+      "correctEnAnswerId": "2bf6dc4e-e1e8-4f9d-b784-abf8961a4fd4",
+      "hint": "V1: quit | V2: quit | V3: quit — Nghĩa: bỏ cuộc, từ bỏ"
+    },
+    {
+      "id": "91955136-7260-4188-905e-e5652ebdd6fe",
+      "stt": 84,
+      "nhan": "Câu 84",
+      "term": "seek (sought - sought)",
+      "v1": "seek",
+      "v2": "sought",
+      "v3": "sought",
+      "ipa": "",
+      "definition": "tìm kiếm",
+      "question": "seek (sought - sought)",
+      "answers": [
+        {
+          "id": "183c2969-fd85-410c-84d7-b4894b7839b4",
+          "text": "trở thành"
+        },
+        {
+          "id": "4d31c6de-0fa3-4e74-a7f2-047776b2622d",
+          "text": "xây dựng"
+        },
+        {
+          "id": "5f4e9d3f-bab2-42f2-888b-3fac5df43798",
+          "text": "ngồi"
+        },
+        {
+          "id": "165a3fe5-b331-4cbd-97ec-352a6abb76e4",
+          "text": "tìm kiếm"
+        }
+      ],
+      "correctAnswerId": "165a3fe5-b331-4cbd-97ec-352a6abb76e4",
+      "enAnswers": [
+        {
+          "id": "64f3574d-f50d-4e03-a5d7-4fbae537ba3b",
+          "text": "build (built - built)"
+        },
+        {
+          "id": "21975901-68b9-4f44-9442-2574c2e65ff1",
+          "text": "become (became - become)"
+        },
+        {
+          "id": "b9296344-7123-44dc-96f2-a0425c4116f3",
+          "text": "sit (sat - sat)"
+        },
+        {
+          "id": "b1943f6b-5ae7-4fdb-8e74-c6a2b7a612fd",
+          "text": "seek (sought - sought)"
+        }
+      ],
+      "correctEnAnswerId": "b1943f6b-5ae7-4fdb-8e74-c6a2b7a612fd",
+      "hint": "V1: seek | V2: sought | V3: sought — Nghĩa: tìm kiếm"
+    },
+    {
+      "id": "1f41508d-2e23-4263-8355-9e11264ef4fa",
+      "stt": 85,
+      "nhan": "Câu 85",
+      "term": "slide (slid - slid)",
+      "v1": "slide",
+      "v2": "slid",
+      "v3": "slid",
+      "ipa": "",
+      "definition": "trượt",
+      "question": "slide (slid - slid)",
+      "answers": [
+        {
+          "id": "efa14aa5-802d-4f8e-9387-3ec858ae7d14",
+          "text": "bơi"
+        },
+        {
+          "id": "8202b2a3-2ec8-4ea3-9627-545bf1a7098b",
+          "text": "học"
+        },
+        {
+          "id": "823d1b8a-0c5b-498c-9d91-24d7dcaf53df",
+          "text": "cưỡi"
+        },
+        {
+          "id": "a2b8e267-644f-4fda-a7f6-7a6658e9e1ad",
+          "text": "trượt"
+        }
+      ],
+      "correctAnswerId": "a2b8e267-644f-4fda-a7f6-7a6658e9e1ad",
+      "enAnswers": [
+        {
+          "id": "a9347de2-3174-4669-85b0-b404dab7311e",
+          "text": "ride (rode - ridden)"
+        },
+        {
+          "id": "d5042728-9234-4b10-a357-0eba395b6310",
+          "text": "learn (learned - learned)"
+        },
+        {
+          "id": "8fc04027-33dc-42f4-80da-2d7b77784e9a",
+          "text": "slide (slid - slid)"
+        },
+        {
+          "id": "348268e1-3e78-440e-98d2-5fb4e39fcbc2",
+          "text": "swim (swam - swum)"
+        }
+      ],
+      "correctEnAnswerId": "8fc04027-33dc-42f4-80da-2d7b77784e9a",
+      "hint": "V1: slide | V2: slid | V3: slid — Nghĩa: trượt"
+    },
+    {
+      "id": "94e04ef2-fd91-4d82-a658-5848136acad4",
+      "stt": 86,
+      "nhan": "Câu 86",
+      "term": "smell (smelt - smelt)",
+      "v1": "smell",
+      "v2": "smelt",
+      "v3": "smelt",
+      "ipa": "",
+      "definition": "ngửi thấy",
+      "question": "smell (smelt - smelt)",
+      "answers": [
+        {
+          "id": "59a3e9f2-e39d-40a1-b79d-f5ab98b0746d",
+          "text": "có được"
+        },
+        {
+          "id": "e4d50a86-0a4b-402d-8c32-658bd335fef0",
+          "text": "ngửi thấy"
+        },
+        {
+          "id": "bb913748-e040-49b1-92b2-0662d72d6a4d",
+          "text": "ném"
+        },
+        {
+          "id": "a6843af1-0355-4590-97cd-6b7e79386a3b",
+          "text": "đứng"
+        }
+      ],
+      "correctAnswerId": "e4d50a86-0a4b-402d-8c32-658bd335fef0",
+      "enAnswers": [
+        {
+          "id": "93755acf-1d17-49f6-8797-56f9cb20d3ea",
+          "text": "stand (stood - stood)"
+        },
+        {
+          "id": "ef4360bc-179c-4993-ad5d-79c0a37cf2e3",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "9b0eee87-3dcb-44ed-bae2-7156cf40954f",
+          "text": "get (got - got/gotten)"
+        },
+        {
+          "id": "89f01ee3-741d-4f31-9c02-4aa721800bb7",
+          "text": "smell (smelt - smelt)"
+        }
+      ],
+      "correctEnAnswerId": "89f01ee3-741d-4f31-9c02-4aa721800bb7",
+      "hint": "V1: smell | V2: smelt | V3: smelt — Nghĩa: ngửi thấy"
+    },
+    {
+      "id": "08470aec-f964-4b12-b28c-bc406071e688",
+      "stt": 87,
+      "nhan": "Câu 87",
+      "term": "split (split - split)",
+      "v1": "split",
+      "v2": "split",
+      "v3": "split",
+      "ipa": "",
+      "definition": "tách ra",
+      "question": "split (split - split)",
+      "answers": [
+        {
+          "id": "d79a9a75-c2d5-4f0d-a7af-febae8646ab7",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "0287330a-c412-4ff1-8fc2-edc926b4274f",
+          "text": "tách ra"
+        },
+        {
+          "id": "b4e76b6f-3995-4705-a262-47990e219466",
+          "text": "giữ"
+        },
+        {
+          "id": "99aed3e3-2e98-4323-9218-295450fce550",
+          "text": "ném"
+        }
+      ],
+      "correctAnswerId": "0287330a-c412-4ff1-8fc2-edc926b4274f",
+      "enAnswers": [
+        {
+          "id": "98675702-bc52-4a0d-9e12-d09baf9f5dd2",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "0b11c358-64a7-4ad5-9eb9-49fc47f411e2",
+          "text": "split (split - split)"
+        },
+        {
+          "id": "c6d81c43-b257-4eae-9818-0335f78edcfa",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "be0d7cad-ada2-4fe9-bd10-164e181c54b4",
+          "text": "keep (kept - kept)"
+        }
+      ],
+      "correctEnAnswerId": "0b11c358-64a7-4ad5-9eb9-49fc47f411e2",
+      "hint": "V1: split | V2: split | V3: split — Nghĩa: tách ra"
+    },
+    {
+      "id": "1f9164e0-f423-4002-b134-780f2cddefea",
+      "stt": 88,
+      "nhan": "Câu 88",
+      "term": "spoil (spoilt - spoilt)",
+      "v1": "spoil",
+      "v2": "spoilt",
+      "v3": "spoilt",
+      "ipa": "",
+      "definition": "làm hỏng",
+      "question": "spoil (spoilt - spoilt)",
+      "answers": [
+        {
+          "id": "4c144b56-c546-4abf-9a3a-a532dbe2d343",
+          "text": "làm hỏng"
+        },
+        {
+          "id": "a98b1d70-39f6-401d-9f15-39afd8444026",
+          "text": "mất"
+        },
+        {
+          "id": "1957bbc5-2e4b-4d20-a404-7357bf2cc2c8",
+          "text": "nằm"
+        },
+        {
+          "id": "0ae543f6-f102-4774-b73d-84f6441f61f0",
+          "text": "lái xe"
+        }
+      ],
+      "correctAnswerId": "4c144b56-c546-4abf-9a3a-a532dbe2d343",
+      "enAnswers": [
+        {
+          "id": "e738072b-4907-4515-95d3-fc3a7621b8f0",
+          "text": "drive (drove - driven)"
+        },
+        {
+          "id": "06b7b88e-334f-4298-a361-3986b27e88f5",
+          "text": "spoil (spoilt - spoilt)"
+        },
+        {
+          "id": "1ff54231-cdc5-414c-985e-77d213f5e2bd",
+          "text": "lose (lost - lost)"
+        },
+        {
+          "id": "7a35f0f2-9742-437c-aa55-43e066ae27b2",
+          "text": "lie (lay - lain)"
+        }
+      ],
+      "correctEnAnswerId": "06b7b88e-334f-4298-a361-3986b27e88f5",
+      "hint": "V1: spoil | V2: spoilt | V3: spoilt — Nghĩa: làm hỏng"
+    },
+    {
+      "id": "3578617e-c17c-4832-9aa4-5e1ac1bcd073",
+      "stt": 89,
+      "nhan": "Câu 89",
+      "term": "sting (stung - stung)",
+      "v1": "sting",
+      "v2": "stung",
+      "v3": "stung",
+      "ipa": "",
+      "definition": "châm, đốt",
+      "question": "sting (stung - stung)",
+      "answers": [
+        {
+          "id": "826d5c88-3b45-4388-9722-b8c9e5439c1a",
+          "text": "trộm"
+        },
+        {
+          "id": "973064e4-adc8-4031-9ef3-2d8d5ddb10dc",
+          "text": "chảy máu"
+        },
+        {
+          "id": "fd4f1c99-816e-40b0-9248-6860f47a8d2a",
+          "text": "hiểu"
+        },
+        {
+          "id": "f182ec46-8683-4b9e-80dc-7217b84cf4a7",
+          "text": "châm, đốt"
+        }
+      ],
+      "correctAnswerId": "f182ec46-8683-4b9e-80dc-7217b84cf4a7",
+      "enAnswers": [
+        {
+          "id": "6b7beeca-4bc2-4ddb-b250-37773b068c58",
+          "text": "sting (stung - stung)"
+        },
+        {
+          "id": "7b44b84d-6a52-4571-9201-4b0a54c51d0f",
+          "text": "understand (understood - understood)"
+        },
+        {
+          "id": "caf06018-ad4d-4a6d-8109-a544bb547fc2",
+          "text": "bleed (bled - bled)"
+        },
+        {
+          "id": "4c95e658-8d53-4b2e-a109-0f57b0c5839e",
+          "text": "steal (stole - stolen)"
+        }
+      ],
+      "correctEnAnswerId": "6b7beeca-4bc2-4ddb-b250-37773b068c58",
+      "hint": "V1: sting | V2: stung | V3: stung — Nghĩa: châm, đốt"
+    },
+    {
+      "id": "aa5371ba-7a19-4378-9e8e-40d194324d99",
+      "stt": 90,
+      "nhan": "Câu 90",
+      "term": "strike (struck - struck)",
+      "v1": "strike",
+      "v2": "struck",
+      "v3": "struck",
+      "ipa": "",
+      "definition": "đánh",
+      "question": "strike (struck - struck)",
+      "answers": [
+        {
+          "id": "f0de54df-aa02-4985-b3a2-07764773185e",
+          "text": "có"
+        },
+        {
+          "id": "00e56bfa-e074-43a6-8f8d-4400f5565893",
+          "text": "giải quyết"
+        },
+        {
+          "id": "04adeb22-c15e-4ac9-895f-d19e4da81eb5",
+          "text": "đánh"
+        },
+        {
+          "id": "667f4704-cd03-474c-a3e9-260f7c72ee85",
+          "text": "bắt lấy"
+        }
+      ],
+      "correctAnswerId": "04adeb22-c15e-4ac9-895f-d19e4da81eb5",
+      "enAnswers": [
+        {
+          "id": "ec913b7f-9454-4a9c-8a71-fd8929f9c967",
+          "text": "strike (struck - struck)"
+        },
+        {
+          "id": "fd872fb9-b3a2-4a7d-836a-2ff18a0e393c",
+          "text": "deal (dealt - dealt)"
+        },
+        {
+          "id": "29f8dd20-0fb6-427f-bb88-f4f797159120",
+          "text": "catch (caught - caught)"
+        },
+        {
+          "id": "33b8a6a3-397c-4350-9a40-182bfedfcff8",
+          "text": "have (had - had)"
+        }
+      ],
+      "correctEnAnswerId": "ec913b7f-9454-4a9c-8a71-fd8929f9c967",
+      "hint": "V1: strike | V2: struck | V3: struck — Nghĩa: đánh"
+    },
+    {
+      "id": "fbee46b7-17b0-4f34-bd8f-bcc1f5f1e5c9",
+      "stt": 91,
+      "nhan": "Câu 91",
+      "term": "swear (swore - sworn)",
+      "v1": "swear",
+      "v2": "swore",
+      "v3": "sworn",
+      "ipa": "",
+      "definition": "thề",
+      "question": "swear (swore - sworn)",
+      "answers": [
+        {
+          "id": "6ebb506a-4bef-43eb-bc67-40fd7ab2943c",
+          "text": "thề"
+        },
+        {
+          "id": "4531c742-d4b6-4b78-b486-22b31195df8e",
+          "text": "nghe thấy"
+        },
+        {
+          "id": "456c78ef-6bc3-453e-a8f2-3580faf557c0",
+          "text": "chọn lựa"
+        },
+        {
+          "id": "29ec355b-b5f3-410d-aa25-0d990577fb4d",
+          "text": "đánh"
+        }
+      ],
+      "correctAnswerId": "6ebb506a-4bef-43eb-bc67-40fd7ab2943c",
+      "enAnswers": [
+        {
+          "id": "82aa14f7-0c3b-42fe-b62d-5145f7ce8265",
+          "text": "hear (heard - heard)"
+        },
+        {
+          "id": "4eae422b-47e3-468a-8ce6-609b81c6ee15",
+          "text": "strike (struck - struck)"
+        },
+        {
+          "id": "90b20db0-99c6-49dc-b3dc-06df49f8ef21",
+          "text": "swear (swore - sworn)"
+        },
+        {
+          "id": "1a434efe-8056-4ed1-a6e5-2e507e4862bd",
+          "text": "choose (chose - chosen)"
+        }
+      ],
+      "correctEnAnswerId": "90b20db0-99c6-49dc-b3dc-06df49f8ef21",
+      "hint": "V1: swear | V2: swore | V3: sworn — Nghĩa: thề"
+    },
+    {
+      "id": "ecc22f05-b2ab-4cba-bd49-6ee453cb4a06",
+      "stt": 92,
+      "nhan": "Câu 92",
+      "term": "swing (swung - swung)",
+      "v1": "swing",
+      "v2": "swung",
+      "v3": "swung",
+      "ipa": "",
+      "definition": "đu đưa",
+      "question": "swing (swung - swung)",
+      "answers": [
+        {
+          "id": "19352bdc-1044-4f4d-a15c-b52b3084f26a",
+          "text": "viết"
+        },
+        {
+          "id": "6cc594a2-fe9c-4bc7-bf58-0b4de6680b4f",
+          "text": "đu đưa"
+        },
+        {
+          "id": "e4f23b86-ee28-44a1-af94-78d13d524c35",
+          "text": "ngửi thấy"
+        },
+        {
+          "id": "dfe5aad3-908e-486b-bac1-1c385732b24c",
+          "text": "ngủ"
+        }
+      ],
+      "correctAnswerId": "6cc594a2-fe9c-4bc7-bf58-0b4de6680b4f",
+      "enAnswers": [
+        {
+          "id": "33a251e6-7f65-4de5-8b8e-ecadb92183b0",
+          "text": "swing (swung - swung)"
+        },
+        {
+          "id": "c0a4b5cb-4a72-4479-95d1-982d0bb6d6f1",
+          "text": "write (wrote - written)"
+        },
+        {
+          "id": "82f1114a-44eb-473f-ba56-b7638f05a98c",
+          "text": "sleep (slept - slept)"
+        },
+        {
+          "id": "e0a45205-dc5c-473a-98fa-03b611cf38f0",
+          "text": "smell (smelt - smelt)"
+        }
+      ],
+      "correctEnAnswerId": "33a251e6-7f65-4de5-8b8e-ecadb92183b0",
+      "hint": "V1: swing | V2: swung | V3: swung — Nghĩa: đu đưa"
+    },
+    {
+      "id": "77cc9ced-52fc-4d2d-ad1a-11f105938c0b",
+      "stt": 93,
+      "nhan": "Câu 93",
+      "term": "tear (tore - torn)",
+      "v1": "tear",
+      "v2": "tore",
+      "v3": "torn",
+      "ipa": "",
+      "definition": "xé rách",
+      "question": "tear (tore - torn)",
+      "answers": [
+        {
+          "id": "52a08e67-4b5c-485d-84c5-2f751f054ea9",
+          "text": "xé rách"
+        },
+        {
+          "id": "86828348-80fe-43a2-872d-6dcb8b63966d",
+          "text": "ném"
+        },
+        {
+          "id": "01b5ff0f-472a-4d74-a19c-9c8c107f89d3",
+          "text": "cấm"
+        },
+        {
+          "id": "96849a2a-7190-41d3-8f75-122cfc7403e2",
+          "text": "cho phép"
+        }
+      ],
+      "correctAnswerId": "52a08e67-4b5c-485d-84c5-2f751f054ea9",
+      "enAnswers": [
+        {
+          "id": "de9c307f-042f-4911-9245-7ce1d95465b9",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "befbb5ee-0f0f-450e-a1e7-0cb68312de46",
+          "text": "tear (tore - torn)"
+        },
+        {
+          "id": "b3f878e2-49e2-4791-8f0b-badcd25e07a1",
+          "text": "let (let - let)"
+        },
+        {
+          "id": "2945c3b9-675e-452e-a85f-bf6aa326260a",
+          "text": "forbid (forbade - forbidden)"
+        }
+      ],
+      "correctEnAnswerId": "befbb5ee-0f0f-450e-a1e7-0cb68312de46",
+      "hint": "V1: tear | V2: tore | V3: torn — Nghĩa: xé rách"
+    },
+    {
+      "id": "fb01b27f-24c1-403e-b8a9-85da2887204f",
+      "stt": 94,
+      "nhan": "Câu 94",
+      "term": "tell (told - told)",
+      "v1": "tell",
+      "v2": "told",
+      "v3": "told",
+      "ipa": "",
+      "definition": "nói, kể",
+      "question": "tell (told - told)",
+      "answers": [
+        {
+          "id": "3b875651-5994-4bad-9fcb-b83e9607d119",
+          "text": "nói, kể"
+        },
+        {
+          "id": "f351754a-c96b-485e-a575-b84258761c80",
+          "text": "cho thấy"
+        },
+        {
+          "id": "d86f5f2d-1018-451d-82f0-85152e18b895",
+          "text": "trượt"
+        },
+        {
+          "id": "3b40863e-7403-49fa-ad8e-c05ba8879998",
+          "text": "bắt lấy"
+        }
+      ],
+      "correctAnswerId": "3b875651-5994-4bad-9fcb-b83e9607d119",
+      "enAnswers": [
+        {
+          "id": "ad24aadd-4eee-4714-9195-3104f846e6ec",
+          "text": "catch (caught - caught)"
+        },
+        {
+          "id": "5b82aaee-0580-4fe0-bb13-556fceb63568",
+          "text": "slide (slid - slid)"
+        },
+        {
+          "id": "bffa08ae-c401-4c94-8df0-f8a4a74ba8d6",
+          "text": "show (showed - shown)"
+        },
+        {
+          "id": "1680c744-ece2-4173-a8f1-7692eb33ec1b",
+          "text": "tell (told - told)"
+        }
+      ],
+      "correctEnAnswerId": "1680c744-ece2-4173-a8f1-7692eb33ec1b",
+      "hint": "V1: tell | V2: told | V3: told — Nghĩa: nói, kể"
+    },
+    {
+      "id": "76f6baef-d220-4bca-9039-924da5b0bde7",
+      "stt": 95,
+      "nhan": "Câu 95",
+      "term": "think (thought - thought)",
+      "v1": "think",
+      "v2": "thought",
+      "v3": "thought",
+      "ipa": "",
+      "definition": "nghĩ",
+      "question": "think (thought - thought)",
+      "answers": [
+        {
+          "id": "86bcac55-3794-4d2b-8606-50f44014c10b",
+          "text": "nghĩ"
+        },
+        {
+          "id": "16ee141b-30ec-4576-a4de-6f252ca1e390",
+          "text": "làm, chế tạo"
+        },
+        {
+          "id": "b2139989-931b-4001-a315-1ca2d13ed3f7",
+          "text": "nhìn thấy"
+        },
+        {
+          "id": "862c0c31-35f7-4dfc-b6bc-eb8f691d9e33",
+          "text": "cưỡi"
+        }
+      ],
+      "correctAnswerId": "86bcac55-3794-4d2b-8606-50f44014c10b",
+      "enAnswers": [
+        {
+          "id": "6a408c7a-123e-4a65-b6c1-92eb4b3902c6",
+          "text": "see (saw - seen)"
+        },
+        {
+          "id": "4d6d1da5-d25b-43b0-bf34-b99841bb7ea8",
+          "text": "ride (rode - ridden)"
+        },
+        {
+          "id": "000fa9b0-91be-4941-b44e-7165a054313e",
+          "text": "think (thought - thought)"
+        },
+        {
+          "id": "e710f70a-d3bc-4a56-9dd1-9adfc0c6576a",
+          "text": "make (made - made)"
+        }
+      ],
+      "correctEnAnswerId": "000fa9b0-91be-4941-b44e-7165a054313e",
+      "hint": "V1: think | V2: thought | V3: thought — Nghĩa: nghĩ"
+    },
+    {
+      "id": "402a4fb5-c909-4acd-8e5d-5560b1a633e1",
+      "stt": 96,
+      "nhan": "Câu 96",
+      "term": "throw (threw - thrown)",
+      "v1": "throw",
+      "v2": "threw",
+      "v3": "thrown",
+      "ipa": "",
+      "definition": "ném",
+      "question": "throw (threw - thrown)",
+      "answers": [
+        {
+          "id": "310d150b-cbce-432f-afb9-9e21ec345316",
+          "text": "nói"
+        },
+        {
+          "id": "cc5f2aad-8551-4eba-99d8-e9e1af1502c3",
+          "text": "ném"
+        },
+        {
+          "id": "4bef1c96-53ee-473d-a974-7a7853524d60",
+          "text": "đi"
+        },
+        {
+          "id": "0a8b4b00-dc08-49ff-b667-2d64aeee5d98",
+          "text": "chọn lựa"
+        }
+      ],
+      "correctAnswerId": "cc5f2aad-8551-4eba-99d8-e9e1af1502c3",
+      "enAnswers": [
+        {
+          "id": "48fadfe3-35bb-4871-a6c3-a65995729884",
+          "text": "go (went - gone)"
+        },
+        {
+          "id": "3ffc471a-de1f-4f9e-8ba8-259763578f97",
+          "text": "throw (threw - thrown)"
+        },
+        {
+          "id": "29cda9ce-b47d-4a6b-ae3d-e2ef67fe3a62",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "585179bd-090d-4133-9a66-f97e08c0666f",
+          "text": "choose (chose - chosen)"
+        }
+      ],
+      "correctEnAnswerId": "3ffc471a-de1f-4f9e-8ba8-259763578f97",
+      "hint": "V1: throw | V2: threw | V3: thrown — Nghĩa: ném"
+    },
+    {
+      "id": "d87b28c6-0c25-4e7d-9899-326725aa89ee",
+      "stt": 97,
+      "nhan": "Câu 97",
+      "term": "understand (understood - understood)",
+      "v1": "understand",
+      "v2": "understood",
+      "v3": "understood",
+      "ipa": "",
+      "definition": "hiểu",
+      "question": "understand (understood - understood)",
+      "answers": [
+        {
+          "id": "0faa9ef2-e422-4a5f-95a8-3e5cd9f880f2",
+          "text": "lấy"
+        },
+        {
+          "id": "3699e7aa-ae1b-40d1-a1e7-492dba05b1b6",
+          "text": "hiểu"
+        },
+        {
+          "id": "73f830af-4607-4fc7-a181-5fefdc779029",
+          "text": "dẫn dắt"
+        },
+        {
+          "id": "d37efe16-4084-4407-9d85-8ddecaea9eb2",
+          "text": "là, thì, bị, ở"
+        }
+      ],
+      "correctAnswerId": "3699e7aa-ae1b-40d1-a1e7-492dba05b1b6",
+      "enAnswers": [
+        {
+          "id": "3bc29886-1ab2-4fdb-9477-e721e847da52",
+          "text": "take (took - taken)"
+        },
+        {
+          "id": "9da14421-0b9d-45ae-a397-fa4867fd4e6e",
+          "text": "be (was/were - been)"
+        },
+        {
+          "id": "722c2625-1d18-483d-a8bb-fcd6c63f2f97",
+          "text": "lead (led - led)"
+        },
+        {
+          "id": "d7d48c12-fe53-41c6-8b0e-07e7e5709fca",
+          "text": "understand (understood - understood)"
+        }
+      ],
+      "correctEnAnswerId": "d7d48c12-fe53-41c6-8b0e-07e7e5709fca",
+      "hint": "V1: understand | V2: understood | V3: understood — Nghĩa: hiểu"
+    },
+    {
+      "id": "1bb35cdd-7783-40b1-a714-633958e64ea6",
+      "stt": 98,
+      "nhan": "Câu 98",
+      "term": "wake (woke - woken)",
+      "v1": "wake",
+      "v2": "woke",
+      "v3": "woken",
+      "ipa": "",
+      "definition": "thức dậy",
+      "question": "wake (woke - woken)",
+      "answers": [
+        {
+          "id": "c90dc89f-bb4c-4c8c-bcc3-66bdba3b8cb3",
+          "text": "thức dậy"
+        },
+        {
+          "id": "0dd0f13a-758c-4d64-a802-c335de5e10a3",
+          "text": "tách ra"
+        },
+        {
+          "id": "1bfa7cc1-95de-4e2b-9b61-b4ba9384d8e2",
+          "text": "mặc, đeo"
+        },
+        {
+          "id": "e204a3ee-1965-4724-9747-8adfb6467bfc",
+          "text": "làm, chế tạo"
+        }
+      ],
+      "correctAnswerId": "c90dc89f-bb4c-4c8c-bcc3-66bdba3b8cb3",
+      "enAnswers": [
+        {
+          "id": "d5afa9c8-258d-4593-95c8-2d5ec5db92f2",
+          "text": "split (split - split)"
+        },
+        {
+          "id": "9ca05c8c-352d-4d39-98cc-2cc2c2e97eea",
+          "text": "wear (wore - worn)"
+        },
+        {
+          "id": "f11ab1ea-34dd-4c55-9c52-99d13d38ce0d",
+          "text": "wake (woke - woken)"
+        },
+        {
+          "id": "871301bb-09ea-4153-ba7e-f56201b46720",
+          "text": "make (made - made)"
+        }
+      ],
+      "correctEnAnswerId": "f11ab1ea-34dd-4c55-9c52-99d13d38ce0d",
+      "hint": "V1: wake | V2: woke | V3: woken — Nghĩa: thức dậy"
+    },
+    {
+      "id": "2429cb5c-eb22-4382-9adf-3fa603575a93",
+      "stt": 99,
+      "nhan": "Câu 99",
+      "term": "wear (wore - worn)",
+      "v1": "wear",
+      "v2": "wore",
+      "v3": "worn",
+      "ipa": "",
+      "definition": "mặc",
+      "question": "wear (wore - worn)",
+      "answers": [
+        {
+          "id": "3db0ab4a-8bfc-45dc-9d3f-5cfc128114dc",
+          "text": "quên"
+        },
+        {
+          "id": "45d355cb-abd3-4c54-9492-60d023a67e4e",
+          "text": "làm, chế tạo"
+        },
+        {
+          "id": "a75b6727-82bc-4b2f-8a2f-992d8fb63528",
+          "text": "có được"
+        },
+        {
+          "id": "06ad8289-b6ca-41a8-9a9e-b6acbb8cdfd1",
+          "text": "mặc"
+        }
+      ],
+      "correctAnswerId": "06ad8289-b6ca-41a8-9a9e-b6acbb8cdfd1",
+      "enAnswers": [
+        {
+          "id": "0f0d26df-3504-4504-abe7-52cb820db614",
+          "text": "make (made - made)"
+        },
+        {
+          "id": "42a78ada-3f9a-4b80-aeba-ac28f9d3c90b",
+          "text": "forget (forgot - forgotten)"
+        },
+        {
+          "id": "6aa7d208-ebe9-44ba-9b69-383a3ea07acf",
+          "text": "get (got - got/gotten)"
+        },
+        {
+          "id": "705f0c7f-b172-4c60-8e4b-19c631e23f03",
+          "text": "wear (wore - worn)"
+        }
+      ],
+      "correctEnAnswerId": "705f0c7f-b172-4c60-8e4b-19c631e23f03",
+      "hint": "V1: wear | V2: wore | V3: worn — Nghĩa: mặc"
+    },
+    {
+      "id": "cc2b013f-0b0f-4e8d-87ee-ee7d482dbea0",
+      "stt": 100,
+      "nhan": "Câu 100",
+      "term": "win (won - won)",
+      "v1": "win",
+      "v2": "won",
+      "v3": "won",
+      "ipa": "",
+      "definition": "thắng",
+      "question": "win (won - won)",
+      "answers": [
+        {
+          "id": "f98cfeb5-6d70-4789-8cec-327da7ffd3c9",
+          "text": "bơi"
+        },
+        {
+          "id": "faa3b7e6-3d40-45f5-aef7-8544c36edccd",
+          "text": "bắn"
+        },
+        {
+          "id": "af2db3c3-dc97-42a2-b1e1-98075d023113",
+          "text": "nói"
+        },
+        {
+          "id": "3c1f36cb-537a-4a2a-9811-61a1a3627fc2",
+          "text": "thắng"
+        }
+      ],
+      "correctAnswerId": "3c1f36cb-537a-4a2a-9811-61a1a3627fc2",
+      "enAnswers": [
+        {
+          "id": "8067cdb5-7df5-433a-ad02-76a1a25070ad",
+          "text": "swim (swam - swum)"
+        },
+        {
+          "id": "3648a0a0-b7bd-4e81-a625-5ea85696bac8",
+          "text": "say (said - said)"
+        },
+        {
+          "id": "ceae12c3-1b04-4d1e-9949-05a0653614b7",
+          "text": "shoot (shot - shot)"
+        },
+        {
+          "id": "14675144-b46d-46d7-897c-59d4e4c818c0",
+          "text": "win (won - won)"
+        }
+      ],
+      "correctEnAnswerId": "14675144-b46d-46d7-897c-59d4e4c818c0",
+      "hint": "V1: win | V2: won | V3: won — Nghĩa: thắng"
+    }
+  ]
+}

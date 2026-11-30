@@ -130,6 +130,7 @@ function App() {
           currentPage={currentPage}
           activeTab={activeTab}
           hasProgress={hasSavedProgress}
+          selectedQuizId={selectedQuizId}
           onNavigate={navigate}
           onTabChange={handleTabChange}
           currentTheme={theme}
