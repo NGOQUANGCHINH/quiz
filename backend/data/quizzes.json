@@ -47,5 +47,13 @@
     "questionCount": 100,
     "category": "english",
     "fileUrl": "english-irregular-verbs.json"
+  },
+  {
+    "id": "english-ed-pronunciation",
+    "title": "Quy tắc phát âm đuôi -ed (/t/, /d/, /ɪd/)",
+    "description": "20 câu trắc nghiệm phát âm đuôi -ed kèm mẹo thần chú 'Khi Sang Sông Phải Chờ Thu Phí'",
+    "questionCount": 20,
+    "category": "english",
+    "fileUrl": "english-ed-pronunciation.json"
   }
 ]

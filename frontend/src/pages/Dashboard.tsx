@@ -258,6 +258,16 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                           <Search size={16} /> Tra bảng
                         </button>
                       )}
+                      {topic.id === 'english-ed-pronunciation' && (
+                        <button 
+                          className="btn btn-outline" 
+                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
+                          title="Xem cẩm nang quy tắc phát âm đuôi -ed"
+                          onClick={() => navigate('ed-rules')}
+                        >
+                          <Sparkles size={16} /> Xem quy tắc
+                        </button>
+                      )}
                     </>
                   ) : (
                     <button 

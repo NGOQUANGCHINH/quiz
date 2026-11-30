@@ -10,7 +10,8 @@ import {
   Home, 
   Menu,
   Languages,
-  Search
+  Search,
+  Sparkles
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -111,6 +112,16 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           isActive: currentPage === 'irregular-verbs',
           onClick: () => handleItemClick(() => {
             onNavigate('irregular-verbs');
+          })
+        },
+        {
+          id: 'ed-rules',
+          label: 'Quy tắc đọc đuôi -ed',
+          desc: 'Mẹo nhớ /t/, /d/, /ɪd/ & thần chú "Khi Sang Sông..."',
+          icon: Sparkles,
+          isActive: currentPage === 'ed-rules',
+          onClick: () => handleItemClick(() => {
+            onNavigate('ed-rules');
           })
         }
       ]

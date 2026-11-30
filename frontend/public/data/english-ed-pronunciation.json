@@ -1,0 +1,568 @@
+{
+  "id": "english-ed-pronunciation",
+  "title": "Quy tắc phát âm đuôi -ed (/t/, /d/, /ɪd/)",
+  "category": "english",
+  "description": "Trắc nghiệm nhận biết quy tắc đọc đuôi -ed kèm mẹo thần chú 'Khi Sang Sông Phải Chờ Thu Phí'",
+  "questions": [
+    {
+      "id": "422ea36f-9373-4a6f-9c20-87ccd6e3e66a",
+      "nhan": "Câu 1",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "wanted",
+      "ipa": "",
+      "definition": "'wanted' phát âm là /ɪd/ (sau âm /t/ - mẹo 'Tiền'). Các từ còn lại 'watched', 'stopped', 'walked' phát âm là /t/ (mẹo 'Chờ', 'Phải', 'Khi').",
+      "answers": [
+        {
+          "id": "417be06d-595a-4629-ac61-a7a61b318e14",
+          "text": "watched"
+        },
+        {
+          "id": "70acdd18-025a-4852-84ad-74b9dc2d30e4",
+          "text": "walked"
+        },
+        {
+          "id": "2156e567-1bf7-432a-9004-af4f855eba24",
+          "text": "stopped"
+        },
+        {
+          "id": "4c8999d2-506c-4506-a6dc-e02032f95ab2",
+          "text": "wanted"
+        }
+      ],
+      "correctAnswerId": "4c8999d2-506c-4506-a6dc-e02032f95ab2",
+      "hint": "'wanted' phát âm là /ɪd/ (sau âm /t/ - mẹo 'Tiền'). Các từ còn lại 'watched', 'stopped', 'walked' phát âm là /t/ (mẹo 'Chờ', 'Phải', 'Khi')."
+    },
+    {
+      "id": "dbb8afeb-f605-4bda-824e-d7ecdd8d71eb",
+      "nhan": "Câu 2",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "laughed",
+      "ipa": "",
+      "definition": "'laughed' có tận cùng là 'gh' phát âm là /f/ nên thêm -ed đọc là /t/ (mẹo 'Phí'). Các từ còn lại đọc là /d/ (âm hữu thanh/nguyên âm).",
+      "answers": [
+        {
+          "id": "6e80274b-9153-4d86-a345-45859db51745",
+          "text": "loved"
+        },
+        {
+          "id": "ac3a7581-b36d-4636-9085-f9079ec07563",
+          "text": "played"
+        },
+        {
+          "id": "fec2dcc4-ce78-478b-a8b9-88bd7739a38e",
+          "text": "laughed"
+        },
+        {
+          "id": "9120e867-5154-491c-a62f-f6452d5d576b",
+          "text": "cleaned"
+        }
+      ],
+      "correctAnswerId": "fec2dcc4-ce78-478b-a8b9-88bd7739a38e",
+      "hint": "'laughed' có tận cùng là 'gh' phát âm là /f/ nên thêm -ed đọc là /t/ (mẹo 'Phí'). Các từ còn lại đọc là /d/ (âm hữu thanh/nguyên âm)."
+    },
+    {
+      "id": "ff4af71a-a446-4047-9d1a-3d84fcf75b65",
+      "nhan": "Câu 3",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "kissed",
+      "ipa": "",
+      "definition": "'kissed' tận cùng là 'ss' phát âm là /s/ nên -ed đọc là /t/ (mẹo 'Sang'). Các từ còn lại tận cùng bằng /t/, /d/ đọc là /ɪd/ (mẹo 'Tiền Đô').",
+      "answers": [
+        {
+          "id": "443257e7-17c6-419f-bf4b-33845ede782f",
+          "text": "waited"
+        },
+        {
+          "id": "0d129feb-d1bc-4b20-904b-3387513efacd",
+          "text": "decided"
+        },
+        {
+          "id": "88536c53-13bb-473e-a54a-f02b1c6852b0",
+          "text": "invited"
+        },
+        {
+          "id": "5436fcf2-bd7b-4302-9887-1a627052a622",
+          "text": "kissed"
+        }
+      ],
+      "correctAnswerId": "5436fcf2-bd7b-4302-9887-1a627052a622",
+      "hint": "'kissed' tận cùng là 'ss' phát âm là /s/ nên -ed đọc là /t/ (mẹo 'Sang'). Các từ còn lại tận cùng bằng /t/, /d/ đọc là /ɪd/ (mẹo 'Tiền Đô')."
+    },
+    {
+      "id": "792ba2de-ebb2-4218-bbcc-1fef5b28114b",
+      "nhan": "Câu 4",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "opened",
+      "ipa": "",
+      "definition": "'opened' phát âm là /d/ (âm hữu thanh /n/). Các từ 'cooked', 'booked', 'looked' tận cùng bằng 'k' (/k/) nên đọc là /t/ (mẹo 'Khi').",
+      "answers": [
+        {
+          "id": "bb95ebd5-44b4-43af-bac0-1c78f141fe71",
+          "text": "booked"
+        },
+        {
+          "id": "7243178d-e348-4288-a66b-67e996a4242d",
+          "text": "opened"
+        },
+        {
+          "id": "6f814c3e-0831-4ba3-8514-2955a4321353",
+          "text": "cooked"
+        },
+        {
+          "id": "a1914815-eb63-469c-ae39-8e97df55e04c",
+          "text": "looked"
+        }
+      ],
+      "correctAnswerId": "7243178d-e348-4288-a66b-67e996a4242d",
+      "hint": "'opened' phát âm là /d/ (âm hữu thanh /n/). Các từ 'cooked', 'booked', 'looked' tận cùng bằng 'k' (/k/) nên đọc là /t/ (mẹo 'Khi')."
+    },
+    {
+      "id": "0ecce558-debb-4316-8d0a-646d99a8b593",
+      "nhan": "Câu 5",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "lived",
+      "ipa": "",
+      "definition": "'lived' tận cùng bằng âm hữu thanh /v/ nên -ed đọc là /d/. Các từ 'wished', 'washed', 'brushed' tận cùng là 'sh' (/ʃ/) đọc là /t/ (mẹo 'Sông').",
+      "answers": [
+        {
+          "id": "2e6a33df-bdf1-4bc8-90a6-0bcf2a9e89d4",
+          "text": "washed"
+        },
+        {
+          "id": "daad481a-ba55-40bd-9e50-d8387d0b57bf",
+          "text": "lived"
+        },
+        {
+          "id": "acf12083-ab64-409c-b8c3-679b74beba37",
+          "text": "brushed"
+        },
+        {
+          "id": "b3d23fcd-b902-47ee-afea-483f91a6aaef",
+          "text": "wished"
+        }
+      ],
+      "correctAnswerId": "daad481a-ba55-40bd-9e50-d8387d0b57bf",
+      "hint": "'lived' tận cùng bằng âm hữu thanh /v/ nên -ed đọc là /d/. Các từ 'wished', 'washed', 'brushed' tận cùng là 'sh' (/ʃ/) đọc là /t/ (mẹo 'Sông')."
+    },
+    {
+      "id": "a9921b0c-82c0-4b4b-8db2-31eb5e8fee36",
+      "nhan": "Câu 6",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "needed",
+      "ipa": "",
+      "definition": "'needed' tận cùng bằng âm /d/ nên -ed phát âm là /ɪd/ (mẹo 'Đô'). Các từ còn lại tận cùng bằng 'p' (/p/) nên phát âm là /t/ (mẹo 'Phải').",
+      "answers": [
+        {
+          "id": "681928e1-bdeb-41a0-93cb-33f4aa88233c",
+          "text": "helped"
+        },
+        {
+          "id": "0ec805db-0646-4659-ad71-aa8659f8a593",
+          "text": "needed"
+        },
+        {
+          "id": "e192d370-c596-4228-85de-88125f95d764",
+          "text": "hoped"
+        },
+        {
+          "id": "3945d308-43aa-477c-b46b-728d0a09bfc0",
+          "text": "dropped"
+        }
+      ],
+      "correctAnswerId": "0ec805db-0646-4659-ad71-aa8659f8a593",
+      "hint": "'needed' tận cùng bằng âm /d/ nên -ed phát âm là /ɪd/ (mẹo 'Đô'). Các từ còn lại tận cùng bằng 'p' (/p/) nên phát âm là /t/ (mẹo 'Phải')."
+    },
+    {
+      "id": "4f40cb26-81ab-485a-b26b-9b502e653235",
+      "nhan": "Câu 7",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "called",
+      "ipa": "",
+      "definition": "'called' tận cùng bằng âm /l/ nên phát âm là /d/. 'fixed' (/ks/), 'danced' (/s/), 'passed' (/s/) đều là âm vô thanh đọc là /t/ (mẹo 'Sang').",
+      "answers": [
+        {
+          "id": "92463b1e-be1a-4f78-a545-47f87536fd59",
+          "text": "called"
+        },
+        {
+          "id": "a5dfa873-bffb-4c97-8672-3627a066ed89",
+          "text": "danced"
+        },
+        {
+          "id": "46316380-6217-4aa9-8df8-a2157b61750a",
+          "text": "passed"
+        },
+        {
+          "id": "b61bf699-68a1-4b05-a3c6-445d2d55bba6",
+          "text": "fixed"
+        }
+      ],
+      "correctAnswerId": "92463b1e-be1a-4f78-a545-47f87536fd59",
+      "hint": "'called' tận cùng bằng âm /l/ nên phát âm là /d/. 'fixed' (/ks/), 'danced' (/s/), 'passed' (/s/) đều là âm vô thanh đọc là /t/ (mẹo 'Sang')."
+    },
+    {
+      "id": "fbd1315e-ae00-41e5-8203-21582a90ba89",
+      "nhan": "Câu 8",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "matched",
+      "ipa": "",
+      "definition": "'matched' tận cùng bằng 'ch' (/tʃ/) nên đọc là /t/ (mẹo 'Chờ'). Ba từ còn lại phát âm là /d/ (âm hữu thanh).",
+      "answers": [
+        {
+          "id": "2c56d89d-e047-45dd-88a5-edad728d6a77",
+          "text": "matched"
+        },
+        {
+          "id": "479f5702-f0de-4cdc-9213-d02955452fe1",
+          "text": "smiled"
+        },
+        {
+          "id": "3badefe9-b8b8-46b9-a747-37d719db22f0",
+          "text": "rained"
+        },
+        {
+          "id": "7000e793-0354-467c-bb39-f265948cb692",
+          "text": "learned"
+        }
+      ],
+      "correctAnswerId": "2c56d89d-e047-45dd-88a5-edad728d6a77",
+      "hint": "'matched' tận cùng bằng 'ch' (/tʃ/) nên đọc là /t/ (mẹo 'Chờ'). Ba từ còn lại phát âm là /d/ (âm hữu thanh)."
+    },
+    {
+      "id": "aa520c47-4792-40b9-8e51-3e4a165c8cc8",
+      "nhan": "Câu 9",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại (Lưu ý ngoại lệ):",
+      "term": "naked",
+      "ipa": "",
+      "definition": "'naked' là tính từ ngoại lệ đặc biệt, đuôi -ed luôn phát âm là /ɪd/ (/ˈneɪkɪd/). Các từ còn lại đọc là /t/.",
+      "answers": [
+        {
+          "id": "7a89bb17-e67c-468b-bc7c-9253461957fb",
+          "text": "naked"
+        },
+        {
+          "id": "04b9131e-8b4c-477a-a064-0c364f5d2f62",
+          "text": "kicked"
+        },
+        {
+          "id": "6bccff8e-3312-455e-80c0-92cf7e95c47d",
+          "text": "worked"
+        },
+        {
+          "id": "d12a445b-3d22-460b-931e-efe23bc6e70f",
+          "text": "stopped"
+        }
+      ],
+      "correctAnswerId": "7a89bb17-e67c-468b-bc7c-9253461957fb",
+      "hint": "'naked' là tính từ ngoại lệ đặc biệt, đuôi -ed luôn phát âm là /ɪd/ (/ˈneɪkɪd/). Các từ còn lại đọc là /t/."
+    },
+    {
+      "id": "6eeb67bc-e0c8-4aca-a374-05996d283d76",
+      "nhan": "Câu 10",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại (Lưu ý ngoại lệ):",
+      "term": "wicked",
+      "ipa": "",
+      "definition": "'wicked' là tính từ ngoại lệ, đuôi -ed luôn đọc là /ɪd/ (/ˈwɪkɪd/ - độc ác). Các từ còn lại đọc là /t/.",
+      "answers": [
+        {
+          "id": "e20d7028-6930-471c-8570-1dd59d32c7a9",
+          "text": "helped"
+        },
+        {
+          "id": "9c3f0c3c-d451-479f-9a25-3be250a04709",
+          "text": "laughed"
+        },
+        {
+          "id": "c602c425-4e13-4b67-b0fa-13f6ce4a984f",
+          "text": "wicked"
+        },
+        {
+          "id": "df279ae3-a516-4b12-be6c-44f3928da294",
+          "text": "kissed"
+        }
+      ],
+      "correctAnswerId": "c602c425-4e13-4b67-b0fa-13f6ce4a984f",
+      "hint": "'wicked' là tính từ ngoại lệ, đuôi -ed luôn đọc là /ɪd/ (/ˈwɪkɪd/ - độc ác). Các từ còn lại đọc là /t/."
+    },
+    {
+      "id": "b96ebba0-19ee-4e48-b2f4-6229a26e8b45",
+      "nhan": "Câu 11",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "worked",
+      "ipa": "",
+      "definition": "'worked' phát âm là /t/ (sau âm /k/ - mẹo 'Khi'). Ba từ còn lại tận cùng bằng /t/, /d/ phát âm là /ɪd/ (mẹo 'Tiền Đô').",
+      "answers": [
+        {
+          "id": "cbecef75-fe10-4254-a948-49f61d195f0b",
+          "text": "started"
+        },
+        {
+          "id": "7cfb171d-5918-42d9-b79b-42255403dfaa",
+          "text": "worked"
+        },
+        {
+          "id": "260e1024-1c9c-49cd-97aa-cc1e0c377931",
+          "text": "ended"
+        },
+        {
+          "id": "86829a2a-4009-41d5-b8fc-b7fd9e2bc7bf",
+          "text": "visited"
+        }
+      ],
+      "correctAnswerId": "7cfb171d-5918-42d9-b79b-42255403dfaa",
+      "hint": "'worked' phát âm là /t/ (sau âm /k/ - mẹo 'Khi'). Ba từ còn lại tận cùng bằng /t/, /d/ phát âm là /ɪd/ (mẹo 'Tiền Đô')."
+    },
+    {
+      "id": "9fd721af-4858-45ce-890f-29ccb9856e86",
+      "nhan": "Câu 12",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "coughed",
+      "ipa": "",
+      "definition": "'coughed' có 'gh' đọc là /f/ nên đuôi -ed đọc là /t/ (mẹo 'Phí'). Các từ còn lại tận cùng bằng nguyên âm và phụ âm hữu thanh nên đọc là /d/.",
+      "answers": [
+        {
+          "id": "7118f4d9-aeaf-430b-84b7-eb1b2c5c9642",
+          "text": "coughed"
+        },
+        {
+          "id": "c7a5454f-60d5-4586-ac21-b0e4b2667d15",
+          "text": "enjoyed"
+        },
+        {
+          "id": "6619e935-c0c9-423f-a33a-3401b779ef16",
+          "text": "followed"
+        },
+        {
+          "id": "3bb7b3e1-1692-4007-b218-ab34c0736b34",
+          "text": "arrived"
+        }
+      ],
+      "correctAnswerId": "7118f4d9-aeaf-430b-84b7-eb1b2c5c9642",
+      "hint": "'coughed' có 'gh' đọc là /f/ nên đuôi -ed đọc là /t/ (mẹo 'Phí'). Các từ còn lại tận cùng bằng nguyên âm và phụ âm hữu thanh nên đọc là /d/."
+    },
+    {
+      "id": "098cf157-09ff-4a55-8ea8-e226b0ad749b",
+      "nhan": "Câu 13",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "pleased",
+      "ipa": "",
+      "definition": "'pleased' có chữ 's' phát âm là /z/ (hữu thanh) nên -ed đọc là /d/. 'missed' (/s/), 'promised' (/s/), 'hoped' (/p/) đọc là /t/.",
+      "answers": [
+        {
+          "id": "7e917e5c-92cd-4c35-8de0-1e9cef46da6e",
+          "text": "promised"
+        },
+        {
+          "id": "8f6207fc-5ffa-4870-85dc-80a625fdf04c",
+          "text": "pleased"
+        },
+        {
+          "id": "8cf653c0-0152-4d38-b0ba-c14ea334439f",
+          "text": "hoped"
+        },
+        {
+          "id": "307e9f8e-5c7c-4c63-943d-f216987e6696",
+          "text": "missed"
+        }
+      ],
+      "correctAnswerId": "8f6207fc-5ffa-4870-85dc-80a625fdf04c",
+      "hint": "'pleased' có chữ 's' phát âm là /z/ (hữu thanh) nên -ed đọc là /d/. 'missed' (/s/), 'promised' (/s/), 'hoped' (/p/) đọc là /t/."
+    },
+    {
+      "id": "15112c03-9553-4bbb-8129-9d31c25cabdb",
+      "nhan": "Câu 14",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "beloved",
+      "ipa": "",
+      "definition": "'beloved' là tính từ đặc biệt có đuôi -ed phát âm là /ɪd/ (/bɪˈlʌvɪd/). Động từ 'loved', 'moved', 'believed' phát âm là /d/.",
+      "answers": [
+        {
+          "id": "5f0e8db3-ed67-4bf2-8adc-3df6544ab21b",
+          "text": "beloved"
+        },
+        {
+          "id": "9257809b-a1cd-42fd-95fb-1501f87447c1",
+          "text": "moved"
+        },
+        {
+          "id": "5589aa0a-1f56-418e-96ae-5e9a6d4f8894",
+          "text": "loved"
+        },
+        {
+          "id": "2a7fa0a2-b125-43a8-b678-8d18b13a19b5",
+          "text": "believed"
+        }
+      ],
+      "correctAnswerId": "5f0e8db3-ed67-4bf2-8adc-3df6544ab21b",
+      "hint": "'beloved' là tính từ đặc biệt có đuôi -ed phát âm là /ɪd/ (/bɪˈlʌvɪd/). Động từ 'loved', 'moved', 'believed' phát âm là /d/."
+    },
+    {
+      "id": "b0d54faf-8d29-4cb3-b6a1-c7b52992f255",
+      "nhan": "Câu 15",
+      "question": "Chọn từ có đuôi -ed phát âm khác với các từ còn lại:",
+      "term": "closed",
+      "ipa": "",
+      "definition": "'closed' có chữ 's' phát âm là /z/ nên -ed đọc là /d/. Ba từ còn lại tận cùng là /t/ nên -ed đọc là /ɪd/.",
+      "answers": [
+        {
+          "id": "cba24e95-2d61-40fd-903a-ac86c7c4968b",
+          "text": "planted"
+        },
+        {
+          "id": "f1fae838-32d5-45e5-8859-c3c070f28843",
+          "text": "invited"
+        },
+        {
+          "id": "b7a1eb5b-1b3c-4c42-88d2-ffbd9119de88",
+          "text": "shouted"
+        },
+        {
+          "id": "a4027d64-10a4-4f61-8aae-848137005649",
+          "text": "closed"
+        }
+      ],
+      "correctAnswerId": "a4027d64-10a4-4f61-8aae-848137005649",
+      "hint": "'closed' có chữ 's' phát âm là /z/ nên -ed đọc là /d/. Ba từ còn lại tận cùng là /t/ nên -ed đọc là /ɪd/."
+    },
+    {
+      "id": "42e6d948-82ee-4230-8564-c99ac27160e1",
+      "nhan": "Câu 16",
+      "question": "Đuôi -ed được phát âm là /ɪd/ khi động từ nguyên mẫu tận cùng bằng âm nào?",
+      "term": "/t/ và /d/ (Mẹo: Tiền Đô)",
+      "ipa": "",
+      "definition": "Đuôi -ed phát âm là /ɪd/ khi âm cuối của từ là /t/ hoặc /d/ (Ví dụ: want -> wanted, need -> needed).",
+      "answers": [
+        {
+          "id": "430faf70-02d3-4e9c-a383-2b5e6a3c616a",
+          "text": "/k/, /p/, /f/, /s/"
+        },
+        {
+          "id": "75b49156-ae43-4849-b71d-ab595effc704",
+          "text": "Tất cả các nguyên âm"
+        },
+        {
+          "id": "88aadd1f-361d-48bd-8bf1-0309a3dc3694",
+          "text": "/t/ và /d/ (Mẹo: Tiền Đô)"
+        },
+        {
+          "id": "de6bb6ce-3888-49b2-87b2-c197b87173bd",
+          "text": "/b/, /v/, /z/, /m/"
+        }
+      ],
+      "correctAnswerId": "88aadd1f-361d-48bd-8bf1-0309a3dc3694",
+      "hint": "Đuôi -ed phát âm là /ɪd/ khi âm cuối của từ là /t/ hoặc /d/ (Ví dụ: want -> wanted, need -> needed)."
+    },
+    {
+      "id": "4c2b9682-6a4e-449e-b51c-598259d2ba40",
+      "nhan": "Câu 17",
+      "question": "Câu thần chú 'Khi Sang Sông Phải Chờ Thu Phí' giúp ghi nhớ các âm đi với cách đọc đuôi -ed nào?",
+      "term": "Phát âm là /t/",
+      "ipa": "",
+      "definition": "'Khi (K) Sang (S/X) Sông (SH) Phải (P) Chờ (CH) Thu (TH) Phí (F/GH)' là câu thần chú ghi nhớ các âm vô thanh, khi thêm -ed sẽ phát âm là /t/.",
+      "answers": [
+        {
+          "id": "1cd8ca6d-676d-4c9f-8e45-05d754f2e1e4",
+          "text": "Phát âm là /d/"
+        },
+        {
+          "id": "bb175007-97d2-433c-9c43-ac6388ef9b4d",
+          "text": "Phát âm là /t/"
+        },
+        {
+          "id": "ed7d3214-fd36-4858-9100-65d3c31145b5",
+          "text": "Phát âm là /ɪd/"
+        },
+        {
+          "id": "8d441c54-d623-4149-96ac-d7b0ef22e601",
+          "text": "Âm câm không đọc"
+        }
+      ],
+      "correctAnswerId": "bb175007-97d2-433c-9c43-ac6388ef9b4d",
+      "hint": "'Khi (K) Sang (S/X) Sông (SH) Phải (P) Chờ (CH) Thu (TH) Phí (F/GH)' là câu thần chú ghi nhớ các âm vô thanh, khi thêm -ed sẽ phát âm là /t/."
+    },
+    {
+      "id": "adc3c282-b4d0-4330-b0af-343c72e78f5e",
+      "nhan": "Câu 18",
+      "question": "Động từ 'kiss' khi thêm đuôi -ed ('kissed') được phát âm là:",
+      "term": "/t/ (vì tận cùng là âm vô thanh /s/ - 'Sang')",
+      "ipa": "",
+      "definition": "'kiss' tận cùng là âm vô thanh /s/ (mẹo 'Sang'), do đó 'kissed' phát âm là /kɪst/ với đuôi /t/.",
+      "answers": [
+        {
+          "id": "a2fec3ba-885c-43d7-8766-5ef2ac11e539",
+          "text": "/t/ (vì tận cùng là âm vô thanh /s/ - 'Sang')"
+        },
+        {
+          "id": "6b487c10-f2e8-469e-8e0f-d8f3b378d470",
+          "text": "/d/"
+        },
+        {
+          "id": "35643cda-daf3-4e50-9ffc-126fac919c9c",
+          "text": "/ɪd/"
+        },
+        {
+          "id": "5d9e9bf2-d140-4955-bff6-153ac1568a59",
+          "text": "/z/"
+        }
+      ],
+      "correctAnswerId": "a2fec3ba-885c-43d7-8766-5ef2ac11e539",
+      "hint": "'kiss' tận cùng là âm vô thanh /s/ (mẹo 'Sang'), do đó 'kissed' phát âm là /kɪst/ với đuôi /t/."
+    },
+    {
+      "id": "dadbd2b8-b1d2-46e0-acfa-9fa203673a19",
+      "nhan": "Câu 19",
+      "question": "Động từ 'decide' khi thêm đuôi -ed ('decided') được phát âm là:",
+      "term": "/ɪd/ (vì tận cùng là âm /d/ - 'Đô')",
+      "ipa": "",
+      "definition": "'decide' có âm tận cùng là /d/ (chữ 'e' câm), do đó thêm -ed sẽ đọc là /dɪˈsaɪdɪd/ với đuôi /ɪd/.",
+      "answers": [
+        {
+          "id": "be349a82-3284-450b-a1ad-021eba5812fd",
+          "text": "/ɪd/ (vì tận cùng là âm /d/ - 'Đô')"
+        },
+        {
+          "id": "8cd8ed75-3699-40d1-9355-2048559e8415",
+          "text": "/st/"
+        },
+        {
+          "id": "657039d2-5aa9-4456-8b07-fce1d5c2927c",
+          "text": "/t/"
+        },
+        {
+          "id": "4d8f7ea4-29c2-40cf-9173-4aaed282d6f1",
+          "text": "/d/"
+        }
+      ],
+      "correctAnswerId": "be349a82-3284-450b-a1ad-021eba5812fd",
+      "hint": "'decide' có âm tận cùng là /d/ (chữ 'e' câm), do đó thêm -ed sẽ đọc là /dɪˈsaɪdɪd/ với đuôi /ɪd/."
+    },
+    {
+      "id": "7b1d720e-fd3e-4f50-a0b3-51cd80c44e95",
+      "nhan": "Câu 20",
+      "question": "Động từ 'play' khi thêm đuôi -ed ('played') được phát âm là:",
+      "term": "/d/ (vì tận cùng là nguyên âm /eɪ/ - trường hợp còn lại)",
+      "ipa": "",
+      "definition": "'play' tận cùng bằng nguyên âm đôi /eɪ/ (âm hữu thanh), không thuộc nhóm 'Tiền Đô' hay 'Khi Sang Sông...', do đó phát âm là /pleɪd/ với đuôi /d/.",
+      "answers": [
+        {
+          "id": "4faba0f9-d9aa-4989-8bfa-17a120ae4107",
+          "text": "/t/"
+        },
+        {
+          "id": "d964b8ec-6519-410f-b0a2-51ef569a527b",
+          "text": "/d/ (vì tận cùng là nguyên âm /eɪ/ - trường hợp còn lại)"
+        },
+        {
+          "id": "8b288742-3500-4d2a-881c-f322000390f4",
+          "text": "/ɪd/"
+        },
+        {
+          "id": "e304c5e4-2a6d-48aa-9552-39fc9f881dc4",
+          "text": "/ed/"
+        }
+      ],
+      "correctAnswerId": "d964b8ec-6519-410f-b0a2-51ef569a527b",
+      "hint": "'play' tận cùng bằng nguyên âm đôi /eɪ/ (âm hữu thanh), không thuộc nhóm 'Tiền Đô' hay 'Khi Sang Sông...', do đó phát âm là /pleɪd/ với đuôi /d/."
+    }
+  ]
+}
