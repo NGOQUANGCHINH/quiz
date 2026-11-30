@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, Search, Clock } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock } from 'lucide-react';
 
 interface Props {
   navigate: (page: string, params?: any) => void;
@@ -9,42 +9,10 @@ interface Props {
   onTabChange?: (tab: 'materials' | 'english') => void;
 }
 
-const defaultEnglishTopics: QuizSummary[] = [
-  {
-    id: 'english-toeic-vocab',
-    title: '3000 Từ vựng TOEIC Thông dụng & Cốt lõi',
-    description: 'Từ vựng theo chủ đề kinh doanh, công sở kèm phiên âm IPA & câu ví dụ minh họa.',
-    questionCount: 0,
-    category: 'english',
-  },
-  {
-    id: 'english-grammar-essential',
-    title: 'Ngữ pháp Tiếng Anh Trọng tâm & Bảng thì',
-    description: 'Tổng hợp 12 thì cơ bản, câu bị động, câu điều kiện, mệnh đề quan hệ & công thức.',
-    questionCount: 0,
-    category: 'english',
-  },
-  {
-    id: 'english-reading-comprehension',
-    title: 'Luyện đọc hiểu Comprehension (Passages)',
-    description: 'Bài đọc ngắn - trung bình kèm các câu hỏi tìm ý chính và suy luận ngữ cảnh.',
-    questionCount: 0,
-    category: 'english',
-  },
-  {
-    id: 'english-phrasal-verbs',
-    title: 'Cụm động từ & Idioms thường gặp (Phrasal Verbs)',
-    description: 'Các cụm từ hay xuất hiện trong giao tiếp và đề thi kèm mẹo nhớ nhanh.',
-    questionCount: 0,
-    category: 'english',
-  }
-];
-
 export default function Dashboard({ navigate, activeTab: propActiveTab }: Props) {
   const [quizzes, setQuizzes] = useState<QuizSummary[]>([]);
   const [progressList, setProgressList] = useState<ProgressData[]>([]);
   const [loading, setLoading] = useState(true);
-  const [selectedTopicInfo, setSelectedTopicInfo] = useState<QuizSummary | null>(null);
   const [deleteConfirmId, setDeleteConfirmId] = useState<string | null>(null);
   const deleteConfirmBtnRef = React.useRef<HTMLButtonElement>(null);
   const [internalTab] = useState<'materials' | 'english'>(() => {
@@ -105,41 +73,32 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         e.preventDefault();
-        setSelectedTopicInfo(null);
         setDeleteConfirmId(null);
       } else if (e.key === 'Enter') {
         if (deleteConfirmId) {
           e.preventDefault();
           confirmDelete();
-        } else if (selectedTopicInfo) {
-          e.preventDefault();
-          setSelectedTopicInfo(null);
         }
       }
     };
 
-    if (selectedTopicInfo || deleteConfirmId) {
+    if (deleteConfirmId) {
       window.addEventListener('keydown', handleKeyDown);
       return () => window.removeEventListener('keydown', handleKeyDown);
     }
-  }, [selectedTopicInfo, deleteConfirmId]);
+  }, [deleteConfirmId]);
 
   if (loading) return <div>Đang tải dữ liệu...</div>;
 
   // Filter quizzes according to active tab
   const materialQuizzes = quizzes.filter(q => q.category !== 'english');
-  const englishQuizzesFromApi = quizzes.filter(q => q.category === 'english');
-  const englishDisplayList = [
-    ...englishQuizzesFromApi,
-    ...defaultEnglishTopics.filter(dt => !englishQuizzesFromApi.some(eq => eq.id === dt.id))
-  ];
+  const englishDisplayList = quizzes.filter(q => q.category === 'english');
 
   // Helper to determine if a quiz belongs to English tab
   const isEnglishQuiz = (quizId: string, title?: string): boolean => {
     if (quizId.startsWith('english-')) return true;
     const found = quizzes.find(q => q.id === quizId);
     if (found && found.category === 'english') return true;
-    if (defaultEnglishTopics.some(t => t.id === quizId)) return true;
     const lowerTitle = (title || '').toLowerCase();
     return lowerTitle.includes('tiếng anh') || 
            lowerTitle.includes('english') || 
@@ -312,87 +271,13 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                         </button>
                       )}
                     </>
-                  ) : (
-                    <button 
-                      className="btn btn-neutral" 
-                      style={{ flex: 1, color: 'var(--text-secondary)', whiteSpace: 'nowrap', padding: '0.65rem 1rem' }}
-                      onClick={() => setSelectedTopicInfo(topic)}
-                    >
-                      <FolderPlus size={16} /> Sẵn sàng nạp dữ liệu
-                    </button>
-                  )}
+                  ) : null}
                 </div>
               </div>
             ))}
           </div>
         )}
       </div>
-
-      {/* Modal / Popover thông tin chủ đề tiếng Anh */}
-      {selectedTopicInfo && (
-        <div className="modal-overlay" onClick={() => setSelectedTopicInfo(null)}>
-          <div className="modal-content" onClick={e => e.stopPropagation()}>
-            <div className="modal-header">
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
-                <Sparkles size={20} color="#6366f1" />
-                <h3 style={{ margin: 0, fontSize: '1.15rem' }}>Thông tin chủ đề</h3>
-              </div>
-              <button 
-                className="modal-close-btn" 
-                onClick={() => setSelectedTopicInfo(null)}
-                title="Đóng"
-              >
-                <X size={20} />
-              </button>
-            </div>
-            
-            <div className="modal-body">
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem', flexWrap: 'wrap' }}>
-                <h4 style={{ margin: 0, fontSize: '1.15rem', color: 'var(--text-primary)' }}>
-                  {selectedTopicInfo.title}
-                </h4>
-                <span className="badge-pill badge-english">Tiếng Anh</span>
-              </div>
-
-              {selectedTopicInfo.description && (
-                <p style={{ color: 'var(--text-secondary)', marginBottom: '1.25rem', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                  {selectedTopicInfo.description}
-                </p>
-              )}
-
-              <div style={{
-                backgroundColor: 'var(--neutral-bg)',
-                border: '1px solid var(--border-color)',
-                borderRadius: '0.75rem',
-                padding: '1.2rem',
-                marginBottom: '0.5rem'
-              }}>
-                <p style={{ fontWeight: 600, margin: '0 0 0.5rem 0', display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-primary)' }}>
-                  <Info size={16} color="#6366f1" /> Khung tài liệu đang chờ nạp câu hỏi
-                </p>
-                <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', margin: '0 0 0.75rem 0' }}>
-                  Chủ đề này hiện chưa có câu hỏi. Khi bạn về nhà mở máy tính, bạn chỉ cần:
-                </p>
-                <ol style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', paddingLeft: '1.25rem', margin: 0, lineHeight: 1.7 }}>
-                  <li>Tạo file dữ liệu <code>.json</code> trong thư mục <code>frontend/public/data/</code></li>
-                  <li>Điền danh sách câu hỏi hoặc từ vựng vào file</li>
-                  <li>Gõ <code>git push</code> lên GitHub là bạn có thể mở điện thoại học ngay ở bất cứ đâu!</li>
-                </ol>
-              </div>
-            </div>
-
-            <div className="modal-footer">
-              <button 
-                className="btn btn-primary" 
-                style={{ width: '100%' }}
-                onClick={() => setSelectedTopicInfo(null)}
-              >
-                Đã hiểu
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Modal xác nhận xóa bài làm dở */}
       {deleteConfirmId && (
