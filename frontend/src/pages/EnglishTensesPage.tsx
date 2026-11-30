@@ -1138,7 +1138,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                     >
                       <div>
                         {/* Huy hiệu loại thì */}
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', minHeight: '1.8rem' }}>
                           <span style={{ 
                             fontSize: '0.75rem', 
                             fontWeight: 700, 
@@ -1171,12 +1171,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
                           </div>
                         </div>
 
-                        {/* Tiêu đề thì */}
-                        <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
-                          {tense.nameVi}
-                        </h3>
-                        <div style={{ fontSize: '0.88rem', color: table.color, fontWeight: 600, marginBottom: '0.85rem' }}>
-                          {tense.nameEn}
+                        {/* Tiêu đề thì đồng đều chiều cao tuyệt đối */}
+                        <div style={{ minHeight: '4.75rem', marginBottom: '0.75rem', display: 'flex', flexDirection: 'column', justifyContent: 'flex-start' }}>
+                          <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0', lineHeight: 1.3 }}>
+                            {tense.nameVi}
+                          </h3>
+                          <div style={{ fontSize: '0.86rem', color: table.color, fontWeight: 600, lineHeight: 1.25 }}>
+                            {tense.nameEn}
+                          </div>
                         </div>
 
                         {/* Điểm nhấn khi khớp từ khóa tìm kiếm */}
@@ -1201,18 +1203,22 @@ export default function EnglishTensesPage({ navigate }: Props) {
                           </div>
                         )}
 
-                        {/* Hộp tóm tắt công thức chính */}
+                        {/* Hộp tóm tắt công thức chính căn đều chiều cao ngang bằng nhau */}
                         <div style={{ 
                           backgroundColor: 'var(--neutral-bg)', 
-                          padding: '0.65rem 0.85rem', 
+                          padding: '0.75rem 0.85rem', 
                           borderRadius: '0.55rem', 
                           marginBottom: '1.25rem',
-                          border: '1px solid var(--border-color)'
+                          border: '1px solid var(--border-color)',
+                          minHeight: '4.75rem',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          justifyContent: 'center'
                         }}>
                           <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: 600, marginBottom: '0.25rem' }}>
                             Công thức cốt lõi:
                           </div>
-                          <code style={{ fontSize: '0.95rem', fontWeight: 700, color: table.color, fontFamily: 'monospace' }}>
+                          <code style={{ fontSize: '0.96rem', fontWeight: 700, color: table.color, fontFamily: 'monospace' }}>
                             {tense.shortFormula}
                           </code>
                         </div>
