@@ -134,9 +134,9 @@ export default function IrregularVerbsTable({ navigate }: Props) {
 
   // Helper to categorize verb forms
   const isSameAll = (v: VerbItem) => v.v1 === v.v2 && v.v2 === v.v3;
-  const isV2EqualsV3 = (v: VerbItem) => v.v2 === v.v3 && v.v1 !== v.v2;
+  const isV2EqualsV3 = (v: VerbItem) => (v.v2 === v.v3 || v.v3.startsWith(v.v2)) && v.v1 !== v.v2;
   const isV1EqualsV3 = (v: VerbItem) => v.v1 === v.v3 && v.v1 !== v.v2;
-  const isDiffAll = (v: VerbItem) => v.v1 !== v.v2 && v.v2 !== v.v3 && v.v1 !== v.v3;
+  const isDiffAll = (v: VerbItem) => !isSameAll(v) && !isV2EqualsV3(v) && !isV1EqualsV3(v);
 
   // Filter verbs based on search query and category
   const filteredVerbs = useMemo(() => {
