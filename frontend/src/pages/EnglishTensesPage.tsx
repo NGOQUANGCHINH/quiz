@@ -1,6 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { 
-  Clock, 
   Search, 
   Play, 
   Volume2, 
@@ -999,20 +998,8 @@ export default function EnglishTensesPage({ navigate }: Props) {
 
   return (
     <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', paddingBottom: '3.5rem' }}>
-      {/* Header Banner Tra Cứu Lý Thuyết (Đã bỏ nút luyện tập) */}
-      <div className="card" style={{ marginBottom: '1.75rem', padding: '1.5rem' }}>
-        <div style={{ marginBottom: '1rem' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.88rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.35rem' }}>
-            <Clock size={16} /> CẨM NANG NGỮ PHÁP TIẾNG ANH
-          </div>
-          <h1 style={{ fontSize: '1.85rem', fontWeight: 900, margin: '0 0 0.45rem 0', color: 'var(--text-primary)' }}>
-            12 Thì trong Tiếng Anh (English Tenses)
-          </h1>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.96rem', margin: 0, lineHeight: 1.6, maxWidth: '950px' }}>
-            Hệ thống toàn bộ 12 thì tiếng Anh. Tra cứu nhanh theo <strong>Dấu hiệu nhận biết</strong> (yesterday, since, ago, by the time...), <strong>Công thức</strong> (had+V3, was/were, have+V3...) hoặc <strong>Tên thì</strong>. Bấm vào ô bất kỳ để xem toàn bộ cấu trúc câu và ví dụ phát âm chuẩn.
-          </p>
-        </div>
-
+      {/* Khung tìm kiếm & tra cứu nhanh các thì */}
+      <div className="card" style={{ marginBottom: '1.5rem', padding: '1.25rem' }}>
         {/* Thanh tìm kiếm tra cứu nhanh */}
         <div style={{ position: 'relative' }}>
           <Search 
