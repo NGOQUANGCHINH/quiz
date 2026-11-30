@@ -22,6 +22,20 @@
 
   --neutral-bg: #f3f4f6;
   --neutral-border: #d1d5db;
+
+  /* Pronunciation -ed bright accent palette (Light) */
+  --ed-id: #e11d48;
+  --ed-id-bg: rgba(225, 29, 72, 0.1);
+  --ed-id-border: rgba(225, 29, 72, 0.35);
+  --ed-t: #0284c7;
+  --ed-t-bg: rgba(2, 132, 199, 0.1);
+  --ed-t-border: rgba(2, 132, 199, 0.35);
+  --ed-d: #059669;
+  --ed-d-bg: rgba(5, 150, 105, 0.1);
+  --ed-d-border: rgba(5, 150, 105, 0.35);
+  --ed-exc: #d97706;
+  --ed-exc-bg: rgba(217, 119, 6, 0.12);
+  --ed-exc-border: rgba(217, 119, 6, 0.35);
 }
 
 [data-theme='dark'] {
@@ -47,6 +61,20 @@
 
   --neutral-bg: #374151;
   --neutral-border: #4b5563;
+
+  /* Pronunciation -ed bright accent palette (Dark - extra bright & legible) */
+  --ed-id: #f87171;
+  --ed-id-bg: rgba(248, 113, 113, 0.16);
+  --ed-id-border: rgba(248, 113, 113, 0.45);
+  --ed-t: #38bdf8;
+  --ed-t-bg: rgba(56, 189, 248, 0.16);
+  --ed-t-border: rgba(56, 189, 248, 0.45);
+  --ed-d: #34d399;
+  --ed-d-bg: rgba(52, 211, 153, 0.16);
+  --ed-d-border: rgba(52, 211, 153, 0.45);
+  --ed-exc: #fbbf24;
+  --ed-exc-bg: rgba(251, 191, 36, 0.16);
+  --ed-exc-border: rgba(251, 191, 36, 0.45);
 }
 
 * {
@@ -75,6 +103,7 @@ button {
   cursor: pointer;
   border: none;
   background: none;
+  touch-action: manipulation;
 }
 
 a {
@@ -1312,13 +1341,13 @@ h1, h2, h3, h4 {
 }
 
 .badge-pill.badge-english {
-  background-color: #e0e7ff;
-  color: #4338ca;
+  background-color: #e0f2fe;
+  color: #0284c7;
 }
 
 [data-theme='dark'] .badge-pill.badge-english {
-  background-color: rgba(99, 102, 241, 0.2);
-  color: #a5b4fc;
+  background-color: rgba(56, 189, 248, 0.2);
+  color: #38bdf8;
 }
 
 .empty-questions-notice {
@@ -1336,7 +1365,7 @@ h1, h2, h3, h4 {
 .english-hint-banner {
   background-color: var(--surface-color);
   border: 1px solid var(--border-color);
-  border-left: 4px solid #6366f1;
+  border-left: 4px solid #0ea5e9;
   border-radius: 0.75rem;
   padding: 1.25rem 1.5rem;
   margin-bottom: 2rem;
@@ -1932,14 +1961,18 @@ h1, h2, h3, h4 {
     gap: 0.5rem;
     padding: 0.6rem 0.9rem;
     padding-top: calc(0.6rem + env(safe-area-inset-top));
-    background-color: var(--surface-color);
+    background-color: rgba(255, 255, 255, 0.92);
     border-bottom: 1px solid var(--border-color);
     position: sticky;
     top: 0;
     z-index: 90;
     width: 100%;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  [data-theme='dark'] .mobile-header {
+    background-color: rgba(31, 41, 55, 0.92);
   }
 
   .sidebar-icon-desktop {
@@ -2040,11 +2073,19 @@ h1, h2, h3, h4 {
   .mega-sidebar {
     width: 285px !important;
     max-width: 84vw !important;
+    height: 100dvh !important;
     z-index: 100;
     transform: translateX(-100%);
     transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1) !important;
     box-shadow: none;
-    padding-bottom: env(safe-area-inset-bottom);
+    padding-top: calc(0.75rem + env(safe-area-inset-top)) !important;
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom)) !important;
+  }
+
+  .mega-sidebar.expanded .mega-sidebar-item {
+    min-height: 44px;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.94rem;
   }
 
   .mega-sidebar.expanded {
@@ -2068,7 +2109,7 @@ h1, h2, h3, h4 {
   }
 
   .quiz-review-sticky-bar {
-    top: 56px !important;
+    top: calc(56px + env(safe-area-inset-top)) !important;
     padding: 0.75rem 0 !important;
   }
 }
@@ -2784,6 +2825,15 @@ h1, h2, h3, h4 {
   }
 
   /* Right area and Question list card on mobile */
+  .quiz-desktop-nav-controls {
+    display: none !important;
+  }
+
+  .quiz-palette-toggle-row {
+    border-top: none !important;
+    padding-top: 0 !important;
+  }
+
   .quiz-right-area {
     width: 100% !important;
     height: auto !important;
@@ -2880,6 +2930,33 @@ h1, h2, h3, h4 {
   }
 
   /* Modal Dialog mobile adjustments */
+  .modal-overlay {
+    padding: 0.85rem !important;
+  }
+
+  .modal-content {
+    border-radius: 1rem !important;
+    max-height: 85vh !important;
+  }
+
+  .modal-header {
+    padding: 1rem 1.15rem !important;
+  }
+
+  .modal-body {
+    padding: 1.15rem !important;
+  }
+
+  .modal-footer {
+    padding: 0.9rem 1.15rem !important;
+    flex-wrap: wrap;
+  }
+
+  .modal-footer .btn {
+    flex: 1;
+    min-height: 44px;
+  }
+
   .modal-card-mobile {
     padding: 1.25rem 1rem !important;
     border-radius: 12px !important;

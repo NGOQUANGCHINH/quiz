@@ -228,7 +228,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       nameEn: "Present Simple Tense",
       timeGroup: "present",
       type: "simple",
-      color: "#6366f1",
+      color: "#0ea5e9",
       shortFormula: "S + V(s/es)",
       formula: {
         affirmative:
@@ -278,7 +278,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       nameEn: "Present Continuous Tense",
       timeGroup: "present",
       type: "continuous",
-      color: "#6366f1",
+      color: "#0ea5e9",
       shortFormula: "am/is/are + V-ing",
       formula: {
         affirmative: "S + am / is / are + V-ing",
@@ -321,7 +321,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       nameEn: "Present Perfect Tense",
       timeGroup: "present",
       type: "perfect",
-      color: "#6366f1",
+      color: "#0ea5e9",
       shortFormula: "have/has + V3/ed",
       formula: {
         affirmative: "S + have / has + V3/ed",
@@ -368,7 +368,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       nameEn: "Present Perfect Continuous Tense",
       timeGroup: "present",
       type: "perfect-continuous",
-      color: "#6366f1",
+      color: "#0ea5e9",
       shortFormula: "have/has been + V-ing",
       formula: {
         affirmative: "S + have / has + been + V-ing",
@@ -550,7 +550,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       id: 'present',
       title: 'BẢNG CÁC THÌ HIỆN TẠI',
       subtitle: 'Present Tenses',
-      color: '#6366f1',
+      color: '#0ea5e9',
       badge: '4 thì hiện tại',
       tenses: tensesList.filter(t => t.timeGroup === 'present')
     },
@@ -856,14 +856,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
                   <div style={{
                     padding: '0.85rem 1.15rem',
                     borderRadius: '0.65rem',
-                    backgroundColor: 'rgba(168, 85, 247, 0.08)',
-                    border: '1.5px solid rgba(168, 85, 247, 0.35)',
+                    backgroundColor: 'rgba(245, 158, 11, 0.1)',
+                    border: '1.5px solid rgba(245, 158, 11, 0.4)',
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '0.35rem'
                   }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
-                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#a855f7', textTransform: 'uppercase' }}>
+                      <span style={{ fontSize: '0.85rem', fontWeight: 800, color: '#fbbf24', textTransform: 'uppercase' }}>
                         (To be):
                       </span>
                       <code style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
@@ -871,7 +871,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       </code>
                     </div>
                     {currentTense.formula.beFormula.includes('(') && (
-                      <div style={{ fontSize: '0.82rem', color: '#a855f7', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
+                      <div style={{ fontSize: '0.82rem', color: '#f59e0b', fontStyle: 'italic', paddingLeft: '0.2rem' }}>
                         ({currentTense.formula.beFormula.split('(').slice(1).join('(')}
                       </div>
                     )}
@@ -1356,11 +1356,11 @@ export default function EnglishTensesPage({ navigate }: Props) {
                             marginBottom: '0.85rem',
                             padding: '0.4rem 0.65rem',
                             borderRadius: '0.45rem',
-                            backgroundColor: matchInfo.type === 'signal' ? 'rgba(16, 185, 129, 0.12)' : matchInfo.type === 'formula' ? 'rgba(99, 102, 241, 0.12)' : 'rgba(14, 165, 233, 0.12)',
-                            border: `1px solid ${matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#6366f1' : '#0ea5e9'}45`,
+                            backgroundColor: matchInfo.type === 'signal' ? 'rgba(16, 185, 129, 0.12)' : matchInfo.type === 'formula' ? 'rgba(249, 115, 22, 0.12)' : 'rgba(14, 165, 233, 0.12)',
+                            border: `1px solid ${matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#f97316' : '#0ea5e9'}45`,
                             fontSize: '0.8rem',
                             fontWeight: 700,
-                            color: matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#6366f1' : '#0ea5e9',
+                            color: matchInfo.type === 'signal' ? '#10b981' : matchInfo.type === 'formula' ? '#fb923c' : '#38bdf8',
                             display: 'flex',
                             alignItems: 'center',
                             gap: '0.35rem',

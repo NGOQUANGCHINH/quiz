@@ -129,7 +129,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
   ];
 
   // Helper render từng từ ví dụ
-  const renderWordCard = (ex: ExampleWord, themeColor: string) => {
+  const renderWordCard = (ex: ExampleWord, themeColor: string, themeBg: string) => {
     const isSpeaking = activeSpeaking === ex.word;
     return (
       <div 
@@ -157,7 +157,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
               <span style={{ 
                 fontSize: '0.72rem', 
                 fontWeight: 700, 
-                backgroundColor: `${themeColor}18`, 
+                backgroundColor: themeBg, 
                 color: themeColor, 
                 padding: '0.1rem 0.45rem', 
                 borderRadius: '0.3rem',
@@ -181,7 +181,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
           >
             <span style={{ fontFamily: 'monospace', color: themeColor, fontWeight: 700, marginRight: '0.35rem' }}>
               {ex.ipa}
-            </span>: <span>{ex.meaning}</span>
+            </span>: <span style={{ color: 'var(--text-primary)' }}>{ex.meaning}</span>
           </div>
         </div>
 
@@ -192,7 +192,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             speak(ex.word);
           }}
           style={{
-            background: isSpeaking ? `${themeColor}18` : 'none',
+            background: isSpeaking ? themeBg : 'none',
             border: 'none',
             cursor: 'pointer',
             color: isSpeaking ? themeColor : 'var(--text-secondary)',
@@ -233,22 +233,22 @@ export default function PronunciationEdPage({ navigate }: Props) {
         style={{ 
           padding: '1.75rem', 
           borderRadius: '1rem',
-          border: '2px solid rgba(99, 102, 241, 0.4)', 
-          borderLeft: '8px solid #6366f1',
+          border: '2px solid var(--ed-id-border)', 
+          borderLeft: '8px solid var(--ed-id)',
           marginBottom: '1.5rem',
-          boxShadow: '0 4px 20px rgba(99, 102, 241, 0.08)'
+          boxShadow: '0 4px 20px rgba(248, 113, 113, 0.08)'
         }}
       >
         {/* Header Khung 1 */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
-            <span className="ed-phonetic-lg" style={{ fontSize: '1.9rem', fontWeight: 900, color: '#6366f1', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
+            <span className="ed-phonetic-lg" style={{ fontSize: '1.9rem', fontWeight: 900, color: 'var(--ed-id)', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
               t - d
             </span>
             <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
               ➔
             </span>
-            <span className="ed-phonetic-badge" style={{ fontSize: '1.9rem', fontWeight: 900, color: '#6366f1', backgroundColor: 'rgba(99, 102, 241, 0.12)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+            <span className="ed-phonetic-badge" style={{ fontSize: '1.9rem', fontWeight: 900, color: 'var(--ed-id)', backgroundColor: 'var(--ed-id-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /ɪd/
             </span>
             <span style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', fontWeight: 600 }}>
@@ -256,7 +256,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             </span>
           </div>
 
-          <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#6366f1', backgroundColor: 'rgba(99, 102, 241, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+          <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ed-id)', backgroundColor: 'var(--ed-id-bg)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
             Khung 1: Âm T & D
           </span>
         </div>
@@ -264,14 +264,14 @@ export default function PronunciationEdPage({ navigate }: Props) {
         {/* VD Khung 1 */}
         <div>
           <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <span style={{ color: '#6366f1' }}>VD:</span>
+            <span style={{ color: 'var(--ed-id)' }}>VD:</span>
             <span style={{ fontSize: '0.9rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
               (Động từ tận cùng bằng âm <strong>/t/</strong> hoặc <strong>/d/</strong> thêm -ed đọc là /ɪd/)
             </span>
           </div>
 
           <div className="ed-words-grid">
-            {groupID.map(ex => renderWordCard(ex, '#6366f1'))}
+            {groupID.map(ex => renderWordCard(ex, 'var(--ed-id)', 'var(--ed-id-bg)'))}
           </div>
         </div>
       </div>
@@ -282,19 +282,19 @@ export default function PronunciationEdPage({ navigate }: Props) {
         style={{ 
           padding: '1.75rem', 
           borderRadius: '1rem',
-          border: '2px solid rgba(14, 165, 233, 0.4)', 
-          borderLeft: '8px solid #0ea5e9',
+          border: '2px solid var(--ed-t-border)', 
+          borderLeft: '8px solid var(--ed-t)',
           marginBottom: '1.5rem',
-          boxShadow: '0 4px 20px rgba(14, 165, 233, 0.08)'
+          boxShadow: '0 4px 20px rgba(56, 189, 248, 0.08)'
         }}
       >
         {/* Header Khung 2 */}
         <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
-            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: '#0ea5e9', letterSpacing: '0.02em' }}>
+            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-t)', letterSpacing: '0.02em' }}>
               🔥 Khi sang sông phải chờ thu phí
             </div>
-            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ed-t)', backgroundColor: 'var(--ed-t-bg)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
               Khung 2: Âm Vô Thanh
             </span>
           </div>
@@ -306,7 +306,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
               ➔
             </span>
-            <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.15)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+            <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ed-t)', backgroundColor: 'var(--ed-t-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /t/
             </span>
           </div>
@@ -329,11 +329,11 @@ export default function PronunciationEdPage({ navigate }: Props) {
                 fontSize: '0.82rem', 
                 padding: '0.25rem 0.6rem', 
                 borderRadius: '0.4rem', 
-                backgroundColor: 'rgba(14, 165, 233, 0.08)',
-                border: '1px solid rgba(14, 165, 233, 0.25)',
+                backgroundColor: 'var(--ed-t-bg)',
+                border: '1px solid var(--ed-t-border)',
                 color: 'var(--text-primary)'
               }}>
-                <strong style={{ color: '#0ea5e9' }}>{item.letter}</strong>
+                <strong style={{ color: 'var(--ed-t)' }}>{item.letter}</strong>
                 <span style={{ color: 'var(--text-secondary)' }}>➔ {item.word}</span>
               </span>
             ))}
@@ -343,15 +343,15 @@ export default function PronunciationEdPage({ navigate }: Props) {
         {/* VD Khung 2: looked, ... */}
         <div>
           <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <span style={{ color: '#0ea5e9' }}>VD:</span>
-            <strong style={{ color: '#0ea5e9' }}>looked, ...</strong>
+            <span style={{ color: 'var(--ed-t)' }}>VD:</span>
+            <strong style={{ color: 'var(--ed-t)' }}>looked, ...</strong>
             <span style={{ fontSize: '0.88rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
               (Các từ kết thúc bằng các âm vô thanh trên thêm -ed đọc là /t/)
             </span>
           </div>
 
           <div className="ed-words-grid">
-            {groupT.map(ex => renderWordCard(ex, '#0ea5e9'))}
+            {groupT.map(ex => renderWordCard(ex, 'var(--ed-t)', 'var(--ed-t-bg)'))}
           </div>
         </div>
       </div>
@@ -362,19 +362,19 @@ export default function PronunciationEdPage({ navigate }: Props) {
         style={{ 
           padding: '1.75rem', 
           borderRadius: '1rem',
-          border: '2px solid rgba(16, 185, 129, 0.4)', 
-          borderLeft: '8px solid #10b981',
+          border: '2px solid var(--ed-d-border)', 
+          borderLeft: '8px solid var(--ed-d)',
           marginBottom: '1.5rem',
-          boxShadow: '0 4px 20px rgba(16, 185, 129, 0.08)'
+          boxShadow: '0 4px 20px rgba(52, 211, 153, 0.08)'
         }}
       >
         {/* Header Khung 3 */}
         <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
-            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: '#10b981', letterSpacing: '0.02em' }}>
+            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-d)', letterSpacing: '0.02em' }}>
               ✨ Liệt kê các âm & từ còn lại
             </div>
-            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ed-d)', backgroundColor: 'var(--ed-d-bg)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
               Khung 3: Âm Hữu Thanh & Nguyên Âm
             </span>
           </div>
@@ -387,7 +387,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
               ➔
             </span>
-            <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.15)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+            <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ed-d)', backgroundColor: 'var(--ed-d-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /d/
             </span>
           </div>
@@ -414,11 +414,11 @@ export default function PronunciationEdPage({ navigate }: Props) {
                 fontSize: '0.82rem', 
                 padding: '0.25rem 0.6rem', 
                 borderRadius: '0.4rem', 
-                backgroundColor: 'rgba(16, 185, 129, 0.08)',
-                border: '1px solid rgba(16, 185, 129, 0.25)',
+                backgroundColor: 'var(--ed-d-bg)',
+                border: '1px solid var(--ed-d-border)',
                 color: 'var(--text-primary)'
               }}>
-                <strong style={{ color: '#10b981' }}>{item.letter}</strong>
+                <strong style={{ color: 'var(--ed-d)' }}>{item.letter}</strong>
                 <span style={{ color: 'var(--text-secondary)', fontFamily: 'monospace' }}>➔ {item.sound}</span>
               </span>
             ))}
@@ -428,14 +428,14 @@ export default function PronunciationEdPage({ navigate }: Props) {
         {/* VD Khung 3 */}
         <div>
           <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <span style={{ color: '#10b981' }}>VD:</span>
+            <span style={{ color: 'var(--ed-d)' }}>VD:</span>
             <span style={{ fontSize: '0.88rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
               (Đầy đủ các từ ví dụ đại diện cho từng âm: b, g, v, z, ge, m, n, l, r và nguyên âm)
             </span>
           </div>
 
           <div className="ed-words-grid">
-            {groupD.map(ex => renderWordCard(ex, '#10b981'))}
+            {groupD.map(ex => renderWordCard(ex, 'var(--ed-d)', 'var(--ed-d-bg)'))}
           </div>
         </div>
       </div>
@@ -446,16 +446,16 @@ export default function PronunciationEdPage({ navigate }: Props) {
         style={{ 
           padding: '1.25rem 1.5rem', 
           borderRadius: '0.85rem',
-          border: '1.5px solid rgba(245, 158, 11, 0.35)', 
-          borderLeft: '6px solid #f59e0b',
+          border: '1.5px solid var(--ed-exc-border)', 
+          borderLeft: '6px solid var(--ed-exc)',
           backgroundColor: 'rgba(245, 158, 11, 0.04)'
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: '#f59e0b', fontWeight: 800, fontSize: '0.95rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: 'var(--ed-exc)', fontWeight: 800, fontSize: '0.95rem' }}>
             <AlertTriangle size={18} style={{ flexShrink: 0 }} /> LƯU Ý KHI LÀM BÀI: 8 TÍNH TỪ NGOẠI LỆ (LUÔN PHÁT ÂM LÀ /ɪd/)
           </div>
-          <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.15)', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
+          <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--ed-exc)', backgroundColor: 'var(--ed-exc-bg)', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
             Bẫy đề thi
           </span>
         </div>
@@ -465,7 +465,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
         </p>
 
         <div className="ed-words-grid">
-          {specialExceptions.map(ex => renderWordCard(ex, '#f59e0b'))}
+          {specialExceptions.map(ex => renderWordCard(ex, 'var(--ed-exc)', 'var(--ed-exc-bg)'))}
         </div>
       </div>
     </div>
