@@ -247,8 +247,12 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                   <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{quiz.title}</h3>
                   <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>{quiz.questionCount} câu hỏi</p>
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                    <button className="btn btn-primary" style={{ flex: 1 }} onClick={() => navigate('setup', { quizId: quiz.id })}>
-                      <Play /> Bắt đầu làm
+                    <button 
+                      className="btn btn-primary" 
+                      style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 1rem' }} 
+                      onClick={() => navigate('setup', { quizId: quiz.id })}
+                    >
+                      <Play size={16} /> Bắt đầu làm
                     </button>
                   </div>
                 </div>
@@ -261,50 +265,57 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
               <div key={topic.id} className="card dashboard-quiz-card">
                 <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{topic.title}</h3>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
-                  {topic.questionCount || 0} câu hỏi
+                  {topic.id === 'english-ed-pronunciation' 
+                    ? 'Lý thuyết ngữ âm & Mẹo nhớ' 
+                    : `${topic.questionCount || 0} câu hỏi`}
                 </p>
 
                 <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                  {topic.questionCount && topic.questionCount > 0 ? (
+                  {/* Trường hợp đặc biệt: Quy tắc phát âm -ed là cẩm nang tra cứu lý thuyết trực quan */}
+                  {topic.id === 'english-ed-pronunciation' ? (
+                    <button 
+                      className="btn btn-primary" 
+                      style={{ width: '100%', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', padding: '0.65rem 1rem' }} 
+                      onClick={() => navigate('ed-rules')}
+                    >
+                      <Sparkles size={16} /> Xem quy tắc phát âm
+                    </button>
+                  ) : topic.questionCount && topic.questionCount > 0 ? (
                     <>
-                      <button className="btn btn-primary" style={{ flex: 1 }} onClick={() => navigate('setup', { quizId: topic.id })}>
-                        <Play /> Bắt đầu làm
+                      <button 
+                        className="btn btn-primary" 
+                        style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 0.85rem' }} 
+                        onClick={() => navigate('setup', { quizId: topic.id })}
+                      >
+                        <Play size={16} /> Bắt đầu làm
                       </button>
+                      
                       {topic.id === 'english-irregular-verbs' && (
                         <button 
                           className="btn btn-outline" 
-                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
-                          title="Tra cứu bảng 100 động từ bất quy tắc"
+                          style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                          title="Tra cứu bảng 100 động từ bất quy tắc (⌘/)"
                           onClick={() => navigate('irregular-verbs')}
                         >
-                          <Search size={16} /> Tra bảng
+                          <Search size={16} />
                         </button>
                       )}
-                      {topic.id === 'english-ed-pronunciation' && (
-                        <button 
-                          className="btn btn-outline" 
-                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
-                          title="Xem cẩm nang quy tắc phát âm đuôi -ed"
-                          onClick={() => navigate('ed-rules')}
-                        >
-                          <Sparkles size={16} /> Xem quy tắc
-                        </button>
-                      )}
+
                       {topic.id === 'english-12-tenses' && (
                         <button 
                           className="btn btn-outline" 
-                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
+                          style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
                           title="Xem cẩm nang chi tiết 12 thì tiếng Anh"
                           onClick={() => navigate('tenses')}
                         >
-                          <Clock size={16} /> Xem 12 thì
+                          <Clock size={16} />
                         </button>
                       )}
                     </>
                   ) : (
                     <button 
                       className="btn btn-neutral" 
-                      style={{ flex: 1, color: 'var(--text-secondary)' }}
+                      style={{ flex: 1, color: 'var(--text-secondary)', whiteSpace: 'nowrap', padding: '0.65rem 1rem' }}
                       onClick={() => setSelectedTopicInfo(topic)}
                     >
                       <FolderPlus size={16} /> Sẵn sàng nạp dữ liệu
