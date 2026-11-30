@@ -468,7 +468,7 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                 {currentEffectiveDirection === 'en-vi' ? (
                   /* Question: English Word + IPA */
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.35rem' }}>
-                    <div className="quizlet-term-text" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem' }}>
+                    <div className="quizlet-term-text" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
                       <span>{currentQuestion.term}</span>
                       <button
                         type="button"
@@ -708,7 +708,7 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
       {/* Right Area - Question List */}
       <div className="quiz-right-area">
         <div className="card quiz-question-list-card">
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0, marginBottom: '1rem' }}>
+          <div className="quiz-desktop-nav-controls" style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0, marginBottom: '1rem' }}>
           <div style={{ display: 'flex', gap: '0.5rem' }}>
             <button className="btn btn-neutral" style={{ flex: 1, padding: '0.75rem 0.5rem' }} disabled={currentQIndex === 0} onClick={() => changeQuestion(currentQIndex - 1)}>
               <ChevronLeft /> Trước
@@ -724,6 +724,7 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
         </div>
 
         <div 
+          className="quiz-palette-toggle-row"
           style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', cursor: 'pointer', padding: '0.5rem 0', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)', marginBottom: showQuestionList ? '1rem' : 0, flexShrink: 0 }}
           onClick={() => setShowQuestionList(!showQuestionList)}
         >
