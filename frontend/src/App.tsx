@@ -96,6 +96,24 @@ function App() {
     };
   }, [currentPage]);
 
+  // Phím tắt toàn cục Command + / (Mac) hoặc Ctrl + / (Windows) để mở ngay tra cứu & tìm kiếm
+  useEffect(() => {
+    const handleGlobalKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && (e.key === '/' || e.code === 'Slash')) {
+        e.preventDefault();
+        if (currentPage !== 'irregular-verbs') {
+          navigate('irregular-verbs');
+        }
+        setTimeout(() => {
+          window.dispatchEvent(new CustomEvent('focus-irregular-search'));
+        }, 50);
+      }
+    };
+
+    window.addEventListener('keydown', handleGlobalKeyDown);
+    return () => window.removeEventListener('keydown', handleGlobalKeyDown);
+  }, [currentPage]);
+
   const toggleTheme = () => {
     setTheme(prev => prev === 'light' ? 'dark' : 'light');
   };

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { 
   Search, 
   X, 
@@ -35,6 +35,36 @@ export default function IrregularVerbsTable({ navigate }: Props) {
     const saved = localStorage.getItem('tts_playback_rate');
     return saved ? parseFloat(saved) : 1.0;
   });
+  const searchInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const focusSearch = () => {
+      setTimeout(() => {
+        searchInputRef.current?.focus();
+        searchInputRef.current?.select();
+      }, 30);
+    };
+
+    // Lắng nghe sự kiện Command + / toàn cục hoặc cục bộ trên trang này
+    const handleFocusEvent = () => {
+      focusSearch();
+    };
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && (e.key === '/' || e.code === 'Slash')) {
+        e.preventDefault();
+        focusSearch();
+      }
+    };
+
+    window.addEventListener('focus-irregular-search', handleFocusEvent);
+    window.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      window.removeEventListener('focus-irregular-search', handleFocusEvent);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, []);
 
   useEffect(() => {
     return () => {
@@ -145,43 +175,88 @@ export default function IrregularVerbsTable({ navigate }: Props) {
           <Search 
             size={19} 
             color="var(--text-secondary)" 
-            style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)' }} 
+            style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none' }} 
           />
           <input
+            ref={searchInputRef}
             type="text"
             className="input"
             placeholder="Tìm kiếm từ bất quy tắc (ví dụ: break, broke, làm vỡ, uống, go...)"
             value={searchQuery}
             onChange={e => setSearchQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape') {
+                if (searchQuery) {
+                  setSearchQuery('');
+                } else {
+                  searchInputRef.current?.blur();
+                }
+              }
+            }}
             style={{ 
               paddingLeft: '2.75rem', 
-              paddingRight: searchQuery ? '2.75rem' : '1rem',
+              paddingRight: searchQuery ? '5.5rem' : '4rem',
               fontSize: '1rem',
               height: '46px',
               borderRadius: '0.6rem'
             }}
           />
-          {searchQuery && (
-            <button
-              onClick={() => setSearchQuery('')}
-              style={{
-                position: 'absolute',
-                right: '0.85rem',
-                top: '50%',
-                transform: 'translateY(-50%)',
-                background: 'transparent',
-                border: 'none',
-                color: 'var(--text-secondary)',
-                cursor: 'pointer',
-                display: 'flex',
-                alignItems: 'center',
-                padding: '0.25rem'
+
+          <div style={{
+            position: 'absolute',
+            right: '0.85rem',
+            top: '50%',
+            transform: 'translateY(-50%)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.4rem'
+          }}>
+            {searchQuery && (
+              <button
+                onClick={() => {
+                  setSearchQuery('');
+                  searchInputRef.current?.focus();
+                }}
+                style={{
+                  background: 'transparent',
+                  border: 'none',
+                  color: 'var(--text-secondary)',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  padding: '0.2rem'
+                }}
+                title="Xóa tìm kiếm (Esc)"
+              >
+                <X size={17} />
+              </button>
+            )}
+
+            <kbd
+              onClick={() => {
+                searchInputRef.current?.focus();
+                searchInputRef.current?.select();
               }}
-              title="Xóa tìm kiếm"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.15rem',
+                padding: '0.2rem 0.45rem',
+                fontSize: '0.75rem',
+                fontWeight: 600,
+                color: 'var(--text-secondary)',
+                backgroundColor: 'var(--neutral-bg)',
+                border: '1px solid var(--border-color)',
+                borderRadius: '0.35rem',
+                boxShadow: '0 1px 2px rgba(0,0,0,0.06)',
+                cursor: 'pointer',
+                userSelect: 'none'
+              }}
+              title="Phím tắt: Command + / để vào tìm kiếm"
             >
-              <X size={18} />
-            </button>
-          )}
+              <span style={{ fontSize: '0.82rem' }}>⌘</span>/
+            </kbd>
+          </div>
         </div>
 
         {/* Quick Filter Badges */}

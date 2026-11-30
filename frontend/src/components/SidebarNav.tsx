@@ -105,8 +105,9 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
         {
           id: 'irregular-verbs-table',
           label: 'Tra cứu động từ BQT',
-          desc: 'Bảng tra cứu 100 từ có thanh tìm kiếm',
+          desc: 'Bảng tra cứu 100 từ có thanh tìm kiếm (⌘/)',
           icon: Search,
+          badge: '⌘/',
           isActive: currentPage === 'irregular-verbs',
           onClick: () => handleItemClick(() => {
             onNavigate('irregular-verbs');
