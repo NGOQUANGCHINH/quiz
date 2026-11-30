@@ -1,9 +1,10 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import type {  ProgressData, Question  } from '../types';
 import { api } from '../utils/api';
-import { Bookmark, ChevronLeft, ChevronRight, Send, AlertTriangle, ArrowLeft, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight } from 'lucide-react';
+import { Bookmark, ChevronLeft, ChevronRight, Send, AlertTriangle, ArrowLeft, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2 } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
+import { playGoogleVoice, stopAudio } from '../utils/tts';
 
 interface Props {
   progress: ProgressData;
@@ -110,6 +111,12 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
   const activeCorrectId = isViToEn
     ? (currentQuestion.correctEnAnswerId || currentQuestion.correctAnswerId)
     : currentQuestion.correctAnswerId;
+
+  useEffect(() => {
+    return () => {
+      stopAudio();
+    };
+  }, []);
 
   const handleToggleQuestionDirection = () => {
     const nextDir: 'en-vi' | 'vi-en' = currentEffectiveDirection === 'vi-en' ? 'en-vi' : 'vi-en';
@@ -460,11 +467,20 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
               <div className="quizlet-center-box">
                 {currentEffectiveDirection === 'en-vi' ? (
                   /* Question: English Word + IPA */
-                  <div className="quizlet-term-text">
-                    {currentQuestion.term}
+                  <div className="quizlet-term-text" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem' }}>
+                    <span>{currentQuestion.term}</span>
                     {currentQuestion.ipa && (
                       <span className="quizlet-ipa-text"> {currentQuestion.ipa}</span>
                     )}
+                    <button
+                      type="button"
+                      className="btn btn-neutral"
+                      style={{ padding: '0.35rem', borderRadius: '50%', width: '32px', height: '32px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                      onClick={() => playGoogleVoice(currentQuestion.term || currentQuestion.question)}
+                      title="Phát âm giọng Google Dịch"
+                    >
+                      <Volume2 size={16} />
+                    </button>
                   </div>
                 ) : (
                   /* Question: Vietnamese Definition */

@@ -6,6 +6,7 @@ import {
   ArrowLeft, 
   Filter
 } from 'lucide-react';
+import { playGoogleVoice, stopAudio } from '../utils/tts';
 
 interface VerbItem {
   stt: number;
@@ -26,6 +27,16 @@ export default function IrregularVerbsTable({ navigate }: Props) {
   const [searchQuery, setSearchQuery] = useState('');
   const [categoryFilter, setCategoryFilter] = useState<'all' | 'same-all' | 'v2-equals-v3' | 'v1-equals-v3' | 'diff-all'>('all');
   const [activePronouncing, setActivePronouncing] = useState<string | null>(null);
+  const [speechRate, setSpeechRate] = useState<number>(() => {
+    const saved = localStorage.getItem('tts_playback_rate');
+    return saved ? parseFloat(saved) : 1.0;
+  });
+
+  useEffect(() => {
+    return () => {
+      stopAudio();
+    };
+  }, []);
 
   useEffect(() => {
     const loadVerbs = async () => {
@@ -54,21 +65,14 @@ export default function IrregularVerbsTable({ navigate }: Props) {
     loadVerbs();
   }, []);
 
-  // Web Speech API for native English pronunciation
+  // Phát âm giọng Google Dịch kèm tùy chỉnh tốc độ
   const speakVerb = (v1: string, v2: string, v3: string) => {
-    if (!('speechSynthesis' in window)) return;
-    window.speechSynthesis.cancel();
-    
-    // Read: v1, v2, v3
-    const utterance = new SpeechSynthesisUtterance(`${v1}, ${v2}, ${v3}`);
-    utterance.lang = 'en-US';
-    utterance.rate = 0.85;
-
-    setActivePronouncing(v1);
-    utterance.onend = () => setActivePronouncing(null);
-    utterance.onerror = () => setActivePronouncing(null);
-
-    window.speechSynthesis.speak(utterance);
+    playGoogleVoice(
+      `${v1} - ${v2} - ${v3}`,
+      speechRate,
+      () => setActivePronouncing(v1),
+      () => setActivePronouncing(null)
+    );
   };
 
   // Helper to categorize verb forms
@@ -219,6 +223,54 @@ export default function IrregularVerbsTable({ navigate }: Props) {
           >
             3 dạng khác nhau ({counts.diffAll})
           </button>
+        </div>
+
+        {/* Tốc độ đọc / Giọng Google Dịch */}
+        <div style={{ 
+          display: 'flex', 
+          alignItems: 'center', 
+          gap: '0.5rem', 
+          flexWrap: 'wrap', 
+          marginTop: '0.85rem', 
+          paddingTop: '0.85rem', 
+          borderTop: '1px dashed var(--border-color)' 
+        }}>
+          <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+            <Volume2 size={15} color="var(--primary-color)" /> Giọng phát âm:
+          </span>
+          <span style={{ 
+            fontSize: '0.78rem', 
+            backgroundColor: 'rgba(99, 102, 241, 0.12)', 
+            color: 'var(--primary-color)', 
+            padding: '0.2rem 0.5rem', 
+            borderRadius: '0.3rem', 
+            fontWeight: 600 
+          }}>
+            Google Dịch
+          </span>
+
+          <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginLeft: '0.5rem' }}>
+            Tốc độ đọc:
+          </span>
+
+          {[
+            { rate: 0.75, label: '0.75x (Chậm)' },
+            { rate: 1.0, label: '1.0x (Chuẩn)' },
+            { rate: 1.25, label: '1.25x (Nhanh)' }
+          ].map(item => (
+            <button
+              key={item.rate}
+              type="button"
+              className={`btn ${speechRate === item.rate ? 'btn-primary' : 'btn-neutral'}`}
+              style={{ padding: '0.3rem 0.65rem', fontSize: '0.82rem', borderRadius: '0.4rem' }}
+              onClick={() => {
+                setSpeechRate(item.rate);
+                localStorage.setItem('tts_playback_rate', String(item.rate));
+              }}
+            >
+              {item.label}
+            </button>
+          ))}
         </div>
       </div>
 
