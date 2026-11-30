@@ -154,10 +154,6 @@ async function main() {
 
   updateQuizzesList(path.join(backendDataDir, 'quizzes.json'));
   updateQuizzesList(path.join(frontendDataDir, 'quizzes.json'));
-
-  // Also copy PDF to public/data so it can be viewed or downloaded if desired
-  fs.copyFileSync(pdfPath, path.join(frontendDataDir, 'bang-100-dong-tu-bat-quy-tac.pdf'));
-  console.log('Copied PDF to frontend/public/data/bang-100-dong-tu-bat-quy-tac.pdf');
 }
 
 main().catch(console.error);

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, FileText, Search } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, Search } from 'lucide-react';
 
 interface Props {
   navigate: (page: string, params?: any) => void;
@@ -249,24 +249,14 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                         <Play /> Bắt đầu làm
                       </button>
                       {topic.id === 'english-irregular-verbs' && (
-                        <>
-                          <button 
-                            className="btn btn-outline" 
-                            style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
-                            title="Tra cứu bảng 100 động từ bất quy tắc"
-                            onClick={() => navigate('irregular-verbs')}
-                          >
-                            <Search size={16} /> Tra bảng
-                          </button>
-                          <button 
-                            className="btn btn-neutral" 
-                            style={{ padding: '0.5rem 0.65rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}
-                            title="Mở PDF bảng 100 động từ bất quy tắc gốc"
-                            onClick={() => window.open(`${import.meta.env.BASE_URL || '/'}data/bang-100-dong-tu-bat-quy-tac.pdf`, '_blank')}
-                          >
-                            <FileText size={16} />
-                          </button>
-                        </>
+                        <button 
+                          className="btn btn-outline" 
+                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
+                          title="Tra cứu bảng 100 động từ bất quy tắc"
+                          onClick={() => navigate('irregular-verbs')}
+                        >
+                          <Search size={16} /> Tra bảng
+                        </button>
                       )}
                     </>
                   ) : (

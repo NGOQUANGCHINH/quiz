@@ -5,7 +5,6 @@ import {
   Volume2, 
   ArrowLeft, 
   Play, 
-  FileText, 
   Sparkles, 
   BookOpen, 
   CheckCircle2,
@@ -155,14 +154,6 @@ export default function IrregularVerbsTable({ navigate }: Props) {
             style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontWeight: 600 }}
           >
             <Play size={16} /> Luyện trắc nghiệm (100 câu)
-          </button>
-          <button 
-            className="btn btn-outline"
-            onClick={() => window.open(`${import.meta.env.BASE_URL || '/'}data/bang-100-dong-tu-bat-quy-tac.pdf`, '_blank')}
-            title="Xem file PDF gốc"
-            style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}
-          >
-            <FileText size={16} /> PDF
           </button>
         </div>
       </div>
