@@ -3,7 +3,6 @@ import {
   Search, 
   X, 
   Volume2, 
-  ArrowLeft, 
   Filter
 } from 'lucide-react';
 import { playGoogleVoice, stopAudio } from '../utils/tts';
@@ -116,18 +115,6 @@ export default function IrregularVerbsTable({ navigate }: Props) {
 
   return (
     <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3rem' }}>
-      {/* Top Navigation */}
-      <div style={{ marginBottom: '1.25rem' }}>
-        <button 
-          className="btn btn-neutral" 
-          onClick={() => navigate('dashboard')}
-          title="Quay lại trang chủ"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.5rem 0.85rem' }}
-        >
-          <ArrowLeft size={16} /> <span>Trang chủ</span>
-        </button>
-      </div>
-
       {/* Search & Category Filter Section */}
       <div className="card" style={{ marginBottom: '1.5rem', padding: '1.25rem' }}>
         {/* Search Input Box */}
