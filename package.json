@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "npm run build --prefix frontend",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev:local": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
     "dev": "npm run dev:local",
