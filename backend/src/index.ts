@@ -23,7 +23,7 @@ app.get('/api/tts', async (req, res) => {
       return;
     }
     const cleanText = text.replace(/\s*-\s*/g, ', ').replace(/\//g, ' or ').trim();
-    const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(cleanText)}&tl=en&client=tw-ob`;
+    const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(cleanText)}`;
     const response = await fetch(googleUrl, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'

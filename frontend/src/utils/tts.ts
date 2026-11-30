@@ -1,7 +1,8 @@
 let currentAudio: HTMLAudioElement | null = null;
 
 /**
- * Phát âm giọng Google Dịch với tùy chỉnh tốc độ đọc (0.75x, 1.0x, 1.25x...)
+ * Phát âm giọng chuẩn Google Dịch (Google Translate TTS)
+ * URL: https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=...
  */
 export const playGoogleVoice = (
   text: string, 
@@ -9,7 +10,6 @@ export const playGoogleVoice = (
   onStart?: () => void, 
   onEnd?: () => void
 ) => {
-  // Dừng phát âm thanh trước đó nếu đang chạy
   stopAudio();
 
   // Chuẩn hóa văn bản: thay thế dấu gạch ngang hoặc dấu gạch chéo bằng dấu phẩy để Google Dịch ngắt nhịp tự nhiên
@@ -28,17 +28,41 @@ export const playGoogleVoice = (
     if (currentAudio === audio) currentAudio = null;
   };
 
-  // 1. Dùng trực tiếp Google Translate TTS
-  const googleTtsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(speechText)}&tl=en&client=tw-ob`;
+  // Ưu tiên 1: Gọi qua endpoint proxy /api/tts để lấy trực tiếp luồng audio/mpeg từ Google Translate
+  // (tránh lỗi 404 khi trình duyệt tự động đính kèm Referer header)
+  const proxyUrl = `/api/tts?text=${encodeURIComponent(speechText)}`;
+  const directUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(speechText)}`;
 
-  const audio = new Audio(googleTtsUrl);
+  const audio = new Audio(proxyUrl);
   audio.playbackRate = rate;
   currentAudio = audio;
 
   audio.onplay = handleStart;
   audio.onended = handleEnd;
 
-  const fallbackToWebSpeech = () => {
+  const fallbackToDirectOrWebSpeech = async () => {
+    try {
+      // Thử gọi trực tiếp Google Translate bằng fetch với referrerPolicy 'no-referrer'
+      const res = await fetch(directUrl, { referrerPolicy: 'no-referrer' });
+      if (res.ok) {
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+        const directAudio = new Audio(blobUrl);
+        directAudio.playbackRate = rate;
+        currentAudio = directAudio;
+        directAudio.onplay = handleStart;
+        directAudio.onended = () => {
+          handleEnd();
+          URL.revokeObjectURL(blobUrl);
+        };
+        await directAudio.play();
+        return;
+      }
+    } catch {
+      // ignore
+    }
+
+    // Dự phòng cuối: Web Speech API với giọng Google trong trình duyệt
     if (!('speechSynthesis' in window)) {
       handleEnd();
       return;
@@ -62,23 +86,12 @@ export const playGoogleVoice = (
     window.speechSynthesis.speak(utterance);
   };
 
-  const tryBackendProxyOrWebSpeech = () => {
-    const proxyUrl = `http://localhost:3001/api/tts?text=${encodeURIComponent(speechText)}`;
-    const proxyAudio = new Audio(proxyUrl);
-    proxyAudio.playbackRate = rate;
-    currentAudio = proxyAudio;
-    proxyAudio.onplay = handleStart;
-    proxyAudio.onended = handleEnd;
-    proxyAudio.onerror = () => fallbackToWebSpeech();
-    proxyAudio.play().catch(() => fallbackToWebSpeech());
-  };
-
   audio.onerror = () => {
-    tryBackendProxyOrWebSpeech();
+    fallbackToDirectOrWebSpeech();
   };
 
   audio.play().catch(() => {
-    tryBackendProxyOrWebSpeech();
+    fallbackToDirectOrWebSpeech();
   });
 };
 
