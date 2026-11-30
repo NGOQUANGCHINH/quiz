@@ -138,16 +138,16 @@ export default function PronunciationEdPage({ navigate }: Props) {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          padding: '0.65rem 0.85rem',
-          borderRadius: '0.55rem',
+          padding: '0.75rem 1rem',
+          borderRadius: '0.6rem',
           backgroundColor: 'var(--neutral-bg)',
           border: '1px solid var(--border-color)',
           transition: 'all 0.15s ease'
         }}
       >
-        <div style={{ minWidth: 0, paddingRight: '0.5rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-            <strong style={{ fontSize: '1.02rem', color: themeColor }}>
+        <div style={{ flex: 1, minWidth: 0, paddingRight: '0.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <strong style={{ fontSize: '1.05rem', color: themeColor }}>
               {ex.word}
             </strong>
             {ex.mnemonicTag && (
@@ -156,15 +156,28 @@ export default function PronunciationEdPage({ navigate }: Props) {
                 fontWeight: 700, 
                 backgroundColor: `${themeColor}18`, 
                 color: themeColor, 
-                padding: '0.1rem 0.4rem', 
-                borderRadius: '0.3rem' 
+                padding: '0.1rem 0.45rem', 
+                borderRadius: '0.3rem',
+                whiteSpace: 'nowrap'
               }}>
                 {ex.mnemonicTag}
               </span>
             )}
           </div>
-          <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
-            <span style={{ fontFamily: 'monospace', color: themeColor, fontWeight: 600 }}>{ex.ipa}</span>: {ex.meaning}
+          <div 
+            style={{ 
+              fontSize: '0.86rem', 
+              color: 'var(--text-secondary)', 
+              marginTop: '0.2rem',
+              whiteSpace: 'nowrap',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis'
+            }} 
+            title={`${ex.ipa}: ${ex.meaning}`}
+          >
+            <span style={{ fontFamily: 'monospace', color: themeColor, fontWeight: 700, marginRight: '0.35rem' }}>
+              {ex.ipa}
+            </span>: <span>{ex.meaning}</span>
           </div>
         </div>
 
@@ -175,7 +188,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
             border: 'none',
             cursor: 'pointer',
             color: isSpeaking ? themeColor : 'var(--text-secondary)',
-            padding: '0.25rem',
+            padding: '0.3rem',
+            borderRadius: '50%',
             display: 'inline-flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -183,14 +197,14 @@ export default function PronunciationEdPage({ navigate }: Props) {
           }}
           title={`Nghe phát âm từ: ${ex.word}`}
         >
-          <Volume2 size={17} />
+          <Volume2 size={18} />
         </button>
       </div>
     );
   };
 
   return (
-    <div style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', paddingBottom: '3.5rem' }}>
+    <div style={{ width: '100%', maxWidth: '100%', margin: '0 auto', padding: '0 0.5rem 3.5rem 0.5rem' }}>
       {/* Tiêu đề trang */}
       <div style={{ marginBottom: '1.5rem', textAlign: 'center' }}>
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.3rem' }}>
@@ -247,7 +261,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '0.75rem' }}>
             {groupID.map(ex => renderWordCard(ex, '#6366f1'))}
           </div>
         </div>
@@ -327,7 +341,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '0.75rem' }}>
             {groupT.map(ex => renderWordCard(ex, '#0ea5e9'))}
           </div>
         </div>
@@ -411,7 +425,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '0.75rem' }}>
             {groupD.map(ex => renderWordCard(ex, '#10b981'))}
           </div>
         </div>
@@ -441,7 +455,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
           Những từ dưới đây khi đóng vai trò là <strong>tính từ (adj)</strong> thì đuôi -ed luôn phát âm là <strong>/ɪd/</strong> dù kết thúc bằng bất kỳ âm nào:
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '0.75rem' }}>
           {specialExceptions.map(ex => renderWordCard(ex, '#f59e0b'))}
         </div>
       </div>
