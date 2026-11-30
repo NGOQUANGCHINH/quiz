@@ -1,20 +1,16 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { 
   Clock, 
   Search, 
   Play, 
   Volume2, 
-  Sparkles, 
-  Filter, 
-  ChevronDown, 
-  ChevronUp, 
   BookOpen, 
   AlertCircle,
   ArrowLeft,
   ArrowRight,
-  Check,
-  Grid,
-  List
+  X,
+  Sparkles,
+  CheckCircle2
 } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
@@ -31,9 +27,10 @@ interface TenseItem {
   id: string;
   nameVi: string;
   nameEn: string;
-  timeGroup: 'present' | 'past' | 'future';
+  timeGroup: 'past' | 'present' | 'future';
   type: 'simple' | 'continuous' | 'perfect' | 'perfect-continuous';
   color: string;
+  shortFormula: string;
   formula: {
     affirmative: string;
     negative: string;
@@ -47,13 +44,9 @@ interface TenseItem {
 }
 
 export default function EnglishTensesPage({ navigate }: Props) {
-  const [selectedTenseId, setSelectedTenseId] = useState<string>('present-simple');
-  const [viewMode, setViewMode] = useState<'single' | 'all'>('single');
-  const [activeTimeFilter, setActiveTimeFilter] = useState<'all' | 'present' | 'past' | 'future'>('all');
-  const [activeTypeFilter, setActiveTypeFilter] = useState<'all' | 'simple' | 'continuous' | 'perfect' | 'perfect-continuous'>('all');
+  const [activeModalTenseId, setActiveModalTenseId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [activeSpeaking, setActiveSpeaking] = useState<string | null>(null);
-  const [expandedTenseId, setExpandedTenseId] = useState<string | null>(null);
 
   const speak = (text: string) => {
     setActiveSpeaking(text);
@@ -66,7 +59,106 @@ export default function EnglishTensesPage({ navigate }: Props) {
   };
 
   const tensesList: TenseItem[] = [
-    // 1. Hiện tại đơn
+    // --- 1. NHÓM QUÁ KHỨ (PAST) ---
+    {
+      id: 'past-simple',
+      nameVi: 'Quá khứ đơn',
+      nameEn: 'Past Simple Tense',
+      timeGroup: 'past',
+      type: 'simple',
+      color: '#f97316',
+      shortFormula: 'S + V2/ed',
+      formula: {
+        affirmative: 'S + V2/ed   (Động từ có quy tắc thêm -ed | Bất quy tắc tra cột V2)',
+        negative: 'S + did not (didn\'t) + V_inf',
+        question: 'Did + S + V_inf ?',
+        beFormula: 'S + was / were + N / Adj   (I/He/She/It + was | You/We/They + were)'
+      },
+      usages: [
+        'Hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ, có thời gian xác định rõ ràng.',
+        'Kể lại một chuỗi các hành động liên tiếp xảy ra trong quá khứ.',
+        'Thói quen hoặc trạng thái trong quá khứ nay không còn nữa (tương đương used to).'
+      ],
+      signals: ['yesterday', 'ago (2 days ago)', 'last night', 'last week', 'last year', 'in 1995', 'when I was young'],
+      examples: [
+        { en: 'I bought a new laptop yesterday.', vi: 'Tôi đã mua một chiếc laptop mới ngày hôm qua.' },
+        { en: 'She opened the door, turned on the light, and sat down.', vi: 'Cô ấy mở cửa, bật đèn rồi ngồi xuống.' },
+        { en: 'They were in Paris last summer.', vi: 'Mùa hè năm ngoái họ đã ở Paris.' }
+      ]
+    },
+    {
+      id: 'past-continuous',
+      nameVi: 'Quá khứ tiếp diễn',
+      nameEn: 'Past Continuous Tense',
+      timeGroup: 'past',
+      type: 'continuous',
+      color: '#f97316',
+      shortFormula: 'was/were + V-ing',
+      formula: {
+        affirmative: 'S + was / were + V-ing',
+        negative: 'S + was / were + not + V-ing',
+        question: 'Was / Were + S + V-ing ?'
+      },
+      usages: [
+        'Hành động đang diễn ra tại một thời điểm xác định cụ thể trong quá khứ.',
+        'Một hành động đang diễn ra trong quá khứ thì một hành động khác xen vào (đang làm chia QKTD, xen vào chia QKĐ).',
+        'Hai hay nhiều hành động diễn ra song song cùng lúc trong quá khứ (thường đi với While).'
+      ],
+      signals: ['at this time yesterday', 'at 8 PM last night', 'while', 'when', 'as'],
+      examples: [
+        { en: 'At 8 PM last night, I was studying English.', vi: 'Vào lúc 8 giờ tối qua, tôi đang học tiếng Anh.' },
+        { en: 'While I was cooking, the phone rang.', vi: 'Trong lúc tôi đang nấu ăn thì chuông điện thoại reo.' },
+        { en: 'While John was reading, Mary was listening to music.', vi: 'Trong khi John đang đọc sách thì Mary đang nghe nhạc.' }
+      ],
+      note: 'Cấu trúc kinh điển: While + QKTD, QKĐ (hành động xen ngang) | When + QKĐ, QKTD.'
+    },
+    {
+      id: 'past-perfect',
+      nameVi: 'Quá khứ hoàn thành',
+      nameEn: 'Past Perfect Tense',
+      timeGroup: 'past',
+      type: 'perfect',
+      color: '#f97316',
+      shortFormula: 'had + V3/ed',
+      formula: {
+        affirmative: 'S + had + V3/ed',
+        negative: 'S + had not (hadn\'t) + V3/ed',
+        question: 'Had + S + V3/ed ?'
+      },
+      usages: [
+        'Hành động xảy ra và hoàn tất TRƯỚC một hành động khác trong quá khứ.',
+        'Hành động xảy ra và hoàn tất TRƯỚC một mốc thời gian cụ thể trong quá khứ.'
+      ],
+      signals: ['before', 'after', 'by the time', 'prior to', 'as soon as', 'until then'],
+      examples: [
+        { en: 'When I arrived at the station, the train had already left.', vi: 'Khi tôi đến nhà ga thì đoàn tàu đã rời đi mất rồi.' },
+        { en: 'By 2020, they had built five bridges.', vi: 'Tính đến trước năm 2020, họ đã xây được năm cây cầu.' }
+      ],
+      note: 'Mẹo nhớ: "Trước QKĐ là QKHT". Cấu trúc: After + QKHT, QKĐ | Before + QKĐ, QKHT.'
+    },
+    {
+      id: 'past-perfect-continuous',
+      nameVi: 'Quá khứ hoàn thành tiếp diễn',
+      nameEn: 'Past Perfect Continuous Tense',
+      timeGroup: 'past',
+      type: 'perfect-continuous',
+      color: '#f97316',
+      shortFormula: 'had been + V-ing',
+      formula: {
+        affirmative: 'S + had + been + V-ing',
+        negative: 'S + had not been + V-ing',
+        question: 'Had + S + been + V-ing ?'
+      },
+      usages: [
+        'Nhấn mạnh tính LIÊN TỤC kéo dài của một hành động bắt đầu và diễn ra liên tục trước một hành động khác trong quá khứ.'
+      ],
+      signals: ['until then', 'by the time', 'prior to that', 'for + khoảng thời gian'],
+      examples: [
+        { en: 'He had been driving for 6 hours before he stopped to rest.', vi: 'Anh ấy đã lái xe liên tục suốt 6 tiếng trước khi dừng lại nghỉ ngơi.' }
+      ]
+    },
+
+    // --- 2. NHÓM HIỆN TẠI (PRESENT) ---
     {
       id: 'present-simple',
       nameVi: 'Hiện tại đơn',
@@ -74,6 +166,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       timeGroup: 'present',
       type: 'simple',
       color: '#6366f1',
+      shortFormula: 'S + V(s/es)',
       formula: {
         affirmative: 'S + V(s/es)   (I/You/We/They + V_inf | He/She/It + V_s/es)',
         negative: 'S + do / does not + V_inf   (don\'t / doesn\'t)',
@@ -94,15 +187,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       note: 'Thêm "es" sau động từ tận cùng bằng: o, s, z, ch, x, sh ("O Sợ Zú Chẳng Xấu Sh").'
     },
-
-    // 2. Hiện tại tiếp diễn
     {
       id: 'present-continuous',
       nameVi: 'Hiện tại tiếp diễn',
       nameEn: 'Present Continuous Tense',
       timeGroup: 'present',
       type: 'continuous',
-      color: '#0ea5e9',
+      color: '#6366f1',
+      shortFormula: 'am/is/are + V-ing',
       formula: {
         affirmative: 'S + am / is / are + V-ing',
         negative: 'S + am / is / are + not + V-ing',
@@ -122,15 +214,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       note: 'Không dùng thì tiếp diễn với các động từ chỉ tri giác/trạng thái (Stative verbs): like, love, hate, know, understand, believe, remember, belong, see, hear...'
     },
-
-    // 3. Hiện tại hoàn thành
     {
       id: 'present-perfect',
       nameVi: 'Hiện tại hoàn thành',
       nameEn: 'Present Perfect Tense',
       timeGroup: 'present',
       type: 'perfect',
-      color: '#8b5cf6',
+      color: '#6366f1',
+      shortFormula: 'have/has + V3/ed',
       formula: {
         affirmative: 'S + have / has + V3/ed',
         negative: 'S + have / has + not + V3/ed   (haven\'t / hasn\'t)',
@@ -150,15 +241,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       note: 'Since + Mốc thời gian (since 2015, since yesterday); For + Khoảng thời gian (for 3 days, for 5 hours).'
     },
-
-    // 4. Hiện tại hoàn thành tiếp diễn
     {
       id: 'present-perfect-continuous',
       nameVi: 'Hiện tại hoàn thành tiếp diễn',
       nameEn: 'Present Perfect Continuous Tense',
       timeGroup: 'present',
       type: 'perfect-continuous',
-      color: '#ec4899',
+      color: '#6366f1',
+      shortFormula: 'have/has been + V-ing',
       formula: {
         affirmative: 'S + have / has + been + V-ing',
         negative: 'S + have / has + not + been + V-ing',
@@ -175,108 +265,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ]
     },
 
-    // 5. Quá khứ đơn
-    {
-      id: 'past-simple',
-      nameVi: 'Quá khứ đơn',
-      nameEn: 'Past Simple Tense',
-      timeGroup: 'past',
-      type: 'simple',
-      color: '#f97316',
-      formula: {
-        affirmative: 'S + V2/ed   (Động từ có quy tắc thêm -ed | Bất quy tắc xem bảng V2)',
-        negative: 'S + did not (didn\'t) + V_inf',
-        question: 'Did + S + V_inf ?',
-        beFormula: 'S + was / were + N / Adj   (I/He/She/It + was | You/We/They + were)'
-      },
-      usages: [
-        'Hành động đã xảy ra và chấm dứt hoàn toàn trong quá khứ, có thời gian cụ thể rõ ràng.',
-        'Chuỗi các hành động liên tiếp xảy ra trong quá khứ (kể lại câu chuyện).',
-        'Thói quen hoặc trạng thái trong quá khứ nhưng nay không còn nữa (tương đương used to).'
-      ],
-      signals: ['yesterday', 'ago (2 days ago)', 'last night', 'last week', 'last year', 'in 1995', 'when I was young'],
-      examples: [
-        { en: 'I bought a new laptop yesterday.', vi: 'Tôi đã mua một chiếc laptop mới ngày hôm qua.' },
-        { en: 'She opened the door, turned on the light, and sat down.', vi: 'Cô ấy mở cửa, bật đèn rồi ngồi xuống.' },
-        { en: 'They were in Paris last summer.', vi: 'Mùa hè năm ngoái họ đã ở Paris.' }
-      ]
-    },
-
-    // 6. Quá khứ tiếp diễn
-    {
-      id: 'past-continuous',
-      nameVi: 'Quá khứ tiếp diễn',
-      nameEn: 'Past Continuous Tense',
-      timeGroup: 'past',
-      type: 'continuous',
-      color: '#f59e0b',
-      formula: {
-        affirmative: 'S + was / were + V-ing',
-        negative: 'S + was / were + not + V-ing',
-        question: 'Was / Were + S + V-ing ?'
-      },
-      usages: [
-        'Hành động đang diễn ra tại một thời điểm xác định cụ thể trong quá khứ.',
-        'Một hành động đang diễn ra trong quá khứ thì một hành động khác xen vào (hành động đang làm chia QKTD, xen vào chia QKĐ).',
-        'Hai hay nhiều hành động diễn ra song song cùng lúc trong quá khứ (thường đi với While).'
-      ],
-      signals: ['at this time yesterday', 'at 8 PM last night', 'while', 'when', 'as'],
-      examples: [
-        { en: 'At 8 PM last night, I was studying English.', vi: 'Vào lúc 8 giờ tối qua, tôi đang học tiếng Anh.' },
-        { en: 'While I was cooking, the phone rang.', vi: 'Trong lúc tôi đang nấu ăn thì chuông điện thoại reo.' },
-        { en: 'While John was reading, Mary was listening to music.', vi: 'Trong khi John đang đọc sách thì Mary đang nghe nhạc.' }
-      ],
-      note: 'Cấu trúc kinh điển: While + QKTD, QKĐ (hành động xen ngang) | When + QKĐ, QKTD.'
-    },
-
-    // 7. Quá khứ hoàn thành
-    {
-      id: 'past-perfect',
-      nameVi: 'Quá khứ hoàn thành',
-      nameEn: 'Past Perfect Tense',
-      timeGroup: 'past',
-      type: 'perfect',
-      color: '#d97706',
-      formula: {
-        affirmative: 'S + had + V3/ed',
-        negative: 'S + had not (hadn\'t) + V3/ed',
-        question: 'Had + S + V3/ed ?'
-      },
-      usages: [
-        'Hành động xảy ra và hoàn tất TRƯỚC một hành động khác trong quá khứ.',
-        'Hành động xảy ra và hoàn tất TRƯỚC một mốc thời gian cụ thể trong quá khứ.'
-      ],
-      signals: ['before', 'after', 'by the time', 'prior to', 'as soon as', 'until then'],
-      examples: [
-        { en: 'When I arrived at the station, the train had already left.', vi: 'Khi tôi đến nhà ga thì đoàn tàu đã rời đi mất rồi.' },
-        { en: 'By 2020, they had built five bridges.', vi: 'Tính đến trước năm 2020, họ đã xây được năm cây cầu.' }
-      ],
-      note: 'Mẹo nhớ nhanh: "Trước QKĐ là QKHT". Cấu trúc: After + QKHT, QKĐ | Before + QKĐ, QKHT.'
-    },
-
-    // 8. Quá khứ hoàn thành tiếp diễn
-    {
-      id: 'past-perfect-continuous',
-      nameVi: 'Quá khứ hoàn thành tiếp diễn',
-      nameEn: 'Past Perfect Continuous Tense',
-      timeGroup: 'past',
-      type: 'perfect-continuous',
-      color: '#b45309',
-      formula: {
-        affirmative: 'S + had + been + V-ing',
-        negative: 'S + had not been + V-ing',
-        question: 'Had + S + been + V-ing ?'
-      },
-      usages: [
-        'Nhấn mạnh tính LIÊN TỤC của một hành động bắt đầu và kéo dài liên tục trước một hành động khác trong quá khứ.'
-      ],
-      signals: ['until then', 'by the time', 'prior to that', 'for + khoảng thời gian'],
-      examples: [
-        { en: 'He had been driving for 6 hours before he stopped to rest.', vi: 'Anh ấy đã lái xe liên tục suốt 6 tiếng trước khi dừng lại nghỉ ngơi.' }
-      ]
-    },
-
-    // 9. Tương lai đơn
+    // --- 3. NHÓM TƯƠNG LAI (FUTURE) ---
     {
       id: 'future-simple',
       nameVi: 'Tương lai đơn',
@@ -284,6 +273,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
       timeGroup: 'future',
       type: 'simple',
       color: '#10b981',
+      shortFormula: 'will + V_inf',
       formula: {
         affirmative: 'S + will + V_inf',
         negative: 'S + will not (won\'t) + V_inf',
@@ -302,15 +292,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       note: 'Phân biệt với "Be going to + V_inf": Be going to dùng cho dự định đã tính trước hoặc dự đoán có bằng chứng cụ thể trước mắt.'
     },
-
-    // 10. Tương lai tiếp diễn
     {
       id: 'future-continuous',
       nameVi: 'Tương lai tiếp diễn',
       nameEn: 'Future Continuous Tense',
       timeGroup: 'future',
       type: 'continuous',
-      color: '#059669',
+      color: '#10b981',
+      shortFormula: 'will be + V-ing',
       formula: {
         affirmative: 'S + will be + V-ing',
         negative: 'S + will not be + V-ing   (won\'t be + V-ing)',
@@ -326,15 +315,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
         { en: 'When you arrive, they will be having dinner.', vi: 'Khi bạn đến nơi, họ sẽ đang dùng bữa tối.' }
       ]
     },
-
-    // 11. Tương lai hoàn thành
     {
       id: 'future-perfect',
       nameVi: 'Tương lai hoàn thành',
       nameEn: 'Future Perfect Tense',
       timeGroup: 'future',
       type: 'perfect',
-      color: '#047857',
+      color: '#10b981',
+      shortFormula: 'will have + V3/ed',
       formula: {
         affirmative: 'S + will have + V3/ed',
         negative: 'S + will not have + V3/ed   (won\'t have + V3/ed)',
@@ -350,15 +338,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
         { en: 'They will have built the house before the rainy season starts.', vi: 'Họ sẽ xây xong ngôi nhà trước khi mùa mưa bắt đầu.' }
       ]
     },
-
-    // 12. Tương lai hoàn thành tiếp diễn
     {
       id: 'future-perfect-continuous',
       nameVi: 'Tương lai hoàn thành tiếp diễn',
       nameEn: 'Future Perfect Continuous Tense',
       timeGroup: 'future',
       type: 'perfect-continuous',
-      color: '#065f46',
+      color: '#10b981',
+      shortFormula: 'will have been + V-ing',
       formula: {
         affirmative: 'S + will have been + V-ing',
         negative: 'S + will not have been + V-ing',
@@ -374,628 +361,636 @@ export default function EnglishTensesPage({ navigate }: Props) {
     }
   ];
 
-  // Dữ liệu ma trận 12 ô chọn tương ứng với 3 mốc thời gian x 4 dạng
-  const matrixRows = [
+  // 3 Bảng được sắp xếp theo Quá khứ, Hiện tại, Tương lai
+  const tenseTables = [
     {
-      timeTitle: 'Quá khứ',
-      timeSub: 'Past',
-      timeColor: '#f97316',
-      cells: [
-        { id: 'past-simple', name: 'Quá khứ đơn', shortFormula: 'S + V2/ed' },
-        { id: 'past-continuous', name: 'QK tiếp diễn', shortFormula: 'was/were + V-ing' },
-        { id: 'past-perfect', name: 'QK hoàn thành', shortFormula: 'had + V3/ed' },
-        { id: 'past-perfect-continuous', name: 'QK HT tiếp diễn', shortFormula: 'had been + V-ing' }
-      ]
+      id: 'past',
+      title: 'BẢNG CÁC THÌ QUÁ KHỨ',
+      subtitle: 'Past Tenses',
+      color: '#f97316',
+      badge: '4 thì quá khứ',
+      tenses: tensesList.filter(t => t.timeGroup === 'past')
     },
     {
-      timeTitle: 'Hiện tại',
-      timeSub: 'Present',
-      timeColor: '#6366f1',
-      cells: [
-        { id: 'present-simple', name: 'Hiện tại đơn', shortFormula: 'S + V(s/es)' },
-        { id: 'present-continuous', name: 'HT tiếp diễn', shortFormula: 'am/is/are + V-ing' },
-        { id: 'present-perfect', name: 'HT hoàn thành', shortFormula: 'have/has + V3/ed' },
-        { id: 'present-perfect-continuous', name: 'HT HT tiếp diễn', shortFormula: 'have/has been + V-ing' }
-      ]
+      id: 'present',
+      title: 'BẢNG CÁC THÌ HIỆN TẠI',
+      subtitle: 'Present Tenses',
+      color: '#6366f1',
+      badge: '4 thì hiện tại',
+      tenses: tensesList.filter(t => t.timeGroup === 'present')
     },
     {
-      timeTitle: 'Tương lai',
-      timeSub: 'Future',
-      timeColor: '#10b981',
-      cells: [
-        { id: 'future-simple', name: 'Tương lai đơn', shortFormula: 'will + V_inf' },
-        { id: 'future-continuous', name: 'TL tiếp diễn', shortFormula: 'will be + V-ing' },
-        { id: 'future-perfect', name: 'TL hoàn thành', shortFormula: 'will have + V3/ed' },
-        { id: 'future-perfect-continuous', name: 'TL HT tiếp diễn', shortFormula: 'will have been + V-ing' }
-      ]
+      id: 'future',
+      title: 'BẢNG CÁC THÌ TƯƠNG LAI',
+      subtitle: 'Future Tenses',
+      color: '#10b981',
+      badge: '4 thì tương lai',
+      tenses: tensesList.filter(t => t.timeGroup === 'future')
     }
   ];
 
-  // Lấy ra thì đang được chọn
-  const currentSelectedTense = useMemo(() => {
-    return tensesList.find(t => t.id === selectedTenseId) || tensesList[0];
-  }, [tensesList, selectedTenseId]);
+  // Thì đang mở trong Modal chi tiết
+  const currentModalTense = useMemo(() => {
+    if (!activeModalTenseId) return null;
+    return tensesList.find(t => t.id === activeModalTenseId) || null;
+  }, [activeModalTenseId, tensesList]);
 
-  const currentTenseIndex = useMemo(() => {
-    return tensesList.findIndex(t => t.id === selectedTenseId);
-  }, [tensesList, selectedTenseId]);
+  const currentModalIndex = useMemo(() => {
+    if (!activeModalTenseId) return -1;
+    return tensesList.findIndex(t => t.id === activeModalTenseId);
+  }, [activeModalTenseId, tensesList]);
 
-  const goToPrev = () => {
-    const prevIdx = (currentTenseIndex - 1 + tensesList.length) % tensesList.length;
-    setSelectedTenseId(tensesList[prevIdx].id);
+  const goToPrevModalTense = () => {
+    if (currentModalIndex === -1) return;
+    const prevIdx = (currentModalIndex - 1 + tensesList.length) % tensesList.length;
+    setActiveModalTenseId(tensesList[prevIdx].id);
   };
 
-  const goToNext = () => {
-    const nextIdx = (currentTenseIndex + 1) % tensesList.length;
-    setSelectedTenseId(tensesList[nextIdx].id);
+  const goToNextModalTense = () => {
+    if (currentModalIndex === -1) return;
+    const nextIdx = (currentModalIndex + 1) % tensesList.length;
+    setActiveModalTenseId(tensesList[nextIdx].id);
   };
 
-  // Lọc danh sách khi ở chế độ xem tất cả
-  const filteredTenses = useMemo(() => {
+  // Lắng nghe phím bấm Esc, ArrowLeft, ArrowRight khi mở Modal
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (!activeModalTenseId) return;
+      if (e.key === 'Escape') {
+        setActiveModalTenseId(null);
+      } else if (e.key === 'ArrowLeft') {
+        goToPrevModalTense();
+      } else if (e.key === 'ArrowRight') {
+        goToNextModalTense();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [activeModalTenseId, currentModalIndex]);
+
+  // Helper lọc khi tìm kiếm
+  const matchesSearch = (item: TenseItem) => {
+    if (!searchQuery.trim()) return true;
     const q = searchQuery.trim().toLowerCase();
-    return tensesList.filter(item => {
-      if (activeTimeFilter !== 'all' && item.timeGroup !== activeTimeFilter) return false;
-      if (activeTypeFilter !== 'all' && item.type !== activeTypeFilter) return false;
-      if (!q) return true;
-      return (
-        item.nameVi.toLowerCase().includes(q) ||
-        item.nameEn.toLowerCase().includes(q) ||
-        item.signals.some(s => s.toLowerCase().includes(q)) ||
-        item.formula.affirmative.toLowerCase().includes(q) ||
-        item.usages.some(u => u.toLowerCase().includes(q))
-      );
-    });
-  }, [tensesList, activeTimeFilter, activeTypeFilter, searchQuery]);
-
-  // Render chi tiết một thì với công thức xuống dòng rõ ràng, rộng rãi
-  const renderTenseCard = (tense: TenseItem, indexNumber: number, isCardInList = false) => {
     return (
-      <div 
-        key={tense.id} 
-        className="card" 
-        style={{ 
-          padding: '1.5rem', 
-          borderLeft: `5px solid ${tense.color}`,
-          marginTop: isCardInList ? 0 : '1.25rem',
-          boxShadow: '0 4px 15px rgba(0,0,0,0.05)'
-        }}
-      >
-        {/* Header Thì */}
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.25rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
-            <span style={{ 
-              width: '36px', 
-              height: '36px', 
-              borderRadius: '50%', 
-              backgroundColor: `${tense.color}20`, 
-              color: tense.color, 
-              fontWeight: 800, 
-              fontSize: '1rem',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              border: `2px solid ${tense.color}40`,
-              flexShrink: 0
-            }}>
-              {indexNumber}
-            </span>
-
-            <div>
-              <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--text-primary)', margin: 0 }}>
-                {tense.nameVi}
-              </h2>
-              <div style={{ color: tense.color, fontSize: '0.95rem', fontWeight: 600, marginTop: '0.1rem' }}>
-                {tense.nameEn}
-              </div>
-            </div>
-          </div>
-
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <span style={{ 
-              fontSize: '0.78rem', 
-              fontWeight: 700, 
-              textTransform: 'uppercase',
-              backgroundColor: `${tense.color}15`, 
-              color: tense.color, 
-              padding: '0.3rem 0.65rem', 
-              borderRadius: '0.4rem',
-              letterSpacing: '0.03em'
-            }}>
-              {tense.timeGroup === 'present' ? 'Mốc Hiện tại' : tense.timeGroup === 'past' ? 'Mốc Quá khứ' : 'Mốc Tương lai'}
-            </span>
-          </div>
-        </div>
-
-        {/* 📐 CÔNG THỨC CHUẨN - XUỐNG DÒNG RÕ RÀNG TỪNG CÂU (KHÔNG VIẾT LIỀN BÓ HẸP) */}
-        <div style={{ 
-          backgroundColor: 'var(--neutral-bg)', 
-          border: '1px solid var(--border-color)', 
-          borderRadius: '0.75rem', 
-          padding: '1.25rem',
-          marginBottom: '1.25rem'
-        }}>
-          <div style={{ fontSize: '0.85rem', fontWeight: 800, color: 'var(--text-secondary)', marginBottom: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-            <BookOpen size={17} color={tense.color} /> CÔNG THỨC CHUẨN (TỪNG DẠNG CÂU)
-          </div>
-
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-            {/* (+) Khẳng định */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '0.75rem', 
-              padding: '0.75rem 1rem', 
-              backgroundColor: 'rgba(16, 185, 129, 0.08)', 
-              border: '1px solid rgba(16, 185, 129, 0.25)', 
-              borderRadius: '0.55rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#10b981', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
-                (+) Khẳng định:
-              </span>
-              <code style={{ color: '#10b981', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.affirmative}
-              </code>
-            </div>
-
-            {/* (-) Phủ định */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '0.75rem', 
-              padding: '0.75rem 1rem', 
-              backgroundColor: 'rgba(239, 68, 68, 0.08)', 
-              border: '1px solid rgba(239, 68, 68, 0.25)', 
-              borderRadius: '0.55rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#ef4444', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
-                (-) Phủ định:
-              </span>
-              <code style={{ color: '#ef4444', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.negative}
-              </code>
-            </div>
-
-            {/* (?) Nghi vấn */}
-            <div style={{ 
-              display: 'flex', 
-              alignItems: 'baseline', 
-              gap: '0.75rem', 
-              padding: '0.75rem 1rem', 
-              backgroundColor: 'rgba(14, 165, 233, 0.08)', 
-              border: '1px solid rgba(14, 165, 233, 0.25)', 
-              borderRadius: '0.55rem',
-              flexWrap: 'wrap'
-            }}>
-              <span style={{ color: '#0ea5e9', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
-                (?) Nghi vấn:
-              </span>
-              <code style={{ color: '#0ea5e9', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                {tense.formula.question}
-              </code>
-            </div>
-
-            {/* (To be) nếu có */}
-            {tense.formula.beFormula && (
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'baseline', 
-                gap: '0.75rem', 
-                padding: '0.75rem 1rem', 
-                backgroundColor: 'rgba(139, 92, 246, 0.08)', 
-                border: '1px solid rgba(139, 92, 246, 0.25)', 
-                borderRadius: '0.55rem',
-                flexWrap: 'wrap'
-              }}>
-                <span style={{ color: '#8b5cf6', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
-                  (To be):
-                </span>
-                <code style={{ color: '#8b5cf6', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
-                  {tense.formula.beFormula}
-                </code>
-              </div>
-            )}
-          </div>
-        </div>
-
-        {/* Nội dung chi tiết: Cách dùng, Dấu hiệu, Ví dụ */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-          {/* Cách dùng chính */}
-          <div>
-            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-primary)', margin: '0 0 0.45rem 0' }}>
-              🎯 Cách dùng chính:
-            </h3>
-            <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--text-secondary)', fontSize: '0.92rem', lineHeight: 1.65 }}>
-              {tense.usages.map((u, uIdx) => (
-                <li key={uIdx} style={{ marginBottom: '0.25rem' }}>{u}</li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Dấu hiệu nhận biết */}
-          <div>
-            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-primary)', margin: '0 0 0.45rem 0' }}>
-              🔑 Dấu hiệu nhận biết (Signal Words):
-            </h3>
-            <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
-              {tense.signals.map((s, sIdx) => (
-                <span 
-                  key={sIdx} 
-                  style={{ 
-                    fontSize: '0.82rem', 
-                    fontWeight: 600, 
-                    color: tense.color, 
-                    backgroundColor: `${tense.color}15`, 
-                    padding: '0.25rem 0.6rem', 
-                    borderRadius: '0.35rem' 
-                  }}
-                >
-                  {s}
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* Ví dụ minh họa có loa phát âm */}
-          <div>
-            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-primary)', margin: '0 0 0.5rem 0' }}>
-              🗣️ Ví dụ minh họa (Bấm loa để nghe phát âm):
-            </h3>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
-              {tense.examples.map((ex, exIdx) => {
-                const isSpeaking = activeSpeaking === ex.en;
-                return (
-                  <div 
-                    key={exIdx}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      padding: '0.65rem 0.85rem',
-                      borderRadius: '0.55rem',
-                      backgroundColor: 'var(--neutral-bg)',
-                      border: '1px solid var(--border-color)',
-                      gap: '0.75rem'
-                    }}
-                  >
-                    <div>
-                      <div style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-primary)' }}>
-                        {ex.en}
-                      </div>
-                      <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
-                        ➔ {ex.vi}
-                      </div>
-                    </div>
-
-                    <button
-                      onClick={() => speak(ex.en)}
-                      className="btn btn-neutral"
-                      style={{
-                        padding: '0.35rem',
-                        borderRadius: '50%',
-                        width: '34px',
-                        height: '34px',
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        flexShrink: 0,
-                        color: isSpeaking ? tense.color : 'var(--text-secondary)'
-                      }}
-                      title="Nghe phát âm Google Dịch"
-                    >
-                      <Volume2 size={16} />
-                    </button>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Ghi chú đặc biệt nếu có */}
-          {tense.note && (
-            <div style={{ 
-              fontSize: '0.88rem', 
-              color: '#f59e0b', 
-              backgroundColor: 'rgba(245, 158, 11, 0.08)', 
-              padding: '0.75rem 0.95rem', 
-              borderRadius: '0.55rem',
-              lineHeight: 1.55,
-              display: 'flex',
-              alignItems: 'flex-start',
-              gap: '0.5rem'
-            }}>
-              <AlertCircle size={18} style={{ flexShrink: 0, marginTop: '0.1rem' }} />
-              <div>
-                <strong>Lưu ý:</strong> {tense.note}
-              </div>
-            </div>
-          )}
-        </div>
-      </div>
+      item.nameVi.toLowerCase().includes(q) ||
+      item.nameEn.toLowerCase().includes(q) ||
+      item.shortFormula.toLowerCase().includes(q) ||
+      item.signals.some(s => s.toLowerCase().includes(q)) ||
+      item.usages.some(u => u.toLowerCase().includes(q))
     );
   };
 
   return (
-    <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3.5rem' }}>
+    <div style={{ width: '100%', maxWidth: '1280px', margin: '0 auto', paddingBottom: '3.5rem' }}>
       {/* Header Banner */}
-      <div className="card" style={{ marginBottom: '1.5rem', padding: '1.5rem' }}>
+      <div className="card" style={{ marginBottom: '2rem', padding: '1.5rem' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem' }}>
           <div>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-color)', fontSize: '0.9rem', fontWeight: 600, marginBottom: '0.4rem' }}>
-              <Clock size={17} /> CẨM NANG NGỮ PHÁP TIẾNG ANH
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.88rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.35rem' }}>
+              <Clock size={16} /> CẨM NANG NGỮ PHÁP TIẾNG ANH
             </div>
-            <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>
+            <h1 style={{ fontSize: '1.8rem', fontWeight: 900, margin: '0 0 0.45rem 0', color: 'var(--text-primary)' }}>
               12 Thì trong Tiếng Anh (English Tenses)
             </h1>
-            <p style={{ color: 'var(--text-secondary)', fontSize: '0.98rem', margin: 0, lineHeight: 1.6, maxWidth: '820px' }}>
-              Chọn trực tiếp vào từng ô thì bên dưới để xem ngay công thức chi tiết, cách dùng, dấu hiệu nhận biết và câu ví dụ có phát âm chuẩn.
+            <p style={{ color: 'var(--text-secondary)', fontSize: '0.96rem', margin: 0, lineHeight: 1.6, maxWidth: '850px' }}>
+              Các thì được sắp xếp thành các ô thẻ theo từng bảng <strong>Quá khứ</strong>, <strong>Hiện tại</strong> và <strong>Tương lai</strong>. Bấm vào ô bất kỳ để mở xem đầy đủ công thức, ví dụ có loa và từ khóa dấu hiệu nhận biết.
             </p>
           </div>
 
           <button
             className="btn btn-primary"
             onClick={() => navigate('setup', { quizId: 'english-12-tenses' })}
-            style={{ padding: '0.65rem 1.25rem', fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', borderRadius: '0.6rem' }}
+            style={{ padding: '0.65rem 1.25rem', fontSize: '0.95rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', borderRadius: '0.6rem', flexShrink: 0 }}
           >
             <Play size={17} /> Luyện trắc nghiệm 12 thì (20 câu)
           </button>
         </div>
 
-        {/* BẢNG CHỌN 12 THÌ TƯƠNG TÁC (3 MỐC THỜI GIAN × 4 DẠNG) */}
-        <div style={{ 
-          marginTop: '1.5rem', 
-          padding: '1.25rem', 
-          backgroundColor: 'var(--neutral-bg)', 
-          borderRadius: '0.75rem', 
-          border: '1px solid var(--border-color)',
-          overflowX: 'auto'
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div style={{ fontSize: '0.85rem', fontWeight: 800, color: 'var(--text-primary)', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <Grid size={16} color="var(--primary-color)" /> BẢNG CHỌN 12 THÌ (BẤM VÀO Ô ĐỂ XEM CHI TIẾT)
-            </div>
-            <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-              👉 Nhấp vào ô bất kỳ để xem
-            </span>
-          </div>
-
-          <table style={{ width: '100%', minWidth: '700px', borderCollapse: 'separate', borderSpacing: '0.5rem', fontSize: '0.85rem' }}>
-            <thead>
-              <tr style={{ color: 'var(--text-secondary)', fontSize: '0.82rem' }}>
-                <th style={{ padding: '0.35rem 0.5rem', textAlign: 'left', width: '16%' }}>Mốc \ Dạng</th>
-                <th style={{ padding: '0.35rem 0.5rem', textAlign: 'center', width: '21%' }}>Đơn (Simple)</th>
-                <th style={{ padding: '0.35rem 0.5rem', textAlign: 'center', width: '21%' }}>Tiếp diễn (Continuous)</th>
-                <th style={{ padding: '0.35rem 0.5rem', textAlign: 'center', width: '21%' }}>Hoàn thành (Perfect)</th>
-                <th style={{ padding: '0.35rem 0.5rem', textAlign: 'center', width: '21%' }}>HT Tiếp diễn</th>
-              </tr>
-            </thead>
-            <tbody>
-              {matrixRows.map(row => (
-                <tr key={row.timeTitle}>
-                  {/* Cột tiêu đề mốc thời gian */}
-                  <td style={{ verticalAlign: 'middle', padding: '0.25rem 0.4rem' }}>
-                    <div style={{ fontWeight: 800, color: row.timeColor, fontSize: '0.98rem' }}>
-                      {row.timeTitle}
-                    </div>
-                    <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
-                      {row.timeSub}
-                    </div>
-                  </td>
-
-                  {/* 4 ô thì tương ứng */}
-                  {row.cells.map(cell => {
-                    const isSelected = selectedTenseId === cell.id && viewMode === 'single';
-                    return (
-                      <td key={cell.id} style={{ padding: 0 }}>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setSelectedTenseId(cell.id);
-                            setViewMode('single');
-                          }}
-                          style={{
-                            width: '100%',
-                            minHeight: '74px',
-                            padding: '0.65rem 0.5rem',
-                            borderRadius: '0.6rem',
-                            border: isSelected ? `2.5px solid ${row.timeColor}` : '1.5px solid var(--border-color)',
-                            backgroundColor: isSelected ? `${row.timeColor}18` : 'var(--card-bg, #fff)',
-                            cursor: 'pointer',
-                            textAlign: 'center',
-                            display: 'flex',
-                            flexDirection: 'column',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            gap: '0.25rem',
-                            boxShadow: isSelected ? `0 2px 10px ${row.timeColor}35` : 'none',
-                            transition: 'all 0.18s ease'
-                          }}
-                          title={`Bấm để xem chi tiết: ${cell.name}`}
-                        >
-                          <div style={{ 
-                            fontSize: '0.92rem', 
-                            fontWeight: isSelected ? 800 : 700, 
-                            color: isSelected ? row.timeColor : 'var(--text-primary)' 
-                          }}>
-                            {cell.name}
-                          </div>
-                          <div style={{ 
-                            fontSize: '0.8rem', 
-                            fontFamily: 'monospace', 
-                            color: isSelected ? row.timeColor : 'var(--text-secondary)',
-                            fontWeight: isSelected ? 700 : 500
-                          }}>
-                            {cell.shortFormula}
-                          </div>
-                          {isSelected && (
-                            <span style={{
-                              fontSize: '0.68rem',
-                              fontWeight: 800,
-                              backgroundColor: row.timeColor,
-                              color: '#fff',
-                              padding: '0.1rem 0.5rem',
-                              borderRadius: '9999px',
-                              lineHeight: 1.2,
-                              marginTop: '0.1rem'
-                            }}>
-                              ✓ Đang xem
-                            </span>
-                          )}
-                        </button>
-                      </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        {/* Thanh tìm kiếm nhanh */}
+        <div style={{ position: 'relative', marginTop: '1.25rem' }}>
+          <Search 
+            size={18} 
+            color="var(--text-secondary)" 
+            style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none' }} 
+          />
+          <input
+            type="text"
+            className="input"
+            placeholder="Tìm kiếm thì theo tên hoặc từ khóa (ví dụ: hiện tại đơn, since, yesterday, always, will, by the time...)"
+            value={searchQuery}
+            onChange={e => setSearchQuery(e.target.value)}
+            style={{ paddingLeft: '2.75rem', height: '46px', fontSize: '0.95rem', borderRadius: '0.6rem' }}
+          />
         </div>
       </div>
 
-      {/* THANH ĐIỀU HƯỚNG & CHUYỂN CHẾ ĐỘ XEM */}
-      <div style={{ 
-        display: 'flex', 
-        justifyContent: 'space-between', 
-        alignItems: 'center', 
-        marginBottom: '1rem', 
-        flexWrap: 'wrap', 
-        gap: '0.75rem',
-        padding: '0 0.25rem'
-      }}>
-        {/* Điều hướng chuyển thì nhanh */}
-        {viewMode === 'single' ? (
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <button
-              className="btn btn-neutral"
-              onClick={goToPrev}
-              style={{ padding: '0.45rem 0.85rem', fontSize: '0.88rem' }}
-              title="Chuyển sang thì trước đó"
-            >
-              <ArrowLeft size={16} /> Thì trước
-            </button>
-            <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', fontWeight: 700, padding: '0 0.35rem' }}>
-              {currentTenseIndex + 1} / 12
-            </span>
-            <button
-              className="btn btn-neutral"
-              onClick={goToNext}
-              style={{ padding: '0.45rem 0.85rem', fontSize: '0.88rem' }}
-              title="Chuyển sang thì kế tiếp"
-            >
-              Thì sau <ArrowRight size={16} />
-            </button>
-          </div>
-        ) : (
-          <div style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', fontWeight: 600 }}>
-            Hiển thị <strong>{filteredTenses.length}</strong> / 12 thì tiếng Anh
-          </div>
-        )}
+      {/* DANH SÁCH CÁC BẢNG (QUÁ KHỨ, HIỆN TẠI, TƯƠNG LAI) */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
+        {tenseTables.map(table => {
+          const visibleTenses = table.tenses.filter(matchesSearch);
+          if (searchQuery.trim() && visibleTenses.length === 0) return null;
 
-        {/* Nút chuyển đổi giữa: Xem từng thì (theo ô chọn) & Xem danh sách toàn bộ */}
-        <div style={{ display: 'flex', gap: '0.35rem' }}>
-          <button
-            className={`btn ${viewMode === 'single' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.45rem 0.85rem', fontSize: '0.85rem', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}
-            onClick={() => setViewMode('single')}
-            title="Chế độ xem tập trung 1 thì được chọn"
-          >
-            <Grid size={15} /> Xem theo ô chọn
-          </button>
-          <button
-            className={`btn ${viewMode === 'all' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.45rem 0.85rem', fontSize: '0.85rem', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}
-            onClick={() => setViewMode('all')}
-            title="Chế độ xem danh sách tất cả 12 thì cùng lúc"
-          >
-            <List size={15} /> Xem toàn bộ 12 thì
-          </button>
-        </div>
+          return (
+            <div key={table.id} className="tense-table-section">
+              {/* Tiêu đề của Bảng mốc thời gian */}
+              <div style={{ 
+                display: 'flex', 
+                alignItems: 'center', 
+                justifyContent: 'space-between', 
+                marginBottom: '1rem', 
+                paddingBottom: '0.65rem', 
+                borderBottom: `2px solid ${table.color}35`,
+                flexWrap: 'wrap',
+                gap: '0.5rem'
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                  <div style={{ 
+                    width: '12px', 
+                    height: '24px', 
+                    backgroundColor: table.color, 
+                    borderRadius: '4px' 
+                  }} />
+                  <h2 style={{ fontSize: '1.35rem', fontWeight: 800, margin: 0, color: 'var(--text-primary)' }}>
+                    {table.title}
+                  </h2>
+                  <span style={{ fontSize: '0.92rem', color: table.color, fontWeight: 600 }}>
+                    ({table.subtitle})
+                  </span>
+                </div>
+
+                <span style={{ 
+                  fontSize: '0.82rem', 
+                  fontWeight: 700, 
+                  backgroundColor: `${table.color}15`, 
+                  color: table.color, 
+                  padding: '0.25rem 0.65rem', 
+                  borderRadius: '0.4rem' 
+                }}>
+                  {table.badge}
+                </span>
+              </div>
+
+              {/* LƯỚI 4 Ô THẺ (GIỐNG CARD TRÊN BẢN VẼ / ẢNH MẪU) */}
+              <div className="dashboard-cards-grid">
+                {visibleTenses.map(tense => (
+                  <div 
+                    key={tense.id} 
+                    className="card dashboard-quiz-card"
+                    onClick={() => setActiveModalTenseId(tense.id)}
+                    style={{ 
+                      cursor: 'pointer',
+                      border: '1.5px solid var(--border-color)',
+                      borderRadius: '0.85rem',
+                      padding: '1.5rem',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      justifyContent: 'space-between',
+                      backgroundColor: 'var(--card-bg, #fff)',
+                      boxShadow: '0 2px 10px rgba(0,0,0,0.04)',
+                      transition: 'transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease'
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.transform = 'translateY(-3px)';
+                      e.currentTarget.style.borderColor = table.color;
+                      e.currentTarget.style.boxShadow = `0 6px 20px ${table.color}25`;
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.transform = 'translateY(0)';
+                      e.currentTarget.style.borderColor = 'var(--border-color)';
+                      e.currentTarget.style.boxShadow = '0 2px 10px rgba(0,0,0,0.04)';
+                    }}
+                  >
+                    <div>
+                      {/* Huy hiệu loại thì */}
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+                        <span style={{ 
+                          fontSize: '0.75rem', 
+                          fontWeight: 700, 
+                          padding: '0.25rem 0.6rem', 
+                          borderRadius: '0.35rem',
+                          backgroundColor: `${table.color}15`,
+                          color: table.color,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.02em'
+                        }}>
+                          {tense.type === 'simple' ? 'Dạng Đơn' : tense.type === 'continuous' ? 'Tiếp diễn' : tense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
+                        </span>
+                        
+                        <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
+                          {tense.signals.length} dấu hiệu
+                        </span>
+                      </div>
+
+                      {/* Tiêu đề thì */}
+                      <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
+                        {tense.nameVi}
+                      </h3>
+                      <div style={{ fontSize: '0.88rem', color: table.color, fontWeight: 600, marginBottom: '1.15rem' }}>
+                        {tense.nameEn}
+                      </div>
+
+                      {/* Hộp tóm tắt công thức chính */}
+                      <div style={{ 
+                        backgroundColor: 'var(--neutral-bg)', 
+                        padding: '0.65rem 0.85rem', 
+                        borderRadius: '0.55rem', 
+                        marginBottom: '1.5rem',
+                        border: '1px solid var(--border-color)'
+                      }}>
+                        <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', fontWeight: 600, marginBottom: '0.25rem' }}>
+                          Công thức cốt lõi:
+                        </div>
+                        <code style={{ fontSize: '0.95rem', fontWeight: 700, color: table.color, fontFamily: 'monospace' }}>
+                          {tense.shortFormula}
+                        </code>
+                      </div>
+                    </div>
+
+                    {/* Nút màu đỏ nổi bật (Bắt đầu làm / Xem chi tiết) đúng chuẩn ảnh mẫu */}
+                    <button 
+                      className="btn btn-primary" 
+                      style={{ 
+                        width: '100%', 
+                        display: 'inline-flex', 
+                        alignItems: 'center', 
+                        justifyContent: 'center', 
+                        gap: '0.45rem',
+                        fontWeight: 600,
+                        padding: '0.75rem 1rem',
+                        borderRadius: '0.55rem',
+                        fontSize: '0.92rem'
+                      }}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setActiveModalTenseId(tense.id);
+                      }}
+                    >
+                      <Play size={16} /> Xem chi tiết
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
       </div>
 
-      {/* NỘI DUNG HIỂN THỊ */}
-      {viewMode === 'single' ? (
-        // 1. Chế độ xem tập trung thì được chọn từ ô bấm
-        <div>
-          {renderTenseCard(currentSelectedTense, currentTenseIndex + 1)}
-        </div>
-      ) : (
-        // 2. Chế độ xem toàn bộ 12 thì (có thanh tìm kiếm & bộ lọc)
-        <div>
-          {/* Thanh tìm kiếm & bộ lọc */}
-          <div className="card" style={{ marginBottom: '1.25rem', padding: '1.25rem' }}>
-            <div style={{ position: 'relative', marginBottom: '0.85rem' }}>
-              <Search 
-                size={18} 
-                color="var(--text-secondary)" 
-                style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)' }} 
-              />
-              <input
-                type="text"
-                className="input"
-                placeholder="Tìm kiếm thì (ví dụ: hiện tại đơn, since, yesterday, always, will...)"
-                value={searchQuery}
-                onChange={e => setSearchQuery(e.target.value)}
-                style={{ paddingLeft: '2.75rem', height: '44px', fontSize: '0.95rem', borderRadius: '0.6rem' }}
-              />
-            </div>
+      {/* ================= MODAL HIỆN BÊN TRONG KHI BẤM VÀO Ô ================= */}
+      {currentModalTense && (
+        <div 
+          className="modal-overlay" 
+          onClick={() => setActiveModalTenseId(null)}
+          style={{
+            position: 'fixed',
+            inset: 0,
+            backgroundColor: 'rgba(0,0,0,0.65)',
+            backdropFilter: 'blur(4px)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            zIndex: 1000,
+            padding: '1rem'
+          }}
+        >
+          <div 
+            className="modal-content"
+            onClick={e => e.stopPropagation()}
+            style={{
+              backgroundColor: 'var(--card-bg, #fff)',
+              borderRadius: '1rem',
+              width: '100%',
+              maxWidth: '860px',
+              maxHeight: '92vh',
+              overflowY: 'auto',
+              border: `2px solid ${currentModalTense.color}40`,
+              boxShadow: '0 15px 45px rgba(0,0,0,0.3)',
+              display: 'flex',
+              flexDirection: 'column'
+            }}
+          >
+            {/* Header Modal */}
+            <div style={{ 
+              padding: '1.25rem 1.5rem', 
+              borderBottom: '1px solid var(--border-color)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              position: 'sticky',
+              top: 0,
+              backgroundColor: 'var(--card-bg, #fff)',
+              zIndex: 10
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                <span style={{ 
+                  width: '36px', 
+                  height: '36px', 
+                  borderRadius: '50%', 
+                  backgroundColor: `${currentModalTense.color}20`, 
+                  color: currentModalTense.color, 
+                  fontWeight: 900, 
+                  fontSize: '1rem',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  border: `2px solid ${currentModalTense.color}40`
+                }}>
+                  {currentModalIndex + 1}
+                </span>
 
-            <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', alignItems: 'center' }}>
-              <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Mốc:</span>
-                {(['all', 'present', 'past', 'future'] as const).map(tg => (
-                  <button
-                    key={tg}
-                    className={`btn ${activeTimeFilter === tg ? 'btn-primary' : 'btn-neutral'}`}
-                    style={{ padding: '0.25rem 0.65rem', fontSize: '0.8rem' }}
-                    onClick={() => setActiveTimeFilter(tg)}
-                  >
-                    {tg === 'all' ? 'Tất cả' : tg === 'present' ? 'Hiện tại' : tg === 'past' ? 'Quá khứ' : 'Tương lai'}
-                  </button>
-                ))}
+                <div>
+                  <h2 style={{ fontSize: '1.45rem', fontWeight: 900, margin: 0, color: 'var(--text-primary)' }}>
+                    {currentModalTense.nameVi}
+                  </h2>
+                  <div style={{ color: currentModalTense.color, fontSize: '0.92rem', fontWeight: 600 }}>
+                    {currentModalTense.nameEn}
+                  </div>
+                </div>
               </div>
 
-              <div style={{ width: '1px', height: '18px', backgroundColor: 'var(--border-color)' }} />
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+                <span style={{ 
+                  fontSize: '0.78rem', 
+                  fontWeight: 700, 
+                  textTransform: 'uppercase',
+                  backgroundColor: `${currentModalTense.color}15`, 
+                  color: currentModalTense.color, 
+                  padding: '0.25rem 0.65rem', 
+                  borderRadius: '0.35rem' 
+                }}>
+                  {currentModalTense.timeGroup === 'past' ? 'Quá khứ' : currentModalTense.timeGroup === 'present' ? 'Hiện tại' : 'Tương lai'}
+                </span>
 
-              <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', fontWeight: 600 }}>Dạng:</span>
-                {[
-                  { id: 'all', label: 'Tất cả' },
-                  { id: 'simple', label: 'Đơn' },
-                  { id: 'continuous', label: 'Tiếp diễn' },
-                  { id: 'perfect', label: 'Hoàn thành' },
-                  { id: 'perfect-continuous', label: 'HT Tiếp diễn' }
-                ].map(tp => (
-                  <button
-                    key={tp.id}
-                    className={`btn ${activeTypeFilter === tp.id ? 'btn-primary' : 'btn-neutral'}`}
-                    style={{ padding: '0.25rem 0.6rem', fontSize: '0.8rem' }}
-                    onClick={() => setActiveTypeFilter(tp.id as any)}
-                  >
-                    {tp.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* Danh sách các thì */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-            {filteredTenses.length === 0 ? (
-              <div className="card" style={{ textAlign: 'center', padding: '3rem' }}>
-                <p style={{ color: 'var(--text-secondary)', fontSize: '1rem', marginBottom: '1rem' }}>
-                  Không tìm thấy thì nào khớp với "<strong>{searchQuery}</strong>".
-                </p>
-                <button
-                  className="btn btn-neutral"
-                  onClick={() => { setSearchQuery(''); setActiveTimeFilter('all'); setActiveTypeFilter('all'); }}
+                <button 
+                  onClick={() => setActiveModalTenseId(null)}
+                  style={{
+                    background: 'none',
+                    border: 'none',
+                    color: 'var(--text-secondary)',
+                    cursor: 'pointer',
+                    padding: '0.35rem',
+                    borderRadius: '50%',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center'
+                  }}
+                  title="Đóng hộp thoại (Esc)"
                 >
-                  Xóa bộ lọc
+                  <X size={22} />
                 </button>
               </div>
-            ) : (
-              filteredTenses.map((tense, idx) => renderTenseCard(tense, idx + 1, true))
-            )}
+            </div>
+
+            {/* Body Modal: Công thức, Cách dùng, Từ khóa dấu hiệu, Ví dụ minh họa */}
+            <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+              {/* 1. 📐 CÔNG THỨC CHUẨN - XUỐNG DÒNG RÕ RÀNG TỪNG CÂU */}
+              <div style={{ 
+                backgroundColor: 'var(--neutral-bg)', 
+                border: '1px solid var(--border-color)', 
+                borderRadius: '0.75rem', 
+                padding: '1.25rem' 
+              }}>
+                <div style={{ fontSize: '0.88rem', fontWeight: 800, color: 'var(--text-secondary)', marginBottom: '0.85rem', textTransform: 'uppercase', letterSpacing: '0.04em', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                  <BookOpen size={17} color={currentModalTense.color} /> CÔNG THỨC CHUẨN (TỪNG DẠNG CÂU XUỐNG DÒNG)
+                </div>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  {/* (+) Khẳng định */}
+                  <div style={{ 
+                    display: 'flex', 
+                    alignItems: 'baseline', 
+                    gap: '0.75rem', 
+                    padding: '0.75rem 1rem', 
+                    backgroundColor: 'rgba(16, 185, 129, 0.08)', 
+                    border: '1px solid rgba(16, 185, 129, 0.25)', 
+                    borderRadius: '0.55rem',
+                    flexWrap: 'wrap'
+                  }}>
+                    <span style={{ color: '#10b981', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
+                      (+) Khẳng định:
+                    </span>
+                    <code style={{ color: '#10b981', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                      {currentModalTense.formula.affirmative}
+                    </code>
+                  </div>
+
+                  {/* (-) Phủ định */}
+                  <div style={{ 
+                    display: 'flex', 
+                    alignItems: 'baseline', 
+                    gap: '0.75rem', 
+                    padding: '0.75rem 1rem', 
+                    backgroundColor: 'rgba(239, 68, 68, 0.08)', 
+                    border: '1px solid rgba(239, 68, 68, 0.25)', 
+                    borderRadius: '0.55rem',
+                    flexWrap: 'wrap'
+                  }}>
+                    <span style={{ color: '#ef4444', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
+                      (-) Phủ định:
+                    </span>
+                    <code style={{ color: '#ef4444', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                      {currentModalTense.formula.negative}
+                    </code>
+                  </div>
+
+                  {/* (?) Nghi vấn */}
+                  <div style={{ 
+                    display: 'flex', 
+                    alignItems: 'baseline', 
+                    gap: '0.75rem', 
+                    padding: '0.75rem 1rem', 
+                    backgroundColor: 'rgba(14, 165, 233, 0.08)', 
+                    border: '1px solid rgba(14, 165, 233, 0.25)', 
+                    borderRadius: '0.55rem',
+                    flexWrap: 'wrap'
+                  }}>
+                    <span style={{ color: '#0ea5e9', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
+                      (?) Nghi vấn:
+                    </span>
+                    <code style={{ color: '#0ea5e9', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                      {currentModalTense.formula.question}
+                    </code>
+                  </div>
+
+                  {/* (To be) nếu có */}
+                  {currentModalTense.formula.beFormula && (
+                    <div style={{ 
+                      display: 'flex', 
+                      alignItems: 'baseline', 
+                      gap: '0.75rem', 
+                      padding: '0.75rem 1rem', 
+                      backgroundColor: 'rgba(139, 92, 246, 0.08)', 
+                      border: '1px solid rgba(139, 92, 246, 0.25)', 
+                      borderRadius: '0.55rem',
+                      flexWrap: 'wrap'
+                    }}>
+                      <span style={{ color: '#8b5cf6', fontWeight: 800, fontSize: '0.95rem', minWidth: '135px' }}>
+                        (To be):
+                      </span>
+                      <code style={{ color: '#8b5cf6', fontWeight: 700, fontSize: '1.05rem', fontFamily: 'monospace', letterSpacing: '0.02em' }}>
+                        {currentModalTense.formula.beFormula}
+                      </code>
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              {/* 2. 🎯 CÁCH DÙNG CHÍNH */}
+              <div>
+                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.5rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                  🎯 Cách dùng chính:
+                </h3>
+                <ul style={{ margin: 0, paddingLeft: '1.35rem', color: 'var(--text-secondary)', fontSize: '0.94rem', lineHeight: 1.7 }}>
+                  {currentModalTense.usages.map((u, uIdx) => (
+                    <li key={uIdx} style={{ marginBottom: '0.35rem' }}>{u}</li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* 3. 🔑 TỪ KHÓA DẤU HIỆU NHẬN BIẾT */}
+              <div>
+                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.5rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                  🔑 Từ khóa dấu hiệu nhận biết:
+                </h3>
+                <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+                  {currentModalTense.signals.map((s, sIdx) => (
+                    <span 
+                      key={sIdx} 
+                      style={{ 
+                        fontSize: '0.85rem', 
+                        fontWeight: 700, 
+                        color: currentModalTense.color, 
+                        backgroundColor: `${currentModalTense.color}18`, 
+                        border: `1px solid ${currentModalTense.color}35`,
+                        padding: '0.3rem 0.7rem', 
+                        borderRadius: '0.4rem' 
+                      }}
+                    >
+                      {s}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* 4. 🗣️ VÍ DỤ MINH HỌA (KÈM PHÁT ÂM GOOGLE DỊCH) */}
+              <div>
+                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', margin: '0 0 0.55rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                  🗣️ Câu ví dụ minh họa (Bấm loa để nghe phát âm):
+                </h3>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  {currentModalTense.examples.map((ex, exIdx) => {
+                    const isSpeaking = activeSpeaking === ex.en;
+                    return (
+                      <div 
+                        key={exIdx}
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'space-between',
+                          padding: '0.75rem 1rem',
+                          borderRadius: '0.6rem',
+                          backgroundColor: 'var(--neutral-bg)',
+                          border: '1px solid var(--border-color)',
+                          gap: '0.85rem'
+                        }}
+                      >
+                        <div>
+                          <div style={{ fontSize: '0.98rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                            {ex.en}
+                          </div>
+                          <div style={{ fontSize: '0.86rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
+                            ➔ {ex.vi}
+                          </div>
+                        </div>
+
+                        <button
+                          onClick={() => speak(ex.en)}
+                          className="btn btn-neutral"
+                          style={{
+                            padding: '0.4rem',
+                            borderRadius: '50%',
+                            width: '36px',
+                            height: '36px',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            flexShrink: 0,
+                            color: isSpeaking ? currentModalTense.color : 'var(--text-secondary)'
+                          }}
+                          title="Nghe giọng chuẩn Google Dịch"
+                        >
+                          <Volume2 size={18} />
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* 5. ⚠️ LƯU Ý ĐẶC BIỆT */}
+              {currentModalTense.note && (
+                <div style={{ 
+                  fontSize: '0.9rem', 
+                  color: '#f59e0b', 
+                  backgroundColor: 'rgba(245, 158, 11, 0.08)', 
+                  border: '1px solid rgba(245, 158, 11, 0.3)',
+                  padding: '0.85rem 1rem', 
+                  borderRadius: '0.6rem',
+                  lineHeight: 1.6,
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  gap: '0.55rem'
+                }}>
+                  <AlertCircle size={19} style={{ flexShrink: 0, marginTop: '0.1rem' }} />
+                  <div>
+                    <strong>Lưu ý:</strong> {currentModalTense.note}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Footer Modal: Nút chuyển thì trước/sau & Đóng */}
+            <div style={{ 
+              padding: '1rem 1.5rem', 
+              borderTop: '1px solid var(--border-color)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              backgroundColor: 'var(--neutral-bg)',
+              borderRadius: '0 0 1rem 1rem',
+              flexWrap: 'wrap',
+              gap: '0.75rem'
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                <button
+                  className="btn btn-neutral"
+                  onClick={goToPrevModalTense}
+                  style={{ padding: '0.45rem 0.85rem', fontSize: '0.88rem' }}
+                  title="Thì trước đó (Phím mũi tên trái)"
+                >
+                  <ArrowLeft size={16} /> Thì trước
+                </button>
+                <span style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', fontWeight: 700, padding: '0 0.35rem' }}>
+                  {currentModalIndex + 1} / 12 thì
+                </span>
+                <button
+                  className="btn btn-neutral"
+                  onClick={goToNextModalTense}
+                  style={{ padding: '0.45rem 0.85rem', fontSize: '0.88rem' }}
+                  title="Thì kế tiếp (Phím mũi tên phải)"
+                >
+                  Thì sau <ArrowRight size={16} />
+                </button>
+              </div>
+
+              <button
+                className="btn btn-primary"
+                onClick={() => setActiveModalTenseId(null)}
+                style={{ padding: '0.5rem 1.25rem', fontSize: '0.9rem' }}
+              >
+                Đã hiểu (Esc)
+              </button>
+            </div>
           </div>
         </div>
       )}
