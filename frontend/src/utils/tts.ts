@@ -1,6 +1,43 @@
 let currentAudio: HTMLAudioElement | null = null;
 
 /**
+ * Chuẩn hóa ngữ âm học cho Google Translate TTS đối với các từ có phát âm dị biệt giữa các dạng
+ * (Ví dụ: 'read' V2/V3 đọc là 'red' /red/; 'tear' động từ xé đọc là 'tare' /teər/)
+ */
+export function getSpeechTextForVerb(text: string, form?: 'v1' | 'v2' | 'v3'): string {
+  const trimmed = text.trim();
+
+  // 1. Nếu phát âm riêng một dạng V1, V2 hoặc V3
+  if (form === 'v2' || form === 'v3') {
+    if (trimmed.toLowerCase() === 'read') return 'red';
+  }
+  if (form === 'v1') {
+    if (trimmed.toLowerCase() === 'tear') return 'tare';
+  }
+
+  // 2. Nếu phát âm chuỗi "V1 - V2 - V3"
+  const parts = trimmed.split(/[-–—,]/).map(p => p.trim()).filter(Boolean);
+  if (parts.length === 3) {
+    let [v1, v2, v3] = parts;
+    // read - read - read -> read (/riːd/), red (/red/), red (/red/)
+    if (v1.toLowerCase() === 'read' && v2.toLowerCase() === 'read' && v3.toLowerCase() === 'read') {
+      v2 = 'red';
+      v3 = 'red';
+    }
+    // tear - tore - torn -> tear đọc là /teər/ (tare)
+    if (v1.toLowerCase() === 'tear') {
+      v1 = 'tare';
+    }
+    return `${v1}, ${v2}, ${v3}`.replace(/\//g, ' or ');
+  }
+
+  // 3. Fallback mặc định
+  return trimmed
+    .replace(/\s*-\s*/g, ', ')
+    .replace(/\//g, ' or ');
+}
+
+/**
  * Phát âm giọng chuẩn Google Dịch (Google Translate TTS)
  * URL: https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=...
  */
@@ -8,16 +45,12 @@ export const playGoogleVoice = (
   text: string, 
   rate: number = 1.0, 
   onStart?: () => void, 
-  onEnd?: () => void
+  onEnd?: () => void,
+  form?: 'v1' | 'v2' | 'v3'
 ) => {
   stopAudio();
 
-  // Chuẩn hóa văn bản: thay thế dấu gạch ngang hoặc dấu gạch chéo bằng dấu phẩy để Google Dịch ngắt nhịp tự nhiên
-  // Ví dụ: "be - was/were - been" -> "be, was or were, been"
-  const speechText = text
-    .replace(/\s*-\s*/g, ', ')
-    .replace(/\//g, ' or ')
-    .trim();
+  const speechText = getSpeechTextForVerb(text, form);
 
   const handleStart = () => {
     if (onStart) onStart();

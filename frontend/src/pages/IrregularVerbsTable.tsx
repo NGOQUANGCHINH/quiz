@@ -12,6 +12,11 @@ interface VerbItem {
   v1: string;
   v2: string;
   v3: string;
+  ipa1?: string;
+  ipa2?: string;
+  ipa3?: string;
+  ipa?: string;
+  pronunciationNote?: string;
   meaning: string;
   term: string;
 }
@@ -50,6 +55,11 @@ export default function IrregularVerbsTable({ navigate }: Props) {
           v1: q.v1,
           v2: q.v2,
           v3: q.v3,
+          ipa1: q.ipa1 || '',
+          ipa2: q.ipa2 || '',
+          ipa3: q.ipa3 || '',
+          ipa: q.ipa || '',
+          pronunciationNote: q.pronunciationNote || '',
           meaning: q.definition || q.answers?.find((a: any) => a.id === q.correctAnswerId)?.text || '',
           term: q.term || `${q.v1} - ${q.v2} - ${q.v3}`
         }));
@@ -64,13 +74,26 @@ export default function IrregularVerbsTable({ navigate }: Props) {
     loadVerbs();
   }, []);
 
-  // Phát âm giọng Google Dịch kèm tùy chỉnh tốc độ
-  const speakVerb = (v1: string, v2: string, v3: string) => {
+  // Phát âm toàn bộ chuỗi 3 dạng (V1 - V2 - V3) bằng Google Dịch chuẩn
+  const speakVerb = (item: VerbItem) => {
     playGoogleVoice(
-      `${v1} - ${v2} - ${v3}`,
+      item.term,
       speechRate,
-      () => setActivePronouncing(v1),
+      () => setActivePronouncing(`${item.stt}-all`),
       () => setActivePronouncing(null)
+    );
+  };
+
+  // Phát âm riêng lẻ một dạng V1, V2 hoặc V3
+  const speakSingle = (e: React.MouseEvent, item: VerbItem, form: 'v1' | 'v2' | 'v3') => {
+    e.stopPropagation();
+    const word = form === 'v1' ? item.v1 : form === 'v2' ? item.v2 : item.v3;
+    playGoogleVoice(
+      word,
+      speechRate,
+      () => setActivePronouncing(`${item.stt}-${form}`),
+      () => setActivePronouncing(null),
+      form
     );
   };
 
@@ -258,6 +281,10 @@ export default function IrregularVerbsTable({ navigate }: Props) {
               {item.label}
             </button>
           ))}
+
+          <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginLeft: 'auto' }}>
+            💡 Nhấp vào từng từ <strong>V1, V2, V3</strong> để nghe riêng từng dạng
+          </span>
         </div>
       </div>
 
@@ -320,7 +347,11 @@ export default function IrregularVerbsTable({ navigate }: Props) {
               </thead>
               <tbody>
                 {filteredVerbs.map((item, idx) => {
-                  const isSpeaking = activePronouncing === item.v1;
+                  const isRowSpeaking = activePronouncing === `${item.stt}-all`;
+                  const isV1Speaking = activePronouncing === `${item.stt}-v1`;
+                  const isV2Speaking = activePronouncing === `${item.stt}-v2`;
+                  const isV3Speaking = activePronouncing === `${item.stt}-v3`;
+
                   return (
                     <tr 
                       key={item.stt}
@@ -334,34 +365,135 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                       <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
                         {item.stt}
                       </td>
-                      <td style={{ padding: '0.85rem 1rem', fontWeight: 600, color: 'var(--primary-color)' }}>
-                        {item.v1}
+
+                      {/* Cột V1 */}
+                      <td 
+                        style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onClick={(e) => speakSingle(e, item, 'v1')}
+                        title={`Bấm để nghe phát âm V1 (${item.v1})`}
+                      >
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                          <span style={{ fontWeight: 600, color: 'var(--primary-color)', fontSize: '1rem' }}>
+                            {item.v1}
+                          </span>
+                          <span 
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              color: isV1Speaking ? 'var(--primary-color)' : 'var(--text-secondary)',
+                              opacity: isV1Speaking ? 1 : 0.45,
+                              transform: isV1Speaking ? 'scale(1.2)' : 'none',
+                              transition: 'all 0.15s ease'
+                            }}
+                          >
+                            <Volume2 size={13} />
+                          </span>
+                        </div>
+                        {item.ipa1 && (
+                          <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '0.15rem', fontFamily: 'monospace' }}>
+                            {item.ipa1}
+                          </div>
+                        )}
                       </td>
-                      <td style={{ padding: '0.85rem 1rem', fontWeight: 500, color: '#38bdf8' }}>
-                        {item.v2}
+
+                      {/* Cột V2 */}
+                      <td 
+                        style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onClick={(e) => speakSingle(e, item, 'v2')}
+                        title={`Bấm để nghe phát âm V2 (${item.v2})`}
+                      >
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                          <span style={{ fontWeight: 500, color: '#38bdf8', fontSize: '1rem' }}>
+                            {item.v2}
+                          </span>
+                          <span 
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              color: isV2Speaking ? '#38bdf8' : 'var(--text-secondary)',
+                              opacity: isV2Speaking ? 1 : 0.45,
+                              transform: isV2Speaking ? 'scale(1.2)' : 'none',
+                              transition: 'all 0.15s ease'
+                            }}
+                          >
+                            <Volume2 size={13} />
+                          </span>
+                        </div>
+                        {item.ipa2 && (
+                          <div style={{ fontSize: '0.8rem', color: '#0284c7', marginTop: '0.15rem', fontFamily: 'monospace' }}>
+                            {item.ipa2}
+                          </div>
+                        )}
                       </td>
-                      <td style={{ padding: '0.85rem 1rem', fontWeight: 500, color: '#34d399' }}>
-                        {item.v3}
+
+                      {/* Cột V3 */}
+                      <td 
+                        style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onClick={(e) => speakSingle(e, item, 'v3')}
+                        title={`Bấm để nghe phát âm V3 (${item.v3})`}
+                      >
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                          <span style={{ fontWeight: 500, color: '#34d399', fontSize: '1rem' }}>
+                            {item.v3}
+                          </span>
+                          <span 
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              color: isV3Speaking ? '#34d399' : 'var(--text-secondary)',
+                              opacity: isV3Speaking ? 1 : 0.45,
+                              transform: isV3Speaking ? 'scale(1.2)' : 'none',
+                              transition: 'all 0.15s ease'
+                            }}
+                          >
+                            <Volume2 size={13} />
+                          </span>
+                        </div>
+                        {item.ipa3 && (
+                          <div style={{ fontSize: '0.8rem', color: '#059669', marginTop: '0.15rem', fontFamily: 'monospace' }}>
+                            {item.ipa3}
+                          </div>
+                        )}
                       </td>
-                      <td style={{ padding: '0.85rem 1rem', color: 'var(--text-primary)' }}>
-                        {item.meaning}
+
+                      {/* Ý nghĩa tiếng Việt + Ghi chú phát âm nếu có */}
+                      <td style={{ padding: '0.75rem 1rem', color: 'var(--text-primary)', verticalAlign: 'middle' }}>
+                        <div>{item.meaning}</div>
+                        {item.pronunciationNote && (
+                          <div style={{ 
+                            fontSize: '0.75rem', 
+                            color: '#f59e0b', 
+                            backgroundColor: 'rgba(245, 158, 11, 0.08)',
+                            padding: '0.15rem 0.45rem',
+                            borderRadius: '0.3rem',
+                            marginTop: '0.3rem', 
+                            display: 'inline-block',
+                            lineHeight: 1.4
+                          }}>
+                            💡 {item.pronunciationNote}
+                          </div>
+                        )}
                       </td>
-                      <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center' }}>
+
+                      {/* Nút phát âm chuỗi cả 3 dạng */}
+                      <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center', verticalAlign: 'middle' }}>
                         <button
-                          onClick={() => speakVerb(item.v1, item.v2, item.v3)}
+                          onClick={() => speakVerb(item)}
                           className="btn btn-neutral"
                           style={{
                             padding: '0.4rem',
                             borderRadius: '50%',
-                            width: '32px',
-                            height: '32px',
+                            width: '34px',
+                            height: '34px',
                             display: 'inline-flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            color: isSpeaking ? 'var(--primary-color)' : 'var(--text-secondary)',
-                            backgroundColor: isSpeaking ? 'rgba(99, 102, 241, 0.15)' : undefined
+                            color: isRowSpeaking ? 'var(--primary-color)' : 'var(--text-secondary)',
+                            backgroundColor: isRowSpeaking ? 'rgba(99, 102, 241, 0.18)' : undefined,
+                            transform: isRowSpeaking ? 'scale(1.1)' : 'none',
+                            transition: 'all 0.15s ease'
                           }}
-                          title={`Phát âm ${item.v1} - ${item.v2} - ${item.v3}`}
+                          title={`Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3}`}
                         >
                           <Volume2 size={16} />
                         </button>

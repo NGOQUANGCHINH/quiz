@@ -12,6 +12,10 @@ export interface Question {
   hint?: string;
   term?: string;
   ipa?: string;
+  ipa1?: string;
+  ipa2?: string;
+  ipa3?: string;
+  pronunciationNote?: string;
   definition?: string;
   enAnswers?: Answer[];
   correctEnAnswerId?: string | null;

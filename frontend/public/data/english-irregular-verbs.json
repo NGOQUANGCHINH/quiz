@@ -12,7 +12,7 @@
       "v1": "be",
       "v2": "was/were",
       "v3": "been",
-      "ipa": "",
+      "ipa": "/biː/ – /wɒz/ - /wɜːr/ – /biːn/",
       "definition": "là, thì, bị, ở",
       "question": "be - was/were - been",
       "answers": [
@@ -53,7 +53,11 @@
         }
       ],
       "correctEnAnswerId": "2fe2b1d9-049c-449f-8919-6b74401a631d",
-      "hint": "V1: be | V2: was/were | V3: been — Nghĩa: là, thì, bị, ở"
+      "hint": "V1: be /biː/ | V2: was/were /wɒz/ - /wɜːr/ | V3: been /biːn/ — Nghĩa: là, thì, bị, ở",
+      "ipa1": "/biː/",
+      "ipa2": "/wɒz/ - /wɜːr/",
+      "ipa3": "/biːn/",
+      "pronunciationNote": "V1, V2, V3 đều khác nhau"
     },
     {
       "id": "83dfc42a-1276-4b23-8a55-99670b8c8614",
@@ -63,7 +67,7 @@
       "v1": "become",
       "v2": "became",
       "v3": "become",
-      "ipa": "",
+      "ipa": "/bɪˈkʌm/ – /bɪˈkeɪm/ – /bɪˈkʌm/",
       "definition": "trở thành",
       "question": "become - became - become",
       "answers": [
@@ -104,7 +108,11 @@
         }
       ],
       "correctEnAnswerId": "1ad2e472-b396-45d5-b36e-c0a563472a3a",
-      "hint": "V1: become | V2: became | V3: become — Nghĩa: trở thành"
+      "hint": "V1: become /bɪˈkʌm/ | V2: became /bɪˈkeɪm/ | V3: become /bɪˈkʌm/ — Nghĩa: trở thành",
+      "ipa1": "/bɪˈkʌm/",
+      "ipa2": "/bɪˈkeɪm/",
+      "ipa3": "/bɪˈkʌm/",
+      "pronunciationNote": "V1 = V3 khác V2"
     },
     {
       "id": "6fa7805d-4f46-4654-8086-0ba0186eff0c",
@@ -114,7 +122,7 @@
       "v1": "begin",
       "v2": "began",
       "v3": "begun",
-      "ipa": "",
+      "ipa": "/bɪˈɡɪn/ – /bɪˈɡæn/ – /bɪˈɡʌn/",
       "definition": "bắt đầu",
       "question": "begin - began - begun",
       "answers": [
@@ -155,7 +163,11 @@
         }
       ],
       "correctEnAnswerId": "7d45d898-e5de-439b-bdb3-6745ce85de5e",
-      "hint": "V1: begin | V2: began | V3: begun — Nghĩa: bắt đầu"
+      "hint": "V1: begin /bɪˈɡɪn/ | V2: began /bɪˈɡæn/ | V3: begun /bɪˈɡʌn/ — Nghĩa: bắt đầu",
+      "ipa1": "/bɪˈɡɪn/",
+      "ipa2": "/bɪˈɡæn/",
+      "ipa3": "/bɪˈɡʌn/",
+      "pronunciationNote": "Cả 3 dạng nguyên âm i-a-u khác nhau"
     },
     {
       "id": "dd7d2ed6-73ea-4cb6-b7a8-0c646d9226fc",
@@ -165,7 +177,7 @@
       "v1": "break",
       "v2": "broke",
       "v3": "broken",
-      "ipa": "",
+      "ipa": "/breɪk/ – /broʊk/ – /ˈbroʊkən/",
       "definition": "làm vỡ",
       "question": "break - broke - broken",
       "answers": [
@@ -206,7 +218,11 @@
         }
       ],
       "correctEnAnswerId": "dedf70e8-1e4c-4418-b9d6-09685f98aa23",
-      "hint": "V1: break | V2: broke | V3: broken — Nghĩa: làm vỡ"
+      "hint": "V1: break /breɪk/ | V2: broke /broʊk/ | V3: broken /ˈbroʊkən/ — Nghĩa: làm vỡ",
+      "ipa1": "/breɪk/",
+      "ipa2": "/broʊk/",
+      "ipa3": "/ˈbroʊkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "ff808a36-0d82-4978-8645-0f6112bf93f0",
@@ -216,7 +232,7 @@
       "v1": "bring",
       "v2": "brought",
       "v3": "brought",
-      "ipa": "",
+      "ipa": "/brɪŋ/ – /brɔːt/ – /brɔːt/",
       "definition": "mang đến",
       "question": "bring - brought - brought",
       "answers": [
@@ -257,7 +273,11 @@
         }
       ],
       "correctEnAnswerId": "7073fe5d-b17e-4fbc-b332-a2ed9f9af120",
-      "hint": "V1: bring | V2: brought | V3: brought — Nghĩa: mang đến"
+      "hint": "V1: bring /brɪŋ/ | V2: brought /brɔːt/ | V3: brought /brɔːt/ — Nghĩa: mang đến",
+      "ipa1": "/brɪŋ/",
+      "ipa2": "/brɔːt/",
+      "ipa3": "/brɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "a9c7ba00-ddcb-41fe-ab9d-fb4af784a212",
@@ -267,7 +287,7 @@
       "v1": "build",
       "v2": "built",
       "v3": "built",
-      "ipa": "",
+      "ipa": "/bɪld/ – /bɪlt/ – /bɪlt/",
       "definition": "xây dựng",
       "question": "build - built - built",
       "answers": [
@@ -308,7 +328,11 @@
         }
       ],
       "correctEnAnswerId": "0635037d-ada5-4a10-a8b6-d4bac2fa6bc9",
-      "hint": "V1: build | V2: built | V3: built — Nghĩa: xây dựng"
+      "hint": "V1: build /bɪld/ | V2: built /bɪlt/ | V3: built /bɪlt/ — Nghĩa: xây dựng",
+      "ipa1": "/bɪld/",
+      "ipa2": "/bɪlt/",
+      "ipa3": "/bɪlt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "49ab2bda-ab9f-4761-a7d0-3a45c213487a",
@@ -318,7 +342,7 @@
       "v1": "buy",
       "v2": "bought",
       "v3": "bought",
-      "ipa": "",
+      "ipa": "/baɪ/ – /bɔːt/ – /bɔːt/",
       "definition": "mua",
       "question": "buy - bought - bought",
       "answers": [
@@ -359,7 +383,11 @@
         }
       ],
       "correctEnAnswerId": "7462dd62-f711-4e2a-94df-7d19f2eb3a48",
-      "hint": "V1: buy | V2: bought | V3: bought — Nghĩa: mua"
+      "hint": "V1: buy /baɪ/ | V2: bought /bɔːt/ | V3: bought /bɔːt/ — Nghĩa: mua",
+      "ipa1": "/baɪ/",
+      "ipa2": "/bɔːt/",
+      "ipa3": "/bɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "75065963-437f-4624-b0e1-833feab7342a",
@@ -369,7 +397,7 @@
       "v1": "catch",
       "v2": "caught",
       "v3": "caught",
-      "ipa": "",
+      "ipa": "/kætʃ/ – /kɔːt/ – /kɔːt/",
       "definition": "bắt lấy",
       "question": "catch - caught - caught",
       "answers": [
@@ -410,7 +438,11 @@
         }
       ],
       "correctEnAnswerId": "4d9d4342-b641-44ae-be44-a1eea14caf09",
-      "hint": "V1: catch | V2: caught | V3: caught — Nghĩa: bắt lấy"
+      "hint": "V1: catch /kætʃ/ | V2: caught /kɔːt/ | V3: caught /kɔːt/ — Nghĩa: bắt lấy",
+      "ipa1": "/kætʃ/",
+      "ipa2": "/kɔːt/",
+      "ipa3": "/kɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "572aaf4d-6c43-42f5-8593-19befc2029d1",
@@ -420,7 +452,7 @@
       "v1": "choose",
       "v2": "chose",
       "v3": "chosen",
-      "ipa": "",
+      "ipa": "/tʃuːz/ – /tʃoʊz/ – /ˈtʃoʊzn/",
       "definition": "chọn lựa",
       "question": "choose - chose - chosen",
       "answers": [
@@ -461,7 +493,11 @@
         }
       ],
       "correctEnAnswerId": "8db419b1-e075-44be-afbb-2228d094f75f",
-      "hint": "V1: choose | V2: chose | V3: chosen — Nghĩa: chọn lựa"
+      "hint": "V1: choose /tʃuːz/ | V2: chose /tʃoʊz/ | V3: chosen /ˈtʃoʊzn/ — Nghĩa: chọn lựa",
+      "ipa1": "/tʃuːz/",
+      "ipa2": "/tʃoʊz/",
+      "ipa3": "/ˈtʃoʊzn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "7bd995db-a2cb-437a-841d-5036bc011ff8",
@@ -471,7 +507,7 @@
       "v1": "come",
       "v2": "came",
       "v3": "come",
-      "ipa": "",
+      "ipa": "/kʌm/ – /keɪm/ – /kʌm/",
       "definition": "đến",
       "question": "come - came - come",
       "answers": [
@@ -512,7 +548,11 @@
         }
       ],
       "correctEnAnswerId": "18c72900-434b-45e6-8d76-e4bbd154beb1",
-      "hint": "V1: come | V2: came | V3: come — Nghĩa: đến"
+      "hint": "V1: come /kʌm/ | V2: came /keɪm/ | V3: come /kʌm/ — Nghĩa: đến",
+      "ipa1": "/kʌm/",
+      "ipa2": "/keɪm/",
+      "ipa3": "/kʌm/",
+      "pronunciationNote": "V1 = V3 khác V2"
     },
     {
       "id": "001ef03d-85a9-42bf-9dcf-112171667490",
@@ -522,7 +562,7 @@
       "v1": "cost",
       "v2": "cost",
       "v3": "cost",
-      "ipa": "",
+      "ipa": "/kɒst/ – /kɒst/ – /kɒst/",
       "definition": "có giá",
       "question": "cost - cost - cost",
       "answers": [
@@ -563,7 +603,11 @@
         }
       ],
       "correctEnAnswerId": "2c386fae-c82c-40f5-98ca-fd829e6eb6f4",
-      "hint": "V1: cost | V2: cost | V3: cost — Nghĩa: có giá"
+      "hint": "V1: cost /kɒst/ | V2: cost /kɒst/ | V3: cost /kɒst/ — Nghĩa: có giá",
+      "ipa1": "/kɒst/",
+      "ipa2": "/kɒst/",
+      "ipa3": "/kɒst/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "edb91872-e6b1-42f4-afdf-277ba72f94a7",
@@ -573,7 +617,7 @@
       "v1": "cut",
       "v2": "cut",
       "v3": "cut",
-      "ipa": "",
+      "ipa": "/kʌt/ – /kʌt/ – /kʌt/",
       "definition": "cắt",
       "question": "cut - cut - cut",
       "answers": [
@@ -614,7 +658,11 @@
         }
       ],
       "correctEnAnswerId": "a61246e7-d7c9-4c70-b692-77b2964ed6d0",
-      "hint": "V1: cut | V2: cut | V3: cut — Nghĩa: cắt"
+      "hint": "V1: cut /kʌt/ | V2: cut /kʌt/ | V3: cut /kʌt/ — Nghĩa: cắt",
+      "ipa1": "/kʌt/",
+      "ipa2": "/kʌt/",
+      "ipa3": "/kʌt/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "2bc151af-0691-467c-aee5-d26cf9bb9094",
@@ -624,7 +672,7 @@
       "v1": "do",
       "v2": "did",
       "v3": "done",
-      "ipa": "",
+      "ipa": "/duː/ – /dɪd/ – /dʌn/",
       "definition": "làm",
       "question": "do - did - done",
       "answers": [
@@ -665,7 +713,11 @@
         }
       ],
       "correctEnAnswerId": "7d368b77-46b1-44a0-852c-4cb15e0c7409",
-      "hint": "V1: do | V2: did | V3: done — Nghĩa: làm"
+      "hint": "V1: do /duː/ | V2: did /dɪd/ | V3: done /dʌn/ — Nghĩa: làm",
+      "ipa1": "/duː/",
+      "ipa2": "/dɪd/",
+      "ipa3": "/dʌn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "492f37a3-84f8-45f2-becb-f687eca22141",
@@ -675,7 +727,7 @@
       "v1": "draw",
       "v2": "drew",
       "v3": "drawn",
-      "ipa": "",
+      "ipa": "/drɔː/ – /druː/ – /drɔːn/",
       "definition": "vẽ",
       "question": "draw - drew - drawn",
       "answers": [
@@ -716,7 +768,11 @@
         }
       ],
       "correctEnAnswerId": "1f3c1f45-bb2d-4efc-a8da-df95a14323b2",
-      "hint": "V1: draw | V2: drew | V3: drawn — Nghĩa: vẽ"
+      "hint": "V1: draw /drɔː/ | V2: drew /druː/ | V3: drawn /drɔːn/ — Nghĩa: vẽ",
+      "ipa1": "/drɔː/",
+      "ipa2": "/druː/",
+      "ipa3": "/drɔːn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "de451488-e759-4816-aabe-03e5b4caf906",
@@ -726,7 +782,7 @@
       "v1": "drink",
       "v2": "drank",
       "v3": "drunk",
-      "ipa": "",
+      "ipa": "/drɪŋk/ – /dræŋk/ – /drʌŋk/",
       "definition": "uống",
       "question": "drink - drank - drunk",
       "answers": [
@@ -767,7 +823,11 @@
         }
       ],
       "correctEnAnswerId": "06867371-f61a-471b-a8a1-33572b3af18c",
-      "hint": "V1: drink | V2: drank | V3: drunk — Nghĩa: uống"
+      "hint": "V1: drink /drɪŋk/ | V2: drank /dræŋk/ | V3: drunk /drʌŋk/ — Nghĩa: uống",
+      "ipa1": "/drɪŋk/",
+      "ipa2": "/dræŋk/",
+      "ipa3": "/drʌŋk/",
+      "pronunciationNote": "Cả 3 dạng nguyên âm i-a-u khác nhau"
     },
     {
       "id": "4e84c81a-3d9a-4cfc-82c1-36b898822544",
@@ -777,7 +837,7 @@
       "v1": "drive",
       "v2": "drove",
       "v3": "driven",
-      "ipa": "",
+      "ipa": "/draɪv/ – /droʊv/ – /ˈdrɪvn/",
       "definition": "lái xe",
       "question": "drive - drove - driven",
       "answers": [
@@ -818,7 +878,11 @@
         }
       ],
       "correctEnAnswerId": "d0d481ca-d70c-4e78-be2f-cfd7de7205ea",
-      "hint": "V1: drive | V2: drove | V3: driven — Nghĩa: lái xe"
+      "hint": "V1: drive /draɪv/ | V2: drove /droʊv/ | V3: driven /ˈdrɪvn/ — Nghĩa: lái xe",
+      "ipa1": "/draɪv/",
+      "ipa2": "/droʊv/",
+      "ipa3": "/ˈdrɪvn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "b471aa8f-25f5-43c4-99a4-31dba0b25432",
@@ -828,7 +892,7 @@
       "v1": "eat",
       "v2": "ate",
       "v3": "eaten",
-      "ipa": "",
+      "ipa": "/iːt/ – /eɪt/ – /ˈiːtn/",
       "definition": "ăn",
       "question": "eat - ate - eaten",
       "answers": [
@@ -869,7 +933,11 @@
         }
       ],
       "correctEnAnswerId": "9f99e6da-eef3-4703-a27b-f13f55c3c5f2",
-      "hint": "V1: eat | V2: ate | V3: eaten — Nghĩa: ăn"
+      "hint": "V1: eat /iːt/ | V2: ate /eɪt/ | V3: eaten /ˈiːtn/ — Nghĩa: ăn",
+      "ipa1": "/iːt/",
+      "ipa2": "/eɪt/",
+      "ipa3": "/ˈiːtn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "91781606-9de9-4628-bdb4-ae033ae8e5f1",
@@ -879,7 +947,7 @@
       "v1": "fall",
       "v2": "fell",
       "v3": "fallen",
-      "ipa": "",
+      "ipa": "/fɔːl/ – /fel/ – /ˈfɔːlən/",
       "definition": "ngã, rơi",
       "question": "fall - fell - fallen",
       "answers": [
@@ -920,7 +988,11 @@
         }
       ],
       "correctEnAnswerId": "0c1fdaa2-d6cf-4187-8fbd-5d98994dbcd2",
-      "hint": "V1: fall | V2: fell | V3: fallen — Nghĩa: ngã, rơi"
+      "hint": "V1: fall /fɔːl/ | V2: fell /fel/ | V3: fallen /ˈfɔːlən/ — Nghĩa: ngã, rơi",
+      "ipa1": "/fɔːl/",
+      "ipa2": "/fel/",
+      "ipa3": "/ˈfɔːlən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "b58e8630-7025-4f30-9b82-c561743f21ab",
@@ -930,7 +1002,7 @@
       "v1": "feel",
       "v2": "felt",
       "v3": "felt",
-      "ipa": "",
+      "ipa": "/fiːl/ – /felt/ – /felt/",
       "definition": "cảm thấy",
       "question": "feel - felt - felt",
       "answers": [
@@ -971,7 +1043,11 @@
         }
       ],
       "correctEnAnswerId": "5fb1b57b-d2e4-4d9e-be43-bfd5387e8e76",
-      "hint": "V1: feel | V2: felt | V3: felt — Nghĩa: cảm thấy"
+      "hint": "V1: feel /fiːl/ | V2: felt /felt/ | V3: felt /felt/ — Nghĩa: cảm thấy",
+      "ipa1": "/fiːl/",
+      "ipa2": "/felt/",
+      "ipa3": "/felt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "884717f2-72c8-4caa-8d24-b4c2ab6cab3d",
@@ -981,7 +1057,7 @@
       "v1": "find",
       "v2": "found",
       "v3": "found",
-      "ipa": "",
+      "ipa": "/faɪnd/ – /faʊnd/ – /faʊnd/",
       "definition": "tìm thấy",
       "question": "find - found - found",
       "answers": [
@@ -1022,7 +1098,11 @@
         }
       ],
       "correctEnAnswerId": "366ea4fd-7906-4f02-a3e0-9388d73b7b73",
-      "hint": "V1: find | V2: found | V3: found — Nghĩa: tìm thấy"
+      "hint": "V1: find /faɪnd/ | V2: found /faʊnd/ | V3: found /faʊnd/ — Nghĩa: tìm thấy",
+      "ipa1": "/faɪnd/",
+      "ipa2": "/faʊnd/",
+      "ipa3": "/faʊnd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "cf7f7920-48ab-4f10-b8c7-4b4a2680f5bb",
@@ -1032,7 +1112,7 @@
       "v1": "fly",
       "v2": "flew",
       "v3": "flown",
-      "ipa": "",
+      "ipa": "/flaɪ/ – /fluː/ – /floʊn/",
       "definition": "bay",
       "question": "fly - flew - flown",
       "answers": [
@@ -1073,7 +1153,11 @@
         }
       ],
       "correctEnAnswerId": "6d19ac91-977c-4431-896d-01a92a58f70f",
-      "hint": "V1: fly | V2: flew | V3: flown — Nghĩa: bay"
+      "hint": "V1: fly /flaɪ/ | V2: flew /fluː/ | V3: flown /floʊn/ — Nghĩa: bay",
+      "ipa1": "/flaɪ/",
+      "ipa2": "/fluː/",
+      "ipa3": "/floʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "9ddb45ce-19e4-4bde-8b87-48f8d5477ac3",
@@ -1083,7 +1167,7 @@
       "v1": "forget",
       "v2": "forgot",
       "v3": "forgotten",
-      "ipa": "",
+      "ipa": "/fərˈɡet/ – /fərˈɡɒt/ – /fərˈɡɒtn/",
       "definition": "quên",
       "question": "forget - forgot - forgotten",
       "answers": [
@@ -1124,7 +1208,11 @@
         }
       ],
       "correctEnAnswerId": "9af1e3ab-0ea8-496f-bdf5-b7860dcdcd88",
-      "hint": "V1: forget | V2: forgot | V3: forgotten — Nghĩa: quên"
+      "hint": "V1: forget /fərˈɡet/ | V2: forgot /fərˈɡɒt/ | V3: forgotten /fərˈɡɒtn/ — Nghĩa: quên",
+      "ipa1": "/fərˈɡet/",
+      "ipa2": "/fərˈɡɒt/",
+      "ipa3": "/fərˈɡɒtn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "478bab3c-1abe-49a0-8019-c0920d00c543",
@@ -1134,7 +1222,7 @@
       "v1": "get",
       "v2": "got",
       "v3": "got/gotten",
-      "ipa": "",
+      "ipa": "/ɡet/ – /ɡɒt/ – /ɡɒt/ - /ˈɡɒtn/",
       "definition": "có được",
       "question": "get - got - got/gotten",
       "answers": [
@@ -1175,7 +1263,11 @@
         }
       ],
       "correctEnAnswerId": "608defe5-8c48-4442-98b8-7fb3f5cf40a8",
-      "hint": "V1: get | V2: got | V3: got/gotten — Nghĩa: có được"
+      "hint": "V1: get /ɡet/ | V2: got /ɡɒt/ | V3: got/gotten /ɡɒt/ - /ˈɡɒtn/ — Nghĩa: có được",
+      "ipa1": "/ɡet/",
+      "ipa2": "/ɡɒt/",
+      "ipa3": "/ɡɒt/ - /ˈɡɒtn/",
+      "pronunciationNote": "V2 = V3 (UK) hoặc gotten (US)"
     },
     {
       "id": "177822fa-4d31-4ba2-a7b1-aad917f9348b",
@@ -1185,7 +1277,7 @@
       "v1": "give",
       "v2": "gave",
       "v3": "given",
-      "ipa": "",
+      "ipa": "/ɡɪv/ – /ɡeɪv/ – /ˈɡɪvn/",
       "definition": "cho",
       "question": "give - gave - given",
       "answers": [
@@ -1226,7 +1318,11 @@
         }
       ],
       "correctEnAnswerId": "1b821107-66d6-46e9-a131-521145f3e4b0",
-      "hint": "V1: give | V2: gave | V3: given — Nghĩa: cho"
+      "hint": "V1: give /ɡɪv/ | V2: gave /ɡeɪv/ | V3: given /ˈɡɪvn/ — Nghĩa: cho",
+      "ipa1": "/ɡɪv/",
+      "ipa2": "/ɡeɪv/",
+      "ipa3": "/ˈɡɪvn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "776070e3-6175-457d-82f5-b61bf4f41f68",
@@ -1236,7 +1332,7 @@
       "v1": "go",
       "v2": "went",
       "v3": "gone",
-      "ipa": "",
+      "ipa": "/ɡoʊ/ – /went/ – /ɡɒn/",
       "definition": "đi",
       "question": "go - went - gone",
       "answers": [
@@ -1277,7 +1373,11 @@
         }
       ],
       "correctEnAnswerId": "abec55ba-15b2-4af8-9c60-05ad03118e9c",
-      "hint": "V1: go | V2: went | V3: gone — Nghĩa: đi"
+      "hint": "V1: go /ɡoʊ/ | V2: went /went/ | V3: gone /ɡɒn/ — Nghĩa: đi",
+      "ipa1": "/ɡoʊ/",
+      "ipa2": "/went/",
+      "ipa3": "/ɡɒn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau hoàn toàn"
     },
     {
       "id": "907e68e2-aed8-4d43-a01c-db86ff61f242",
@@ -1287,7 +1387,7 @@
       "v1": "grow",
       "v2": "grew",
       "v3": "grown",
-      "ipa": "",
+      "ipa": "/ɡroʊ/ – /ɡruː/ – /ɡroʊn/",
       "definition": "phát triển, trồng",
       "question": "grow - grew - grown",
       "answers": [
@@ -1328,7 +1428,11 @@
         }
       ],
       "correctEnAnswerId": "bdaf7367-e4e6-4b90-97d5-0ac1e9b6e58c",
-      "hint": "V1: grow | V2: grew | V3: grown — Nghĩa: phát triển, trồng"
+      "hint": "V1: grow /ɡroʊ/ | V2: grew /ɡruː/ | V3: grown /ɡroʊn/ — Nghĩa: phát triển, trồng",
+      "ipa1": "/ɡroʊ/",
+      "ipa2": "/ɡruː/",
+      "ipa3": "/ɡroʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "9e92fc72-1a11-4623-87bf-1b7ea208e338",
@@ -1338,7 +1442,7 @@
       "v1": "have",
       "v2": "had",
       "v3": "had",
-      "ipa": "",
+      "ipa": "/hæv/ – /hæd/ – /hæd/",
       "definition": "có",
       "question": "have - had - had",
       "answers": [
@@ -1379,7 +1483,11 @@
         }
       ],
       "correctEnAnswerId": "76ba230a-d5fd-4186-bbb0-ba969ae8b6c4",
-      "hint": "V1: have | V2: had | V3: had — Nghĩa: có"
+      "hint": "V1: have /hæv/ | V2: had /hæd/ | V3: had /hæd/ — Nghĩa: có",
+      "ipa1": "/hæv/",
+      "ipa2": "/hæd/",
+      "ipa3": "/hæd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "f620d358-3366-4d45-9cba-e74e35aad9e4",
@@ -1389,7 +1497,7 @@
       "v1": "hear",
       "v2": "heard",
       "v3": "heard",
-      "ipa": "",
+      "ipa": "/hɪər/ – /hɜːrd/ – /hɜːrd/",
       "definition": "nghe thấy",
       "question": "hear - heard - heard",
       "answers": [
@@ -1430,7 +1538,11 @@
         }
       ],
       "correctEnAnswerId": "3bc6a102-4269-47fa-a90d-7a53e6d9c2f8",
-      "hint": "V1: hear | V2: heard | V3: heard — Nghĩa: nghe thấy"
+      "hint": "V1: hear /hɪər/ | V2: heard /hɜːrd/ | V3: heard /hɜːrd/ — Nghĩa: nghe thấy",
+      "ipa1": "/hɪər/",
+      "ipa2": "/hɜːrd/",
+      "ipa3": "/hɜːrd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "0bfc00c4-4b57-4314-a702-c30fa36e5ded",
@@ -1440,7 +1552,7 @@
       "v1": "hold",
       "v2": "held",
       "v3": "held",
-      "ipa": "",
+      "ipa": "/hoʊld/ – /held/ – /held/",
       "definition": "cầm, giữ",
       "question": "hold - held - held",
       "answers": [
@@ -1481,7 +1593,11 @@
         }
       ],
       "correctEnAnswerId": "3203e297-b8ac-4737-a53d-e8dbf82b9444",
-      "hint": "V1: hold | V2: held | V3: held — Nghĩa: cầm, giữ"
+      "hint": "V1: hold /hoʊld/ | V2: held /held/ | V3: held /held/ — Nghĩa: cầm, giữ",
+      "ipa1": "/hoʊld/",
+      "ipa2": "/held/",
+      "ipa3": "/held/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "051bfe68-4390-41f4-86db-e5a89c0bae0a",
@@ -1491,7 +1607,7 @@
       "v1": "hurt",
       "v2": "hurt",
       "v3": "hurt",
-      "ipa": "",
+      "ipa": "/hɜːrt/ – /hɜːrt/ – /hɜːrt/",
       "definition": "làm đau",
       "question": "hurt - hurt - hurt",
       "answers": [
@@ -1532,7 +1648,11 @@
         }
       ],
       "correctEnAnswerId": "18618df9-9a73-454d-8345-7329391799ad",
-      "hint": "V1: hurt | V2: hurt | V3: hurt — Nghĩa: làm đau"
+      "hint": "V1: hurt /hɜːrt/ | V2: hurt /hɜːrt/ | V3: hurt /hɜːrt/ — Nghĩa: làm đau",
+      "ipa1": "/hɜːrt/",
+      "ipa2": "/hɜːrt/",
+      "ipa3": "/hɜːrt/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "14d74014-8298-408b-b7ef-bdeb2f1e9381",
@@ -1542,7 +1662,7 @@
       "v1": "keep",
       "v2": "kept",
       "v3": "kept",
-      "ipa": "",
+      "ipa": "/kiːp/ – /kept/ – /kept/",
       "definition": "giữ",
       "question": "keep - kept - kept",
       "answers": [
@@ -1583,7 +1703,11 @@
         }
       ],
       "correctEnAnswerId": "de486503-c2b5-4b7b-af13-a228447808ef",
-      "hint": "V1: keep | V2: kept | V3: kept — Nghĩa: giữ"
+      "hint": "V1: keep /kiːp/ | V2: kept /kept/ | V3: kept /kept/ — Nghĩa: giữ",
+      "ipa1": "/kiːp/",
+      "ipa2": "/kept/",
+      "ipa3": "/kept/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "f00b6afc-2c05-406e-b5c5-e5a6c34e853a",
@@ -1593,7 +1717,7 @@
       "v1": "know",
       "v2": "knew",
       "v3": "known",
-      "ipa": "",
+      "ipa": "/noʊ/ – /njuː/ – /noʊn/",
       "definition": "biết",
       "question": "know - knew - known",
       "answers": [
@@ -1634,7 +1758,11 @@
         }
       ],
       "correctEnAnswerId": "324d2278-e2c1-4edb-971c-9358a5e9c731",
-      "hint": "V1: know | V2: knew | V3: known — Nghĩa: biết"
+      "hint": "V1: know /noʊ/ | V2: knew /njuː/ | V3: known /noʊn/ — Nghĩa: biết",
+      "ipa1": "/noʊ/",
+      "ipa2": "/njuː/",
+      "ipa3": "/noʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "38f1ce11-7f35-48f3-adf6-2195bfa1051c",
@@ -1644,7 +1772,7 @@
       "v1": "learn",
       "v2": "learned",
       "v3": "learned",
-      "ipa": "",
+      "ipa": "/lɜːrn/ – /lɜːrnd/ – /lɜːrnd/",
       "definition": "học",
       "question": "learn - learned - learned",
       "answers": [
@@ -1685,7 +1813,11 @@
         }
       ],
       "correctEnAnswerId": "633b4e7a-4085-4083-b291-f83cd1d6227f",
-      "hint": "V1: learn | V2: learned | V3: learned — Nghĩa: học"
+      "hint": "V1: learn /lɜːrn/ | V2: learned /lɜːrnd/ | V3: learned /lɜːrnd/ — Nghĩa: học",
+      "ipa1": "/lɜːrn/",
+      "ipa2": "/lɜːrnd/",
+      "ipa3": "/lɜːrnd/",
+      "pronunciationNote": "V2 = V3 (hoặc learnt /lɜːrnt/)"
     },
     {
       "id": "8f3c5362-2513-4f32-b9c2-e3ea73180e4a",
@@ -1695,7 +1827,7 @@
       "v1": "leave",
       "v2": "left",
       "v3": "left",
-      "ipa": "",
+      "ipa": "/liːv/ – /left/ – /left/",
       "definition": "rời đi",
       "question": "leave - left - left",
       "answers": [
@@ -1736,7 +1868,11 @@
         }
       ],
       "correctEnAnswerId": "519cf274-3389-4ec8-a7b9-e9d158a6d508",
-      "hint": "V1: leave | V2: left | V3: left — Nghĩa: rời đi"
+      "hint": "V1: leave /liːv/ | V2: left /left/ | V3: left /left/ — Nghĩa: rời đi",
+      "ipa1": "/liːv/",
+      "ipa2": "/left/",
+      "ipa3": "/left/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "7fdc6bb0-3e3d-480d-a1d2-15dba05f1c42",
@@ -1746,7 +1882,7 @@
       "v1": "let",
       "v2": "let",
       "v3": "let",
-      "ipa": "",
+      "ipa": "/let/ – /let/ – /let/",
       "definition": "cho phép",
       "question": "let - let - let",
       "answers": [
@@ -1787,7 +1923,11 @@
         }
       ],
       "correctEnAnswerId": "d8a3b229-8963-4b22-a07a-e1ad027221a9",
-      "hint": "V1: let | V2: let | V3: let — Nghĩa: cho phép"
+      "hint": "V1: let /let/ | V2: let /let/ | V3: let /let/ — Nghĩa: cho phép",
+      "ipa1": "/let/",
+      "ipa2": "/let/",
+      "ipa3": "/let/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "5ec92ac2-7a78-405b-8407-c1b5e9374dc1",
@@ -1797,7 +1937,7 @@
       "v1": "lie",
       "v2": "lay",
       "v3": "lain",
-      "ipa": "",
+      "ipa": "/laɪ/ – /leɪ/ – /leɪn/",
       "definition": "nằm",
       "question": "lie - lay - lain",
       "answers": [
@@ -1838,7 +1978,11 @@
         }
       ],
       "correctEnAnswerId": "81a49c8a-a224-44f4-9a35-12f37389f011",
-      "hint": "V1: lie | V2: lay | V3: lain — Nghĩa: nằm"
+      "hint": "V1: lie /laɪ/ | V2: lay /leɪ/ | V3: lain /leɪn/ — Nghĩa: nằm",
+      "ipa1": "/laɪ/",
+      "ipa2": "/leɪ/",
+      "ipa3": "/leɪn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "ecbbc4e1-c797-47e8-839f-17f65d3862ba",
@@ -1848,7 +1992,7 @@
       "v1": "lose",
       "v2": "lost",
       "v3": "lost",
-      "ipa": "",
+      "ipa": "/luːz/ – /lɒst/ – /lɒst/",
       "definition": "mất",
       "question": "lose - lost - lost",
       "answers": [
@@ -1889,7 +2033,11 @@
         }
       ],
       "correctEnAnswerId": "29a80081-3164-454d-b955-6de42a033880",
-      "hint": "V1: lose | V2: lost | V3: lost — Nghĩa: mất"
+      "hint": "V1: lose /luːz/ | V2: lost /lɒst/ | V3: lost /lɒst/ — Nghĩa: mất",
+      "ipa1": "/luːz/",
+      "ipa2": "/lɒst/",
+      "ipa3": "/lɒst/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "3323fc6b-fc37-488a-a2b6-dcd4ec17f6ff",
@@ -1899,7 +2047,7 @@
       "v1": "make",
       "v2": "made",
       "v3": "made",
-      "ipa": "",
+      "ipa": "/meɪk/ – /meɪd/ – /meɪd/",
       "definition": "làm, chế tạo",
       "question": "make - made - made",
       "answers": [
@@ -1940,7 +2088,11 @@
         }
       ],
       "correctEnAnswerId": "133fd92e-4b0e-497e-abc3-7dcc96c0ba26",
-      "hint": "V1: make | V2: made | V3: made — Nghĩa: làm, chế tạo"
+      "hint": "V1: make /meɪk/ | V2: made /meɪd/ | V3: made /meɪd/ — Nghĩa: làm, chế tạo",
+      "ipa1": "/meɪk/",
+      "ipa2": "/meɪd/",
+      "ipa3": "/meɪd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "ca70dba0-11f0-458d-ac5a-5ce1a61f15ac",
@@ -1950,7 +2102,7 @@
       "v1": "mean",
       "v2": "meant",
       "v3": "meant",
-      "ipa": "",
+      "ipa": "/miːn/ – /ment/ – /ment/",
       "definition": "có ý nghĩa",
       "question": "mean - meant - meant",
       "answers": [
@@ -1991,7 +2143,11 @@
         }
       ],
       "correctEnAnswerId": "4501b518-c650-4bcc-911e-5d24f8ac8a65",
-      "hint": "V1: mean | V2: meant | V3: meant — Nghĩa: có ý nghĩa"
+      "hint": "V1: mean /miːn/ | V2: meant /ment/ | V3: meant /ment/ — Nghĩa: có ý nghĩa",
+      "ipa1": "/miːn/",
+      "ipa2": "/ment/",
+      "ipa3": "/ment/",
+      "pronunciationNote": "V2 = V3 (phát âm /ment/ khác /miːn/)"
     },
     {
       "id": "78ea3265-55fd-44ba-84e1-32b4c8824d6e",
@@ -2001,7 +2157,7 @@
       "v1": "meet",
       "v2": "met",
       "v3": "met",
-      "ipa": "",
+      "ipa": "/miːt/ – /met/ – /met/",
       "definition": "gặp",
       "question": "meet - met - met",
       "answers": [
@@ -2042,7 +2198,11 @@
         }
       ],
       "correctEnAnswerId": "a043525e-266c-409e-90d5-da23eb78a11e",
-      "hint": "V1: meet | V2: met | V3: met — Nghĩa: gặp"
+      "hint": "V1: meet /miːt/ | V2: met /met/ | V3: met /met/ — Nghĩa: gặp",
+      "ipa1": "/miːt/",
+      "ipa2": "/met/",
+      "ipa3": "/met/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "6ca25154-f0a7-4a83-a55d-3d898692f246",
@@ -2052,7 +2212,7 @@
       "v1": "pay",
       "v2": "paid",
       "v3": "paid",
-      "ipa": "",
+      "ipa": "/peɪ/ – /peɪd/ – /peɪd/",
       "definition": "trả tiền",
       "question": "pay - paid - paid",
       "answers": [
@@ -2093,7 +2253,11 @@
         }
       ],
       "correctEnAnswerId": "e2111547-79a9-4587-861b-007c97d1344d",
-      "hint": "V1: pay | V2: paid | V3: paid — Nghĩa: trả tiền"
+      "hint": "V1: pay /peɪ/ | V2: paid /peɪd/ | V3: paid /peɪd/ — Nghĩa: trả tiền",
+      "ipa1": "/peɪ/",
+      "ipa2": "/peɪd/",
+      "ipa3": "/peɪd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "216791ee-d263-45ab-8848-55ac782c7b05",
@@ -2103,7 +2267,7 @@
       "v1": "put",
       "v2": "put",
       "v3": "put",
-      "ipa": "",
+      "ipa": "/pʊt/ – /pʊt/ – /pʊt/",
       "definition": "đặt để",
       "question": "put - put - put",
       "answers": [
@@ -2144,7 +2308,11 @@
         }
       ],
       "correctEnAnswerId": "ebea0453-49f9-4382-8892-5f1e612cdf8b",
-      "hint": "V1: put | V2: put | V3: put — Nghĩa: đặt để"
+      "hint": "V1: put /pʊt/ | V2: put /pʊt/ | V3: put /pʊt/ — Nghĩa: đặt để",
+      "ipa1": "/pʊt/",
+      "ipa2": "/pʊt/",
+      "ipa3": "/pʊt/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "ca56db4b-8ce0-4ee7-ada9-ca977f172366",
@@ -2154,7 +2322,7 @@
       "v1": "read",
       "v2": "read",
       "v3": "read",
-      "ipa": "",
+      "ipa": "/riːd/ – /red/ – /red/",
       "definition": "đọc",
       "question": "read - read - read",
       "answers": [
@@ -2195,7 +2363,11 @@
         }
       ],
       "correctEnAnswerId": "13bde088-e11a-4638-a6bd-ea56234c0a44",
-      "hint": "V1: read | V2: read | V3: read — Nghĩa: đọc"
+      "hint": "V1: read /riːd/ | V2: read /red/ | V3: read /red/ — Nghĩa: đọc",
+      "ipa1": "/riːd/",
+      "ipa2": "/red/",
+      "ipa3": "/red/",
+      "pronunciationNote": "ĐẶC BIỆT: Viết giống nhau nhưng V2, V3 đọc là /red/ (khác V1 /riːd/)"
     },
     {
       "id": "49f7b013-aa9d-494c-bbc9-1f1117a89feb",
@@ -2205,7 +2377,7 @@
       "v1": "ride",
       "v2": "rode",
       "v3": "ridden",
-      "ipa": "",
+      "ipa": "/raɪd/ – /roʊd/ – /ˈrɪdn/",
       "definition": "cưỡi",
       "question": "ride - rode - ridden",
       "answers": [
@@ -2246,7 +2418,11 @@
         }
       ],
       "correctEnAnswerId": "d8c43f9c-02d3-410b-8e52-7b418d2d94a2",
-      "hint": "V1: ride | V2: rode | V3: ridden — Nghĩa: cưỡi"
+      "hint": "V1: ride /raɪd/ | V2: rode /roʊd/ | V3: ridden /ˈrɪdn/ — Nghĩa: cưỡi",
+      "ipa1": "/raɪd/",
+      "ipa2": "/roʊd/",
+      "ipa3": "/ˈrɪdn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "ad34aa79-4fd4-472c-b4c8-f1a8c809aa01",
@@ -2256,7 +2432,7 @@
       "v1": "ring",
       "v2": "rang",
       "v3": "rung",
-      "ipa": "",
+      "ipa": "/rɪŋ/ – /ræŋ/ – /rʌŋ/",
       "definition": "rung chuông",
       "question": "ring - rang - rung",
       "answers": [
@@ -2297,7 +2473,11 @@
         }
       ],
       "correctEnAnswerId": "511fcf41-d35a-4bd0-9f53-c6dd461cd1b0",
-      "hint": "V1: ring | V2: rang | V3: rung — Nghĩa: rung chuông"
+      "hint": "V1: ring /rɪŋ/ | V2: rang /ræŋ/ | V3: rung /rʌŋ/ — Nghĩa: rung chuông",
+      "ipa1": "/rɪŋ/",
+      "ipa2": "/ræŋ/",
+      "ipa3": "/rʌŋ/",
+      "pronunciationNote": "Cả 3 dạng nguyên âm i-a-u khác nhau"
     },
     {
       "id": "954e0800-679e-497c-9629-32f9d4566543",
@@ -2307,7 +2487,7 @@
       "v1": "rise",
       "v2": "rose",
       "v3": "risen",
-      "ipa": "",
+      "ipa": "/raɪz/ – /roʊz/ – /ˈrɪzn/",
       "definition": "mọc, tăng lên",
       "question": "rise - rose - risen",
       "answers": [
@@ -2348,7 +2528,11 @@
         }
       ],
       "correctEnAnswerId": "5aef67f0-d597-4075-99de-c465b88ba89d",
-      "hint": "V1: rise | V2: rose | V3: risen — Nghĩa: mọc, tăng lên"
+      "hint": "V1: rise /raɪz/ | V2: rose /roʊz/ | V3: risen /ˈrɪzn/ — Nghĩa: mọc, tăng lên",
+      "ipa1": "/raɪz/",
+      "ipa2": "/roʊz/",
+      "ipa3": "/ˈrɪzn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "322cb38c-8c3b-4757-8d63-5b282193120a",
@@ -2358,7 +2542,7 @@
       "v1": "run",
       "v2": "ran",
       "v3": "run",
-      "ipa": "",
+      "ipa": "/rʌn/ – /ræn/ – /rʌn/",
       "definition": "chạy",
       "question": "run - ran - run",
       "answers": [
@@ -2399,7 +2583,11 @@
         }
       ],
       "correctEnAnswerId": "cfb44953-ebab-408c-b350-017542dfccbb",
-      "hint": "V1: run | V2: ran | V3: run — Nghĩa: chạy"
+      "hint": "V1: run /rʌn/ | V2: ran /ræn/ | V3: run /rʌn/ — Nghĩa: chạy",
+      "ipa1": "/rʌn/",
+      "ipa2": "/ræn/",
+      "ipa3": "/rʌn/",
+      "pronunciationNote": "V1 = V3 khác V2"
     },
     {
       "id": "0d758fa7-8109-4ca3-b821-3deca24f7eb5",
@@ -2409,7 +2597,7 @@
       "v1": "say",
       "v2": "said",
       "v3": "said",
-      "ipa": "",
+      "ipa": "/seɪ/ – /sed/ – /sed/",
       "definition": "nói",
       "question": "say - said - said",
       "answers": [
@@ -2450,7 +2638,11 @@
         }
       ],
       "correctEnAnswerId": "d38e8a4f-b983-4cf7-a084-8318198e377b",
-      "hint": "V1: say | V2: said | V3: said — Nghĩa: nói"
+      "hint": "V1: say /seɪ/ | V2: said /sed/ | V3: said /sed/ — Nghĩa: nói",
+      "ipa1": "/seɪ/",
+      "ipa2": "/sed/",
+      "ipa3": "/sed/",
+      "pronunciationNote": "V2 = V3 (phát âm /sed/)"
     },
     {
       "id": "a672b373-f383-41ee-9ef9-a53b506a1322",
@@ -2460,7 +2652,7 @@
       "v1": "see",
       "v2": "saw",
       "v3": "seen",
-      "ipa": "",
+      "ipa": "/siː/ – /sɔː/ – /siːn/",
       "definition": "nhìn thấy",
       "question": "see - saw - seen",
       "answers": [
@@ -2501,7 +2693,11 @@
         }
       ],
       "correctEnAnswerId": "cde61493-f0c1-4d0b-aa6e-992ecf37f0ce",
-      "hint": "V1: see | V2: saw | V3: seen — Nghĩa: nhìn thấy"
+      "hint": "V1: see /siː/ | V2: saw /sɔː/ | V3: seen /siːn/ — Nghĩa: nhìn thấy",
+      "ipa1": "/siː/",
+      "ipa2": "/sɔː/",
+      "ipa3": "/siːn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "f6d3ae36-27a5-4197-8e4e-6fa64b81a07e",
@@ -2511,7 +2707,7 @@
       "v1": "sell",
       "v2": "sold",
       "v3": "sold",
-      "ipa": "",
+      "ipa": "/sel/ – /soʊld/ – /soʊld/",
       "definition": "bán",
       "question": "sell - sold - sold",
       "answers": [
@@ -2552,7 +2748,11 @@
         }
       ],
       "correctEnAnswerId": "539c4c6e-e876-419f-ab5d-13da81469233",
-      "hint": "V1: sell | V2: sold | V3: sold — Nghĩa: bán"
+      "hint": "V1: sell /sel/ | V2: sold /soʊld/ | V3: sold /soʊld/ — Nghĩa: bán",
+      "ipa1": "/sel/",
+      "ipa2": "/soʊld/",
+      "ipa3": "/soʊld/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "226279e6-16fd-4e8c-a6a0-28195e0ba65c",
@@ -2562,7 +2762,7 @@
       "v1": "send",
       "v2": "sent",
       "v3": "sent",
-      "ipa": "",
+      "ipa": "/send/ – /sent/ – /sent/",
       "definition": "gửi",
       "question": "send - sent - sent",
       "answers": [
@@ -2603,7 +2803,11 @@
         }
       ],
       "correctEnAnswerId": "2ebde7b0-d1e6-42d5-b61a-fa4ae7fd7a78",
-      "hint": "V1: send | V2: sent | V3: sent — Nghĩa: gửi"
+      "hint": "V1: send /send/ | V2: sent /sent/ | V3: sent /sent/ — Nghĩa: gửi",
+      "ipa1": "/send/",
+      "ipa2": "/sent/",
+      "ipa3": "/sent/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "795599d0-163b-4cb4-988f-92320250e7a4",
@@ -2613,7 +2817,7 @@
       "v1": "set",
       "v2": "set",
       "v3": "set",
-      "ipa": "",
+      "ipa": "/set/ – /set/ – /set/",
       "definition": "thiết lập",
       "question": "set - set - set",
       "answers": [
@@ -2654,7 +2858,11 @@
         }
       ],
       "correctEnAnswerId": "e27f1725-70fc-4e54-bf84-eefa784e8911",
-      "hint": "V1: set | V2: set | V3: set — Nghĩa: thiết lập"
+      "hint": "V1: set /set/ | V2: set /set/ | V3: set /set/ — Nghĩa: thiết lập",
+      "ipa1": "/set/",
+      "ipa2": "/set/",
+      "ipa3": "/set/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "0fae5538-efce-4bc2-87aa-ebdd2e867570",
@@ -2664,7 +2872,7 @@
       "v1": "shake",
       "v2": "shook",
       "v3": "shaken",
-      "ipa": "",
+      "ipa": "/ʃeɪk/ – /ʃʊk/ – /ˈʃeɪkən/",
       "definition": "lắc",
       "question": "shake - shook - shaken",
       "answers": [
@@ -2705,7 +2913,11 @@
         }
       ],
       "correctEnAnswerId": "0d102f15-737b-4e6f-ad1c-6548dfda167a",
-      "hint": "V1: shake | V2: shook | V3: shaken — Nghĩa: lắc"
+      "hint": "V1: shake /ʃeɪk/ | V2: shook /ʃʊk/ | V3: shaken /ˈʃeɪkən/ — Nghĩa: lắc",
+      "ipa1": "/ʃeɪk/",
+      "ipa2": "/ʃʊk/",
+      "ipa3": "/ˈʃeɪkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "1b4dc941-5453-4536-8059-e2663d8ba788",
@@ -2715,7 +2927,7 @@
       "v1": "shine",
       "v2": "shone",
       "v3": "shone",
-      "ipa": "",
+      "ipa": "/ʃaɪn/ – /ʃɒn/ – /ʃɒn/",
       "definition": "chiếu sáng",
       "question": "shine - shone - shone",
       "answers": [
@@ -2756,7 +2968,11 @@
         }
       ],
       "correctEnAnswerId": "7a105822-edb9-4feb-81c3-d2b780e4442e",
-      "hint": "V1: shine | V2: shone | V3: shone — Nghĩa: chiếu sáng"
+      "hint": "V1: shine /ʃaɪn/ | V2: shone /ʃɒn/ | V3: shone /ʃɒn/ — Nghĩa: chiếu sáng",
+      "ipa1": "/ʃaɪn/",
+      "ipa2": "/ʃɒn/",
+      "ipa3": "/ʃɒn/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "63d89d5c-c2f3-49a3-920f-d6a694fe0eb3",
@@ -2766,7 +2982,7 @@
       "v1": "shoot",
       "v2": "shot",
       "v3": "shot",
-      "ipa": "",
+      "ipa": "/ʃuːt/ – /ʃɒt/ – /ʃɒt/",
       "definition": "bắn",
       "question": "shoot - shot - shot",
       "answers": [
@@ -2807,7 +3023,11 @@
         }
       ],
       "correctEnAnswerId": "8b245b77-df5e-4a25-91ce-55bd38646b20",
-      "hint": "V1: shoot | V2: shot | V3: shot — Nghĩa: bắn"
+      "hint": "V1: shoot /ʃuːt/ | V2: shot /ʃɒt/ | V3: shot /ʃɒt/ — Nghĩa: bắn",
+      "ipa1": "/ʃuːt/",
+      "ipa2": "/ʃɒt/",
+      "ipa3": "/ʃɒt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "c54ecb67-42ff-4ac3-a6f3-25277cd00778",
@@ -2817,7 +3037,7 @@
       "v1": "show",
       "v2": "showed",
       "v3": "shown",
-      "ipa": "",
+      "ipa": "/ʃoʊ/ – /ʃoʊd/ – /ʃoʊn/",
       "definition": "cho thấy",
       "question": "show - showed - shown",
       "answers": [
@@ -2858,7 +3078,11 @@
         }
       ],
       "correctEnAnswerId": "91259dca-8136-4b78-a89f-57c4ac4437e5",
-      "hint": "V1: show | V2: showed | V3: shown — Nghĩa: cho thấy"
+      "hint": "V1: show /ʃoʊ/ | V2: showed /ʃoʊd/ | V3: shown /ʃoʊn/ — Nghĩa: cho thấy",
+      "ipa1": "/ʃoʊ/",
+      "ipa2": "/ʃoʊd/",
+      "ipa3": "/ʃoʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "f2a8ea6d-e588-4e4b-960b-a6c9785d0174",
@@ -2868,7 +3092,7 @@
       "v1": "sing",
       "v2": "sang",
       "v3": "sung",
-      "ipa": "",
+      "ipa": "/sɪŋ/ – /sæŋ/ – /sʌŋ/",
       "definition": "hát",
       "question": "sing - sang - sung",
       "answers": [
@@ -2909,7 +3133,11 @@
         }
       ],
       "correctEnAnswerId": "bbf968db-cc6a-4e2c-8e72-5949d23aef60",
-      "hint": "V1: sing | V2: sang | V3: sung — Nghĩa: hát"
+      "hint": "V1: sing /sɪŋ/ | V2: sang /sæŋ/ | V3: sung /sʌŋ/ — Nghĩa: hát",
+      "ipa1": "/sɪŋ/",
+      "ipa2": "/sæŋ/",
+      "ipa3": "/sʌŋ/",
+      "pronunciationNote": "Cả 3 dạng nguyên âm i-a-u khác nhau"
     },
     {
       "id": "3b7d2244-a180-4cdc-a33b-b5a224b7fedc",
@@ -2919,7 +3147,7 @@
       "v1": "sit",
       "v2": "sat",
       "v3": "sat",
-      "ipa": "",
+      "ipa": "/sɪt/ – /sæt/ – /sæt/",
       "definition": "ngồi",
       "question": "sit - sat - sat",
       "answers": [
@@ -2960,7 +3188,11 @@
         }
       ],
       "correctEnAnswerId": "cde48eba-645d-46c1-ae8d-698d9f6ae997",
-      "hint": "V1: sit | V2: sat | V3: sat — Nghĩa: ngồi"
+      "hint": "V1: sit /sɪt/ | V2: sat /sæt/ | V3: sat /sæt/ — Nghĩa: ngồi",
+      "ipa1": "/sɪt/",
+      "ipa2": "/sæt/",
+      "ipa3": "/sæt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "4871db81-bfab-4e2e-a85b-1d97748a258f",
@@ -2970,7 +3202,7 @@
       "v1": "sleep",
       "v2": "slept",
       "v3": "slept",
-      "ipa": "",
+      "ipa": "/sliːp/ – /slept/ – /slept/",
       "definition": "ngủ",
       "question": "sleep - slept - slept",
       "answers": [
@@ -3011,7 +3243,11 @@
         }
       ],
       "correctEnAnswerId": "e9d58d3b-79dc-4f56-9537-02f4f54ea948",
-      "hint": "V1: sleep | V2: slept | V3: slept — Nghĩa: ngủ"
+      "hint": "V1: sleep /sliːp/ | V2: slept /slept/ | V3: slept /slept/ — Nghĩa: ngủ",
+      "ipa1": "/sliːp/",
+      "ipa2": "/slept/",
+      "ipa3": "/slept/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "d224f362-0099-40df-b43d-e5a652798801",
@@ -3021,7 +3257,7 @@
       "v1": "speak",
       "v2": "spoke",
       "v3": "spoken",
-      "ipa": "",
+      "ipa": "/spiːk/ – /spoʊk/ – /ˈspoʊkən/",
       "definition": "nói chuyện",
       "question": "speak - spoke - spoken",
       "answers": [
@@ -3062,7 +3298,11 @@
         }
       ],
       "correctEnAnswerId": "a5ebe7dd-d2be-411b-902e-c312cc3c5860",
-      "hint": "V1: speak | V2: spoke | V3: spoken — Nghĩa: nói chuyện"
+      "hint": "V1: speak /spiːk/ | V2: spoke /spoʊk/ | V3: spoken /ˈspoʊkən/ — Nghĩa: nói chuyện",
+      "ipa1": "/spiːk/",
+      "ipa2": "/spoʊk/",
+      "ipa3": "/ˈspoʊkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "a6e886c4-24b6-426b-9774-c14ece5be79a",
@@ -3072,7 +3312,7 @@
       "v1": "spend",
       "v2": "spent",
       "v3": "spent",
-      "ipa": "",
+      "ipa": "/spend/ – /spent/ – /spent/",
       "definition": "tiêu, dành (thời gian)",
       "question": "spend - spent - spent",
       "answers": [
@@ -3113,7 +3353,11 @@
         }
       ],
       "correctEnAnswerId": "cefef680-5142-4ef8-a9aa-7fbd8d58cdbe",
-      "hint": "V1: spend | V2: spent | V3: spent — Nghĩa: tiêu, dành (thời gian)"
+      "hint": "V1: spend /spend/ | V2: spent /spent/ | V3: spent /spent/ — Nghĩa: tiêu, dành (thời gian)",
+      "ipa1": "/spend/",
+      "ipa2": "/spent/",
+      "ipa3": "/spent/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "f2f5f1b1-29c0-4de8-8fb7-8cab64d3a840",
@@ -3123,7 +3367,7 @@
       "v1": "stand",
       "v2": "stood",
       "v3": "stood",
-      "ipa": "",
+      "ipa": "/stænd/ – /stʊd/ – /stʊd/",
       "definition": "đứng",
       "question": "stand - stood - stood",
       "answers": [
@@ -3164,7 +3408,11 @@
         }
       ],
       "correctEnAnswerId": "b27e3c63-35f1-4e86-89b8-c24fc110f629",
-      "hint": "V1: stand | V2: stood | V3: stood — Nghĩa: đứng"
+      "hint": "V1: stand /stænd/ | V2: stood /stʊd/ | V3: stood /stʊd/ — Nghĩa: đứng",
+      "ipa1": "/stænd/",
+      "ipa2": "/stʊd/",
+      "ipa3": "/stʊd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "ec6a1593-9173-4553-bc84-4ee5824f8bba",
@@ -3174,7 +3422,7 @@
       "v1": "steal",
       "v2": "stole",
       "v3": "stolen",
-      "ipa": "",
+      "ipa": "/stiːl/ – /stoʊl/ – /ˈstoʊlən/",
       "definition": "trộm",
       "question": "steal - stole - stolen",
       "answers": [
@@ -3215,7 +3463,11 @@
         }
       ],
       "correctEnAnswerId": "71988723-6b6a-45dd-a2bf-beaa2a913e5d",
-      "hint": "V1: steal | V2: stole | V3: stolen — Nghĩa: trộm"
+      "hint": "V1: steal /stiːl/ | V2: stole /stoʊl/ | V3: stolen /ˈstoʊlən/ — Nghĩa: trộm",
+      "ipa1": "/stiːl/",
+      "ipa2": "/stoʊl/",
+      "ipa3": "/ˈstoʊlən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "a06ea139-432f-4400-a967-3bfb5e641448",
@@ -3225,7 +3477,7 @@
       "v1": "swim",
       "v2": "swam",
       "v3": "swum",
-      "ipa": "",
+      "ipa": "/swɪm/ – /swæm/ – /swʌm/",
       "definition": "bơi",
       "question": "swim - swam - swum",
       "answers": [
@@ -3266,7 +3518,11 @@
         }
       ],
       "correctEnAnswerId": "f6763c72-58b0-4227-95be-bd7ad60176a7",
-      "hint": "V1: swim | V2: swam | V3: swum — Nghĩa: bơi"
+      "hint": "V1: swim /swɪm/ | V2: swam /swæm/ | V3: swum /swʌm/ — Nghĩa: bơi",
+      "ipa1": "/swɪm/",
+      "ipa2": "/swæm/",
+      "ipa3": "/swʌm/",
+      "pronunciationNote": "Cả 3 dạng nguyên âm i-a-u khác nhau"
     },
     {
       "id": "c5851ddd-4c57-4d40-9be0-c299aab7fe1f",
@@ -3276,7 +3532,7 @@
       "v1": "take",
       "v2": "took",
       "v3": "taken",
-      "ipa": "",
+      "ipa": "/teɪk/ – /tʊk/ – /ˈteɪkən/",
       "definition": "lấy",
       "question": "take - took - taken",
       "answers": [
@@ -3317,7 +3573,11 @@
         }
       ],
       "correctEnAnswerId": "9aeb8806-df8c-45de-987e-7702a685a16b",
-      "hint": "V1: take | V2: took | V3: taken — Nghĩa: lấy"
+      "hint": "V1: take /teɪk/ | V2: took /tʊk/ | V3: taken /ˈteɪkən/ — Nghĩa: lấy",
+      "ipa1": "/teɪk/",
+      "ipa2": "/tʊk/",
+      "ipa3": "/ˈteɪkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "6a8738b9-6689-457b-a107-49850a0d8621",
@@ -3327,7 +3587,7 @@
       "v1": "teach",
       "v2": "taught",
       "v3": "taught",
-      "ipa": "",
+      "ipa": "/tiːtʃ/ – /tɔːt/ – /tɔːt/",
       "definition": "dạy",
       "question": "teach - taught - taught",
       "answers": [
@@ -3368,7 +3628,11 @@
         }
       ],
       "correctEnAnswerId": "b0a56cd9-05d5-4c8c-8690-8e4e12102217",
-      "hint": "V1: teach | V2: taught | V3: taught — Nghĩa: dạy"
+      "hint": "V1: teach /tiːtʃ/ | V2: taught /tɔːt/ | V3: taught /tɔːt/ — Nghĩa: dạy",
+      "ipa1": "/tiːtʃ/",
+      "ipa2": "/tɔːt/",
+      "ipa3": "/tɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "14e663ea-88fd-419e-b206-110a79b24f1e",
@@ -3378,7 +3642,7 @@
       "v1": "tell",
       "v2": "told",
       "v3": "told",
-      "ipa": "",
+      "ipa": "/tel/ – /toʊld/ – /toʊld/",
       "definition": "kể",
       "question": "tell - told - told",
       "answers": [
@@ -3419,7 +3683,11 @@
         }
       ],
       "correctEnAnswerId": "7b906be3-4747-451a-b0b8-e8ce31a16083",
-      "hint": "V1: tell | V2: told | V3: told — Nghĩa: kể"
+      "hint": "V1: tell /tel/ | V2: told /toʊld/ | V3: told /toʊld/ — Nghĩa: kể",
+      "ipa1": "/tel/",
+      "ipa2": "/toʊld/",
+      "ipa3": "/toʊld/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "c0ddea1a-ae10-4216-a33d-a45d397d2584",
@@ -3429,7 +3697,7 @@
       "v1": "think",
       "v2": "thought",
       "v3": "thought",
-      "ipa": "",
+      "ipa": "/θɪŋk/ – /θɔːt/ – /θɔːt/",
       "definition": "nghĩ",
       "question": "think - thought - thought",
       "answers": [
@@ -3470,7 +3738,11 @@
         }
       ],
       "correctEnAnswerId": "6db5aa75-c589-430c-8e6b-3ba715700239",
-      "hint": "V1: think | V2: thought | V3: thought — Nghĩa: nghĩ"
+      "hint": "V1: think /θɪŋk/ | V2: thought /θɔːt/ | V3: thought /θɔːt/ — Nghĩa: nghĩ",
+      "ipa1": "/θɪŋk/",
+      "ipa2": "/θɔːt/",
+      "ipa3": "/θɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "1dbac176-23d3-4590-a8d7-4adfc6e9561c",
@@ -3480,7 +3752,7 @@
       "v1": "throw",
       "v2": "threw",
       "v3": "thrown",
-      "ipa": "",
+      "ipa": "/θroʊ/ – /θruː/ – /θroʊn/",
       "definition": "ném",
       "question": "throw - threw - thrown",
       "answers": [
@@ -3521,7 +3793,11 @@
         }
       ],
       "correctEnAnswerId": "5103627f-d622-407b-ba3e-7e4201e3f991",
-      "hint": "V1: throw | V2: threw | V3: thrown — Nghĩa: ném"
+      "hint": "V1: throw /θroʊ/ | V2: threw /θruː/ | V3: thrown /θroʊn/ — Nghĩa: ném",
+      "ipa1": "/θroʊ/",
+      "ipa2": "/θruː/",
+      "ipa3": "/θroʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "499fafc8-d3e9-4aaa-9a95-3772544536ce",
@@ -3531,7 +3807,7 @@
       "v1": "understand",
       "v2": "understood",
       "v3": "understood",
-      "ipa": "",
+      "ipa": "/ˌʌndərˈstænd/ – /ˌʌndərˈstʊd/ – /ˌʌndərˈstʊd/",
       "definition": "hiểu",
       "question": "understand - understood - understood",
       "answers": [
@@ -3572,7 +3848,11 @@
         }
       ],
       "correctEnAnswerId": "8160f66a-121b-4f56-afe4-c4a7129271cf",
-      "hint": "V1: understand | V2: understood | V3: understood — Nghĩa: hiểu"
+      "hint": "V1: understand /ˌʌndərˈstænd/ | V2: understood /ˌʌndərˈstʊd/ | V3: understood /ˌʌndərˈstʊd/ — Nghĩa: hiểu",
+      "ipa1": "/ˌʌndərˈstænd/",
+      "ipa2": "/ˌʌndərˈstʊd/",
+      "ipa3": "/ˌʌndərˈstʊd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "44061259-f52c-4c52-b875-2d26931b4b90",
@@ -3582,7 +3862,7 @@
       "v1": "wake",
       "v2": "woke",
       "v3": "woken",
-      "ipa": "",
+      "ipa": "/weɪk/ – /woʊk/ – /ˈwoʊkən/",
       "definition": "thức dậy",
       "question": "wake - woke - woken",
       "answers": [
@@ -3623,7 +3903,11 @@
         }
       ],
       "correctEnAnswerId": "ac9f4608-efef-41cc-a665-1f7538770636",
-      "hint": "V1: wake | V2: woke | V3: woken — Nghĩa: thức dậy"
+      "hint": "V1: wake /weɪk/ | V2: woke /woʊk/ | V3: woken /ˈwoʊkən/ — Nghĩa: thức dậy",
+      "ipa1": "/weɪk/",
+      "ipa2": "/woʊk/",
+      "ipa3": "/ˈwoʊkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "0836f879-b620-4de2-a403-e2a518adff69",
@@ -3633,7 +3917,7 @@
       "v1": "wear",
       "v2": "wore",
       "v3": "worn",
-      "ipa": "",
+      "ipa": "/weər/ – /wɔːr/ – /wɔːrn/",
       "definition": "mặc, đeo",
       "question": "wear - wore - worn",
       "answers": [
@@ -3674,7 +3958,11 @@
         }
       ],
       "correctEnAnswerId": "7c4c1eb0-bd16-4649-aaad-2f3e6b18c860",
-      "hint": "V1: wear | V2: wore | V3: worn — Nghĩa: mặc, đeo"
+      "hint": "V1: wear /weər/ | V2: wore /wɔːr/ | V3: worn /wɔːrn/ — Nghĩa: mặc, đeo",
+      "ipa1": "/weər/",
+      "ipa2": "/wɔːr/",
+      "ipa3": "/wɔːrn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "eab5f1ba-a931-441f-ab7b-839749ab113d",
@@ -3684,7 +3972,7 @@
       "v1": "win",
       "v2": "won",
       "v3": "won",
-      "ipa": "",
+      "ipa": "/wɪn/ – /wʌn/ – /wʌn/",
       "definition": "chiến thắng",
       "question": "win - won - won",
       "answers": [
@@ -3725,7 +4013,11 @@
         }
       ],
       "correctEnAnswerId": "40af900d-863b-4fc1-b476-7bae25b28458",
-      "hint": "V1: win | V2: won | V3: won — Nghĩa: chiến thắng"
+      "hint": "V1: win /wɪn/ | V2: won /wʌn/ | V3: won /wʌn/ — Nghĩa: chiến thắng",
+      "ipa1": "/wɪn/",
+      "ipa2": "/wʌn/",
+      "ipa3": "/wʌn/",
+      "pronunciationNote": "V2 = V3 (phát âm /wʌn/ giống one)"
     },
     {
       "id": "2d78563c-2078-4902-8560-cf8d7272c0a9",
@@ -3735,7 +4027,7 @@
       "v1": "write",
       "v2": "wrote",
       "v3": "written",
-      "ipa": "",
+      "ipa": "/raɪt/ – /roʊt/ – /ˈrɪtn/",
       "definition": "viết",
       "question": "write - wrote - written",
       "answers": [
@@ -3776,7 +4068,11 @@
         }
       ],
       "correctEnAnswerId": "d0245a5b-5f53-4466-bf0f-ac597e6fbfa0",
-      "hint": "V1: write | V2: wrote | V3: written — Nghĩa: viết"
+      "hint": "V1: write /raɪt/ | V2: wrote /roʊt/ | V3: written /ˈrɪtn/ — Nghĩa: viết",
+      "ipa1": "/raɪt/",
+      "ipa2": "/roʊt/",
+      "ipa3": "/ˈrɪtn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "1ce40f56-0c74-475c-8f68-5359dbe621fd",
@@ -3786,7 +4082,7 @@
       "v1": "bite",
       "v2": "bit",
       "v3": "bitten",
-      "ipa": "",
+      "ipa": "/baɪt/ – /bɪt/ – /ˈbɪtn/",
       "definition": "cắn",
       "question": "bite - bit - bitten",
       "answers": [
@@ -3827,7 +4123,11 @@
         }
       ],
       "correctEnAnswerId": "2cdfa7bc-33d7-4bb2-a0b5-007c2b5e9137",
-      "hint": "V1: bite | V2: bit | V3: bitten — Nghĩa: cắn"
+      "hint": "V1: bite /baɪt/ | V2: bit /bɪt/ | V3: bitten /ˈbɪtn/ — Nghĩa: cắn",
+      "ipa1": "/baɪt/",
+      "ipa2": "/bɪt/",
+      "ipa3": "/ˈbɪtn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "819e8199-ae1d-4bfb-a19a-99e473ad70ae",
@@ -3837,7 +4137,7 @@
       "v1": "bleed",
       "v2": "bled",
       "v3": "bled",
-      "ipa": "",
+      "ipa": "/bliːd/ – /bled/ – /bled/",
       "definition": "chảy máu",
       "question": "bleed - bled - bled",
       "answers": [
@@ -3878,7 +4178,11 @@
         }
       ],
       "correctEnAnswerId": "19eef492-ece8-4483-ac0d-7f2766f7bc6e",
-      "hint": "V1: bleed | V2: bled | V3: bled — Nghĩa: chảy máu"
+      "hint": "V1: bleed /bliːd/ | V2: bled /bled/ | V3: bled /bled/ — Nghĩa: chảy máu",
+      "ipa1": "/bliːd/",
+      "ipa2": "/bled/",
+      "ipa3": "/bled/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "d0564a07-c679-473d-8ab0-34df44d03a87",
@@ -3888,7 +4192,7 @@
       "v1": "blow",
       "v2": "blew",
       "v3": "blown",
-      "ipa": "",
+      "ipa": "/bloʊ/ – /bluː/ – /bloʊn/",
       "definition": "thổi",
       "question": "blow - blew - blown",
       "answers": [
@@ -3929,7 +4233,11 @@
         }
       ],
       "correctEnAnswerId": "f9c54d44-18e4-43c2-a88e-56b91c8a1f71",
-      "hint": "V1: blow | V2: blew | V3: blown — Nghĩa: thổi"
+      "hint": "V1: blow /bloʊ/ | V2: blew /bluː/ | V3: blown /bloʊn/ — Nghĩa: thổi",
+      "ipa1": "/bloʊ/",
+      "ipa2": "/bluː/",
+      "ipa3": "/bloʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "809eef6b-0fb3-4982-9c5e-2e0f8a370623",
@@ -3939,7 +4247,7 @@
       "v1": "deal",
       "v2": "dealt",
       "v3": "dealt",
-      "ipa": "",
+      "ipa": "/diːl/ – /delt/ – /delt/",
       "definition": "giải quyết",
       "question": "deal - dealt - dealt",
       "answers": [
@@ -3980,7 +4288,11 @@
         }
       ],
       "correctEnAnswerId": "826ff0e1-3f2d-47eb-8394-b3c8fa7f72d7",
-      "hint": "V1: deal | V2: dealt | V3: dealt — Nghĩa: giải quyết"
+      "hint": "V1: deal /diːl/ | V2: dealt /delt/ | V3: dealt /delt/ — Nghĩa: giải quyết",
+      "ipa1": "/diːl/",
+      "ipa2": "/delt/",
+      "ipa3": "/delt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "da1dff7e-1fc9-4239-86e9-08992740f511",
@@ -3990,7 +4302,7 @@
       "v1": "forbid",
       "v2": "forbade",
       "v3": "forbidden",
-      "ipa": "",
+      "ipa": "/fərˈbɪd/ – /fərˈbæd/ – /fərˈbɪdn/",
       "definition": "cấm",
       "question": "forbid - forbade - forbidden",
       "answers": [
@@ -4031,7 +4343,11 @@
         }
       ],
       "correctEnAnswerId": "a1d17472-909f-47da-9028-e85f19debf26",
-      "hint": "V1: forbid | V2: forbade | V3: forbidden — Nghĩa: cấm"
+      "hint": "V1: forbid /fərˈbɪd/ | V2: forbade /fərˈbæd/ | V3: forbidden /fərˈbɪdn/ — Nghĩa: cấm",
+      "ipa1": "/fərˈbɪd/",
+      "ipa2": "/fərˈbæd/",
+      "ipa3": "/fərˈbɪdn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "2f4dafc9-e9db-47cd-98d2-01f8e1973f32",
@@ -4041,7 +4357,7 @@
       "v1": "freeze",
       "v2": "froze",
       "v3": "frozen",
-      "ipa": "",
+      "ipa": "/friːz/ – /froʊz/ – /ˈfroʊzn/",
       "definition": "đông cứng",
       "question": "freeze - froze - frozen",
       "answers": [
@@ -4082,7 +4398,11 @@
         }
       ],
       "correctEnAnswerId": "26c129c3-c690-443e-8ccb-4c63c0a9d722",
-      "hint": "V1: freeze | V2: froze | V3: frozen — Nghĩa: đông cứng"
+      "hint": "V1: freeze /friːz/ | V2: froze /froʊz/ | V3: frozen /ˈfroʊzn/ — Nghĩa: đông cứng",
+      "ipa1": "/friːz/",
+      "ipa2": "/froʊz/",
+      "ipa3": "/ˈfroʊzn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "47455299-0989-45e1-a2d7-41746d4bcf16",
@@ -4092,7 +4412,7 @@
       "v1": "hide",
       "v2": "hid",
       "v3": "hidden",
-      "ipa": "",
+      "ipa": "/haɪd/ – /hɪd/ – /ˈhɪdn/",
       "definition": "giấu",
       "question": "hide - hid - hidden",
       "answers": [
@@ -4133,7 +4453,11 @@
         }
       ],
       "correctEnAnswerId": "53aa1578-f1dd-4b7e-b599-ade50fae470d",
-      "hint": "V1: hide | V2: hid | V3: hidden — Nghĩa: giấu"
+      "hint": "V1: hide /haɪd/ | V2: hid /hɪd/ | V3: hidden /ˈhɪdn/ — Nghĩa: giấu",
+      "ipa1": "/haɪd/",
+      "ipa2": "/hɪd/",
+      "ipa3": "/ˈhɪdn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "47e6d66d-24e8-44d7-a8c5-b2b8e8f60fe2",
@@ -4143,7 +4467,7 @@
       "v1": "lead",
       "v2": "led",
       "v3": "led",
-      "ipa": "",
+      "ipa": "/liːd/ – /led/ – /led/",
       "definition": "dẫn dắt",
       "question": "lead - led - led",
       "answers": [
@@ -4184,7 +4508,11 @@
         }
       ],
       "correctEnAnswerId": "0a997944-f221-4f82-8071-918b49c90a1a",
-      "hint": "V1: lead | V2: led | V3: led — Nghĩa: dẫn dắt"
+      "hint": "V1: lead /liːd/ | V2: led /led/ | V3: led /led/ — Nghĩa: dẫn dắt",
+      "ipa1": "/liːd/",
+      "ipa2": "/led/",
+      "ipa3": "/led/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "0a747669-a403-4b49-acf1-a8f6fb0e2565",
@@ -4194,7 +4522,7 @@
       "v1": "quit",
       "v2": "quit",
       "v3": "quit",
-      "ipa": "",
+      "ipa": "/kwɪt/ – /kwɪt/ – /kwɪt/",
       "definition": "bỏ cuộc, từ bỏ",
       "question": "quit - quit - quit",
       "answers": [
@@ -4235,7 +4563,11 @@
         }
       ],
       "correctEnAnswerId": "ddea9df8-a8f2-45d9-8cc2-ecf25edac881",
-      "hint": "V1: quit | V2: quit | V3: quit — Nghĩa: bỏ cuộc, từ bỏ"
+      "hint": "V1: quit /kwɪt/ | V2: quit /kwɪt/ | V3: quit /kwɪt/ — Nghĩa: bỏ cuộc, từ bỏ",
+      "ipa1": "/kwɪt/",
+      "ipa2": "/kwɪt/",
+      "ipa3": "/kwɪt/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "fc4cc292-f982-4a90-81a6-9386c31e2d7d",
@@ -4245,7 +4577,7 @@
       "v1": "seek",
       "v2": "sought",
       "v3": "sought",
-      "ipa": "",
+      "ipa": "/siːk/ – /sɔːt/ – /sɔːt/",
       "definition": "tìm kiếm",
       "question": "seek - sought - sought",
       "answers": [
@@ -4286,7 +4618,11 @@
         }
       ],
       "correctEnAnswerId": "a462a00a-ac06-4ac9-91fe-b618814c6113",
-      "hint": "V1: seek | V2: sought | V3: sought — Nghĩa: tìm kiếm"
+      "hint": "V1: seek /siːk/ | V2: sought /sɔːt/ | V3: sought /sɔːt/ — Nghĩa: tìm kiếm",
+      "ipa1": "/siːk/",
+      "ipa2": "/sɔːt/",
+      "ipa3": "/sɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "0931e875-cf22-4cc5-aad5-c9011a6a9679",
@@ -4296,7 +4632,7 @@
       "v1": "slide",
       "v2": "slid",
       "v3": "slid",
-      "ipa": "",
+      "ipa": "/slaɪd/ – /slɪd/ – /slɪd/",
       "definition": "trượt",
       "question": "slide - slid - slid",
       "answers": [
@@ -4337,7 +4673,11 @@
         }
       ],
       "correctEnAnswerId": "ef7770d4-b2f2-41e5-9ee8-7d25dcffdb14",
-      "hint": "V1: slide | V2: slid | V3: slid — Nghĩa: trượt"
+      "hint": "V1: slide /slaɪd/ | V2: slid /slɪd/ | V3: slid /slɪd/ — Nghĩa: trượt",
+      "ipa1": "/slaɪd/",
+      "ipa2": "/slɪd/",
+      "ipa3": "/slɪd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "edf470c2-0f64-43d7-86ae-d1171ecda82b",
@@ -4347,7 +4687,7 @@
       "v1": "smell",
       "v2": "smelt",
       "v3": "smelt",
-      "ipa": "",
+      "ipa": "/smel/ – /smelt/ – /smelt/",
       "definition": "ngửi thấy",
       "question": "smell - smelt - smelt",
       "answers": [
@@ -4388,7 +4728,11 @@
         }
       ],
       "correctEnAnswerId": "6cf54b75-4403-424d-bea9-bd1181198421",
-      "hint": "V1: smell | V2: smelt | V3: smelt — Nghĩa: ngửi thấy"
+      "hint": "V1: smell /smel/ | V2: smelt /smelt/ | V3: smelt /smelt/ — Nghĩa: ngửi thấy",
+      "ipa1": "/smel/",
+      "ipa2": "/smelt/",
+      "ipa3": "/smelt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "1cc5168c-c2ca-4bd9-a60d-5fa6d1e2329b",
@@ -4398,7 +4742,7 @@
       "v1": "split",
       "v2": "split",
       "v3": "split",
-      "ipa": "",
+      "ipa": "/splɪt/ – /splɪt/ – /splɪt/",
       "definition": "tách ra",
       "question": "split - split - split",
       "answers": [
@@ -4439,7 +4783,11 @@
         }
       ],
       "correctEnAnswerId": "edcb7c17-a107-4f3d-aade-f88a15516b39",
-      "hint": "V1: split | V2: split | V3: split — Nghĩa: tách ra"
+      "hint": "V1: split /splɪt/ | V2: split /splɪt/ | V3: split /splɪt/ — Nghĩa: tách ra",
+      "ipa1": "/splɪt/",
+      "ipa2": "/splɪt/",
+      "ipa3": "/splɪt/",
+      "pronunciationNote": "Cả 3 dạng đọc và viết giống nhau"
     },
     {
       "id": "ca0f558d-ee91-4cf4-97e4-a63b7257a2d2",
@@ -4449,7 +4797,7 @@
       "v1": "spoil",
       "v2": "spoilt",
       "v3": "spoilt",
-      "ipa": "",
+      "ipa": "/spɔɪl/ – /spɔɪlt/ – /spɔɪlt/",
       "definition": "làm hỏng",
       "question": "spoil - spoilt - spoilt",
       "answers": [
@@ -4490,7 +4838,11 @@
         }
       ],
       "correctEnAnswerId": "2cef69c0-66a4-4a00-b940-f965f247a40f",
-      "hint": "V1: spoil | V2: spoilt | V3: spoilt — Nghĩa: làm hỏng"
+      "hint": "V1: spoil /spɔɪl/ | V2: spoilt /spɔɪlt/ | V3: spoilt /spɔɪlt/ — Nghĩa: làm hỏng",
+      "ipa1": "/spɔɪl/",
+      "ipa2": "/spɔɪlt/",
+      "ipa3": "/spɔɪlt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "60a516ce-21f6-434d-8ffc-8f6d1e8d69cf",
@@ -4500,7 +4852,7 @@
       "v1": "sting",
       "v2": "stung",
       "v3": "stung",
-      "ipa": "",
+      "ipa": "/stɪŋ/ – /stʌŋ/ – /stʌŋ/",
       "definition": "châm, đốt",
       "question": "sting - stung - stung",
       "answers": [
@@ -4541,7 +4893,11 @@
         }
       ],
       "correctEnAnswerId": "44c532f8-d113-493c-b86a-6e149af38433",
-      "hint": "V1: sting | V2: stung | V3: stung — Nghĩa: châm, đốt"
+      "hint": "V1: sting /stɪŋ/ | V2: stung /stʌŋ/ | V3: stung /stʌŋ/ — Nghĩa: châm, đốt",
+      "ipa1": "/stɪŋ/",
+      "ipa2": "/stʌŋ/",
+      "ipa3": "/stʌŋ/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "c6e6b67f-d9d8-4364-b854-73379d751c79",
@@ -4551,7 +4907,7 @@
       "v1": "strike",
       "v2": "struck",
       "v3": "struck",
-      "ipa": "",
+      "ipa": "/straɪk/ – /strʌk/ – /strʌk/",
       "definition": "đánh",
       "question": "strike - struck - struck",
       "answers": [
@@ -4592,7 +4948,11 @@
         }
       ],
       "correctEnAnswerId": "fa42a644-042b-4dc3-8455-2169fc43d8b7",
-      "hint": "V1: strike | V2: struck | V3: struck — Nghĩa: đánh"
+      "hint": "V1: strike /straɪk/ | V2: struck /strʌk/ | V3: struck /strʌk/ — Nghĩa: đánh",
+      "ipa1": "/straɪk/",
+      "ipa2": "/strʌk/",
+      "ipa3": "/strʌk/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "4628da6f-b8f0-4b70-9da0-3e2cd609971a",
@@ -4602,7 +4962,7 @@
       "v1": "swear",
       "v2": "swore",
       "v3": "sworn",
-      "ipa": "",
+      "ipa": "/sweər/ – /swɔːr/ – /swɔːrn/",
       "definition": "thề",
       "question": "swear - swore - sworn",
       "answers": [
@@ -4643,7 +5003,11 @@
         }
       ],
       "correctEnAnswerId": "6f114c0f-05dd-4514-ad93-48b3a137f7ab",
-      "hint": "V1: swear | V2: swore | V3: sworn — Nghĩa: thề"
+      "hint": "V1: swear /sweər/ | V2: swore /swɔːr/ | V3: sworn /swɔːrn/ — Nghĩa: thề",
+      "ipa1": "/sweər/",
+      "ipa2": "/swɔːr/",
+      "ipa3": "/swɔːrn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "ba10e739-5308-476a-8755-fde42d72ee05",
@@ -4653,7 +5017,7 @@
       "v1": "swing",
       "v2": "swung",
       "v3": "swung",
-      "ipa": "",
+      "ipa": "/swɪŋ/ – /swʌŋ/ – /swʌŋ/",
       "definition": "đu đưa",
       "question": "swing - swung - swung",
       "answers": [
@@ -4694,7 +5058,11 @@
         }
       ],
       "correctEnAnswerId": "609a9b59-e5c0-44a3-bd2a-5e216ecae693",
-      "hint": "V1: swing | V2: swung | V3: swung — Nghĩa: đu đưa"
+      "hint": "V1: swing /swɪŋ/ | V2: swung /swʌŋ/ | V3: swung /swʌŋ/ — Nghĩa: đu đưa",
+      "ipa1": "/swɪŋ/",
+      "ipa2": "/swʌŋ/",
+      "ipa3": "/swʌŋ/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "b2d363d0-100e-42b5-acd1-6b14fad559aa",
@@ -4704,7 +5072,7 @@
       "v1": "tear",
       "v2": "tore",
       "v3": "torn",
-      "ipa": "",
+      "ipa": "/teər/ – /tɔːr/ – /tɔːrn/",
       "definition": "xé rách",
       "question": "tear - tore - torn",
       "answers": [
@@ -4745,7 +5113,11 @@
         }
       ],
       "correctEnAnswerId": "5e0cb3f3-2037-45a6-90ac-2bf1d9009d5f",
-      "hint": "V1: tear | V2: tore | V3: torn — Nghĩa: xé rách"
+      "hint": "V1: tear /teər/ | V2: tore /tɔːr/ | V3: torn /tɔːrn/ — Nghĩa: xé rách",
+      "ipa1": "/teər/",
+      "ipa2": "/tɔːr/",
+      "ipa3": "/tɔːrn/",
+      "pronunciationNote": "ĐẶC BIỆT: tear (xé) đọc là /teər/ (không phải /tɪər/ nước mắt)"
     },
     {
       "id": "a9721311-273c-466a-b613-165b247bdb94",
@@ -4755,7 +5127,7 @@
       "v1": "tell",
       "v2": "told",
       "v3": "told",
-      "ipa": "",
+      "ipa": "/tel/ – /toʊld/ – /toʊld/",
       "definition": "nói, kể",
       "question": "tell - told - told",
       "answers": [
@@ -4796,7 +5168,11 @@
         }
       ],
       "correctEnAnswerId": "7675e24d-e1b1-4b20-a2a6-eea008520515",
-      "hint": "V1: tell | V2: told | V3: told — Nghĩa: nói, kể"
+      "hint": "V1: tell /tel/ | V2: told /toʊld/ | V3: told /toʊld/ — Nghĩa: nói, kể",
+      "ipa1": "/tel/",
+      "ipa2": "/toʊld/",
+      "ipa3": "/toʊld/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "a9896407-db02-41c1-ba97-515cf707d6f0",
@@ -4806,7 +5182,7 @@
       "v1": "think",
       "v2": "thought",
       "v3": "thought",
-      "ipa": "",
+      "ipa": "/θɪŋk/ – /θɔːt/ – /θɔːt/",
       "definition": "nghĩ",
       "question": "think - thought - thought",
       "answers": [
@@ -4847,7 +5223,11 @@
         }
       ],
       "correctEnAnswerId": "bbd6beea-90c6-4ee4-8fb8-2dc2534ab072",
-      "hint": "V1: think | V2: thought | V3: thought — Nghĩa: nghĩ"
+      "hint": "V1: think /θɪŋk/ | V2: thought /θɔːt/ | V3: thought /θɔːt/ — Nghĩa: nghĩ",
+      "ipa1": "/θɪŋk/",
+      "ipa2": "/θɔːt/",
+      "ipa3": "/θɔːt/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "28d9f08f-2780-415f-a746-f2eb93d86178",
@@ -4857,7 +5237,7 @@
       "v1": "throw",
       "v2": "threw",
       "v3": "thrown",
-      "ipa": "",
+      "ipa": "/θroʊ/ – /θruː/ – /θroʊn/",
       "definition": "ném",
       "question": "throw - threw - thrown",
       "answers": [
@@ -4898,7 +5278,11 @@
         }
       ],
       "correctEnAnswerId": "69c17be7-317c-4448-ae69-ecd49258ff7a",
-      "hint": "V1: throw | V2: threw | V3: thrown — Nghĩa: ném"
+      "hint": "V1: throw /θroʊ/ | V2: threw /θruː/ | V3: thrown /θroʊn/ — Nghĩa: ném",
+      "ipa1": "/θroʊ/",
+      "ipa2": "/θruː/",
+      "ipa3": "/θroʊn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "104a6364-c276-44bb-a4a4-60b7b5100821",
@@ -4908,7 +5292,7 @@
       "v1": "understand",
       "v2": "understood",
       "v3": "understood",
-      "ipa": "",
+      "ipa": "/ˌʌndərˈstænd/ – /ˌʌndərˈstʊd/ – /ˌʌndərˈstʊd/",
       "definition": "hiểu",
       "question": "understand - understood - understood",
       "answers": [
@@ -4949,7 +5333,11 @@
         }
       ],
       "correctEnAnswerId": "410b8c88-aacb-4d67-9a6a-fb9d5d5d9188",
-      "hint": "V1: understand | V2: understood | V3: understood — Nghĩa: hiểu"
+      "hint": "V1: understand /ˌʌndərˈstænd/ | V2: understood /ˌʌndərˈstʊd/ | V3: understood /ˌʌndərˈstʊd/ — Nghĩa: hiểu",
+      "ipa1": "/ˌʌndərˈstænd/",
+      "ipa2": "/ˌʌndərˈstʊd/",
+      "ipa3": "/ˌʌndərˈstʊd/",
+      "pronunciationNote": "V2 = V3"
     },
     {
       "id": "e1bbe26f-d5e6-4740-b05a-76e9d5d64398",
@@ -4959,7 +5347,7 @@
       "v1": "wake",
       "v2": "woke",
       "v3": "woken",
-      "ipa": "",
+      "ipa": "/weɪk/ – /woʊk/ – /ˈwoʊkən/",
       "definition": "thức dậy",
       "question": "wake - woke - woken",
       "answers": [
@@ -5000,7 +5388,11 @@
         }
       ],
       "correctEnAnswerId": "6170106f-47c6-4b4c-aa8d-72029938d635",
-      "hint": "V1: wake | V2: woke | V3: woken — Nghĩa: thức dậy"
+      "hint": "V1: wake /weɪk/ | V2: woke /woʊk/ | V3: woken /ˈwoʊkən/ — Nghĩa: thức dậy",
+      "ipa1": "/weɪk/",
+      "ipa2": "/woʊk/",
+      "ipa3": "/ˈwoʊkən/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "70161b56-44a2-4afd-9789-f4ffdadfce51",
@@ -5010,7 +5402,7 @@
       "v1": "wear",
       "v2": "wore",
       "v3": "worn",
-      "ipa": "",
+      "ipa": "/weər/ – /wɔːr/ – /wɔːrn/",
       "definition": "mặc",
       "question": "wear - wore - worn",
       "answers": [
@@ -5051,7 +5443,11 @@
         }
       ],
       "correctEnAnswerId": "2c15b9bc-9e6e-422c-bf97-b3346a4631cd",
-      "hint": "V1: wear | V2: wore | V3: worn — Nghĩa: mặc"
+      "hint": "V1: wear /weər/ | V2: wore /wɔːr/ | V3: worn /wɔːrn/ — Nghĩa: mặc",
+      "ipa1": "/weər/",
+      "ipa2": "/wɔːr/",
+      "ipa3": "/wɔːrn/",
+      "pronunciationNote": "Cả 3 dạng khác nhau"
     },
     {
       "id": "1ff4ae71-d886-401b-9e4d-7245c9e1bdd2",
@@ -5061,7 +5457,7 @@
       "v1": "win",
       "v2": "won",
       "v3": "won",
-      "ipa": "",
+      "ipa": "/wɪn/ – /wʌn/ – /wʌn/",
       "definition": "thắng",
       "question": "win - won - won",
       "answers": [
@@ -5102,7 +5498,11 @@
         }
       ],
       "correctEnAnswerId": "fc0c3292-72fe-46e2-88b3-19836945a018",
-      "hint": "V1: win | V2: won | V3: won — Nghĩa: thắng"
+      "hint": "V1: win /wɪn/ | V2: won /wʌn/ | V3: won /wʌn/ — Nghĩa: thắng",
+      "ipa1": "/wɪn/",
+      "ipa2": "/wʌn/",
+      "ipa3": "/wʌn/",
+      "pronunciationNote": "V2 = V3"
     }
   ]
 }

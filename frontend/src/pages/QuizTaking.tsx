@@ -467,20 +467,29 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
               <div className="quizlet-center-box">
                 {currentEffectiveDirection === 'en-vi' ? (
                   /* Question: English Word + IPA */
-                  <div className="quizlet-term-text" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem' }}>
-                    <span>{currentQuestion.term}</span>
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.35rem' }}>
+                    <div className="quizlet-term-text" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem' }}>
+                      <span>{currentQuestion.term}</span>
+                      <button
+                        type="button"
+                        className="btn btn-neutral"
+                        style={{ padding: '0.35rem', borderRadius: '50%', width: '34px', height: '34px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                        onClick={() => playGoogleVoice(currentQuestion.term || currentQuestion.question)}
+                        title="Phát âm chuẩn giọng Google Dịch"
+                      >
+                        <Volume2 size={16} />
+                      </button>
+                    </div>
                     {currentQuestion.ipa && (
-                      <span className="quizlet-ipa-text"> {currentQuestion.ipa}</span>
+                      <div style={{ fontSize: '1.05rem', color: 'var(--primary-color)', fontFamily: 'monospace', letterSpacing: '0.03em' }}>
+                        {currentQuestion.ipa}
+                      </div>
                     )}
-                    <button
-                      type="button"
-                      className="btn btn-neutral"
-                      style={{ padding: '0.35rem', borderRadius: '50%', width: '32px', height: '32px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
-                      onClick={() => playGoogleVoice(currentQuestion.term || currentQuestion.question)}
-                      title="Phát âm giọng Google Dịch"
-                    >
-                      <Volume2 size={16} />
-                    </button>
+                    {currentQuestion.pronunciationNote && (
+                      <div style={{ fontSize: '0.82rem', color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.12)', padding: '0.2rem 0.65rem', borderRadius: '0.35rem', marginTop: '0.15rem' }}>
+                        💡 {currentQuestion.pronunciationNote}
+                      </div>
+                    )}
                   </div>
                 ) : (
                   /* Question: Vietnamese Definition */

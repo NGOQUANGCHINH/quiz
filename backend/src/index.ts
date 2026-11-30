@@ -14,6 +14,26 @@ import path from 'path';
 app.use('/api/quizzes', quizRoutes);
 app.use('/api/progress', progressRoutes);
 
+// Chuẩn hóa ngữ âm học cho Google Translate TTS đối với các từ có phát âm dị biệt
+function getSpeechTextForVerb(text: string): string {
+  const trimmed = text.trim();
+  const parts = trimmed.split(/[-–—,]/).map(p => p.trim()).filter(Boolean);
+  if (parts.length === 3) {
+    let [v1, v2, v3] = parts;
+    // Động từ read: V1 là /riːd/ nhưng V2, V3 là /red/
+    if (v1.toLowerCase() === 'read' && v2.toLowerCase() === 'read' && v3.toLowerCase() === 'read') {
+      v2 = 'red';
+      v3 = 'red';
+    }
+    // Động từ tear (xé rách): V1 phát âm là /teər/ (tare) thay vì /tɪər/ (nước mắt)
+    if (v1.toLowerCase() === 'tear') {
+      v1 = 'tare';
+    }
+    return `${v1}, ${v2}, ${v3}`.replace(/\//g, ' or ');
+  }
+  return trimmed.replace(/\s*-\s*/g, ', ').replace(/\//g, ' or ');
+}
+
 // Google Translate Text-To-Speech Proxy
 app.get('/api/tts', async (req, res) => {
   try {
@@ -22,7 +42,7 @@ app.get('/api/tts', async (req, res) => {
       res.status(400).send('No text provided');
       return;
     }
-    const cleanText = text.replace(/\s*-\s*/g, ', ').replace(/\//g, ' or ').trim();
+    const cleanText = getSpeechTextForVerb(text);
     const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(cleanText)}`;
     const response = await fetch(googleUrl, {
       headers: {
