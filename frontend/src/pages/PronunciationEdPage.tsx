@@ -65,20 +65,55 @@ export default function PronunciationEdPage({ navigate }: Props) {
     { base: 'cough', word: 'coughed', ipa: '/kɒft/', meaning: 'đã ho', mnemonicTag: 'GH (Phí)' }
   ];
 
-  // 3. NHÓM /d/: Liệt kê các từ còn lại
+  // 3. NHÓM /d/: Liệt kê các âm và từ còn lại
   const groupD: ExampleWord[] = [
-    { base: 'play', word: 'played', ipa: '/pleɪd/', meaning: 'đã chơi' },
-    { base: 'clean', word: 'cleaned', ipa: '/kliːnd/', meaning: 'đã dọn dẹp' },
-    { base: 'love', word: 'loved', ipa: '/lʌvd/', meaning: 'đã yêu' },
-    { base: 'open', word: 'opened', ipa: '/ˈoʊpənd/', meaning: 'đã mở' },
-    { base: 'live', word: 'lived', ipa: '/lɪvd/', meaning: 'đã sống' },
-    { base: 'call', word: 'called', ipa: '/kɔːld/', meaning: 'đã gọi điện' },
-    { base: 'rain', word: 'rained', ipa: '/reɪnd/', meaning: 'trời đã mưa' },
-    { base: 'learn', word: 'learned', ipa: '/lɜːrnd/', meaning: 'đã học' },
-    { base: 'smile', word: 'smiled', ipa: '/smaɪld/', meaning: 'đã mỉm cười' },
-    { base: 'arrive', word: 'arrived', ipa: '/əˈraɪvd/', meaning: 'đã đến' },
-    { base: 'enjoy', word: 'enjoyed', ipa: '/ɪnˈdʒɔɪd/', meaning: 'đã thưởng thức' },
-    { base: 'follow', word: 'followed', ipa: '/ˈfɒloʊd/', meaning: 'đã theo dõi' }
+    // Âm B (/b/)
+    { base: 'grab', word: 'grabbed', ipa: '/ɡræbd/', meaning: 'đã tóm lấy', mnemonicTag: 'B (/b/)' },
+    { base: 'rub', word: 'rubbed', ipa: '/rʌbd/', meaning: 'đã chà xát', mnemonicTag: 'B (/b/)' },
+    // Âm G (/ɡ/)
+    { base: 'hug', word: 'hugged', ipa: '/hʌɡd/', meaning: 'đã ôm', mnemonicTag: 'G (/ɡ/)' },
+    { base: 'beg', word: 'begged', ipa: '/beɡd/', meaning: 'đã cầu xin', mnemonicTag: 'G (/ɡ/)' },
+    // Âm V (/v/)
+    { base: 'love', word: 'loved', ipa: '/lʌvd/', meaning: 'đã yêu', mnemonicTag: 'V (/v/)' },
+    { base: 'live', word: 'lived', ipa: '/lɪvd/', meaning: 'đã sống', mnemonicTag: 'V (/v/)' },
+    { base: 'move', word: 'moved', ipa: '/muːvd/', meaning: 'đã di chuyển', mnemonicTag: 'V (/v/)' },
+    { base: 'arrive', word: 'arrived', ipa: '/əˈraɪvd/', meaning: 'đã đến nơi', mnemonicTag: 'V (/v/)' },
+    // Âm Z / SE (/z/)
+    { base: 'close', word: 'closed', ipa: '/kloʊzd/', meaning: 'đã đóng', mnemonicTag: 'Z / SE (/z/)' },
+    { base: 'sneeze', word: 'sneezed', ipa: '/sniːzd/', meaning: 'đã hắt hơi', mnemonicTag: 'Z / SE (/z/)' },
+    // Âm GE / DŽ (/dʒ/)
+    { base: 'change', word: 'changed', ipa: '/tʃeɪndʒd/', meaning: 'đã thay đổi', mnemonicTag: 'GE (/dʒ/)' },
+    { base: 'manage', word: 'managed', ipa: '/ˈmænɪdʒd/', meaning: 'đã quản lý', mnemonicTag: 'GE (/dʒ/)' },
+    // Âm M (/m/)
+    { base: 'climb', word: 'climbed', ipa: '/klaɪmd/', meaning: 'đã leo trèo', mnemonicTag: 'M (/m/)' },
+    { base: 'warm', word: 'warmed', ipa: '/wɔːrmd/', meaning: 'đã làm ấm', mnemonicTag: 'M (/m/)' },
+    // Âm N (/n/)
+    { base: 'clean', word: 'cleaned', ipa: '/kliːnd/', meaning: 'đã dọn dẹp', mnemonicTag: 'N (/n/)' },
+    { base: 'open', word: 'opened', ipa: '/ˈoʊpənd/', meaning: 'đã mở', mnemonicTag: 'N (/n/)' },
+    { base: 'rain', word: 'rained', ipa: '/reɪnd/', meaning: 'trời đã mưa', mnemonicTag: 'N (/n/)' },
+    { base: 'plan', word: 'planned', ipa: '/plænd/', meaning: 'đã lên kế hoạch', mnemonicTag: 'N (/n/)' },
+    // Âm L (/l/)
+    { base: 'call', word: 'called', ipa: '/kɔːld/', meaning: 'đã gọi điện', mnemonicTag: 'L (/l/)' },
+    { base: 'smile', word: 'smiled', ipa: '/smaɪld/', meaning: 'đã mỉm cười', mnemonicTag: 'L (/l/)' },
+    { base: 'pull', word: 'pulled', ipa: '/pʊld/', meaning: 'đã kéo', mnemonicTag: 'L (/l/)' },
+    // Âm R (/r/)
+    { base: 'learn', word: 'learned', ipa: '/lɜːrnd/', meaning: 'đã học', mnemonicTag: 'R (/r/)' },
+    { base: 'share', word: 'shared', ipa: '/ʃerd/', meaning: 'đã chia sẻ', mnemonicTag: 'R (/r/)' },
+    { base: 'care', word: 'cared', ipa: '/kerd/', meaning: 'đã quan tâm', mnemonicTag: 'R (/r/)' },
+    // Âm TH hữu thanh (/ð/)
+    { base: 'breathe', word: 'breathed', ipa: '/briːðd/', meaning: 'đã hít thở', mnemonicTag: 'TH (/ð/)' },
+    // Âm Y / AY / OY (Nguyên âm)
+    { base: 'play', word: 'played', ipa: '/pleɪd/', meaning: 'đã chơi', mnemonicTag: 'Y (Nguyên âm)' },
+    { base: 'stay', word: 'stayed', ipa: '/steɪd/', meaning: 'đã ở lại', mnemonicTag: 'Y (Nguyên âm)' },
+    { base: 'enjoy', word: 'enjoyed', ipa: '/ɪnˈdʒɔɪd/', meaning: 'đã thưởng thức', mnemonicTag: 'OY (Nguyên âm)' },
+    // Âm W / OW (Bán nguyên âm)
+    { base: 'follow', word: 'followed', ipa: '/ˈfɒloʊd/', meaning: 'đã theo dõi', mnemonicTag: 'OW (/oʊ/)' },
+    { base: 'snow', word: 'snowed', ipa: '/snoʊd/', meaning: 'tuyết đã rơi', mnemonicTag: 'OW (/oʊ/)' },
+    // Các nguyên âm khác (IE / EE...)
+    { base: 'cry', word: 'cried', ipa: '/kraɪd/', meaning: 'đã khóc', mnemonicTag: 'IED (/aɪ/)' },
+    { base: 'try', word: 'tried', ipa: '/traɪd/', meaning: 'đã cố gắng', mnemonicTag: 'IED (/aɪ/)' },
+    { base: 'worry', word: 'worried', ipa: '/ˈwʌrid/', meaning: 'đã lo lắng', mnemonicTag: 'IED (/i/)' },
+    { base: 'agree', word: 'agreed', ipa: '/əˈɡriːd/', meaning: 'đã đồng ý', mnemonicTag: 'EE (/iː/)' }
   ];
 
   // Các trường hợp ngoại lệ (tính từ đặc biệt đuôi -ed luôn phát âm là /ɪd/)
@@ -311,33 +346,68 @@ export default function PronunciationEdPage({ navigate }: Props) {
         }}
       >
         {/* Header Khung 3 */}
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
-            <span style={{ fontSize: '1.6rem', fontWeight: 900, color: '#10b981' }}>
-              Liệt kê các từ còn lại
-            </span>
-            <span style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
-              ➔
-            </span>
-            <span style={{ fontSize: '1.9rem', fontWeight: 900, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
-              /d/
-            </span>
-            <span style={{ fontSize: '0.92rem', color: 'var(--text-secondary)', fontWeight: 600, marginLeft: '0.35rem' }}>
-              (Tất cả các nguyên âm và phụ âm hữu thanh còn lại)
+        <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
+            <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#10b981', letterSpacing: '0.02em' }}>
+              ✨ Liệt kê các âm & từ còn lại
+            </div>
+            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+              Khung 3: Âm Hữu Thanh & Nguyên Âm
             </span>
           </div>
 
-          <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
-            Khung 3: Trường Hợp Còn Lại
-          </span>
+          {/* Dòng liệt kê rõ ràng các âm / chữ cái tận cùng */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+            <span style={{ fontSize: '1.35rem', fontWeight: 900, color: 'var(--text-primary)', fontFamily: 'monospace', letterSpacing: '0.03em' }}>
+              b - g - v - z - dʒ - m - n - l - r - ð & các nguyên âm
+            </span>
+            <span style={{ fontSize: '1.45rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
+              ➔
+            </span>
+            <span style={{ fontSize: '1.8rem', fontWeight: 900, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.15)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+              /d/
+            </span>
+          </div>
+
+          {/* Hàng nhãn các âm tận cùng đi với /d/ để tra nhanh */}
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+            {[
+              { letter: 'B', sound: '/b/' },
+              { letter: 'G', sound: '/ɡ/' },
+              { letter: 'V', sound: '/v/' },
+              { letter: 'Z / SE', sound: '/z/' },
+              { letter: 'GE / DŽ', sound: '/dʒ/' },
+              { letter: 'M', sound: '/m/' },
+              { letter: 'N', sound: '/n/' },
+              { letter: 'L', sound: '/l/' },
+              { letter: 'R', sound: '/r/' },
+              { letter: 'TH (hữu thanh)', sound: '/ð/' },
+              { letter: 'Y / W / Nguyên âm', sound: 'u, e, o, a, i, y...' }
+            ].map(item => (
+              <span key={item.letter} style={{ 
+                display: 'inline-flex', 
+                alignItems: 'center', 
+                gap: '0.35rem', 
+                fontSize: '0.82rem', 
+                padding: '0.25rem 0.6rem', 
+                borderRadius: '0.4rem', 
+                backgroundColor: 'rgba(16, 185, 129, 0.08)',
+                border: '1px solid rgba(16, 185, 129, 0.25)',
+                color: 'var(--text-primary)'
+              }}>
+                <strong style={{ color: '#10b981' }}>{item.letter}</strong>
+                <span style={{ color: 'var(--text-secondary)', fontFamily: 'monospace' }}>➔ {item.sound}</span>
+              </span>
+            ))}
+          </div>
         </div>
 
         {/* VD Khung 3 */}
         <div>
-          <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
             <span style={{ color: '#10b981' }}>VD:</span>
             <span style={{ fontSize: '0.88rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
-              (played, cleaned, loved, opened, lived, called, learned, smiled...)
+              (Đầy đủ các từ ví dụ đại diện cho từng âm: b, g, v, z, ge, m, n, l, r và nguyên âm)
             </span>
           </div>
 
