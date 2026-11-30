@@ -7,6 +7,7 @@ import QuizResult from './pages/QuizResult';
 import QuizReview from './pages/QuizReview';
 import IrregularVerbsTable from './pages/IrregularVerbsTable';
 import PronunciationEdPage from './pages/PronunciationEdPage';
+import EnglishTensesPage from './pages/EnglishTensesPage';
 import type {  ProgressData  } from './types';
 import { Menu, Moon, Sun, RotateCcw } from 'lucide-react';
 
@@ -195,6 +196,7 @@ function App() {
           {currentPage === 'review' && progressData && <QuizReview progress={progressData} navigate={navigate} />}
           {currentPage === 'irregular-verbs' && <IrregularVerbsTable navigate={navigate} />}
           {currentPage === 'ed-rules' && <PronunciationEdPage navigate={navigate} />}
+          {currentPage === 'tenses' && <EnglishTensesPage navigate={navigate} />}
         </main>
       </div>
     </div>

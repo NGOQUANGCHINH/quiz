@@ -1,0 +1,568 @@
+{
+  "id": "english-12-tenses",
+  "title": "12 Thì trong Tiếng Anh (English Tenses)",
+  "category": "english",
+  "description": "Trắc nghiệm nhận biết & chia động từ 12 thì tiếng Anh chuẩn ngữ pháp kèm lời giải thích chi tiết",
+  "questions": [
+    {
+      "id": "93739115-e94c-4c49-8d79-482dc51e44e6",
+      "nhan": "Câu 1",
+      "question": "She usually ______ to school by bicycle every morning.",
+      "term": "goes",
+      "ipa": "",
+      "definition": "Dấu hiệu 'usually' và 'every morning' chỉ thói quen lặp đi lặp lại ở hiện tại -> Dùng thì Hiện tại đơn (Present Simple). Chủ ngữ 'She' ngôi thứ 3 số ít nên động từ thêm -es: 'goes'.",
+      "answers": [
+        {
+          "id": "be03b093-0e4c-4d61-b365-8c85f0a4302e",
+          "text": "went"
+        },
+        {
+          "id": "8e0df4e5-7569-4932-9f91-80ef03a89e53",
+          "text": "is going"
+        },
+        {
+          "id": "861c6edc-74a5-49cc-a5cb-dc58d37e9083",
+          "text": "goes"
+        },
+        {
+          "id": "89dac29a-0501-4cfd-98cd-3ec67cbfae13",
+          "text": "go"
+        }
+      ],
+      "correctAnswerId": "861c6edc-74a5-49cc-a5cb-dc58d37e9083",
+      "hint": "Dấu hiệu 'usually' và 'every morning' chỉ thói quen lặp đi lặp lại ở hiện tại -> Dùng thì Hiện tại đơn (Present Simple). Chủ ngữ 'She' ngôi thứ 3 số ít nên động từ thêm -es: 'goes'."
+    },
+    {
+      "id": "1cc3416c-afb5-43a1-b8ca-48a5b3466333",
+      "nhan": "Câu 2",
+      "question": "Listen! The teacher ______ something important.",
+      "term": "is explaining",
+      "ipa": "",
+      "definition": "Dấu hiệu 'Listen!' (mệnh lệnh thức gây chú ý) chỉ hành động đang diễn ra tại thời điểm nói -> Dùng thì Hiện tại tiếp diễn (Present Continuous): is explaining.",
+      "answers": [
+        {
+          "id": "0f673924-f763-4dd6-b411-a18fd7296377",
+          "text": "is explaining"
+        },
+        {
+          "id": "8c131a95-21b3-47e9-b3e1-efd0b7980365",
+          "text": "explained"
+        },
+        {
+          "id": "358ce3f0-8e12-4782-a637-60e5639714c3",
+          "text": "explains"
+        },
+        {
+          "id": "d2aefb98-be55-46f9-99be-1126582fb81d",
+          "text": "has explained"
+        }
+      ],
+      "correctAnswerId": "0f673924-f763-4dd6-b411-a18fd7296377",
+      "hint": "Dấu hiệu 'Listen!' (mệnh lệnh thức gây chú ý) chỉ hành động đang diễn ra tại thời điểm nói -> Dùng thì Hiện tại tiếp diễn (Present Continuous): is explaining."
+    },
+    {
+      "id": "9bfb6fea-c028-44b0-809d-d765290f6262",
+      "nhan": "Câu 3",
+      "question": "I ______ in this city since 2018.",
+      "term": "have lived",
+      "ipa": "",
+      "definition": "Dấu hiệu 'since + mốc thời gian' (since 2018) chỉ hành động bắt đầu trong quá khứ và kéo dài đến hiện tại -> Dùng thì Hiện tại hoàn thành (Present Perfect): have lived.",
+      "answers": [
+        {
+          "id": "f76ab9c3-3b9a-446f-80cf-dbafc450559d",
+          "text": "am living"
+        },
+        {
+          "id": "81d8aa01-cfdf-4e91-a752-ba55e7ebdd53",
+          "text": "live"
+        },
+        {
+          "id": "4d470156-508f-49db-9173-de77032f9e5a",
+          "text": "have lived"
+        },
+        {
+          "id": "f2b48b1d-1de4-4bb9-8bd4-1094a6961795",
+          "text": "lived"
+        }
+      ],
+      "correctAnswerId": "4d470156-508f-49db-9173-de77032f9e5a",
+      "hint": "Dấu hiệu 'since + mốc thời gian' (since 2018) chỉ hành động bắt đầu trong quá khứ và kéo dài đến hiện tại -> Dùng thì Hiện tại hoàn thành (Present Perfect): have lived."
+    },
+    {
+      "id": "a1bbe330-1017-4e9f-b675-50a7934e1246",
+      "nhan": "Câu 4",
+      "question": "They ______ for three hours and they are still working now.",
+      "term": "have been studying",
+      "ipa": "",
+      "definition": "Hành động học kéo dài liên tục 3 tiếng và hiện tại vẫn đang tiếp tục ('still working now') -> Nhấn mạnh tính liên tục dùng thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous): have been studying.",
+      "answers": [
+        {
+          "id": "dccfa6c0-f6e1-4ea3-a586-4705dbf43ac0",
+          "text": "studied"
+        },
+        {
+          "id": "73142d5e-275e-4d74-9c5a-1d131e83dcdc",
+          "text": "are studying"
+        },
+        {
+          "id": "af9ee8b1-cab0-4b97-bb1f-8fb18e76b55c",
+          "text": "study"
+        },
+        {
+          "id": "1b7b7622-572b-44f5-9202-e2cb07b54f50",
+          "text": "have been studying"
+        }
+      ],
+      "correctAnswerId": "1b7b7622-572b-44f5-9202-e2cb07b54f50",
+      "hint": "Hành động học kéo dài liên tục 3 tiếng và hiện tại vẫn đang tiếp tục ('still working now') -> Nhấn mạnh tính liên tục dùng thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous): have been studying."
+    },
+    {
+      "id": "fd426f8a-4108-453c-8d10-e42f9d3f2828",
+      "nhan": "Câu 5",
+      "question": "Yesterday, my brother ______ home late because of heavy traffic.",
+      "term": "came",
+      "ipa": "",
+      "definition": "Dấu hiệu 'Yesterday' chỉ hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ -> Dùng thì Quá khứ đơn (Past Simple): came (V2 của come).",
+      "answers": [
+        {
+          "id": "25377a43-3f64-4069-8046-d04ae868b514",
+          "text": "comes"
+        },
+        {
+          "id": "00f292a6-94d7-40eb-8aa0-9d4bec74b58e",
+          "text": "came"
+        },
+        {
+          "id": "cd888054-59d2-412b-96c4-192313ea63cf",
+          "text": "has come"
+        },
+        {
+          "id": "af801490-9a35-4c17-9007-f210f7d0d0a0",
+          "text": "is coming"
+        }
+      ],
+      "correctAnswerId": "00f292a6-94d7-40eb-8aa0-9d4bec74b58e",
+      "hint": "Dấu hiệu 'Yesterday' chỉ hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ -> Dùng thì Quá khứ đơn (Past Simple): came (V2 của come)."
+    },
+    {
+      "id": "9de4e86a-d6cb-4a21-86da-5530edb6a761",
+      "nhan": "Câu 6",
+      "question": "At 8 PM last night, we ______ dinner together.",
+      "term": "were having",
+      "ipa": "",
+      "definition": "Dấu hiệu 'At 8 PM last night' (thời điểm cụ thể, chính xác trong quá khứ) -> Dùng thì Quá khứ tiếp diễn (Past Continuous): were having.",
+      "answers": [
+        {
+          "id": "3e3d890f-8f5e-4acf-97dd-1d78abeac071",
+          "text": "have had"
+        },
+        {
+          "id": "594e8e4a-968c-4128-84d6-5ba813432266",
+          "text": "are having"
+        },
+        {
+          "id": "088b211e-fdd0-4687-a370-d8a4911f1abb",
+          "text": "had"
+        },
+        {
+          "id": "db68da51-990d-4d11-a2fe-dfa8540a3c2a",
+          "text": "were having"
+        }
+      ],
+      "correctAnswerId": "db68da51-990d-4d11-a2fe-dfa8540a3c2a",
+      "hint": "Dấu hiệu 'At 8 PM last night' (thời điểm cụ thể, chính xác trong quá khứ) -> Dùng thì Quá khứ tiếp diễn (Past Continuous): were having."
+    },
+    {
+      "id": "aeac22c5-5e4f-4ee3-8871-e44310b360db",
+      "nhan": "Câu 7",
+      "question": "When I arrived at the station, the train ______.",
+      "term": "had already left",
+      "ipa": "",
+      "definition": "Hành động tàu rời đi xảy ra TRƯỚC một hành động khác trong quá khứ ('arrived') -> Dùng thì Quá khứ hoàn thành (Past Perfect): had already left.",
+      "answers": [
+        {
+          "id": "9afa7fb9-a45f-4f4e-a5dd-cc9a515e2842",
+          "text": "has already left"
+        },
+        {
+          "id": "dddb0b39-c267-4f6c-9a53-bf360a571845",
+          "text": "already leaves"
+        },
+        {
+          "id": "8ae7caef-8549-44b3-a601-36293ad1dd85",
+          "text": "had already left"
+        },
+        {
+          "id": "1f6844fa-2a56-4ee3-a3e2-8ae617f049ff",
+          "text": "was already leaving"
+        }
+      ],
+      "correctAnswerId": "8ae7caef-8549-44b3-a601-36293ad1dd85",
+      "hint": "Hành động tàu rời đi xảy ra TRƯỚC một hành động khác trong quá khứ ('arrived') -> Dùng thì Quá khứ hoàn thành (Past Perfect): had already left."
+    },
+    {
+      "id": "6f76568e-373b-432c-8669-2a4eda292cf9",
+      "nhan": "Câu 8",
+      "question": "By the time he retired, he ______ at that company for 30 years.",
+      "term": "had been working",
+      "ipa": "",
+      "definition": "Nhấn mạnh quá trình làm việc liên tục suốt 30 năm trước một mốc trong quá khứ ('By the time he retired') -> Dùng thì Quá khứ hoàn thành tiếp diễn: had been working.",
+      "answers": [
+        {
+          "id": "7cf1296d-f3e7-4ffb-b2a9-0867deded59a",
+          "text": "is working"
+        },
+        {
+          "id": "f6108f84-2f2b-462a-b3da-3b3c9a29f4cd",
+          "text": "has worked"
+        },
+        {
+          "id": "6dff5c41-9266-4c73-9bb8-9c5009a2fa57",
+          "text": "worked"
+        },
+        {
+          "id": "d4582a2b-9648-4260-ba45-d2e65599d942",
+          "text": "had been working"
+        }
+      ],
+      "correctAnswerId": "d4582a2b-9648-4260-ba45-d2e65599d942",
+      "hint": "Nhấn mạnh quá trình làm việc liên tục suốt 30 năm trước một mốc trong quá khứ ('By the time he retired') -> Dùng thì Quá khứ hoàn thành tiếp diễn: had been working."
+    },
+    {
+      "id": "d69093b6-4b39-4ffa-a4df-ead075e15a46",
+      "nhan": "Câu 9",
+      "question": "I think it ______ tomorrow. Look at those dark clouds!",
+      "term": "will rain",
+      "ipa": "",
+      "definition": "Dự đoán dựa trên ý nghĩ chủ quan 'I think' và thời gian 'tomorrow' -> Dùng thì Tương lai đơn (Future Simple): will rain.",
+      "answers": [
+        {
+          "id": "8c986292-55d0-4218-b0ab-14c5984ce2d6",
+          "text": "will rain"
+        },
+        {
+          "id": "de5a33fa-56d1-40b8-a1b5-1e1b11d284a0",
+          "text": "rains"
+        },
+        {
+          "id": "03f25c0f-28ee-45ba-80a3-7168d9ad91b7",
+          "text": "has rained"
+        },
+        {
+          "id": "2950322c-fbc0-4849-84d9-06a9f6d83b17",
+          "text": "rained"
+        }
+      ],
+      "correctAnswerId": "8c986292-55d0-4218-b0ab-14c5984ce2d6",
+      "hint": "Dự đoán dựa trên ý nghĩ chủ quan 'I think' và thời gian 'tomorrow' -> Dùng thì Tương lai đơn (Future Simple): will rain."
+    },
+    {
+      "id": "da566526-dcff-438a-b5e0-f5e4197fbcf6",
+      "nhan": "Câu 10",
+      "question": "This time next week, I ______ on the beach in Da Nang.",
+      "term": "will be lying",
+      "ipa": "",
+      "definition": "Dấu hiệu 'This time next week' (thời điểm chính xác đang diễn ra trong tương lai) -> Dùng thì Tương lai tiếp diễn (Future Continuous): will be lying.",
+      "answers": [
+        {
+          "id": "56a7d17b-6bcd-4f78-af6c-22a8413eda53",
+          "text": "am lying"
+        },
+        {
+          "id": "d50f8cfe-dcb2-4299-a9b7-0911cf5892ca",
+          "text": "lie"
+        },
+        {
+          "id": "4eaea9e2-9912-4a63-9505-7d9930ceea57",
+          "text": "will lie"
+        },
+        {
+          "id": "ca373dc2-c56a-4d16-839e-e6128ecc0dbf",
+          "text": "will be lying"
+        }
+      ],
+      "correctAnswerId": "ca373dc2-c56a-4d16-839e-e6128ecc0dbf",
+      "hint": "Dấu hiệu 'This time next week' (thời điểm chính xác đang diễn ra trong tương lai) -> Dùng thì Tương lai tiếp diễn (Future Continuous): will be lying."
+    },
+    {
+      "id": "72e53675-2b7f-444f-b094-0221b88cee3b",
+      "nhan": "Câu 11",
+      "question": "By the end of this year, they ______ the new bridge.",
+      "term": "will have completed",
+      "ipa": "",
+      "definition": "Dấu hiệu 'By the end of this year' (By + mốc tương lai) chỉ hành động sẽ hoàn thành trước một thời điểm trong tương lai -> Dùng thì Tương lai hoàn thành: will have completed.",
+      "answers": [
+        {
+          "id": "b72ee733-247a-48d7-8587-d00d1d537977",
+          "text": "complete"
+        },
+        {
+          "id": "7d3fb3fa-049b-479e-acd2-63acabf264f8",
+          "text": "will complete"
+        },
+        {
+          "id": "4c5a0dca-7100-47f3-ba6a-de2c53796d51",
+          "text": "completed"
+        },
+        {
+          "id": "dfa2c7d1-ad8f-4f63-8bd2-aa769af8a3fd",
+          "text": "will have completed"
+        }
+      ],
+      "correctAnswerId": "dfa2c7d1-ad8f-4f63-8bd2-aa769af8a3fd",
+      "hint": "Dấu hiệu 'By the end of this year' (By + mốc tương lai) chỉ hành động sẽ hoàn thành trước một thời điểm trong tương lai -> Dùng thì Tương lai hoàn thành: will have completed."
+    },
+    {
+      "id": "5eb6a24e-5a87-46bd-85cd-e0f4d13b548e",
+      "nhan": "Câu 12",
+      "question": "Water ______ at 100 degrees Celsius.",
+      "term": "boils",
+      "ipa": "",
+      "definition": "Sự thật hiển nhiên, chân lý khoa học -> Luôn dùng thì Hiện tại đơn (Present Simple): boils.",
+      "answers": [
+        {
+          "id": "5b2c9f5f-bfca-4c6a-a99b-2cae47aa698b",
+          "text": "is boiling"
+        },
+        {
+          "id": "d97c2d4b-163f-45a5-9a1c-d22c5a27df46",
+          "text": "will boil"
+        },
+        {
+          "id": "ad44bb3c-92a7-4203-8c19-834a4725ad13",
+          "text": "boiled"
+        },
+        {
+          "id": "84f4ecda-1045-443c-b864-d4d126322a05",
+          "text": "boils"
+        }
+      ],
+      "correctAnswerId": "84f4ecda-1045-443c-b864-d4d126322a05",
+      "hint": "Sự thật hiển nhiên, chân lý khoa học -> Luôn dùng thì Hiện tại đơn (Present Simple): boils."
+    },
+    {
+      "id": "00e82502-dd7a-4f32-9b9f-f26dd96cd0fe",
+      "nhan": "Câu 13",
+      "question": "While John was washing his car, his phone ______.",
+      "term": "rang",
+      "ipa": "",
+      "definition": "Hành động đang diễn ra (was washing) thì một hành động khác xen ngang vào -> Hành động xen ngang chia ở Quá khứ đơn: rang (V2 của ring).",
+      "answers": [
+        {
+          "id": "ff1bf3eb-e5ec-40cc-bce3-67a8663a39fa",
+          "text": "rang"
+        },
+        {
+          "id": "79f7c3b6-437c-4a2f-a4ea-0cf4f4981006",
+          "text": "was ringing"
+        },
+        {
+          "id": "e255f8f6-075d-46c9-a1af-86cc71239a41",
+          "text": "is ringing"
+        },
+        {
+          "id": "ed476506-37c6-4386-833c-56f8d5644af4",
+          "text": "rings"
+        }
+      ],
+      "correctAnswerId": "ff1bf3eb-e5ec-40cc-bce3-67a8663a39fa",
+      "hint": "Hành động đang diễn ra (was washing) thì một hành động khác xen ngang vào -> Hành động xen ngang chia ở Quá khứ đơn: rang (V2 của ring)."
+    },
+    {
+      "id": "ef6f0039-7c7a-4293-9110-787d8c6c51eb",
+      "nhan": "Câu 14",
+      "question": "We ______ to Paris twice this year.",
+      "term": "have been",
+      "ipa": "",
+      "definition": "Diễn tả trải nghiệm, số lần làm gì tính đến hiện tại ('twice this year') -> Dùng thì Hiện tại hoàn thành: have been.",
+      "answers": [
+        {
+          "id": "9d58f7c4-c8f4-4fc9-bfde-54cf6a7c52bf",
+          "text": "had been"
+        },
+        {
+          "id": "cc456d69-5032-4ac4-9864-b27f1b01bfed",
+          "text": "have been"
+        },
+        {
+          "id": "98c7ab41-b6ba-4d63-8688-fcb8ef236537",
+          "text": "are"
+        },
+        {
+          "id": "d9b593cd-d6f6-40fd-bfb4-9e4793c24d6e",
+          "text": "were"
+        }
+      ],
+      "correctAnswerId": "cc456d69-5032-4ac4-9864-b27f1b01bfed",
+      "hint": "Diễn tả trải nghiệm, số lần làm gì tính đến hiện tại ('twice this year') -> Dùng thì Hiện tại hoàn thành: have been."
+    },
+    {
+      "id": "d90abc06-e2ca-46cc-b852-8504c644d5b5",
+      "nhan": "Câu 15",
+      "question": "My father ______ smoking two years ago.",
+      "term": "stopped",
+      "ipa": "",
+      "definition": "Dấu hiệu 'two years ago' (mốc thời gian kết thúc trong quá khứ) -> Dùng Quá khứ đơn (Past Simple): stopped.",
+      "answers": [
+        {
+          "id": "071acaab-f84f-400d-a733-903b0cf06900",
+          "text": "was stopping"
+        },
+        {
+          "id": "67c2170f-28a9-4310-926c-640dfdc234e2",
+          "text": "stopped"
+        },
+        {
+          "id": "f878e2ad-68e2-4b8e-9650-661f6becd25d",
+          "text": "stops"
+        },
+        {
+          "id": "2fc8ad03-e440-40a8-8381-cc3dbdc7b94f",
+          "text": "has stopped"
+        }
+      ],
+      "correctAnswerId": "67c2170f-28a9-4310-926c-640dfdc234e2",
+      "hint": "Dấu hiệu 'two years ago' (mốc thời gian kết thúc trong quá khứ) -> Dùng Quá khứ đơn (Past Simple): stopped."
+    },
+    {
+      "id": "cd77f8a0-e063-45fb-a05d-e42a9182e9e5",
+      "nhan": "Câu 16",
+      "question": "Look! That man is driving too fast. He ______ an accident!",
+      "term": "is going to have",
+      "ipa": "",
+      "definition": "Dự đoán có bằng chứng cụ thể trước mắt ('Look! That man is driving too fast') -> Dùng thì Tương lai gần (Be going to): is going to have.",
+      "answers": [
+        {
+          "id": "5f9b2da6-e0ac-4b2e-b7c1-28e09bcb148d",
+          "text": "has"
+        },
+        {
+          "id": "da8fa846-32f2-4435-9bfe-6931f451b702",
+          "text": "is going to have"
+        },
+        {
+          "id": "fd051647-2023-4c22-8f89-fb7b164c7275",
+          "text": "will have"
+        },
+        {
+          "id": "8498dd6d-e41d-40a5-a614-5bbc58922249",
+          "text": "had"
+        }
+      ],
+      "correctAnswerId": "da8fa846-32f2-4435-9bfe-6931f451b702",
+      "hint": "Dự đoán có bằng chứng cụ thể trước mắt ('Look! That man is driving too fast') -> Dùng thì Tương lai gần (Be going to): is going to have."
+    },
+    {
+      "id": "2a697756-23cc-4522-87cc-48223cf63a49",
+      "nhan": "Câu 17",
+      "question": "Before she went to sleep, she ______ all her homework.",
+      "term": "had finished",
+      "ipa": "",
+      "definition": "Hành động làm xong bài tập diễn ra trước hành động đi ngủ ('went to sleep') trong quá khứ -> Dùng Quá khứ hoàn thành: had finished.",
+      "answers": [
+        {
+          "id": "e50eb836-11dd-420a-b522-e6434bb5f263",
+          "text": "finished"
+        },
+        {
+          "id": "323caac2-94d4-46e6-944f-92e15fd05fb1",
+          "text": "has finished"
+        },
+        {
+          "id": "3065f65e-31a4-413d-98c4-073b0d03cb98",
+          "text": "was finishing"
+        },
+        {
+          "id": "1f61094d-7b64-4d70-97ef-a9c8846c958e",
+          "text": "had finished"
+        }
+      ],
+      "correctAnswerId": "1f61094d-7b64-4d70-97ef-a9c8846c958e",
+      "hint": "Hành động làm xong bài tập diễn ra trước hành động đi ngủ ('went to sleep') trong quá khứ -> Dùng Quá khứ hoàn thành: had finished."
+    },
+    {
+      "id": "c46f9bbf-6954-4ee1-a258-c507eae59b6f",
+      "nhan": "Câu 18",
+      "question": "How long ______ you ______ English?",
+      "term": "have / been learning",
+      "ipa": "",
+      "definition": "Câu hỏi 'How long' hỏi về khoảng thời gian kéo dài liên tục từ quá khứ đến hiện tại -> Dùng Hiện tại hoàn thành tiếp diễn: have you been learning.",
+      "answers": [
+        {
+          "id": "4b7f3d7c-7ac7-46b0-a53b-5eca42f6c58a",
+          "text": "have / been learning"
+        },
+        {
+          "id": "bb604299-657e-4287-a2e4-b186a3ca5244",
+          "text": "do / learn"
+        },
+        {
+          "id": "7b75c1ef-ceb5-4414-bfc9-afe8fb78fd2e",
+          "text": "are / learning"
+        },
+        {
+          "id": "90be620e-c72b-4c0d-975d-3941d3f85641",
+          "text": "did / learn"
+        }
+      ],
+      "correctAnswerId": "4b7f3d7c-7ac7-46b0-a53b-5eca42f6c58a",
+      "hint": "Câu hỏi 'How long' hỏi về khoảng thời gian kéo dài liên tục từ quá khứ đến hiện tại -> Dùng Hiện tại hoàn thành tiếp diễn: have you been learning."
+    },
+    {
+      "id": "e7deeac6-801f-4e8c-bcba-742b24aaf0f0",
+      "nhan": "Câu 19",
+      "question": "By next month, we ______ in this house for five years.",
+      "term": "will have lived",
+      "ipa": "",
+      "definition": "Dấu hiệu 'By next month + for five years' -> Dùng thì Tương lai hoàn thành: will have lived.",
+      "answers": [
+        {
+          "id": "b378d20e-1649-40e8-a4df-dedf9bbdeae7",
+          "text": "live"
+        },
+        {
+          "id": "f12f1fa6-c9ae-4b74-9d80-d288c36a5055",
+          "text": "will have lived"
+        },
+        {
+          "id": "7e2f676e-1107-4679-8161-df6858202f2c",
+          "text": "will live"
+        },
+        {
+          "id": "c5f154c0-c5bd-4c6f-8a79-196b511c7892",
+          "text": "are living"
+        }
+      ],
+      "correctAnswerId": "f12f1fa6-c9ae-4b74-9d80-d288c36a5055",
+      "hint": "Dấu hiệu 'By next month + for five years' -> Dùng thì Tương lai hoàn thành: will have lived."
+    },
+    {
+      "id": "48463a12-15ee-4f52-9e9c-b131c7ec6571",
+      "nhan": "Câu 20",
+      "question": "The sun ______ in the East and sets in the West.",
+      "term": "rises",
+      "ipa": "",
+      "definition": "Quy luật tự nhiên, chân lý -> Dùng thì Hiện tại đơn: rises.",
+      "answers": [
+        {
+          "id": "5c096942-a416-4308-aa45-97dfdbae340b",
+          "text": "has risen"
+        },
+        {
+          "id": "212cf190-8112-486f-b9c1-148331eeaf28",
+          "text": "rises"
+        },
+        {
+          "id": "4fdec29d-8f1f-4150-b00d-8699a29ff739",
+          "text": "is rising"
+        },
+        {
+          "id": "af007390-9bbc-444e-8141-2e58db8d5da9",
+          "text": "rose"
+        }
+      ],
+      "correctAnswerId": "212cf190-8112-486f-b9c1-148331eeaf28",
+      "hint": "Quy luật tự nhiên, chân lý -> Dùng thì Hiện tại đơn: rises."
+    }
+  ]
+}

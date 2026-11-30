@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, Search } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, BookOpen, EyeOff, FolderPlus, Info, X, Sparkles, AlertTriangle, Search, Clock } from 'lucide-react';
 
 interface Props {
   navigate: (page: string, params?: any) => void;
@@ -266,6 +266,16 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                           onClick={() => navigate('ed-rules')}
                         >
                           <Sparkles size={16} /> Xem quy tắc
+                        </button>
+                      )}
+                      {topic.id === 'english-12-tenses' && (
+                        <button 
+                          className="btn btn-outline" 
+                          style={{ padding: '0.5rem 0.75rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}
+                          title="Xem cẩm nang chi tiết 12 thì tiếng Anh"
+                          onClick={() => navigate('tenses')}
+                        >
+                          <Clock size={16} /> Xem 12 thì
                         </button>
                       )}
                     </>

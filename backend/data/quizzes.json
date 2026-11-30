@@ -55,5 +55,13 @@
     "questionCount": 20,
     "category": "english",
     "fileUrl": "english-ed-pronunciation.json"
+  },
+  {
+    "id": "english-12-tenses",
+    "title": "12 Thì trong Tiếng Anh (English Tenses)",
+    "description": "20 câu trắc nghiệm nhận biết & chia động từ 12 thì chuẩn ngữ pháp kèm lời giải thích chi tiết",
+    "questionCount": 20,
+    "category": "english",
+    "fileUrl": "english-12-tenses.json"
   }
 ]

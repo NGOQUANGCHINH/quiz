@@ -11,7 +11,8 @@ import {
   Menu,
   Languages,
   Search,
-  Sparkles
+  Sparkles,
+  Clock
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -122,6 +123,16 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           isActive: currentPage === 'ed-rules',
           onClick: () => handleItemClick(() => {
             onNavigate('ed-rules');
+          })
+        },
+        {
+          id: 'tenses',
+          label: '12 Thì trong Tiếng Anh',
+          desc: 'Công thức (+, -, ?), cách dùng, dấu hiệu & ví dụ',
+          icon: Clock,
+          isActive: currentPage === 'tenses',
+          onClick: () => handleItemClick(() => {
+            onNavigate('tenses');
           })
         }
       ]
