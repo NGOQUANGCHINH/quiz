@@ -545,7 +545,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
           border: `2px solid ${tableColor}40`, 
           borderLeft: `8px solid ${tableColor}`,
           boxShadow: `0 8px 30px ${tableColor}15`,
-          backgroundColor: 'var(--card-bg, #fff)',
+          backgroundColor: 'var(--card-bg)',
           display: 'flex',
           flexDirection: 'column',
           gap: '1.75rem',
@@ -1115,7 +1115,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         display: 'flex',
                         flexDirection: 'column',
                         justifyContent: 'space-between',
-                        backgroundColor: 'var(--card-bg, #fff)',
+                        backgroundColor: 'var(--card-bg)',
                         boxShadow: isSelected
                           ? `0 8px 25px ${table.color}35`
                           : matchInfo ? `0 6px 20px ${table.color}20` : '0 2px 10px rgba(0,0,0,0.04)',
