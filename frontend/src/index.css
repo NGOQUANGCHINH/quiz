@@ -233,6 +233,11 @@ h1, h2, h3, h4 {
   overflow: hidden;
 }
 
+.tense-full-page-wrapper {
+  height: calc(100vh - 4.5rem);
+  max-height: calc(100vh - 4.5rem);
+}
+
 .quiz-setup-card {
   flex: 1;
   min-height: 0;
@@ -903,7 +908,8 @@ h1, h2, h3, h4 {
   .container-setup-100vh {
     padding: 1rem;
   }
-  .quiz-setup-wrapper {
+  .quiz-setup-wrapper,
+  .tense-full-page-wrapper {
     height: auto;
     max-height: none;
     overflow: visible;
