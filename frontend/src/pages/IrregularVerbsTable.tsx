@@ -4,10 +4,6 @@ import {
   X, 
   Volume2, 
   ArrowLeft, 
-  Play, 
-  Sparkles, 
-  BookOpen, 
-  CheckCircle2,
   Filter
 } from 'lucide-react';
 
@@ -116,46 +112,16 @@ export default function IrregularVerbsTable({ navigate }: Props) {
 
   return (
     <div style={{ maxWidth: '1100px', margin: '0 auto', paddingBottom: '3rem' }}>
-      {/* Top Header Bar */}
-      <div style={{ 
-        display: 'flex', 
-        justifyContent: 'space-between', 
-        alignItems: 'center', 
-        marginBottom: '1.5rem', 
-        flexWrap: 'wrap', 
-        gap: '1rem',
-        paddingBottom: '1rem',
-        borderBottom: '1px solid var(--border-color)'
-      }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-          <button 
-            className="btn btn-neutral" 
-            onClick={() => navigate('dashboard')}
-            title="Quay lại trang chủ"
-            style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', padding: '0.5rem 0.85rem' }}
-          >
-            <ArrowLeft size={16} /> <span>Trang chủ</span>
-          </button>
-          <div>
-            <h2 style={{ margin: 0, fontSize: '1.45rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <BookOpen size={24} color="var(--primary-color)" />
-              Tra cứu Bảng 100 Động từ bất quy tắc
-            </h2>
-            <p style={{ margin: '0.25rem 0 0', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-              Tra cứu nhanh V1 - V2 - V3, phiên âm nghĩa tiếng Việt và nghe phát âm chuẩn
-            </p>
-          </div>
-        </div>
-
-        <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
-          <button 
-            className="btn btn-primary"
-            onClick={() => navigate('setup', { quizId: 'english-irregular-verbs' })}
-            style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontWeight: 600 }}
-          >
-            <Play size={16} /> Luyện trắc nghiệm (100 câu)
-          </button>
-        </div>
+      {/* Top Navigation */}
+      <div style={{ marginBottom: '1.25rem' }}>
+        <button 
+          className="btn btn-neutral" 
+          onClick={() => navigate('dashboard')}
+          title="Quay lại trang chủ"
+          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', padding: '0.5rem 0.85rem' }}
+        >
+          <ArrowLeft size={16} /> <span>Trang chủ</span>
+        </button>
       </div>
 
       {/* Search & Category Filter Section */}
