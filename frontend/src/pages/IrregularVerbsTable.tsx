@@ -3,7 +3,8 @@ import {
   Search, 
   X, 
   Volume2, 
-  Filter
+  Filter,
+  Menu
 } from 'lucide-react';
 import { playGoogleVoice, stopAudio } from '../utils/tts';
 
@@ -34,6 +35,10 @@ export default function IrregularVerbsTable({ navigate }: Props) {
   const [speechRate, setSpeechRate] = useState<number>(() => {
     const saved = localStorage.getItem('tts_playback_rate');
     return saved ? parseFloat(saved) : 1.0;
+  });
+  const [showTools, setShowTools] = useState<boolean>(() => {
+    const saved = localStorage.getItem('irregular_verbs_show_tools');
+    return saved !== null ? saved === 'true' : false;
   });
   const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -169,194 +174,246 @@ export default function IrregularVerbsTable({ navigate }: Props) {
   return (
     <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3rem' }}>
       {/* Search & Category Filter Section */}
-      <div className="card" style={{ marginBottom: '1.5rem', padding: '1.25rem' }}>
-        {/* Search Input Box */}
-        <div style={{ position: 'relative', marginBottom: '1rem' }}>
-          <Search 
-            size={19} 
-            color="var(--text-secondary)" 
-            style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none' }} 
-          />
-          <input
-            ref={searchInputRef}
-            type="text"
-            className="input"
-            placeholder="Tìm kiếm từ bất quy tắc (ví dụ: break, broke, làm vỡ, uống, go...)"
-            value={searchQuery}
-            onChange={e => setSearchQuery(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Escape') {
-                if (searchQuery) {
-                  setSearchQuery('');
-                } else {
-                  searchInputRef.current?.blur();
+      <div className="card" style={{ marginBottom: '1.5rem', padding: '1rem 1.25rem' }}>
+        {/* Top Search Row with 3-line Hamburger Toggle Button */}
+        <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'center' }}>
+          {/* Search Input Box */}
+          <div style={{ position: 'relative', flex: 1 }}>
+            <Search 
+              size={19} 
+              color="var(--text-secondary)" 
+              style={{ position: 'absolute', left: '1rem', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none' }} 
+            />
+            <input
+              ref={searchInputRef}
+              type="text"
+              className="input"
+              placeholder="Tìm kiếm từ bất quy tắc (ví dụ: break, broke, làm vỡ, uống, go...)"
+              value={searchQuery}
+              onChange={e => setSearchQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') {
+                  if (searchQuery) {
+                    setSearchQuery('');
+                  } else {
+                    searchInputRef.current?.blur();
+                  }
                 }
-              }
-            }}
-            style={{ 
-              paddingLeft: '2.75rem', 
-              paddingRight: searchQuery ? '5.5rem' : '4rem',
-              fontSize: '1rem',
-              height: '46px',
-              borderRadius: '0.6rem'
-            }}
-          />
+              }}
+              style={{ 
+                paddingLeft: '2.75rem', 
+                paddingRight: searchQuery ? '5.5rem' : '4rem',
+                fontSize: '1rem',
+                height: '46px',
+                borderRadius: '0.6rem'
+              }}
+            />
 
-          <div style={{
-            position: 'absolute',
-            right: '0.85rem',
-            top: '50%',
-            transform: 'translateY(-50%)',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.4rem'
-          }}>
-            {searchQuery && (
-              <button
+            <div style={{
+              position: 'absolute',
+              right: '0.85rem',
+              top: '50%',
+              transform: 'translateY(-50%)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.4rem'
+            }}>
+              {searchQuery && (
+                <button
+                  onClick={() => {
+                    setSearchQuery('');
+                    searchInputRef.current?.focus();
+                  }}
+                  style={{
+                    background: 'transparent',
+                    border: 'none',
+                    color: 'var(--text-secondary)',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    alignItems: 'center',
+                    padding: '0.2rem'
+                  }}
+                  title="Xóa tìm kiếm (Esc)"
+                >
+                  <X size={17} />
+                </button>
+              )}
+
+              <kbd
                 onClick={() => {
-                  setSearchQuery('');
                   searchInputRef.current?.focus();
+                  searchInputRef.current?.select();
                 }}
                 style={{
-                  background: 'transparent',
-                  border: 'none',
-                  color: 'var(--text-secondary)',
-                  cursor: 'pointer',
-                  display: 'flex',
+                  display: 'inline-flex',
                   alignItems: 'center',
-                  padding: '0.2rem'
+                  gap: '0.15rem',
+                  padding: '0.2rem 0.45rem',
+                  fontSize: '0.75rem',
+                  fontWeight: 600,
+                  color: 'var(--text-secondary)',
+                  backgroundColor: 'var(--neutral-bg)',
+                  border: '1px solid var(--border-color)',
+                  borderRadius: '0.35rem',
+                  boxShadow: '0 1px 2px rgba(0,0,0,0.06)',
+                  cursor: 'pointer',
+                  userSelect: 'none'
                 }}
-                title="Xóa tìm kiếm (Esc)"
+                title="Phím tắt: Command + / để vào tìm kiếm"
               >
-                <X size={17} />
-              </button>
-            )}
-
-            <kbd
-              onClick={() => {
-                searchInputRef.current?.focus();
-                searchInputRef.current?.select();
-              }}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.15rem',
-                padding: '0.2rem 0.45rem',
-                fontSize: '0.75rem',
-                fontWeight: 600,
-                color: 'var(--text-secondary)',
-                backgroundColor: 'var(--neutral-bg)',
-                border: '1px solid var(--border-color)',
-                borderRadius: '0.35rem',
-                boxShadow: '0 1px 2px rgba(0,0,0,0.06)',
-                cursor: 'pointer',
-                userSelect: 'none'
-              }}
-              title="Phím tắt: Command + / để vào tìm kiếm"
-            >
-              <span style={{ fontSize: '0.82rem' }}>⌘</span>/
-            </kbd>
+                <span style={{ fontSize: '0.82rem' }}>⌘</span>/
+              </kbd>
+            </div>
           </div>
-        </div>
 
-        {/* Quick Filter Badges */}
-        <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
-          <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-            <Filter size={14} /> Lọc theo dạng:
-          </span>
-
-          <button 
-            className={`btn ${categoryFilter === 'all' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
-            onClick={() => setCategoryFilter('all')}
+          {/* Nút 3 gạch mở / đóng phần tiện ích & bộ lọc */}
+          <button
+            type="button"
+            className={`btn ${showTools ? 'btn-primary' : 'btn-neutral'}`}
+            onClick={() => {
+              setShowTools(prev => {
+                const next = !prev;
+                localStorage.setItem('irregular_verbs_show_tools', String(next));
+                return next;
+              });
+            }}
+            style={{
+              height: '46px',
+              padding: '0 0.95rem',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.45rem',
+              borderRadius: '0.6rem',
+              fontSize: '0.9rem',
+              fontWeight: 500,
+              cursor: 'pointer',
+              flexShrink: 0
+            }}
+            title={showTools ? "Thu gọn tiện ích & bộ lọc" : "Mở tiện ích & bộ lọc (dấu 3 gạch)"}
           >
-            Tất cả ({counts.all})
-          </button>
-
-          <button 
-            className={`btn ${categoryFilter === 'same-all' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
-            onClick={() => setCategoryFilter('same-all')}
-            title="Ví dụ: cut - cut - cut, put - put - put..."
-          >
-            V1 = V2 = V3 ({counts.sameAll})
-          </button>
-
-          <button 
-            className={`btn ${categoryFilter === 'v2-equals-v3' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
-            onClick={() => setCategoryFilter('v2-equals-v3')}
-            title="Ví dụ: buy - bought - bought, build - built - built..."
-          >
-            V2 = V3 ({counts.v2v3})
-          </button>
-
-          <button 
-            className={`btn ${categoryFilter === 'v1-equals-v3' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
-            onClick={() => setCategoryFilter('v1-equals-v3')}
-            title="Ví dụ: become - became - become, run - ran - run..."
-          >
-            V1 = V3 ({counts.v1v3})
-          </button>
-
-          <button 
-            className={`btn ${categoryFilter === 'diff-all' ? 'btn-primary' : 'btn-neutral'}`}
-            style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
-            onClick={() => setCategoryFilter('diff-all')}
-            title="Ví dụ: be - was/were - been, speak - spoke - spoken..."
-          >
-            3 dạng khác nhau ({counts.diffAll})
+            <Menu size={18} />
+            <span>Tiện ích</span>
+            {categoryFilter !== 'all' && (
+              <span style={{
+                width: '7px',
+                height: '7px',
+                borderRadius: '50%',
+                backgroundColor: showTools ? '#fff' : 'var(--primary-color)',
+                marginLeft: '0.1rem'
+              }} title="Đang kích hoạt bộ lọc" />
+            )}
           </button>
         </div>
 
-        {/* Tốc độ đọc / Giọng Google Dịch */}
-        <div style={{ 
-          display: 'flex', 
-          alignItems: 'center', 
-          gap: '0.5rem', 
-          flexWrap: 'wrap', 
-          marginTop: '0.85rem', 
-          paddingTop: '0.85rem', 
-          borderTop: '1px dashed var(--border-color)' 
-        }}>
-          <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-            <Volume2 size={15} color="var(--primary-color)" /> Giọng phát âm:
-          </span>
-          <span style={{ 
-            fontSize: '0.78rem', 
-            backgroundColor: 'rgba(99, 102, 241, 0.12)', 
-            color: 'var(--primary-color)', 
-            padding: '0.2rem 0.5rem', 
-            borderRadius: '0.3rem', 
-            fontWeight: 600 
+        {/* Khung Bộ lọc & Cài đặt âm thanh (chỉ hiện khi bật dấu 3 gạch) */}
+        {showTools && (
+          <div style={{ 
+            marginTop: '1rem',
+            paddingTop: '1rem', 
+            borderTop: '1px solid var(--border-color)',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '0.85rem'
           }}>
-            Google Dịch
-          </span>
+            {/* Quick Filter Badges */}
+            <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
+              <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
+                <Filter size={14} /> Lọc theo dạng:
+              </span>
 
-          <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginLeft: '0.5rem' }}>
-            Tốc độ đọc:
-          </span>
+              <button 
+                className={`btn ${categoryFilter === 'all' ? 'btn-primary' : 'btn-neutral'}`}
+                style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
+                onClick={() => setCategoryFilter('all')}
+              >
+                Tất cả ({counts.all})
+              </button>
 
-          {[
-            { rate: 0.75, label: '0.75x (Chậm)' },
-            { rate: 1.0, label: '1.0x (Chuẩn)' },
-            { rate: 1.25, label: '1.25x (Nhanh)' }
-          ].map(item => (
-            <button
-              key={item.rate}
-              type="button"
-              className={`btn ${speechRate === item.rate ? 'btn-primary' : 'btn-neutral'}`}
-              style={{ padding: '0.3rem 0.65rem', fontSize: '0.82rem', borderRadius: '0.4rem' }}
-              onClick={() => {
-                setSpeechRate(item.rate);
-                localStorage.setItem('tts_playback_rate', String(item.rate));
-              }}
-            >
-              {item.label}
-            </button>
-          ))}
-        </div>
+              <button 
+                className={`btn ${categoryFilter === 'same-all' ? 'btn-primary' : 'btn-neutral'}`}
+                style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
+                onClick={() => setCategoryFilter('same-all')}
+                title="Ví dụ: cut - cut - cut, put - put - put..."
+              >
+                V1 = V2 = V3 ({counts.sameAll})
+              </button>
+
+              <button 
+                className={`btn ${categoryFilter === 'v2-equals-v3' ? 'btn-primary' : 'btn-neutral'}`}
+                style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
+                onClick={() => setCategoryFilter('v2-equals-v3')}
+                title="Ví dụ: buy - bought - bought, build - built - built..."
+              >
+                V2 = V3 ({counts.v2v3})
+              </button>
+
+              <button 
+                className={`btn ${categoryFilter === 'v1-equals-v3' ? 'btn-primary' : 'btn-neutral'}`}
+                style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
+                onClick={() => setCategoryFilter('v1-equals-v3')}
+                title="Ví dụ: become - became - become, run - ran - run..."
+              >
+                V1 = V3 ({counts.v1v3})
+              </button>
+
+              <button 
+                className={`btn ${categoryFilter === 'diff-all' ? 'btn-primary' : 'btn-neutral'}`}
+                style={{ padding: '0.35rem 0.75rem', fontSize: '0.85rem' }}
+                onClick={() => setCategoryFilter('diff-all')}
+                title="Ví dụ: be - was/were - been, speak - spoke - spoken..."
+              >
+                3 dạng khác nhau ({counts.diffAll})
+              </button>
+            </div>
+
+            {/* Tốc độ đọc / Giọng Google Dịch */}
+            <div style={{ 
+              display: 'flex', 
+              alignItems: 'center', 
+              gap: '0.5rem', 
+              flexWrap: 'wrap', 
+              paddingTop: '0.85rem', 
+              borderTop: '1px dashed var(--border-color)' 
+            }}>
+              <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                <Volume2 size={15} color="var(--primary-color)" /> Giọng phát âm:
+              </span>
+              <span style={{ 
+                fontSize: '0.78rem', 
+                backgroundColor: 'rgba(99, 102, 241, 0.12)', 
+                color: 'var(--primary-color)', 
+                padding: '0.2rem 0.5rem', 
+                borderRadius: '0.3rem', 
+                fontWeight: 600 
+              }}>
+                Google Dịch
+              </span>
+
+              <span style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginLeft: '0.5rem' }}>
+                Tốc độ đọc:
+              </span>
+
+              {[
+                { rate: 0.75, label: '0.75x (Chậm)' },
+                { rate: 1.0, label: '1.0x (Chuẩn)' },
+                { rate: 1.25, label: '1.25x (Nhanh)' }
+              ].map(item => (
+                <button
+                  key={item.rate}
+                  type="button"
+                  className={`btn ${speechRate === item.rate ? 'btn-primary' : 'btn-neutral'}`}
+                  style={{ padding: '0.3rem 0.65rem', fontSize: '0.82rem', borderRadius: '0.4rem' }}
+                  onClick={() => {
+                    setSpeechRate(item.rate);
+                    localStorage.setItem('tts_playback_rate', String(item.rate));
+                  }}
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Results Header */}
