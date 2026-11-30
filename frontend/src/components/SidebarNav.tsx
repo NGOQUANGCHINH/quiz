@@ -85,7 +85,12 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
             onTabChange('english');
             if (currentPage !== 'dashboard') onNavigate('dashboard');
           })
-        },
+        }
+      ]
+    },
+    {
+      title: 'Công cụ Tiếng Anh',
+      items: [
         {
           id: 'english-irregular-verbs',
           label: '100 Động từ bất quy tắc',
