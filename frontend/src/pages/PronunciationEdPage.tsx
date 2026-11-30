@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Volume2, BookOpen, AlertTriangle } from 'lucide-react';
+import { Volume2, BookOpen, AlertTriangle, Sparkles } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
 interface Props {
@@ -11,6 +11,7 @@ interface ExampleWord {
   word: string;
   ipa: string;
   meaning: string;
+  mnemonicTag?: string;
 }
 
 export default function PronunciationEdPage({ navigate }: Props) {
@@ -26,7 +27,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
     );
   };
 
-  // Nhóm /ɪd/: "Tiền Đô" (T, D)
+  // 1. NHÓM /ɪd/: T - D (Mẹo: "Tiền - Đô")
   const groupID: ExampleWord[] = [
     { base: 'want', word: 'wanted', ipa: '/ˈwɒntɪd/', meaning: 'đã muốn' },
     { base: 'need', word: 'needed', ipa: '/ˈniːdɪd/', meaning: 'đã cần' },
@@ -40,91 +41,31 @@ export default function PronunciationEdPage({ navigate }: Props) {
     { base: 'shout', word: 'shouted', ipa: '/ˈʃaʊtɪd/', meaning: 'đã hét lên' }
   ];
 
-  // Nhóm /t/: "Khi Sang Sông Phải Chờ Thu Phí"
-  const groupT: { letter: string; sound: string; mnemonic: string; examples: ExampleWord[] }[] = [
-    {
-      letter: 'K',
-      sound: '/k/',
-      mnemonic: 'Khi',
-      examples: [
-        { base: 'look', word: 'looked', ipa: '/lʊkt/', meaning: 'đã nhìn' },
-        { base: 'cook', word: 'cooked', ipa: '/kʊkt/', meaning: 'đã nấu ăn' },
-        { base: 'book', word: 'booked', ipa: '/bʊkt/', meaning: 'đã đặt chỗ' },
-        { base: 'ask', word: 'asked', ipa: '/æskt/', meaning: 'đã hỏi' },
-        { base: 'like', word: 'liked', ipa: '/laɪkt/', meaning: 'đã thích' },
-        { base: 'work', word: 'worked', ipa: '/wɜːkt/', meaning: 'đã làm việc' }
-      ]
-    },
-    {
-      letter: 'S / X',
-      sound: '/s/, /ks/',
-      mnemonic: 'Sang',
-      examples: [
-        { base: 'kiss', word: 'kissed', ipa: '/kɪst/', meaning: 'đã hôn' },
-        { base: 'miss', word: 'missed', ipa: '/mɪst/', meaning: 'đã nhớ / lỡ' },
-        { base: 'pass', word: 'passed', ipa: '/pæst/', meaning: 'đã vượt qua' },
-        { base: 'fix', word: 'fixed', ipa: '/fɪkst/', meaning: 'đã sửa chữa' },
-        { base: 'dance', word: 'danced', ipa: '/dænst/', meaning: 'đã khiêu vũ' },
-        { base: 'promise', word: 'promised', ipa: '/ˈprɒmɪst/', meaning: 'đã hứa' }
-      ]
-    },
-    {
-      letter: 'Sh',
-      sound: '/ʃ/',
-      mnemonic: 'Sông',
-      examples: [
-        { base: 'wash', word: 'washed', ipa: '/wɒʃt/', meaning: 'đã giặt, rửa' },
-        { base: 'wish', word: 'wished', ipa: '/wɪʃt/', meaning: 'đã ước' },
-        { base: 'brush', word: 'brushed', ipa: '/brʌʃt/', meaning: 'đã chải' },
-        { base: 'finish', word: 'finished', ipa: '/ˈfɪnɪʃt/', meaning: 'đã hoàn thành' },
-        { base: 'push', word: 'pushed', ipa: '/pʊʃt/', meaning: 'đã đẩy' }
-      ]
-    },
-    {
-      letter: 'P',
-      sound: '/p/',
-      mnemonic: 'Phải',
-      examples: [
-        { base: 'stop', word: 'stopped', ipa: '/stɒpt/', meaning: 'đã dừng lại' },
-        { base: 'help', word: 'helped', ipa: '/helpt/', meaning: 'đã giúp đỡ' },
-        { base: 'hope', word: 'hoped', ipa: '/hoʊpt/', meaning: 'đã hy vọng' },
-        { base: 'drop', word: 'dropped', ipa: '/drɒpt/', meaning: 'đã làm rơi' },
-        { base: 'type', word: 'typed', ipa: '/taɪpt/', meaning: 'đã gõ phím' }
-      ]
-    },
-    {
-      letter: 'CH',
-      sound: '/tʃ/',
-      mnemonic: 'Chờ',
-      examples: [
-        { base: 'watch', word: 'watched', ipa: '/wɒtʃt/', meaning: 'đã xem' },
-        { base: 'match', word: 'matched', ipa: '/mætʃt/', meaning: 'đã ghép cặp' },
-        { base: 'touch', word: 'touched', ipa: '/tʌtʃt/', meaning: 'đã chạm' },
-        { base: 'search', word: 'searched', ipa: '/sɜːtʃt/', meaning: 'đã tìm kiếm' }
-      ]
-    },
-    {
-      letter: 'TH',
-      sound: '/θ/',
-      mnemonic: 'Thu',
-      examples: [
-        { base: 'breath', word: 'breathed', ipa: '/breθt/', meaning: 'thổi hơi' },
-        { base: 'unearth', word: 'unearthed', ipa: '/ʌnˈɜːθt/', meaning: 'đã khai quật' }
-      ]
-    },
-    {
-      letter: 'F (GH, PH)',
-      sound: '/f/',
-      mnemonic: 'Phí',
-      examples: [
-        { base: 'laugh', word: 'laughed', ipa: '/lɑːft/', meaning: 'đã cười' },
-        { base: 'cough', word: 'coughed', ipa: '/kɒft/', meaning: 'đã ho' },
-        { base: 'sniff', word: 'sniffed', ipa: '/snɪft/', meaning: 'đã hít hà' }
-      ]
-    }
+  // 2. NHÓM /t/: "Khi Sang Sông Phải Chờ Thu Phí" (k - s - sh - p - ch - th - f)
+  const groupT: ExampleWord[] = [
+    { base: 'look', word: 'looked', ipa: '/lʊkt/', meaning: 'đã nhìn', mnemonicTag: 'K (Khi)' },
+    { base: 'cook', word: 'cooked', ipa: '/kʊkt/', meaning: 'đã nấu ăn', mnemonicTag: 'K (Khi)' },
+    { base: 'like', word: 'liked', ipa: '/laɪkt/', meaning: 'đã thích', mnemonicTag: 'K (Khi)' },
+    { base: 'work', word: 'worked', ipa: '/wɜːkt/', meaning: 'đã làm việc', mnemonicTag: 'K (Khi)' },
+    { base: 'kiss', word: 'kissed', ipa: '/kɪst/', meaning: 'đã hôn', mnemonicTag: 'S (Sang)' },
+    { base: 'miss', word: 'missed', ipa: '/mɪst/', meaning: 'đã nhớ / lỡ', mnemonicTag: 'S (Sang)' },
+    { base: 'fix', word: 'fixed', ipa: '/fɪkst/', meaning: 'đã sửa chữa', mnemonicTag: 'X (Sang)' },
+    { base: 'dance', word: 'danced', ipa: '/dænst/', meaning: 'đã khiêu vũ', mnemonicTag: 'CE (Sang)' },
+    { base: 'wash', word: 'washed', ipa: '/wɒʃt/', meaning: 'đã giặt, rửa', mnemonicTag: 'Sh (Sông)' },
+    { base: 'wish', word: 'wished', ipa: '/wɪʃt/', meaning: 'đã ước', mnemonicTag: 'Sh (Sông)' },
+    { base: 'brush', word: 'brushed', ipa: '/brʌʃt/', meaning: 'đã chải', mnemonicTag: 'Sh (Sông)' },
+    { base: 'stop', word: 'stopped', ipa: '/stɒpt/', meaning: 'đã dừng lại', mnemonicTag: 'P (Phải)' },
+    { base: 'help', word: 'helped', ipa: '/helpt/', meaning: 'đã giúp đỡ', mnemonicTag: 'P (Phải)' },
+    { base: 'hope', word: 'hoped', ipa: '/hoʊpt/', meaning: 'đã hy vọng', mnemonicTag: 'P (Phải)' },
+    { base: 'watch', word: 'watched', ipa: '/wɒtʃt/', meaning: 'đã xem', mnemonicTag: 'CH (Chờ)' },
+    { base: 'touch', word: 'touched', ipa: '/tʌtʃt/', meaning: 'đã chạm', mnemonicTag: 'CH (Chờ)' },
+    { base: 'match', word: 'matched', ipa: '/mætʃt/', meaning: 'đã ghép cặp', mnemonicTag: 'CH (Chờ)' },
+    { base: 'breath', word: 'breathed', ipa: '/breθt/', meaning: 'thổi hơi vô thanh', mnemonicTag: 'TH (Thu)' },
+    { base: 'laugh', word: 'laughed', ipa: '/lɑːft/', meaning: 'đã cười', mnemonicTag: 'GH (Phí)' },
+    { base: 'cough', word: 'coughed', ipa: '/kɒft/', meaning: 'đã ho', mnemonicTag: 'GH (Phí)' }
   ];
 
-  // Nhóm /d/: Các âm còn lại
+  // 3. NHÓM /d/: Liệt kê các từ còn lại
   const groupD: ExampleWord[] = [
     { base: 'play', word: 'played', ipa: '/pleɪd/', meaning: 'đã chơi' },
     { base: 'clean', word: 'cleaned', ipa: '/kliːnd/', meaning: 'đã dọn dẹp' },
@@ -140,7 +81,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
     { base: 'follow', word: 'followed', ipa: '/ˈfɒloʊd/', meaning: 'đã theo dõi' }
   ];
 
-  // Ngoại lệ đặc biệt (Tính từ đuôi -ed luôn đọc là /ɪd/)
+  // Các trường hợp ngoại lệ (tính từ đặc biệt đuôi -ed luôn phát âm là /ɪd/)
   const specialExceptions: ExampleWord[] = [
     { base: 'naked', word: 'naked', ipa: '/ˈneɪkɪd/', meaning: 'trần trụi, khỏa thân' },
     { base: 'wicked', word: 'wicked', ipa: '/ˈwɪkɪd/', meaning: 'độc ác, quỷ quyệt' },
@@ -152,371 +93,287 @@ export default function PronunciationEdPage({ navigate }: Props) {
     { base: 'wretched', word: 'wretched', ipa: '/ˈretʃɪd/', meaning: 'khốn khổ, tồi tệ' }
   ];
 
-  return (
-    <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3.5rem' }}>
-      {/* Header Banner - Thuần Lý Thuyết Trực Quan */}
-      <div className="card" style={{ marginBottom: '1.5rem', padding: '1.5rem' }}>
-        <div style={{ marginBottom: '0.5rem' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-            <BookOpen size={16} /> BẢNG LÝ THUYẾT NGỮ ÂM
+  // Helper render từng từ ví dụ
+  const renderWordCard = (ex: ExampleWord, themeColor: string) => {
+    const isSpeaking = activeSpeaking === ex.word;
+    return (
+      <div 
+        key={ex.word}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          padding: '0.65rem 0.85rem',
+          borderRadius: '0.55rem',
+          backgroundColor: 'var(--neutral-bg)',
+          border: '1px solid var(--border-color)',
+          transition: 'all 0.15s ease'
+        }}
+      >
+        <div style={{ minWidth: 0, paddingRight: '0.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+            <strong style={{ fontSize: '1.02rem', color: themeColor }}>
+              {ex.word}
+            </strong>
+            {ex.mnemonicTag && (
+              <span style={{ 
+                fontSize: '0.72rem', 
+                fontWeight: 700, 
+                backgroundColor: `${themeColor}18`, 
+                color: themeColor, 
+                padding: '0.1rem 0.4rem', 
+                borderRadius: '0.3rem' 
+              }}>
+                {ex.mnemonicTag}
+              </span>
+            )}
           </div>
-          <h1 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0.35rem 0 0.4rem 0', color: 'var(--text-primary)' }}>
-            Quy tắc phát âm đuôi -ed (/t/, /d/, /ɪd/)
-          </h1>
-          <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', margin: 0, lineHeight: 1.5 }}>
-            Bảng tra cứu lý thuyết trực quan: Nhóm <strong>/ɪd/</strong> (T, D), Nhóm <strong>/t/</strong> ("Khi Sang Sông Phải Chờ Thu Phí") và Nhóm <strong>/d/</strong> (Các âm còn lại).
-          </p>
+          <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: '0.15rem' }}>
+            <span style={{ fontFamily: 'monospace', color: themeColor, fontWeight: 600 }}>{ex.ipa}</span>: {ex.meaning}
+          </div>
         </div>
 
-        {/* 3 Thẻ Mẹo Thần Chú Nổi Bật Để Nhìn Nhanh */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem', marginTop: '1.25rem' }}>
-          
-          {/* Nhóm /ɪd/ */}
-          <div style={{ 
-            backgroundColor: 'rgba(99, 102, 241, 0.08)', 
-            border: '2px solid rgba(99, 102, 241, 0.4)', 
-            borderRadius: '0.75rem', 
-            padding: '1.15rem' 
-          }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
-              <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--primary-color)' }}>
-                1. Đọc là /ɪd/
-              </span>
-              <span style={{ fontSize: '0.75rem', fontWeight: 700, backgroundColor: 'var(--primary-color)', color: '#fff', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
-                Sau T và D
-              </span>
-            </div>
-            <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-              💰 Mẹo: "Tiền (T) - Đô (D)"
-            </div>
-            <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-              Từ có âm cuối là: <strong style={{ color: 'var(--primary-color)', fontSize: '1.05rem' }}>/t/</strong> hoặc <strong style={{ color: 'var(--primary-color)', fontSize: '1.05rem' }}>/d/</strong><br />
-              Ví dụ: <em>wanted</em>, <em>needed</em>, <em>decided</em>, <em>started</em>...
-            </div>
+        <button
+          onClick={() => speak(ex.word)}
+          style={{
+            background: 'none',
+            border: 'none',
+            cursor: 'pointer',
+            color: isSpeaking ? themeColor : 'var(--text-secondary)',
+            padding: '0.25rem',
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexShrink: 0
+          }}
+          title={`Nghe phát âm từ: ${ex.word}`}
+        >
+          <Volume2 size={17} />
+        </button>
+      </div>
+    );
+  };
+
+  return (
+    <div style={{ width: '100%', maxWidth: '1100px', margin: '0 auto', paddingBottom: '3.5rem' }}>
+      {/* Tiêu đề trang */}
+      <div style={{ marginBottom: '1.5rem', textAlign: 'center' }}>
+        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', color: 'var(--primary-color)', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.3rem' }}>
+          <BookOpen size={16} /> CẨM NANG NGỮ ÂM TIẾNG ANH
+        </div>
+        <h1 style={{ fontSize: '1.9rem', fontWeight: 900, margin: '0 0 0.4rem 0', color: 'var(--text-primary)' }}>
+          Quy tắc phát âm đuôi -ed
+        </h1>
+        <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', margin: 0 }}>
+          3 quy tắc cốt lõi: <strong>t - d (➔ /ɪd/)</strong>, <strong>khi sang sông phải chờ thu phí (➔ /t/)</strong> và <strong>các từ còn lại (➔ /d/)</strong>
+        </p>
+      </div>
+
+      {/* ================= KHUNG 1: t - d => /ɪd/ ================= */}
+      <div 
+        className="card" 
+        style={{ 
+          padding: '1.75rem', 
+          borderRadius: '1rem',
+          border: '2px solid rgba(99, 102, 241, 0.4)', 
+          borderLeft: '8px solid #6366f1',
+          marginBottom: '1.5rem',
+          boxShadow: '0 4px 20px rgba(99, 102, 241, 0.08)'
+        }}
+      >
+        {/* Header Khung 1 */}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
+            <span style={{ fontSize: '1.9rem', fontWeight: 900, color: '#6366f1', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
+              t - d
+            </span>
+            <span style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
+              ➔
+            </span>
+            <span style={{ fontSize: '1.9rem', fontWeight: 900, color: '#6366f1', backgroundColor: 'rgba(99, 102, 241, 0.12)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+              /ɪd/
+            </span>
+            <span style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', fontWeight: 600, marginLeft: '0.35rem' }}>
+              (Mẹo nhớ: "Tiền - Đô" hoặc "Trời - Đất")
+            </span>
           </div>
 
-          {/* Nhóm /t/ */}
-          <div style={{ 
-            backgroundColor: 'rgba(14, 165, 233, 0.08)', 
-            border: '2px solid rgba(14, 165, 233, 0.4)', 
-            borderRadius: '0.75rem', 
-            padding: '1.15rem' 
-          }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
-              <span style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0ea5e9' }}>
-                2. Đọc là /t/
-              </span>
-              <span style={{ fontSize: '0.75rem', fontWeight: 700, backgroundColor: '#0ea5e9', color: '#fff', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
-                Âm vô thanh
-              </span>
-            </div>
-            <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-              🔥 "Khi Sang Sông Phải Chờ Thu Phí"
-            </div>
-            <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-              Từ tận cùng là: <strong style={{ color: '#0ea5e9' }}>K - S/X - Sh - P - CH - TH - F/GH</strong><br />
-              Ví dụ: <em>looked</em>, <em>kissed</em>, <em>washed</em>, <em>stopped</em>, <em>watched</em>...
-            </div>
+          <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#6366f1', backgroundColor: 'rgba(99, 102, 241, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+            Khung 1: Âm T & D
+          </span>
+        </div>
+
+        {/* VD Khung 1 */}
+        <div>
+          <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <span style={{ color: '#6366f1' }}>VD:</span>
+            <span style={{ fontSize: '0.9rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
+              (Động từ tận cùng bằng âm <strong>/t/</strong> hoặc <strong>/d/</strong> thêm -ed đọc là /ɪd/)
+            </span>
           </div>
 
-          {/* Nhóm /d/ */}
-          <div style={{ 
-            backgroundColor: 'rgba(16, 185, 129, 0.08)', 
-            border: '2px solid rgba(16, 185, 129, 0.4)', 
-            borderRadius: '0.75rem', 
-            padding: '1.15rem' 
-          }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
-              <span style={{ fontSize: '1.35rem', fontWeight: 800, color: '#10b981' }}>
-                3. Đọc là /d/
-              </span>
-              <span style={{ fontSize: '0.75rem', fontWeight: 700, backgroundColor: '#10b981', color: '#fff', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
-                Còn lại
-              </span>
-            </div>
-            <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-              ✨ Tất cả các từ CÒN LẠI
-            </div>
-            <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
-              Không thuộc nhóm <strong>T, D</strong> và không thuộc nhóm <strong>Khi Sang Sông...</strong><br />
-              Ví dụ: <em>played</em>, <em>cleaned</em>, <em>loved</em>, <em>opened</em>, <em>lived</em>...
-            </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+            {groupID.map(ex => renderWordCard(ex, '#6366f1'))}
           </div>
         </div>
       </div>
 
-      {/* CHI TIẾT BẢNG LÝ THUYẾT & TỪ VÍ DỤ MINH HỌA */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-        
-        {/* 1. KHUNG NHÓM /ɪd/ */}
-        <div className="card" style={{ padding: '1.5rem', borderLeft: '4px solid var(--primary-color)' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div>
-              <h2 style={{ fontSize: '1.3rem', fontWeight: 800, color: 'var(--primary-color)', margin: '0 0 0.25rem 0' }}>
-                1. ĐUÔI -ED PHÁT ÂM LÀ /ɪd/
-              </h2>
-              <div style={{ color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-                Mẹo nhớ: <strong style={{ color: 'var(--text-primary)' }}>"Tiền (T) - Đô (D)"</strong> (hoặc "Trời - Đất")
-              </div>
+      {/* ================= KHUNG 2: khi sang sông phải chờ thu phí => /t/ ================= */}
+      <div 
+        className="card" 
+        style={{ 
+          padding: '1.75rem', 
+          borderRadius: '1rem',
+          border: '2px solid rgba(14, 165, 233, 0.4)', 
+          borderLeft: '8px solid #0ea5e9',
+          marginBottom: '1.5rem',
+          boxShadow: '0 4px 20px rgba(14, 165, 233, 0.08)'
+        }}
+      >
+        {/* Header Khung 2 */}
+        <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
+            <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#0ea5e9', letterSpacing: '0.02em' }}>
+              🔥 Khi sang sông phải chờ thu phí
             </div>
-            <span style={{ fontSize: '0.85rem', fontWeight: 700, color: 'var(--primary-color)', backgroundColor: 'rgba(99, 102, 241, 0.12)', padding: '0.25rem 0.65rem', borderRadius: '0.4rem' }}>
-              2 âm: /t/ và /d/
+            <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+              Khung 2: Âm Vô Thanh
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '0.65rem' }}>
-            {groupID.map((ex, idx) => {
-              const isSpeaking = activeSpeaking === ex.word;
-              return (
-                <div 
-                  key={idx}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.65rem 0.85rem',
-                    borderRadius: '0.5rem',
-                    backgroundColor: 'var(--neutral-bg)',
-                    border: '1px solid var(--border-color)'
-                  }}
-                >
-                  <div>
-                    <strong style={{ fontSize: '1rem', color: 'var(--primary-color)' }}>{ex.word}</strong>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: '0.1rem' }}>
-                      <span style={{ fontFamily: 'monospace', color: 'var(--primary-color)', fontWeight: 600 }}>{ex.ipa}</span>: {ex.meaning}
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => speak(ex.word)}
-                    style={{
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      color: isSpeaking ? 'var(--primary-color)' : 'var(--text-secondary)',
-                      padding: '0.2rem',
-                      display: 'inline-flex',
-                      alignItems: 'center'
-                    }}
-                    title={`Nghe phát âm ${ex.word}`}
-                  >
-                    <Volume2 size={16} />
-                  </button>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* 2. KHUNG NHÓM /t/ */}
-        <div className="card" style={{ padding: '1.5rem', borderLeft: '4px solid #0ea5e9' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div>
-              <h2 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#0ea5e9', margin: '0 0 0.25rem 0' }}>
-                2. ĐUÔI -ED PHÁT ÂM LÀ /t/ (Âm Vô Thanh)
-              </h2>
-              <div style={{ color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-                Mẹo nhớ câu thần chú: <strong style={{ color: '#0ea5e9', fontSize: '1.02rem' }}>"Khi Sang Sông Phải Chờ Thu Phí"</strong>
-              </div>
-            </div>
-            <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.12)', padding: '0.25rem 0.65rem', borderRadius: '0.4rem' }}>
-              7 chữ cái / âm chính
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+            <span style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--text-primary)', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
+              k - s - sh - p - ch - th - f
+            </span>
+            <span style={{ fontSize: '1.45rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
+              ➔
+            </span>
+            <span style={{ fontSize: '1.8rem', fontWeight: 900, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.15)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+              /t/
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1rem' }}>
-            {groupT.map((item, idx) => (
-              <div 
-                key={idx} 
-                style={{ 
-                  backgroundColor: 'var(--neutral-bg)', 
-                  border: '1px solid var(--border-color)', 
-                  borderRadius: '0.65rem', 
-                  padding: '1rem' 
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                    <span style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0ea5e9', backgroundColor: 'rgba(14, 165, 233, 0.15)', padding: '0.15rem 0.55rem', borderRadius: '0.35rem' }}>
-                      {item.letter}
-                    </span>
-                    <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-                      Âm <strong>{item.sound}</strong>
-                    </span>
-                  </div>
-                  <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0284c7' }}>
-                    👉 {item.mnemonic}
-                  </span>
-                </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
-                  {item.examples.map((ex, exIdx) => {
-                    const isSpeaking = activeSpeaking === ex.word;
-                    return (
-                      <div 
-                        key={exIdx}
-                        style={{
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'space-between',
-                          padding: '0.35rem 0.5rem',
-                          borderRadius: '0.4rem',
-                          backgroundColor: idx % 2 === 0 ? 'transparent' : 'rgba(255,255,255,0.02)'
-                        }}
-                      >
-                        <div>
-                          <strong style={{ fontSize: '0.95rem', color: 'var(--text-primary)' }}>{ex.word}</strong>
-                          <span style={{ fontSize: '0.82rem', color: '#0ea5e9', marginLeft: '0.45rem', fontFamily: 'monospace' }}>{ex.ipa}</span>
-                          <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginLeft: '0.45rem' }}>({ex.meaning})</span>
-                        </div>
-
-                        <button
-                          onClick={() => speak(ex.word)}
-                          style={{
-                            background: 'none',
-                            border: 'none',
-                            cursor: 'pointer',
-                            color: isSpeaking ? '#0ea5e9' : 'var(--text-secondary)',
-                            padding: '0.2rem',
-                            display: 'inline-flex',
-                            alignItems: 'center'
-                          }}
-                          title={`Nghe phát âm ${ex.word}`}
-                        >
-                          <Volume2 size={15} />
-                        </button>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
+          {/* Hàng nhãn mẹo ghép câu */}
+          <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+            {[
+              { letter: 'K', word: 'Khi' },
+              { letter: 'S / X', word: 'Sang' },
+              { letter: 'Sh', word: 'Sông' },
+              { letter: 'P', word: 'Phải' },
+              { letter: 'CH', word: 'Chờ' },
+              { letter: 'TH', word: 'Thu' },
+              { letter: 'F / GH / PH', word: 'Phí' }
+            ].map(item => (
+              <span key={item.word} style={{ 
+                display: 'inline-flex', 
+                alignItems: 'center', 
+                gap: '0.35rem', 
+                fontSize: '0.82rem', 
+                padding: '0.25rem 0.6rem', 
+                borderRadius: '0.4rem', 
+                backgroundColor: 'rgba(14, 165, 233, 0.08)',
+                border: '1px solid rgba(14, 165, 233, 0.25)',
+                color: 'var(--text-primary)'
+              }}>
+                <strong style={{ color: '#0ea5e9' }}>{item.letter}</strong>
+                <span style={{ color: 'var(--text-secondary)' }}>➔ {item.word}</span>
+              </span>
             ))}
           </div>
         </div>
 
-        {/* 3. KHUNG NHÓM /d/ */}
-        <div className="card" style={{ padding: '1.5rem', borderLeft: '4px solid #10b981' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div>
-              <h2 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#10b981', margin: '0 0 0.25rem 0' }}>
-                3. ĐUÔI -ED PHÁT ÂM LÀ /d/ (Âm Hữu Thanh & Nguyên Âm)
-              </h2>
-              <div style={{ color: 'var(--text-secondary)', fontSize: '0.92rem' }}>
-                Mẹo nhớ: <strong style={{ color: '#10b981' }}>"Tất cả các từ CÒN LẠI"</strong> (không thuộc nhóm T, D và không thuộc Khi Sang Sông...)
-              </div>
-            </div>
-            <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.25rem 0.65rem', borderRadius: '0.4rem' }}>
-              Trường hợp còn lại
+        {/* VD Khung 2: looked, ... */}
+        <div>
+          <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <span style={{ color: '#0ea5e9' }}>VD:</span>
+            <strong style={{ color: '#0ea5e9' }}>looked, ...</strong>
+            <span style={{ fontSize: '0.88rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
+              (Các từ kết thúc bằng các âm vô thanh trên thêm -ed đọc là /t/)
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '0.65rem' }}>
-            {groupD.map((ex, idx) => {
-              const isSpeaking = activeSpeaking === ex.word;
-              return (
-                <div 
-                  key={idx}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.65rem 0.85rem',
-                    borderRadius: '0.5rem',
-                    backgroundColor: 'var(--neutral-bg)',
-                    border: '1px solid var(--border-color)'
-                  }}
-                >
-                  <div>
-                    <strong style={{ fontSize: '1rem', color: '#10b981' }}>{ex.word}</strong>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: '0.1rem' }}>
-                      <span style={{ fontFamily: 'monospace', color: '#059669', fontWeight: 600 }}>{ex.ipa}</span>: {ex.meaning}
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => speak(ex.word)}
-                    style={{
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      color: isSpeaking ? '#10b981' : 'var(--text-secondary)',
-                      padding: '0.2rem',
-                      display: 'inline-flex',
-                      alignItems: 'center'
-                    }}
-                    title={`Nghe phát âm ${ex.word}`}
-                  >
-                    <Volume2 size={16} />
-                  </button>
-                </div>
-              );
-            })}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+            {groupT.map(ex => renderWordCard(ex, '#0ea5e9'))}
           </div>
         </div>
+      </div>
 
-        {/* 4. NGOẠI LỆ ĐẶC BIỆT */}
-        <div className="card" style={{ padding: '1.5rem', borderLeft: '4px solid #f59e0b' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#f59e0b', fontWeight: 700, fontSize: '0.85rem', marginBottom: '0.2rem' }}>
-                <AlertTriangle size={15} /> LƯU Ý KHI ĐỌC TÀI LIỆU & ĐỀ THI
-              </div>
-              <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)', margin: 0 }}>
-                CÁC TỪ NGOẠI LỆ (Đuôi -ed LUÔN đọc là /ɪd/)
-              </h2>
-              <div style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', marginTop: '0.25rem' }}>
-                Những từ này khi là <strong>tính từ (adj)</strong> thì đuôi -ed luôn phát âm là <strong>/ɪd/</strong>:
-              </div>
-            </div>
-            <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.15)', padding: '0.25rem 0.65rem', borderRadius: '0.4rem' }}>
-              8 từ hay gặp
+      {/* ================= KHUNG 3: liệt kê các từ còn lại => /d/ ================= */}
+      <div 
+        className="card" 
+        style={{ 
+          padding: '1.75rem', 
+          borderRadius: '1rem',
+          border: '2px solid rgba(16, 185, 129, 0.4)', 
+          borderLeft: '8px solid #10b981',
+          marginBottom: '1.5rem',
+          boxShadow: '0 4px 20px rgba(16, 185, 129, 0.08)'
+        }}
+      >
+        {/* Header Khung 3 */}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
+            <span style={{ fontSize: '1.6rem', fontWeight: 900, color: '#10b981' }}>
+              Liệt kê các từ còn lại
+            </span>
+            <span style={{ fontSize: '1.5rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
+              ➔
+            </span>
+            <span style={{ fontSize: '1.9rem', fontWeight: 900, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
+              /d/
+            </span>
+            <span style={{ fontSize: '0.92rem', color: 'var(--text-secondary)', fontWeight: 600, marginLeft: '0.35rem' }}>
+              (Tất cả các nguyên âm và phụ âm hữu thanh còn lại)
             </span>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '0.65rem' }}>
-            {specialExceptions.map((ex, idx) => {
-              const isSpeaking = activeSpeaking === ex.word;
-              return (
-                <div 
-                  key={idx}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    padding: '0.65rem 0.85rem',
-                    borderRadius: '0.5rem',
-                    backgroundColor: 'rgba(245, 158, 11, 0.05)',
-                    border: '1px solid rgba(245, 158, 11, 0.25)'
-                  }}
-                >
-                  <div>
-                    <strong style={{ fontSize: '0.95rem', color: '#f59e0b' }}>{ex.word}</strong>
-                    <div style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', marginTop: '0.1rem' }}>
-                      <span style={{ fontFamily: 'monospace', color: '#d97706', fontWeight: 600 }}>{ex.ipa}</span>: {ex.meaning}
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => speak(ex.word)}
-                    style={{
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      color: isSpeaking ? '#f59e0b' : 'var(--text-secondary)',
-                      padding: '0.2rem',
-                      display: 'inline-flex',
-                      alignItems: 'center'
-                    }}
-                    title={`Nghe phát âm ${ex.word}`}
-                  >
-                    <Volume2 size={16} />
-                  </button>
-                </div>
-              );
-            })}
-          </div>
+          <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#10b981', backgroundColor: 'rgba(16, 185, 129, 0.12)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
+            Khung 3: Trường Hợp Còn Lại
+          </span>
         </div>
 
+        {/* VD Khung 3 */}
+        <div>
+          <div style={{ fontSize: '1.15rem', fontWeight: 900, color: 'var(--text-primary)', marginBottom: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <span style={{ color: '#10b981' }}>VD:</span>
+            <span style={{ fontSize: '0.88rem', fontWeight: 500, color: 'var(--text-secondary)' }}>
+              (played, cleaned, loved, opened, lived, called, learned, smiled...)
+            </span>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+            {groupD.map(ex => renderWordCard(ex, '#10b981'))}
+          </div>
+        </div>
+      </div>
+
+      {/* ================= KHUNG PHỤ: 8 TÍNH TỪ NGOẠI LỆ ĐẶC BIỆT ================= */}
+      <div 
+        className="card" 
+        style={{ 
+          padding: '1.25rem 1.5rem', 
+          borderRadius: '0.85rem',
+          border: '1.5px solid rgba(245, 158, 11, 0.35)', 
+          borderLeft: '6px solid #f59e0b',
+          backgroundColor: 'rgba(245, 158, 11, 0.04)'
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: '#f59e0b', fontWeight: 800, fontSize: '0.95rem' }}>
+            <AlertTriangle size={18} /> LƯU Ý KHI LÀM BÀI: 8 TÍNH TỪ NGOẠI LỆ (LUÔN PHÁT ÂM LÀ /ɪd/)
+          </div>
+          <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.15)', padding: '0.2rem 0.55rem', borderRadius: '0.35rem' }}>
+            Bẫy đề thi
+          </span>
+        </div>
+
+        <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', margin: '0 0 0.85rem 0', lineHeight: 1.5 }}>
+          Những từ dưới đây khi đóng vai trò là <strong>tính từ (adj)</strong> thì đuôi -ed luôn phát âm là <strong>/ɪd/</strong> dù kết thúc bằng bất kỳ âm nào:
+        </p>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: '0.65rem' }}>
+          {specialExceptions.map(ex => renderWordCard(ex, '#f59e0b'))}
+        </div>
       </div>
     </div>
   );
