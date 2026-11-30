@@ -356,10 +356,6 @@ export default function IrregularVerbsTable({ navigate }: Props) {
               {item.label}
             </button>
           ))}
-
-          <span style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginLeft: 'auto' }}>
-            💡 Nhấp vào từng từ <strong>V1, V2, V3</strong> để nghe riêng từng dạng
-          </span>
         </div>
       </div>
 
