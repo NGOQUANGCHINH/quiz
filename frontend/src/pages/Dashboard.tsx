@@ -46,6 +46,7 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
   const [loading, setLoading] = useState(true);
   const [selectedTopicInfo, setSelectedTopicInfo] = useState<QuizSummary | null>(null);
   const [deleteConfirmId, setDeleteConfirmId] = useState<string | null>(null);
+  const deleteConfirmBtnRef = React.useRef<HTMLButtonElement>(null);
   const [internalTab] = useState<'materials' | 'english'>(() => {
     const saved = localStorage.getItem('study_tab_mode');
     return (saved === 'english' || saved === 'materials') ? saved : 'materials';
@@ -66,30 +67,6 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
     }
   };
 
-  useEffect(() => {
-    loadData();
-    const handleProgressUpdate = () => {
-      loadData();
-    };
-    window.addEventListener('progress-updated', handleProgressUpdate);
-    return () => {
-      window.removeEventListener('progress-updated', handleProgressUpdate);
-    };
-  }, []);
-
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        setSelectedTopicInfo(null);
-        setDeleteConfirmId(null);
-      }
-    };
-    if (selectedTopicInfo || deleteConfirmId) {
-      window.addEventListener('keydown', handleKeyDown);
-      return () => window.removeEventListener('keydown', handleKeyDown);
-    }
-  }, [selectedTopicInfo, deleteConfirmId]);
-
   const resumeProgress = (progress: ProgressData) => {
     navigate('taking', { progress });
   };
@@ -101,6 +78,51 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
       loadData();
     }
   };
+
+  useEffect(() => {
+    loadData();
+    const handleProgressUpdate = () => {
+      loadData();
+    };
+    window.addEventListener('progress-updated', handleProgressUpdate);
+    return () => {
+      window.removeEventListener('progress-updated', handleProgressUpdate);
+    };
+  }, []);
+
+  // Tự động focus vào nút Xóa bài khi mở modal xác nhận xóa
+  useEffect(() => {
+    if (deleteConfirmId) {
+      const timer = setTimeout(() => {
+        deleteConfirmBtnRef.current?.focus();
+      }, 50);
+      return () => clearTimeout(timer);
+    }
+  }, [deleteConfirmId]);
+
+  // Lắng nghe phím Enter (xác nhận xóa) và Escape (hủy) toàn cục khi mở modal
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setSelectedTopicInfo(null);
+        setDeleteConfirmId(null);
+      } else if (e.key === 'Enter') {
+        if (deleteConfirmId) {
+          e.preventDefault();
+          confirmDelete();
+        } else if (selectedTopicInfo) {
+          e.preventDefault();
+          setSelectedTopicInfo(null);
+        }
+      }
+    };
+
+    if (selectedTopicInfo || deleteConfirmId) {
+      window.addEventListener('keydown', handleKeyDown);
+      return () => window.removeEventListener('keydown', handleKeyDown);
+    }
+  }, [selectedTopicInfo, deleteConfirmId]);
 
   if (loading) return <div>Đang tải dữ liệu...</div>;
 
@@ -382,10 +404,20 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
             </div>
 
             <div className="modal-footer">
-              <button className="btn btn-neutral" onClick={() => setDeleteConfirmId(null)}>
+              <button 
+                className="btn btn-neutral" 
+                onClick={() => setDeleteConfirmId(null)}
+                title="Hủy thao tác xóa (Esc)"
+              >
                 Hủy
               </button>
-              <button className="btn btn-primary" onClick={confirmDelete}>
+              <button 
+                ref={deleteConfirmBtnRef}
+                className="btn btn-primary" 
+                onClick={confirmDelete}
+                autoFocus
+                title="Xác nhận xóa bài (Enter)"
+              >
                 Xóa bài
               </button>
             </div>
