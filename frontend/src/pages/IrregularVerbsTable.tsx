@@ -4,7 +4,9 @@ import {
   X, 
   Volume2, 
   Filter,
-  Menu
+  Menu,
+  Lightbulb,
+  Command
 } from 'lucide-react';
 import { playGoogleVoice, stopAudio } from '../utils/tts';
 
@@ -262,7 +264,7 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                 }}
                 title="Phím tắt: Command + / để vào tìm kiếm"
               >
-                <span style={{ fontSize: '0.82rem' }}>⌘</span>/
+                <Command size={12} />/
               </kbd>
             </div>
           </div>
@@ -598,10 +600,13 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                             padding: '0.15rem 0.45rem',
                             borderRadius: '0.3rem',
                             marginTop: '0.3rem', 
-                            display: 'inline-block',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '0.3rem',
                             lineHeight: 1.4
                           }}>
-                            💡 {item.pronunciationNote}
+                            <Lightbulb size={12} style={{ flexShrink: 0 }} />
+                            <span>{item.pronunciationNote}</span>
                           </div>
                         )}
                       </td>
@@ -705,8 +710,9 @@ export default function IrregularVerbsTable({ navigate }: Props) {
                 </div>
 
                 {item.pronunciationNote && (
-                  <div className="verb-mobile-note">
-                    💡 {item.pronunciationNote}
+                  <div className="verb-mobile-note" style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                    <Lightbulb size={13} style={{ flexShrink: 0 }} />
+                    <span>{item.pronunciationNote}</span>
                   </div>
                 )}
               </div>

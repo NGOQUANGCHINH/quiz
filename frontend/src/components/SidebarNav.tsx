@@ -13,7 +13,8 @@ import {
   Search,
   Sparkles,
   Clock,
-  X
+  X,
+  Command
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -35,7 +36,7 @@ interface NavItem {
   desc: string;
   icon: any;
   isActive: boolean;
-  badge?: string;
+  badge?: React.ReactNode;
   onClick: () => void;
 }
 
@@ -108,9 +109,9 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
         {
           id: 'irregular-verbs-table',
           label: 'Tra cứu động từ BQT',
-          desc: 'Bảng tra cứu 100 từ có thanh tìm kiếm (⌘/)',
+          desc: 'Bảng tra cứu 100 từ có thanh tìm kiếm (Cmd/Ctrl + /)',
           icon: Search,
-          badge: '⌘/',
+          badge: <span style={{ display: 'inline-flex', alignItems: 'center', gap: '1px' }}><Command size={10} />/</span>,
           isActive: currentPage === 'irregular-verbs',
           onClick: () => handleItemClick(() => {
             onNavigate('irregular-verbs');

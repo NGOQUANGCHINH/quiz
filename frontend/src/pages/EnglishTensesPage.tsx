@@ -1,15 +1,21 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { 
   Search, 
+  SearchX,
   Volume2, 
   BookOpen, 
   AlertCircle,
   ArrowLeft,
   ArrowRight,
   Sparkles,
-  Layers,
   SlidersHorizontal,
-  X
+  X,
+  Zap,
+  Target,
+  KeyRound,
+  Sigma,
+  Pin,
+  Circle
 } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
@@ -150,7 +156,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "used to",
       ],
       adverbsGuide: {
-        title: "📌 Phân biệt cấu trúc Used to:",
+        title: "Phân biệt cấu trúc Used to:",
         items: [
           { word: "used to + V0", meaning: "hồi trước đã từng (I used to cook every morning.)" },
           { word: "be (am/is/are) + used to + V-ing/N", meaning: "đã quen với (I am used to eating out.)" },
@@ -402,7 +408,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "always (phàn nàn)",
       ],
       adverbsGuide: {
-        title: "📌 So sánh nhanh Present Simple vs Present Continuous:",
+        title: "So sánh nhanh Present Simple vs Present Continuous:",
         items: [
           { word: "Present Simple (4 ý)", meaning: "fact (sự thật) • routine (thói quen) • time table (lịch trình) • permanent (cố định)" },
           { word: "Present Continuous (5 ý)", meaning: "happening (đang diễn ra) • temporary (tạm thời) • plan (kế hoạch) • upsetting (khó chịu) • trend (khuynh hướng)" },
@@ -468,7 +474,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "the first / last time",
       ],
       adverbsGuide: {
-        title: "📌 Phân biệt nhanh các từ khóa dễ nhầm:",
+        title: "Phân biệt nhanh các từ khóa dễ nhầm:",
         items: [
           { word: "so far = up to now", meaning: "cho tới bây giờ (How have you been so far?)" },
           { word: "since + mốc thời gian", meaning: "since I was 3 years old" },
@@ -838,7 +844,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
                 </span>
               </h2>
               <div className="setup-header-badge tense-header-badge" style={{ gap: '0.55rem' }}>
-                <span style={{ color: tableColor, fontWeight: 700 }}>● {tableTitle}</span>
+                <span style={{ color: tableColor, fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                  <Circle size={8} fill={tableColor} color={tableColor} /> {tableTitle}
+                </span>
                 <span>•</span>
                 <span style={{ color: 'var(--text-primary)', fontWeight: 600 }}>
                   {currentTense.type === 'simple' ? 'Dạng Đơn' : currentTense.type === 'continuous' ? 'Tiếp diễn' : currentTense.type === 'perfect' ? 'Hoàn thành' : 'HT Tiếp diễn'}
@@ -1116,8 +1124,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
                   flexDirection: 'column',
                   gap: '0.5rem'
                 }}>
-                  <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.03em' }}>
-                    ⚡ So sánh nhanh sắc thái
+                  <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.03em', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                    <Zap size={14} color={tableColor} />
+                    <span>So sánh nhanh sắc thái</span>
                   </div>
                   <div className="tense-usage-signals-grid" style={{ gap: '0.5rem' }}>
                     {currentTense.comparisons.map((cmp, cIdx) => (
@@ -1136,8 +1145,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       >
                         <div style={{ minWidth: 0 }}>
                           <div style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--text-primary)' }}>{cmp.en}</div>
-                          <div style={{ fontSize: '0.78rem', color: cIdx === 0 ? tableColor : 'var(--text-secondary)', fontWeight: cIdx === 0 ? 700 : 500 }}>
-                            ➔ {cmp.vi}{cmp.tense ? ` (${cmp.tense})` : ''}
+                          <div style={{ fontSize: '0.78rem', color: cIdx === 0 ? tableColor : 'var(--text-secondary)', fontWeight: cIdx === 0 ? 700 : 500, display: 'flex', alignItems: 'center', gap: '0.3rem', marginTop: '0.1rem' }}>
+                            <ArrowRight size={12} style={{ flexShrink: 0 }} />
+                            <span>{cmp.vi}{cmp.tense ? ` (${cmp.tense})` : ''}</span>
                           </div>
                         </div>
                         <button
@@ -1185,7 +1195,8 @@ export default function EnglishTensesPage({ navigate }: Props) {
                   gap: '0.65rem'
                 }}>
                   <div style={{ fontSize: '0.9rem', fontWeight: 700, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '0.45rem', borderBottom: '1px dashed var(--border-color)', paddingBottom: '0.5rem' }}>
-                    <span>🎯 Các trường hợp sử dụng chính</span>
+                    <Target size={16} color={tableColor} />
+                    <span>Các trường hợp sử dụng chính</span>
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
                     {currentTense.usages.map((u, i) => (
@@ -1223,7 +1234,8 @@ export default function EnglishTensesPage({ navigate }: Props) {
                   gap: '0.65rem'
                 }}>
                   <div style={{ fontSize: '0.9rem', fontWeight: 700, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '0.45rem', borderBottom: '1px dashed var(--border-color)', paddingBottom: '0.5rem' }}>
-                    <span>🔑 Từ khóa nhận biết (Signal Words)</span>
+                    <KeyRound size={16} color={tableColor} />
+                    <span>Từ khóa nhận biết (Signal Words)</span>
                     <span style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontWeight: 500 }}>
                       ({currentTense.signals.length} từ khóa)
                     </span>
@@ -1259,8 +1271,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       flexDirection: 'column',
                       gap: '0.5rem'
                     }}>
-                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-primary)' }}>
-                        {currentTense.adverbsGuide.title || '📌 Trạng từ chỉ tần suất (TTCTS):'}
+                      <div style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                        <Pin size={14} color={tableColor} style={{ flexShrink: 0 }} />
+                        <span>{currentTense.adverbsGuide.title || 'Trạng từ chỉ tần suất (TTCTS):'}</span>
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', fontSize: '0.81rem' }}>
                         {currentTense.adverbsGuide.items.map((adv, aIdx) => (
@@ -1336,8 +1349,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       <div style={{ fontSize: '0.98rem', fontWeight: 700, color: 'var(--text-primary)' }}>
                         {ex.en}
                       </div>
-                      <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
-                        ➔ {ex.vi}
+                      <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                        <ArrowRight size={13} style={{ flexShrink: 0 }} />
+                        <span>{ex.vi}</span>
                       </div>
                     </div>
 
@@ -1376,15 +1390,15 @@ export default function EnglishTensesPage({ navigate }: Props) {
               <span className="summary-label">Tóm tắt:</span>
               <div className="summary-tags-group">
                 <div className="summary-tag">
-                  <span style={{ color: tableColor }}>●</span>
+                  <Circle size={8} fill={tableColor} color={tableColor} />
                   <span>{currentTense.nameVi}</span>
                 </div>
                 <div className="summary-tag">
-                  <span>📐</span>
+                  <Sigma size={14} color="var(--primary-color)" />
                   <code style={{ fontWeight: 700, color: 'var(--primary-color)' }}>{currentTense.shortFormula}</code>
                 </div>
                 <div className="summary-tag">
-                  <span>🔑</span>
+                  <KeyRound size={13} color="var(--primary-color)" />
                   <span>{currentTense.signals.length} dấu hiệu</span>
                 </div>
               </div>
@@ -1517,10 +1531,20 @@ export default function EnglishTensesPage({ navigate }: Props) {
                       ? '#fff' 
                       : item.type === 'formula' ? 'var(--primary-color)' : 'var(--text-primary)',
                     transition: 'all 0.15s ease',
-                    cursor: 'pointer'
+                    cursor: 'pointer',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem'
                   }}
                 >
-                  {item.type === 'formula' ? '📐' : item.type === 'all' ? '⚡' : '🔑'} {item.label}
+                  {item.type === 'formula' ? (
+                    <Sigma size={13} />
+                  ) : item.type === 'all' ? (
+                    <Zap size={13} />
+                  ) : (
+                    <KeyRound size={13} />
+                  )}
+                  <span>{item.label}</span>
                 </button>
               );
             })}
@@ -1548,7 +1572,9 @@ export default function EnglishTensesPage({ navigate }: Props) {
       {/* Trường hợp không tìm thấy thì nào */}
       {searchQuery.trim() && totalMatches === 0 && (
         <div className="card" style={{ textAlign: 'center', padding: '3.5rem 1.5rem' }}>
-          <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>🔍</div>
+          <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '0.75rem', color: 'var(--text-secondary)' }}>
+            <SearchX size={42} />
+          </div>
           <h3 style={{ fontSize: '1.25rem', fontWeight: 800, margin: '0 0 0.5rem 0', color: 'var(--text-primary)' }}>
             Không tìm thấy thì nào khớp với "{searchQuery}"
           </h3>
@@ -1691,10 +1717,10 @@ export default function EnglishTensesPage({ navigate }: Props) {
                             gap: '0.35rem',
                             flexWrap: 'wrap'
                           }}>
-                            {matchInfo.type === 'signal' && <>🔑 Khớp dấu hiệu: "{matchInfo.text}"</>}
-                            {matchInfo.type === 'formula' && <>📐 Khớp công thức: <code>{matchInfo.text}</code></>}
-                            {matchInfo.type === 'name' && <>✨ Khớp tên thì</>}
-                            {matchInfo.type === 'usage' && <>🎯 Khớp cách dùng: {matchInfo.text.slice(0, 40)}...</>}
+                            {matchInfo.type === 'signal' && <><KeyRound size={13} style={{ flexShrink: 0 }} /><span>Khớp dấu hiệu: "{matchInfo.text}"</span></>}
+                            {matchInfo.type === 'formula' && <><Sigma size={13} style={{ flexShrink: 0 }} /><span>Khớp công thức: <code>{matchInfo.text}</code></span></>}
+                            {matchInfo.type === 'name' && <><Sparkles size={13} style={{ flexShrink: 0 }} /><span>Khớp tên thì</span></>}
+                            {matchInfo.type === 'usage' && <><Target size={13} style={{ flexShrink: 0 }} /><span>Khớp cách dùng: {matchInfo.text.slice(0, 40)}...</span></>}
                           </div>
                         )}
 

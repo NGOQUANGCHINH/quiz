@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import type {  ProgressData, Question  } from '../types';
 import { api } from '../utils/api';
-import { Bookmark, ChevronLeft, ChevronRight, Send, AlertTriangle, ArrowLeft, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2 } from 'lucide-react';
+import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, AlertTriangle, ArrowLeft, ArrowRight, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2, Timer } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, stopAudio } from '../utils/tts';
@@ -379,9 +379,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
               {timeLeft !== null && (
                 <div 
                   className="quiz-timer-display" 
-                  style={{ color: timeLeft < 60 ? 'var(--wrong-color)' : 'inherit' }}
+                  style={{ color: timeLeft < 60 ? 'var(--wrong-color)' : 'inherit', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}
                 >
-                  ⏱ {formatTime(timeLeft)}
+                  <Timer size={15} /> {formatTime(timeLeft)}
                 </div>
               )}
               <button 
@@ -424,7 +424,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                 title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
               >
                 <ArrowLeftRight size={15} /> 
-                <span>Đảo câu: {currentEffectiveDirection === 'vi-en' ? 'Việt ➔ Anh' : 'Anh ➔ Việt'}</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                  Đảo câu: {currentEffectiveDirection === 'vi-en' ? <>Việt <ArrowRight size={12} /> Anh</> : <>Anh <ArrowRight size={12} /> Việt</>}
+                </span>
               </button>
             )}
             {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
@@ -486,8 +488,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                       </div>
                     )}
                     {currentQuestion.pronunciationNote && (
-                      <div style={{ fontSize: '0.82rem', color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.12)', padding: '0.2rem 0.65rem', borderRadius: '0.35rem', marginTop: '0.15rem' }}>
-                        💡 {currentQuestion.pronunciationNote}
+                      <div style={{ fontSize: '0.82rem', color: '#f59e0b', backgroundColor: 'rgba(245, 158, 11, 0.12)', padding: '0.25rem 0.65rem', borderRadius: '0.35rem', marginTop: '0.15rem', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                        <Lightbulb size={13} style={{ flexShrink: 0 }} />
+                        <span>{currentQuestion.pronunciationNote}</span>
                       </div>
                     )}
                   </div>
@@ -676,10 +679,14 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                         {progress.config.mode === 'practice' && hasAnswered && (
                           <>
                             {isActuallyCorrect && (
-                              <div style={{ fontWeight: 'bold', color: 'var(--correct-color)' }}>✓ Đúng</div>
+                              <div style={{ fontWeight: 'bold', color: 'var(--correct-color)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem', flexShrink: 0 }}>
+                                <Check size={16} strokeWidth={2.5} /> Đúng
+                              </div>
                             )}
                             {isSelected && !isActuallyCorrect && (
-                              <div style={{ fontWeight: 'bold', color: 'var(--wrong-color)' }}>✗ Sai</div>
+                              <div style={{ fontWeight: 'bold', color: 'var(--wrong-color)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem', flexShrink: 0 }}>
+                                <X size={16} strokeWidth={2.5} /> Sai
+                              </div>
                             )}
                           </>
                         )}
@@ -729,7 +736,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
           onClick={() => setShowQuestionList(!showQuestionList)}
         >
           <h3 style={{ margin: 0 }}>Danh sách câu</h3>
-          <div style={{ color: 'var(--text-secondary)' }}>{showQuestionList ? '▲' : '▼'}</div>
+          <div style={{ color: 'var(--text-secondary)', display: 'inline-flex', alignItems: 'center' }}>
+            {showQuestionList ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+          </div>
         </div>
 
         {showQuestionList && (

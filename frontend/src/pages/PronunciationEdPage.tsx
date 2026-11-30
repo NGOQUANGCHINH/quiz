@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Volume2, BookOpen, AlertTriangle, Sparkles } from 'lucide-react';
+import { Volume2, BookOpen, AlertTriangle, Sparkles, Flame, ArrowRight } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
 interface Props {
@@ -223,7 +223,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
           Quy tắc phát âm đuôi -ed
         </h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', margin: 0 }}>
-          3 quy tắc cốt lõi: <strong>t - d (➔ /ɪd/)</strong>, <strong>khi sang sông phải chờ thu phí (➔ /t/)</strong> và <strong>các từ còn lại (➔ /d/)</strong>
+          3 quy tắc cốt lõi: <strong>t - d (/ɪd/)</strong>, <strong>khi sang sông phải chờ thu phí (/t/)</strong> và <strong>các từ còn lại (/d/)</strong>
         </p>
       </div>
 
@@ -245,8 +245,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
             <span className="ed-phonetic-lg" style={{ fontSize: '1.9rem', fontWeight: 900, color: 'var(--ed-id)', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
               t - d
             </span>
-            <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
-              ➔
+            <span style={{ display: 'inline-flex', alignItems: 'center', color: 'var(--text-secondary)' }}>
+              <ArrowRight size={22} />
             </span>
             <span className="ed-phonetic-badge" style={{ fontSize: '1.9rem', fontWeight: 900, color: 'var(--ed-id)', backgroundColor: 'var(--ed-id-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /ɪd/
@@ -291,8 +291,9 @@ export default function PronunciationEdPage({ navigate }: Props) {
         {/* Header Khung 2 */}
         <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
-            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-t)', letterSpacing: '0.02em' }}>
-              🔥 Khi sang sông phải chờ thu phí
+            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-t)', letterSpacing: '0.02em', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              <Flame size={22} />
+              <span>Khi sang sông phải chờ thu phí</span>
             </div>
             <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ed-t)', backgroundColor: 'var(--ed-t-bg)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
               Khung 2: Âm Vô Thanh
@@ -303,8 +304,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
             <span className="ed-phonetic-list" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--text-primary)', fontFamily: 'monospace', letterSpacing: '0.04em' }}>
               k - s - sh - p - ch - th - f
             </span>
-            <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
-              ➔
+            <span style={{ display: 'inline-flex', alignItems: 'center', color: 'var(--text-secondary)' }}>
+              <ArrowRight size={22} />
             </span>
             <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ed-t)', backgroundColor: 'var(--ed-t-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /t/
@@ -334,7 +335,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
                 color: 'var(--text-primary)'
               }}>
                 <strong style={{ color: 'var(--ed-t)' }}>{item.letter}</strong>
-                <span style={{ color: 'var(--text-secondary)' }}>➔ {item.word}</span>
+                <ArrowRight size={12} color="var(--text-secondary)" />
+                <span style={{ color: 'var(--text-secondary)' }}>{item.word}</span>
               </span>
             ))}
           </div>
@@ -371,8 +373,9 @@ export default function PronunciationEdPage({ navigate }: Props) {
         {/* Header Khung 3 */}
         <div style={{ marginBottom: '1.15rem', paddingBottom: '0.85rem', borderBottom: '1px solid var(--border-color)' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem' }}>
-            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-d)', letterSpacing: '0.02em' }}>
-              ✨ Liệt kê các âm & từ còn lại
+            <div className="ed-rule-heading" style={{ fontSize: '1.45rem', fontWeight: 900, color: 'var(--ed-d)', letterSpacing: '0.02em', display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              <Sparkles size={22} />
+              <span>Liệt kê các âm & từ còn lại</span>
             </div>
             <span style={{ fontSize: '0.82rem', fontWeight: 700, color: 'var(--ed-d)', backgroundColor: 'var(--ed-d-bg)', padding: '0.3rem 0.75rem', borderRadius: '0.4rem' }}>
               Khung 3: Âm Hữu Thanh & Nguyên Âm
@@ -384,8 +387,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
             <span className="ed-phonetic-list" style={{ fontSize: '1.35rem', fontWeight: 900, color: 'var(--text-primary)', fontFamily: 'monospace', letterSpacing: '0.03em' }}>
               b - g - v - z - dʒ - m - n - l - r - ð & các nguyên âm
             </span>
-            <span style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-secondary)' }}>
-              ➔
+            <span style={{ display: 'inline-flex', alignItems: 'center', color: 'var(--text-secondary)' }}>
+              <ArrowRight size={22} />
             </span>
             <span className="ed-phonetic-badge" style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ed-d)', backgroundColor: 'var(--ed-d-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /d/
@@ -419,7 +422,8 @@ export default function PronunciationEdPage({ navigate }: Props) {
                 color: 'var(--text-primary)'
               }}>
                 <strong style={{ color: 'var(--ed-d)' }}>{item.letter}</strong>
-                <span style={{ color: 'var(--text-secondary)', fontFamily: 'monospace' }}>➔ {item.sound}</span>
+                <ArrowRight size={12} color="var(--text-secondary)" />
+                <span style={{ color: 'var(--text-secondary)', fontFamily: 'monospace' }}>{item.sound}</span>
               </span>
             ))}
           </div>

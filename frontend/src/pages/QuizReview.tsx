@@ -150,11 +150,6 @@ export default function QuizReview({ progress, navigate }: Props) {
                 })}
               </div>
 
-              {/* Similarity Suggestion Feature - Simple Mock Implementation */}
-              {/* This feature would require NLP or a similarity matching logic on backend. For now, it's a structural placeholder or simple text check. */}
-              {/* <div style={{ marginTop: '1.5rem', padding: '1rem', backgroundColor: 'var(--primary-light)', borderRadius: '0.5rem', color: 'var(--primary-color)' }}>
-                💡 <strong>Gợi ý ghi nhớ:</strong> Câu này hay nhầm lẫn với...
-              </div> */}
             </div>
           );
         })}

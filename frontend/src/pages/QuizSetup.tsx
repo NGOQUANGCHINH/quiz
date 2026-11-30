@@ -17,7 +17,8 @@ import {
   Sparkles, 
   SlidersHorizontal,
   Infinity as InfinityIcon,
-  ArrowLeftRight
+  ArrowLeftRight,
+  ArrowRight
 } from 'lucide-react';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 
@@ -456,7 +457,7 @@ export default function QuizSetup({ quizId, navigate }: Props) {
                             localStorage.setItem('quiz_vocab_direction', 'en-vi');
                           }}
                         >
-                          Anh ➔ Việt
+                          Anh <ArrowRight size={13} /> Việt
                         </button>
                         <button
                           type="button"
@@ -467,7 +468,7 @@ export default function QuizSetup({ quizId, navigate }: Props) {
                             localStorage.setItem('quiz_vocab_direction', 'vi-en');
                           }}
                         >
-                          Việt ➔ Anh
+                          Việt <ArrowRight size={13} /> Anh
                         </button>
                         <button
                           type="button"
@@ -503,10 +504,10 @@ export default function QuizSetup({ quizId, navigate }: Props) {
               {isEnglishQuiz && (
                 <div className="summary-tag">
                   <ArrowLeftRight size={14} color="var(--primary-color)" />
-                  <span>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
                     {config.vocabDirection === 'vi-en' 
-                      ? 'Việt ➔ Anh' 
-                      : (config.vocabDirection === 'mixed' ? 'Đảo ngẫu nhiên' : 'Anh ➔ Việt')}
+                      ? <>Việt <ArrowRight size={12} /> Anh</> 
+                      : (config.vocabDirection === 'mixed' ? 'Đảo ngẫu nhiên' : <>Anh <ArrowRight size={12} /> Việt</>)}
                   </span>
                 </div>
               )}

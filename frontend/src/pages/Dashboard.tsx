@@ -253,7 +253,7 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                         <button 
                           className="btn btn-outline" 
                           style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
-                          title="Tra cứu bảng 100 động từ bất quy tắc (⌘/)"
+                          title="Tra cứu bảng 100 động từ bất quy tắc (Cmd/Ctrl + /)"
                           onClick={() => navigate('irregular-verbs')}
                         >
                           <Search size={16} />
