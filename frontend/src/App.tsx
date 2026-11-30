@@ -5,6 +5,7 @@ import QuizSetup from './pages/QuizSetup';
 import QuizTaking from './pages/QuizTaking';
 import QuizResult from './pages/QuizResult';
 import QuizReview from './pages/QuizReview';
+import IrregularVerbsTable from './pages/IrregularVerbsTable';
 import type {  ProgressData  } from './types';
 import { Menu, Moon, Sun, RotateCcw } from 'lucide-react';
 
@@ -173,6 +174,7 @@ function App() {
           {currentPage === 'taking' && progressData && <QuizTaking progress={progressData} navigate={navigate} />}
           {currentPage === 'result' && progressData && <QuizResult progress={progressData} navigate={navigate} />}
           {currentPage === 'review' && progressData && <QuizReview progress={progressData} navigate={navigate} />}
+          {currentPage === 'irregular-verbs' && <IrregularVerbsTable navigate={navigate} />}
         </main>
       </div>
     </div>

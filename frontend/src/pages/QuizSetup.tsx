@@ -442,23 +442,45 @@ export default function QuizSetup({ quizId, navigate }: Props) {
 
                   {/* Đảo chiều câu hỏi từ vựng (cho đề tiếng Anh) */}
                   {isEnglishQuiz && (
-                    <div 
-                      className={`setup-col-option-item ${config.vocabDirection === 'vi-en' ? 'active' : ''}`}
-                      onClick={() => {
-                        const nextDir = config.vocabDirection === 'vi-en' ? 'en-vi' : 'vi-en';
-                        setConfig({ ...config, vocabDirection: nextDir });
-                        localStorage.setItem('quiz_vocab_direction', nextDir);
-                      }}
-                      title="Đảo chiều câu hỏi: Mặc định Hỏi tiếng Anh, bấm để đổi sang Hỏi tiếng Việt"
-                    >
-                      <div className="setup-option-checkbox">
-                        {config.vocabDirection === 'vi-en' && <Check size={14} color="#ffffff" strokeWidth={3} />}
+                    <div style={{ marginTop: '0.75rem', paddingTop: '0.75rem', borderTop: '1px dashed var(--border-color)' }}>
+                      <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                        <ArrowLeftRight size={14} color="var(--primary-color)" /> Chiều câu hỏi & Đảo câu:
                       </div>
-                      <div className="setup-col-option-label">
-                        <ArrowLeftRight size={17} color={config.vocabDirection === 'vi-en' ? 'var(--primary-color)' : 'var(--text-secondary)'} />
-                        <span>
-                          {config.vocabDirection === 'vi-en' ? 'Hỏi: Việt ➔ Đáp: Anh' : 'Hỏi: Anh ➔ Đáp: Việt'}
-                        </span>
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '0.5rem' }}>
+                        <button
+                          type="button"
+                          className={`btn ${config.vocabDirection === 'en-vi' ? 'btn-primary' : 'btn-neutral'}`}
+                          style={{ padding: '0.5rem 0.6rem', fontSize: '0.82rem', justifyContent: 'center', textAlign: 'center' }}
+                          onClick={() => {
+                            setConfig({ ...config, vocabDirection: 'en-vi' });
+                            localStorage.setItem('quiz_vocab_direction', 'en-vi');
+                          }}
+                        >
+                          Anh ➔ Việt
+                        </button>
+                        <button
+                          type="button"
+                          className={`btn ${config.vocabDirection === 'vi-en' ? 'btn-primary' : 'btn-neutral'}`}
+                          style={{ padding: '0.5rem 0.6rem', fontSize: '0.82rem', justifyContent: 'center', textAlign: 'center' }}
+                          onClick={() => {
+                            setConfig({ ...config, vocabDirection: 'vi-en' });
+                            localStorage.setItem('quiz_vocab_direction', 'vi-en');
+                          }}
+                        >
+                          Việt ➔ Anh
+                        </button>
+                        <button
+                          type="button"
+                          className={`btn ${config.vocabDirection === 'mixed' ? 'btn-primary' : 'btn-neutral'}`}
+                          style={{ padding: '0.5rem 0.6rem', fontSize: '0.82rem', justifyContent: 'center', textAlign: 'center' }}
+                          onClick={() => {
+                            setConfig({ ...config, vocabDirection: 'mixed' });
+                            localStorage.setItem('quiz_vocab_direction', 'mixed');
+                          }}
+                          title="Xen kẽ câu hỏi Anh-Việt và Việt-Anh"
+                        >
+                          Đảo ngẫu nhiên
+                        </button>
                       </div>
                     </div>
                   )}
@@ -481,7 +503,11 @@ export default function QuizSetup({ quizId, navigate }: Props) {
               {isEnglishQuiz && (
                 <div className="summary-tag">
                   <ArrowLeftRight size={14} color="var(--primary-color)" />
-                  <span>{config.vocabDirection === 'vi-en' ? 'Việt ➔ Anh' : 'Anh ➔ Việt'}</span>
+                  <span>
+                    {config.vocabDirection === 'vi-en' 
+                      ? 'Việt ➔ Anh' 
+                      : (config.vocabDirection === 'mixed' ? 'Đảo ngẫu nhiên' : 'Anh ➔ Việt')}
+                  </span>
                 </div>
               )}
               <div className="summary-tag">

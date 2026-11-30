@@ -9,7 +9,8 @@ import {
   Sun, 
   Home, 
   Menu,
-  Languages
+  Languages,
+  Search
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -94,6 +95,16 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           onClick: () => handleItemClick(() => {
             onTabChange('english');
             onNavigate('setup', { quizId: 'english-irregular-verbs' });
+          })
+        },
+        {
+          id: 'irregular-verbs-table',
+          label: 'Tra cứu động từ BQT',
+          desc: 'Bảng tra cứu 100 từ có thanh tìm kiếm',
+          icon: Search,
+          isActive: currentPage === 'irregular-verbs',
+          onClick: () => handleItemClick(() => {
+            onNavigate('irregular-verbs');
           })
         }
       ]

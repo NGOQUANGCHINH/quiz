@@ -59,7 +59,7 @@ async function main() {
     const v2 = parts[2];
     const v3 = parts[3];
     const meaning = parts.slice(4).join(' ');
-    const term = `${v1} (${v2} - ${v3})`;
+    const term = `${v1} - ${v2} - ${v3}`;
     return { stt, v1, v2, v3, meaning, term };
   });
 

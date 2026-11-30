@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import type {  ProgressData, Question  } from '../types';
 import { api } from '../utils/api';
-import { Bookmark, ChevronLeft, ChevronRight, Send, AlertTriangle, ArrowLeft, RefreshCw, Lightbulb, X, RotateCcw, Check } from 'lucide-react';
+import { Bookmark, ChevronLeft, ChevronRight, Send, AlertTriangle, ArrowLeft, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 
@@ -86,21 +86,42 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
   // Detect English vocab question
   const isEnglishVocab = !!(currentQuestion.term && currentQuestion.definition);
 
-  // Vocabulary direction configured in QuizSetup: 'en-vi' (default) or 'vi-en'
-  const vocabDirection: 'en-vi' | 'vi-en' = 
+  // Vocabulary direction configured in QuizSetup: 'en-vi' (default), 'vi-en', or 'mixed'
+  const baseVocabDirection: 'en-vi' | 'vi-en' | 'mixed' = 
     progress.vocabDirection || 
     progress.config.vocabDirection || 
-    (localStorage.getItem('quiz_vocab_direction') as 'en-vi' | 'vi-en') || 
+    (localStorage.getItem('quiz_vocab_direction') as 'en-vi' | 'vi-en' | 'mixed') || 
     'en-vi';
 
+  // Per-question direction overrides when user clicks "Đảo chiều"
+  const [directionOverrides, setDirectionOverrides] = useState<Record<string, 'en-vi' | 'vi-en'>>({});
+
+  const currentEffectiveDirection: 'en-vi' | 'vi-en' = 
+    directionOverrides[currentQuestion.id] || 
+    (baseVocabDirection === 'mixed'
+      ? (currentQIndex % 2 === 0 ? 'vi-en' : 'en-vi')
+      : baseVocabDirection);
+
   // Determine active choices and correct answer based on current direction
-  const isViToEn = isEnglishVocab && vocabDirection === 'vi-en';
+  const isViToEn = isEnglishVocab && currentEffectiveDirection === 'vi-en';
   const activeAnswers = (isViToEn && currentQuestion.enAnswers && currentQuestion.enAnswers.length > 0)
     ? currentQuestion.enAnswers
     : currentQuestion.answers;
   const activeCorrectId = isViToEn
     ? (currentQuestion.correctEnAnswerId || currentQuestion.correctAnswerId)
     : currentQuestion.correctAnswerId;
+
+  const handleToggleQuestionDirection = () => {
+    const nextDir: 'en-vi' | 'vi-en' = currentEffectiveDirection === 'vi-en' ? 'en-vi' : 'vi-en';
+    setDirectionOverrides(prev => ({
+      ...prev,
+      [currentQuestion.id]: nextDir
+    }));
+    // Xóa đáp án câu này nếu đã chọn để người dùng làm lại theo chiều mới
+    if (progress.answers[currentQuestion.id]) {
+      handleClearAnswer();
+    }
+  };
 
   // Keep live refs for synchronous flush on exit or unmount
   const progressRef = useRef(progress);
@@ -389,6 +410,16 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                 <RotateCcw size={15} /> <span>Làm lại câu</span>
               </button>
             )}
+            {isEnglishVocab && (
+              <button 
+                className="quiz-tool-btn" 
+                onClick={handleToggleQuestionDirection} 
+                title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
+              >
+                <ArrowLeftRight size={15} /> 
+                <span>Đảo câu: {currentEffectiveDirection === 'vi-en' ? 'Việt ➔ Anh' : 'Anh ➔ Việt'}</span>
+              </button>
+            )}
             {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
           </div>
         </div>
@@ -421,13 +452,13 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
               {/* Prompt label */}
               <div className="quizlet-prompt-header">
                 <span className="quizlet-label">
-                  {vocabDirection === 'en-vi' ? 'Thuật ngữ Tiếng Anh' : 'Định nghĩa Tiếng Việt'}
+                  {currentEffectiveDirection === 'en-vi' ? 'Thuật ngữ Tiếng Anh' : 'Định nghĩa Tiếng Việt'}
                 </span>
               </div>
 
               {/* Centre box: English Term + IPA or Vietnamese Definition */}
               <div className="quizlet-center-box">
-                {vocabDirection === 'en-vi' ? (
+                {currentEffectiveDirection === 'en-vi' ? (
                   /* Question: English Word + IPA */
                   <div className="quizlet-term-text">
                     {currentQuestion.term}
@@ -445,7 +476,7 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
 
               {/* Answer label */}
               <div className="quizlet-section-label">
-                {vocabDirection === 'en-vi' ? 'Chọn định nghĩa tiếng Việt đúng' : 'Chọn từ tiếng Anh đúng'}
+                {currentEffectiveDirection === 'en-vi' ? 'Chọn định nghĩa tiếng Việt đúng' : 'Chọn từ tiếng Anh đúng'}
               </div>
 
               {/* 2-column answer grid */}

@@ -44,7 +44,7 @@ export interface ProgressData {
   config: QuizConfig;
   questions: Question[]; // Need to store selected/shuffled questions
   timeLeftSeconds?: number | null;
-  vocabDirection?: 'en-vi' | 'vi-en';
+  vocabDirection?: 'en-vi' | 'vi-en' | 'mixed';
 }
 
 export interface QuizConfig {
@@ -56,7 +56,7 @@ export interface QuizConfig {
   timeLimitMinutes: number | null; // null means no limit
   mode: 'exam' | 'practice';
   autoNextQuestion?: boolean;
-  vocabDirection?: 'en-vi' | 'vi-en';
+  vocabDirection?: 'en-vi' | 'vi-en' | 'mixed';
 }
 
 export interface QuizResult {
