@@ -27,7 +27,7 @@ export default function PronunciationEdPage({ navigate }: Props) {
     );
   };
 
-  // 1. NHÓM /ɪd/: T - D (Mẹo: "Tiền - Đô")
+  // 1. NHÓM /ɪd/: T - D
   const groupID: ExampleWord[] = [
     { base: 'want', word: 'wanted', ipa: '/ˈwɒntɪd/', meaning: 'đã muốn' },
     { base: 'need', word: 'needed', ipa: '/ˈniːdɪd/', meaning: 'đã cần' },
@@ -250,9 +250,6 @@ export default function PronunciationEdPage({ navigate }: Props) {
             </span>
             <span className="ed-phonetic-badge" style={{ fontSize: '1.9rem', fontWeight: 900, color: 'var(--ed-id)', backgroundColor: 'var(--ed-id-bg)', padding: '0.2rem 0.95rem', borderRadius: '0.55rem', fontFamily: 'monospace' }}>
               /ɪd/
-            </span>
-            <span style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', fontWeight: 600 }}>
-              (Mẹo nhớ: "Tiền - Đô" hoặc "Trời - Đất")
             </span>
           </div>
 

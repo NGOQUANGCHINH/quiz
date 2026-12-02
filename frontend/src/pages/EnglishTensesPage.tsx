@@ -110,12 +110,12 @@ export default function EnglishTensesPage({ navigate }: Props) {
         affirmative: "S + V2/ed   (Động từ có quy tắc thêm -ed | Bất quy tắc tra cột V2)",
         negative: "S + didn't + V0",
         question: "(Wh) + Did + S + V0 ?",
-        beFormula: "S + was / were + ...   (I/He/She/It + was | You/We/They + were | wasn't / weren't)",
+        beFormula: "S + was / were + ...   (wasn't / weren't)",
       },
       formulaGroups: [
         {
           title: "1. To be (was / were)",
-          affirmative: "S + was / were + ...   (I/He/She/It + was | You/We/They + were)",
+          affirmative: "S + was / were + ...",
           negative: "S + was / were + not + ...   (wasn't / weren't)",
           question: "(Wh) + Was / Were + S + ... ?",
           examples: [
@@ -149,11 +149,22 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       signals: [
         "yesterday",
-        "ago (2 years ago)",
-        "last (last night / week / year)",
-        "in + năm quá khứ (in 1995)",
+        "the day before yesterday",
+        "ago (2 years ago / a week ago)",
+        "last night",
+        "last week",
+        "last month",
+        "last year",
+        "last summer",
+        "in + năm quá khứ (in 1995 / in 2020)",
+        "in the past",
+        "this morning (đã qua)",
+        "just now",
+        "earlier",
+        "that day",
         "when I was young / a child / a kid",
         "used to",
+        "once (đã từng)",
       ],
       adverbsGuide: {
         title: "Phân biệt cấu trúc Used to:",
@@ -196,11 +207,19 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Hai hay nhiều hành động diễn ra song song cùng lúc trong quá khứ (thường đi với While).",
       ],
       signals: [
+        "at + giờ + thời gian quá khứ (at 8 PM last night)",
         "at this time yesterday",
-        "at 8 PM last night",
+        "at this time last week / last year",
+        "at that time",
+        "at that moment",
         "while",
         "when",
-        "as",
+        "as / just as",
+        "all day yesterday",
+        "all night",
+        "from ... to ... yesterday",
+        "between ... and ... last night",
+        "during + thời gian quá khứ",
       ],
       examples: [
         {
@@ -236,12 +255,21 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Hành động xảy ra và hoàn tất TRƯỚC một mốc thời gian cụ thể trong quá khứ.",
       ],
       signals: [
-        "before",
-        "after",
-        "by the time",
+        "before + QKĐ",
+        "after + QKHT",
+        "by the time + QKĐ",
+        "by + mốc quá khứ (by 2020 / by yesterday)",
+        "by the end of + quá khứ",
         "prior to",
         "as soon as",
-        "until then",
+        "until then / till then",
+        "up to then",
+        "already (trong quá khứ)",
+        "just (trong quá khứ)",
+        "never / ever (trước mốc quá khứ)",
+        "when",
+        "no sooner ... than",
+        "hardly / scarcely ... when",
       ],
       examples: [
         {
@@ -272,10 +300,16 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Nhấn mạnh tính LIÊN TỤC kéo dài của một hành động bắt đầu và diễn ra liên tục trước một hành động khác trong quá khứ.",
       ],
       signals: [
+        "for + khoảng thời gian (trước mốc QK)",
+        "since + mốc quá khứ",
+        "by the time + QKĐ",
+        "before + QKĐ / mốc quá khứ",
         "until then",
-        "by the time",
-        "prior to that",
-        "for + khoảng thời gian",
+        "prior to that time",
+        "all day / all night / all week (trong QK)",
+        "the whole day / morning (trong QK)",
+        "how long (trong quá khứ)",
+        "continuously / non-stop",
       ],
       examples: [
         {
@@ -339,13 +373,24 @@ export default function EnglishTensesPage({ navigate }: Props) {
       signals: [
         "always",
         "usually",
-        "often / normally",
-        "sometimes / occasionally",
-        "rarely / hardly ever / seldom",
+        "often",
+        "normally",
+        "frequently",
+        "regularly",
+        "generally",
+        "sometimes",
+        "occasionally",
+        "rarely",
+        "seldom",
+        "hardly ever",
         "never",
-        "every day",
-        "once / twice a week",
-        "on Saturdays",
+        "every day / week / month / year",
+        "every morning / evening",
+        "once / twice / 3 times a day / week",
+        "daily / weekly / monthly",
+        "on Mondays / on Saturdays / on weekends",
+        "in the morning / afternoon / evening",
+        "whenever",
       ],
       adverbsGuide: {
         rule: "Trạng từ chỉ tần suất đứng SAU to be, đứng TRƯỚC động từ thường.",
@@ -399,13 +444,26 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       signals: [
         "now",
-        "at present",
+        "right now",
         "at the moment",
-        "Be careful!",
+        "at present",
+        "at this time",
+        "currently",
+        "presently",
+        "for the time being",
+        "today",
+        "tonight (kế hoạch)",
+        "nowadays",
+        "these days",
+        "this week / this month / this year",
         "Look!",
         "Listen!",
-        "today / nowadays",
-        "always (phàn nàn)",
+        "Be careful!",
+        "Be quiet!",
+        "Keep silent!",
+        "Watch out!",
+        "Hurry up!",
+        "always / continually / constantly (phàn nàn)",
       ],
       adverbsGuide: {
         title: "So sánh nhanh Present Simple vs Present Continuous:",
@@ -462,16 +520,25 @@ export default function EnglishTensesPage({ navigate }: Props) {
       signals: [
         "so far",
         "up to now",
-        "yet (cuối câu)",
-        "already (giữa câu)",
+        "up to the present",
+        "until now / till now",
         "since + mốc thời gian",
+        "since then",
         "for + khoảng thời gian",
         "just",
+        "already (giữa câu)",
+        "yet (cuối câu)",
         "ever",
         "never",
-        "once / twice / ... times",
-        "the most / the best",
-        "the first / last time",
+        "recently",
+        "lately",
+        "before (đứng cuối câu)",
+        "once / twice / several times / many times",
+        "this is the first / second / last time",
+        "so sánh nhất (the most / the best)",
+        "in the past / over the last + khoảng thời gian",
+        "during the past few years",
+        "how long",
       ],
       adverbsGuide: {
         title: "Phân biệt nhanh các từ khóa dễ nhầm:",
@@ -517,11 +584,17 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Hành động vừa mới chấm dứt nhưng để lại hệ quả rõ ràng nhìn thấy được ở hiện tại.",
       ],
       signals: [
-        "all day",
-        "all morning",
-        "for + khoảng thời gian",
+        "all day / all day long",
+        "all morning / afternoon / evening",
+        "all week / all month / all year",
+        "the whole day / morning",
+        "for + khoảng thời gian (for 2 hours)",
         "since + mốc thời gian",
         "how long",
+        "recently / lately",
+        "continuously",
+        "non-stop",
+        "so far (nhấn mạnh liên tục)",
       ],
       examples: [
         {
@@ -556,13 +629,24 @@ export default function EnglishTensesPage({ navigate }: Props) {
       ],
       signals: [
         "tomorrow",
-        "next week",
-        "next month",
+        "tonight",
+        "soon",
+        "next day / week / month / year",
+        "in + khoảng thời gian (in 2 days / in 5 minutes)",
         "in the future",
-        "someday",
+        "someday / one day",
         "I think",
         "I believe",
+        "I hope",
+        "I expect",
+        "I suppose",
+        "I promise",
+        "I'm sure / I'm afraid",
         "probably",
+        "perhaps",
+        "maybe",
+        "possibly",
+        "certainly / definitely",
       ],
       examples: [
         {
@@ -598,9 +682,17 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Hành động đang diễn ra trong tương lai thì một hành động khác xen vào (hành động xen vào chia Hiện tại đơn).",
       ],
       signals: [
+        "at + giờ + thời gian tương lai (at 9 AM tomorrow)",
         "at this time tomorrow",
-        "at 9 AM next Sunday",
-        "this time next week",
+        "at this time next week / next month / next year",
+        "at that time tomorrow",
+        "at this moment tomorrow",
+        "this time next week / next Sunday",
+        "all day tomorrow",
+        "from ... to ... tomorrow",
+        "between ... and ... tomorrow",
+        "when + HTĐ (HĐ xen vào tương lai)",
+        "in the future + mốc cụ thể",
       ],
       examples: [
         {
@@ -631,10 +723,14 @@ export default function EnglishTensesPage({ navigate }: Props) {
         "Hành động sẽ hoàn tất TRƯỚC một hành động khác trong tương lai (hành động sau chia Hiện tại đơn).",
       ],
       signals: [
-        "by the time",
-        "by next month",
-        "by 2030",
-        "before + thời gian tương lai",
+        "by + mốc tương lai (by 2030 / by tomorrow / by next month)",
+        "by the time + HTĐ",
+        "by the end of + tương lai (by the end of this year)",
+        "by then",
+        "before + mốc tương lai",
+        "before + HTĐ",
+        "until / till + mốc tương lai",
+        "within + khoảng thời gian",
       ],
       examples: [
         {
@@ -663,7 +759,16 @@ export default function EnglishTensesPage({ navigate }: Props) {
       usages: [
         "Nhấn mạnh tính LIÊN TỤC của một hành động kéo dài đến một thời điểm xác định trong tương lai.",
       ],
-      signals: ["by the time", "by next year", "for + khoảng thời gian"],
+      signals: [
+        "by + mốc tương lai + for + khoảng thời gian",
+        "by the time + HTĐ + for ...",
+        "by next month / next year",
+        "by the end of + tương lai",
+        "by then",
+        "before + mốc tương lai",
+        "for + khoảng thời gian (nhấn mạnh liên tục)",
+        "all day / all week (đến mốc tương lai)",
+      ],
       examples: [
         {
           en: "By next year, she will have been teaching here for 15 years.",
@@ -921,29 +1026,23 @@ export default function EnglishTensesPage({ navigate }: Props) {
 
               {currentTense.formulaGroups ? (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-                  <div className="tense-usage-signals-grid">
+                  <div className="tense-formula-groups-grid">
                     {currentTense.formulaGroups.map((group, gIdx) => (
-                      <div
-                        key={gIdx}
-                        style={{
-                          background: 'var(--neutral-bg)',
-                          borderRadius: '0.75rem',
-                          padding: '1rem 1.1rem',
-                          border: '1px solid var(--border-color)',
-                          display: 'flex',
-                          flexDirection: 'column',
-                          gap: '0.55rem'
-                        }}
-                      >
-                        <div style={{ fontSize: '0.92rem', fontWeight: 800, color: tableColor, paddingBottom: '0.45rem', borderBottom: '1px dashed var(--border-color)' }}>
+                      <div key={gIdx} className="tense-formula-group-card">
+                        <div className="tense-formula-group-title" style={{ color: tableColor }}>
                           {group.title}
                         </div>
 
-                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(16, 185, 129, 0.08)', border: '1px solid rgba(16, 185, 129, 0.32)' }}>
-                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#10b981', marginRight: '0.45rem' }}>(+)</span>
-                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                            {group.affirmative.split('(')[0].trim()}
-                          </code>
+                        <div
+                          className="tense-formula-row-box"
+                          style={{ backgroundColor: 'rgba(16, 185, 129, 0.08)', border: '1px solid rgba(16, 185, 129, 0.32)' }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem', flexWrap: 'wrap' }}>
+                            <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#10b981', flexShrink: 0 }}>(+)</span>
+                            <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                              {group.affirmative.split('(')[0].trim()}
+                            </code>
+                          </div>
                           {group.affirmative.includes('(') && (
                             <div style={{ fontSize: '0.78rem', color: '#10b981', marginTop: '0.18rem', fontStyle: 'italic' }}>
                               ({group.affirmative.split('(').slice(1).join('(')}
@@ -951,11 +1050,16 @@ export default function EnglishTensesPage({ navigate }: Props) {
                           )}
                         </div>
 
-                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.32)' }}>
-                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#ef4444', marginRight: '0.45rem' }}>(-)</span>
-                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                            {group.negative.split('   (')[0].trim()}
-                          </code>
+                        <div
+                          className="tense-formula-row-box"
+                          style={{ backgroundColor: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.32)' }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem', flexWrap: 'wrap' }}>
+                            <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#ef4444', flexShrink: 0 }}>(-)</span>
+                            <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                              {group.negative.split('   (')[0].trim()}
+                            </code>
+                          </div>
                           {group.negative.includes('   (') && (
                             <div style={{ fontSize: '0.78rem', color: '#ef4444', marginTop: '0.18rem', fontStyle: 'italic' }}>
                               ({group.negative.split('   (').slice(1).join('   (')}
@@ -963,17 +1067,22 @@ export default function EnglishTensesPage({ navigate }: Props) {
                           )}
                         </div>
 
-                        <div style={{ padding: '0.55rem 0.75rem', borderRadius: '0.5rem', backgroundColor: 'rgba(59, 130, 246, 0.08)', border: '1px solid rgba(59, 130, 246, 0.32)' }}>
-                          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#3b82f6', marginRight: '0.45rem' }}>(?)</span>
-                          <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
-                            {group.question}
-                          </code>
+                        <div
+                          className="tense-formula-row-box"
+                          style={{ backgroundColor: 'rgba(59, 130, 246, 0.08)', border: '1px solid rgba(59, 130, 246, 0.32)' }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem', flexWrap: 'wrap' }}>
+                            <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#3b82f6', flexShrink: 0 }}>(?)</span>
+                            <code style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--text-primary)', fontFamily: 'monospace' }}>
+                              {group.question}
+                            </code>
+                          </div>
                         </div>
 
-                        {group.examples && group.examples.length > 0 && (
-                          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', marginTop: '0.25rem', paddingTop: '0.5rem', borderTop: '1px dashed var(--border-color)' }}>
+                        {group.examples && group.examples.length > 0 ? (
+                          <div className="tense-formula-group-examples">
                             {group.examples.map((ex, eIdx) => (
-                              <div key={eIdx} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', fontSize: '0.84rem' }}>
+                              <div key={eIdx} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', fontSize: '0.84rem', minHeight: '30px' }}>
                                 <div style={{ minWidth: 0 }}>
                                   <strong style={{ color: ex.tag === '(+)' ? '#10b981' : ex.tag === '(-)' ? '#ef4444' : '#3b82f6', marginRight: '0.35rem' }}>{ex.tag}</strong>
                                   <strong style={{ color: 'var(--text-primary)' }}>{ex.en}</strong>{' '}
@@ -1001,7 +1110,7 @@ export default function EnglishTensesPage({ navigate }: Props) {
                               </div>
                             ))}
                           </div>
-                        )}
+                        ) : <div />}
                       </div>
                     ))}
                   </div>
@@ -1217,7 +1326,20 @@ export default function EnglishTensesPage({ navigate }: Props) {
                         }}>
                           {i + 1}
                         </span>
-                        <span>{u}</span>
+                        {(() => {
+                          const idx = u.indexOf('— VD:');
+                          if (idx === -1) return <span>{u}</span>;
+                          const desc = u.slice(0, idx).trim();
+                          const examples = u.slice(idx + 5).split(/\s+\/\s+/).map(s => s.trim()).filter(Boolean);
+                          return (
+                            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
+                              <span style={{ fontWeight: 600 }}>{desc}</span>
+                              {examples.map((ex, j) => (
+                                <span key={j} style={{ color: 'var(--text-secondary)', fontStyle: 'italic' }}>VD: {ex}</span>
+                              ))}
+                            </div>
+                          );
+                        })()}
                       </div>
                     ))}
                   </div>

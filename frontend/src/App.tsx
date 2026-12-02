@@ -8,6 +8,8 @@ import QuizReview from './pages/QuizReview';
 import IrregularVerbsTable from './pages/IrregularVerbsTable';
 import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
+import GrammarTopicPage from './pages/GrammarTopicPage';
+import PrepositionsPage from './pages/PrepositionsPage';
 import type { ProgressData } from './types';
 import { Menu, Moon, Sun, Search } from 'lucide-react';
 
@@ -176,6 +178,14 @@ function App() {
         return '12 Thì Tiếng Anh';
       case 'irregular-verbs':
         return 'Động từ BQT';
+      case 'this-that':
+        return 'This / That / These / Those';
+      case 'prepositions':
+        return 'Giới từ';
+      case 'countable':
+        return 'Đếm được & Không đếm được';
+      case 'a-an':
+        return 'Mạo từ A / An';
       case 'ed-rules':
         return 'Quy tắc đuôi -ed';
       case 'setup':
@@ -273,6 +283,10 @@ function App() {
           {currentPage === 'review' && progressData && <QuizReview progress={progressData} navigate={navigate} />}
           {currentPage === 'irregular-verbs' && <IrregularVerbsTable navigate={navigate} />}
           {currentPage === 'ed-rules' && <PronunciationEdPage navigate={navigate} />}
+          {currentPage === 'this-that' && <GrammarTopicPage topic="this-that" navigate={navigate} />}
+          {currentPage === 'prepositions' && <PrepositionsPage navigate={navigate} />}
+          {currentPage === 'countable' && <GrammarTopicPage topic="countable" navigate={navigate} />}
+          {currentPage === 'a-an' && <GrammarTopicPage topic="a-an" navigate={navigate} />}
           {currentPage === 'tenses' && <EnglishTensesPage navigate={navigate} />}
         </main>
 

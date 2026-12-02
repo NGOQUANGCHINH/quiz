@@ -1944,6 +1944,58 @@ h1, h2, h3, h4 {
   gap: 1rem;
 }
 
+.tense-formula-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1rem;
+  row-gap: 0.6rem;
+}
+
+.tense-formula-group-card {
+  background: var(--neutral-bg);
+  border-radius: 0.75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+@supports (grid-template-rows: subgrid) {
+  .tense-formula-group-card {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    align-items: stretch;
+  }
+}
+
+.tense-formula-group-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px dashed var(--border-color);
+  display: flex;
+  align-items: center;
+}
+
+.tense-formula-row-box {
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 54px;
+}
+
+.tense-formula-group-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border-color);
+}
+
 .ed-words-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -2495,6 +2547,22 @@ h1, h2, h3, h4 {
   .tense-usage-signals-grid {
     grid-template-columns: 1fr !important;
     gap: 0.85rem !important;
+  }
+
+  .tense-formula-groups-grid {
+    grid-template-columns: 1fr !important;
+    row-gap: 0.85rem !important;
+  }
+
+  .tense-formula-group-card {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-row: auto !important;
+    gap: 0.55rem !important;
+  }
+
+  .tense-formula-row-box {
+    min-height: auto !important;
   }
 
   .tense-footer-actions {

@@ -75,7 +75,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
       id: 'menu',
       label: 'Thêm',
       icon: Menu,
-      isActive: isSidebarOpen || currentPage === 'ed-rules' || currentPage === 'import',
+      isActive: isSidebarOpen || ['ed-rules','this-that','prepositions','countable','a-an'].includes(currentPage) || currentPage === 'import',
       onClick: () => {
         onToggleMenu();
       },

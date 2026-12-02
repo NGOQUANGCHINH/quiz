@@ -14,7 +14,11 @@ import {
   Sparkles,
   Clock,
   X,
-  Command
+  Command,
+  MapPin,
+  Layers,
+  Hash,
+  Type
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -135,6 +139,46 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           isActive: currentPage === 'tenses',
           onClick: () => handleItemClick(() => {
             onNavigate('tenses');
+          })
+        }
+        ,{
+          id: 'this-that',
+          label: 'This / That / These / Those',
+          desc: 'Chỉ định gần – xa, số ít – số nhiều',
+          icon: Type,
+          isActive: currentPage === 'this-that',
+          onClick: () => handleItemClick(() => {
+            onNavigate('this-that');
+          })
+        }
+        ,{
+          id: 'prepositions',
+          label: 'Giới từ trong Tiếng Anh',
+          desc: 'Thời gian, nơi chốn, chuyển động & giới từ đi kèm',
+          icon: MapPin,
+          isActive: currentPage === 'prepositions',
+          onClick: () => handleItemClick(() => {
+            onNavigate('prepositions');
+          })
+        }
+        ,{
+          id: 'countable',
+          label: 'Đếm được & Không đếm được',
+          desc: 'Countable / Uncountable, much – many',
+          icon: Layers,
+          isActive: currentPage === 'countable',
+          onClick: () => handleItemClick(() => {
+            onNavigate('countable');
+          })
+        }
+        ,{
+          id: 'a-an',
+          label: 'Mạo từ A / An',
+          desc: 'Cách chọn a hay an theo âm đầu',
+          icon: Hash,
+          isActive: currentPage === 'a-an',
+          onClick: () => handleItemClick(() => {
+            onNavigate('a-an');
           })
         }
       ]
