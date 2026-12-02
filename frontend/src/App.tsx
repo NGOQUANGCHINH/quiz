@@ -13,7 +13,7 @@ import PrepositionsPage from './pages/PrepositionsPage';
 import type { ProgressData } from './types';
 import { Menu, Moon, Sun, Search } from 'lucide-react';
 
-import SidebarNav from './components/SidebarNav';
+import TopNav from './components/TopNav';
 import MobileBottomNav from './components/MobileBottomNav';
 
 function App() {
@@ -27,28 +27,16 @@ function App() {
     const saved = localStorage.getItem('study_tab_mode');
     return (saved === 'english' || saved === 'materials') ? saved : 'materials';
   });
-  const [isSidebarExpanded, setIsSidebarExpanded] = useState<boolean>(() => {
-    if (typeof window !== 'undefined' && window.innerWidth <= 1023) {
-      return false;
-    }
-    const saved = localStorage.getItem('sidebar_expanded');
-    return saved === 'true';
-  });
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState<boolean>(false);
 
-  const toggleSidebar = () => {
-    setIsSidebarExpanded(prev => {
-      const next = !prev;
-      if (window.innerWidth > 1023) {
-        localStorage.setItem('sidebar_expanded', String(next));
-      }
-      return next;
-    });
+  const toggleMobileMenu = () => {
+    setIsMobileMenuOpen(prev => !prev);
   };
 
   // Khóa cuộn nền khi mở menu ngăn kéo trên điện thoại / máy tính bảng
   useEffect(() => {
     const syncLock = () => {
-      if (window.innerWidth <= 1023 && isSidebarExpanded) {
+      if (window.innerWidth <= 1023 && isMobileMenuOpen) {
         document.body.style.overflow = 'hidden';
       } else {
         document.body.style.overflow = '';
@@ -60,7 +48,7 @@ function App() {
       document.body.style.overflow = '';
       window.removeEventListener('resize', syncLock);
     };
-  }, [isSidebarExpanded]);
+  }, [isMobileMenuOpen]);
 
   const handleTabChange = (tab: 'materials' | 'english') => {
     setActiveTab(tab);
@@ -206,15 +194,14 @@ function App() {
   const showMobileBottomNav = currentPage !== 'taking';
 
   return (
-    <div className={`app ${isSidebarExpanded ? 'sidebar-expanded' : 'sidebar-collapsed'} ${currentPage === 'setup' ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
-      {/* Thân ứng dụng chứa Sidebar Mega Nav chiếm 100vh và nội dung chính */}
+    <div className={`app top-nav-layout ${currentPage === 'setup' ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
+      {/* Thân ứng dụng với thanh điều hướng ngang phía trên */}
       <div className="app-layout">
-        <SidebarNav 
-          isExpanded={isSidebarExpanded} 
-          onToggleExpand={toggleSidebar}
+        <TopNav
+          isMobileMenuOpen={isMobileMenuOpen}
+          onToggleMobileMenu={toggleMobileMenu}
           currentPage={currentPage}
           activeTab={activeTab}
-          hasProgress={hasSavedProgress}
           selectedQuizId={selectedQuizId}
           onNavigate={navigate}
           onTabChange={handleTabChange}
@@ -222,13 +209,13 @@ function App() {
           onToggleTheme={toggleTheme}
         />
 
-        {/* Mobile Top Header (only visible on mobile <= 768px) */}
+        {/* Mobile Top Header (only visible on mobile <= 1023px) */}
         <header className="mobile-header">
           <div className="mobile-header-left">
             <button 
               type="button"
               className="mobile-hamburger-btn"
-              onClick={toggleSidebar}
+              onClick={toggleMobileMenu}
               aria-label="Mở menu điều hướng"
             >
               <Menu size={20} />
@@ -295,10 +282,10 @@ function App() {
           <MobileBottomNav
             currentPage={currentPage}
             activeTab={activeTab}
-            isSidebarOpen={isSidebarExpanded}
+            isSidebarOpen={isMobileMenuOpen}
             onNavigate={navigate}
             onTabChange={handleTabChange}
-            onToggleMenu={toggleSidebar}
+            onToggleMenu={toggleMobileMenu}
           />
         )}
       </div>
