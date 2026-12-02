@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import {
   BookOpen,
   GraduationCap,
@@ -55,15 +55,37 @@ export const TopNav: React.FC<TopNavProps> = ({
 }) => {
   const [openDropdown, setOpenDropdown] = useState<'grammar' | null>(null);
   const dropdownRef = useRef<HTMLDivElement | null>(null);
+  const hoverTimerRef = useRef<number | null>(null);
+
+  const clearHoverTimer = useCallback(() => {
+    if (hoverTimerRef.current !== null) {
+      window.clearTimeout(hoverTimerRef.current);
+      hoverTimerRef.current = null;
+    }
+  }, []);
+
+  const handleDropdownEnter = useCallback(() => {
+    clearHoverTimer();
+    setOpenDropdown('grammar');
+  }, [clearHoverTimer]);
+
+  const handleDropdownLeave = useCallback(() => {
+    clearHoverTimer();
+    hoverTimerRef.current = window.setTimeout(() => {
+      setOpenDropdown(null);
+    }, 140);
+  }, [clearHoverTimer]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        clearHoverTimer();
         setOpenDropdown(null);
       }
     };
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        clearHoverTimer();
         setOpenDropdown(null);
         if (isMobileMenuOpen) onToggleMobileMenu();
       }
@@ -71,10 +93,11 @@ export const TopNav: React.FC<TopNavProps> = ({
     document.addEventListener('mousedown', handleClickOutside);
     document.addEventListener('keydown', handleKeyDown);
     return () => {
+      clearHoverTimer();
       document.removeEventListener('mousedown', handleClickOutside);
       document.removeEventListener('keydown', handleKeyDown);
     };
-  }, [isMobileMenuOpen, onToggleMobileMenu]);
+  }, [isMobileMenuOpen, onToggleMobileMenu, clearHoverTimer]);
 
   const closeMenus = () => {
     setOpenDropdown(null);
@@ -229,7 +252,7 @@ export const TopNav: React.FC<TopNavProps> = ({
         {
           id: 'm-quiz',
           label: 'Ôn tập Quiz',
-          desc: 'Luyện đề trắc nghiệm lập trình & thi thử',
+          desc: 'Luyện đề trắc nghiệm & thi thử',
           icon: BookOpen,
           isActive: currentPage === 'dashboard' && activeTab === 'materials',
           onClick: () =>
@@ -334,7 +357,6 @@ export const TopNav: React.FC<TopNavProps> = ({
             }
             title="Quiz Local - Về trang chủ"
           >
-            <span className="top-nav-brand-dot" aria-hidden="true" />
             <span className="top-nav-brand-title">Quiz Local</span>
           </button>
 
@@ -357,11 +379,19 @@ export const TopNav: React.FC<TopNavProps> = ({
             })}
 
             {/* Menu thả xuống cho các chủ đề Ngữ pháp & Công cụ */}
-            <div className="top-nav-dropdown-wrap" ref={dropdownRef}>
+            <div
+              className="top-nav-dropdown-wrap"
+              ref={dropdownRef}
+              onMouseEnter={handleDropdownEnter}
+              onMouseLeave={handleDropdownLeave}
+            >
               <button
                 type="button"
                 className={`top-nav-item ${isGrammarDropdownActive || openDropdown === 'grammar' ? 'active' : ''}`}
-                onClick={() => setOpenDropdown(prev => (prev === 'grammar' ? null : 'grammar'))}
+                onClick={() => {
+                  clearHoverTimer();
+                  setOpenDropdown(prev => (prev === 'grammar' ? null : 'grammar'));
+                }}
                 aria-expanded={openDropdown === 'grammar'}
                 aria-haspopup="menu"
               >
@@ -437,12 +467,13 @@ export const TopNav: React.FC<TopNavProps> = ({
 
             <button
               type="button"
-              className="top-nav-icon-btn"
+              className="top-nav-update-btn"
               onClick={handleUpdate}
-              title="Đồng bộ & làm mới hệ thống"
-              aria-label="Đồng bộ & làm mới hệ thống"
+              title="Đồng bộ & cập nhật dữ liệu mới nhất"
+              aria-label="Update dữ liệu"
             >
-              <RefreshCw size={16} />
+              <RefreshCw size={15} />
+              <span>Update</span>
             </button>
 
             <button

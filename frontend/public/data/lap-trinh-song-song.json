@@ -1,0 +1,5777 @@
+{
+  "id": "lap-trinh-song-song",
+  "title": "Lập trình & Xử lý song song",
+  "category": "materials",
+  "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (158 câu lý thuyết/code + 70 câu hình vẽ)",
+  "questions": [
+    {
+      "id": "ltss-q-001",
+      "stt": 1,
+      "nhan": "Câu 1",
+      "question": "Mô hình nào trong mô hình dưới đây không phải là mô hình máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-001-a",
+          "text": "SISD"
+        },
+        {
+          "id": "ltss-q-001-b",
+          "text": "SIMD"
+        },
+        {
+          "id": "ltss-q-001-c",
+          "text": "MISD"
+        },
+        {
+          "id": "ltss-q-001-d",
+          "text": "MIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-001-a"
+    },
+    {
+      "id": "ltss-q-002",
+      "stt": 2,
+      "nhan": "Câu 2",
+      "question": "Mô hình nào trong mô hình dưới đây là mô hình máy tính song song thực sự?",
+      "answers": [
+        {
+          "id": "ltss-q-002-a",
+          "text": "SISD"
+        },
+        {
+          "id": "ltss-q-002-b",
+          "text": "SIMD"
+        },
+        {
+          "id": "ltss-q-002-c",
+          "text": "MISD"
+        },
+        {
+          "id": "ltss-q-002-d",
+          "text": "MIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-002-d"
+    },
+    {
+      "id": "ltss-q-003",
+      "stt": 3,
+      "nhan": "Câu 3",
+      "question": "Mô hình Multiple Instruction, Single Data là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-003-a",
+          "text": "Là mô hình giống như máy tuần tự"
+        },
+        {
+          "id": "ltss-q-003-b",
+          "text": "Là mô hình song song thực sự"
+        },
+        {
+          "id": "ltss-q-003-c",
+          "text": "Là mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-003-d",
+          "text": "Là mô hình song song hóa về mặt dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-003-c"
+    },
+    {
+      "id": "ltss-q-004",
+      "stt": 4,
+      "nhan": "Câu 4",
+      "question": "Mô hình Single Instruction, Multiple Data là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-004-a",
+          "text": "Là mô hình giống như máy tuần tự"
+        },
+        {
+          "id": "ltss-q-004-b",
+          "text": "Là mô hình song song thực sự"
+        },
+        {
+          "id": "ltss-q-004-c",
+          "text": "Là mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-004-d",
+          "text": "Là mô hình song song hóa về mặt dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-004-d"
+    },
+    {
+      "id": "ltss-q-005",
+      "stt": 5,
+      "nhan": "Câu 5",
+      "question": "Mô hình máy tính song song MIMD viết tắt của từ gì?",
+      "answers": [
+        {
+          "id": "ltss-q-005-a",
+          "text": "Memory Input Memory Data"
+        },
+        {
+          "id": "ltss-q-005-b",
+          "text": "Multiple Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-005-c",
+          "text": "Memory Instruction, Memory Data"
+        },
+        {
+          "id": "ltss-q-005-d",
+          "text": "Memory Instruction, Memory Diagram"
+        }
+      ],
+      "correctAnswerId": "ltss-q-005-b"
+    },
+    {
+      "id": "ltss-q-006",
+      "stt": 6,
+      "nhan": "Câu 6",
+      "question": "Mô hình máy tính song song SIMD viết tắt của từ gì?",
+      "answers": [
+        {
+          "id": "ltss-q-006-a",
+          "text": "System Input Memory Data"
+        },
+        {
+          "id": "ltss-q-006-b",
+          "text": "System Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-006-c",
+          "text": "Single Instruction, Memory Data"
+        },
+        {
+          "id": "ltss-q-006-d",
+          "text": "Single Instruction, Multiple Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-006-d"
+    },
+    {
+      "id": "ltss-q-007",
+      "stt": 7,
+      "nhan": "Câu 7",
+      "question": "Mô hình Single Instruction, Multiple Data nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-007-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-007-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-007-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-007-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-007-c"
+    },
+    {
+      "id": "ltss-q-008",
+      "stt": 8,
+      "nhan": "Câu 8",
+      "question": "Mô hình Multiple Instruction, Multiple Data nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-008-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-008-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-008-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-008-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-008-d"
+    },
+    {
+      "id": "ltss-q-009",
+      "stt": 9,
+      "nhan": "Câu 9",
+      "question": "Mô hình Multiple Instruction, Single Data nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-009-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-009-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-009-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-009-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-009-b"
+    },
+    {
+      "id": "ltss-q-010",
+      "stt": 10,
+      "nhan": "Câu 10",
+      "question": "Bài toán nào không thể thực hiện được giải thuật song hóa?",
+      "answers": [
+        {
+          "id": "ltss-q-010-a",
+          "text": "Nhân ma trận với ma trận"
+        },
+        {
+          "id": "ltss-q-010-b",
+          "text": "Nhân ma trận với véc tơ"
+        },
+        {
+          "id": "ltss-q-010-c",
+          "text": "Fibonaci"
+        },
+        {
+          "id": "ltss-q-010-d",
+          "text": "Tìm số nguyên tố nhỏ hơn N"
+        }
+      ],
+      "correctAnswerId": "ltss-q-010-c"
+    },
+    {
+      "id": "ltss-q-011",
+      "stt": 11,
+      "nhan": "Câu 11",
+      "question": "Trình tự bài toán song song hóa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-011-a",
+          "text": "Xác định rõ vấn đề, phân hoạch, truyền thông, gom kết, ánh xạ"
+        },
+        {
+          "id": "ltss-q-011-b",
+          "text": "Phân hoạch, xác định rõ vấn đề, truyền thông, gom kết, ánh xạ"
+        },
+        {
+          "id": "ltss-q-011-c",
+          "text": "ánh xạ, gom kết, xác định rõ vấn đề, phân hoạch, truyền thông"
+        },
+        {
+          "id": "ltss-q-011-d",
+          "text": "Xác định rõ vấn đề, truyền thông, gom kết, ánh xạ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-011-a"
+    },
+    {
+      "id": "ltss-q-012",
+      "stt": 12,
+      "nhan": "Câu 12",
+      "question": "Mô hình SISD (Single Instruction, Single Data) nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-012-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-012-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-012-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-012-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-012-a"
+    },
+    {
+      "id": "ltss-q-013",
+      "stt": 13,
+      "nhan": "Câu 13",
+      "question": "Xử lý song song là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-013-a",
+          "text": "Xử lý song song là quá trình xử lý gồm nhiều tiến trình được kích hoạt đồng thời và cùng tham gia giải quyết nhiều vấn đề."
+        },
+        {
+          "id": "ltss-q-013-b",
+          "text": "Xử lý song song là quá trình xử lý gồm nhiều tiến trình được kích hoạt đồng thời và cùng tham gia giải quyết một vấn đề."
+        },
+        {
+          "id": "ltss-q-013-c",
+          "text": "Xử lý song song là quá trình xử lý gồm 1 tiến trình được kích hoạt giải quyết một vấn đề."
+        },
+        {
+          "id": "ltss-q-013-d",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu."
+        }
+      ],
+      "correctAnswerId": "ltss-q-013-b"
+    },
+    {
+      "id": "ltss-q-014",
+      "stt": 14,
+      "nhan": "Câu 14",
+      "question": "Vì sao phải xử lý song song?",
+      "answers": [
+        {
+          "id": "ltss-q-014-a",
+          "text": "Do một xử lý làm nhiều dễ bị hỏng."
+        },
+        {
+          "id": "ltss-q-014-b",
+          "text": "Cần thực hiện khối lượng lớn công việc, không quan trọng về thời gian."
+        },
+        {
+          "id": "ltss-q-014-c",
+          "text": "Cần thực hiện khối lượng lớn công việc, thời gian xử lý phải nhanh."
+        },
+        {
+          "id": "ltss-q-014-d",
+          "text": "Do đĩa cứng không chứa đủ dữ liệu."
+        }
+      ],
+      "correctAnswerId": "ltss-q-014-c"
+    },
+    {
+      "id": "ltss-q-015",
+      "stt": 15,
+      "nhan": "Câu 15",
+      "question": "Tiêu chí nào không phải là tiêu chí đánh giá thuật giải tuần tự?",
+      "answers": [
+        {
+          "id": "ltss-q-015-a",
+          "text": "Thời gian thực hiện thuật toán."
+        },
+        {
+          "id": "ltss-q-015-b",
+          "text": "Không gian bộ nhớ."
+        },
+        {
+          "id": "ltss-q-015-c",
+          "text": "Khả năng lập trình."
+        },
+        {
+          "id": "ltss-q-015-d",
+          "text": "Khả năng truyền thông điệp giữa các bộ xử lý."
+        }
+      ],
+      "correctAnswerId": "ltss-q-015-d"
+    },
+    {
+      "id": "ltss-q-016",
+      "stt": 16,
+      "nhan": "Câu 16",
+      "question": "Mô hình Single Instruction, Single Data nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-016-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-016-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-016-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-016-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu."
+        }
+      ],
+      "correctAnswerId": "ltss-q-016-a"
+    },
+    {
+      "id": "ltss-q-017",
+      "stt": 17,
+      "nhan": "Câu 17",
+      "question": "Mô hình Single Instruction, Single Data nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-017-a",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-017-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-017-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu."
+        },
+        {
+          "id": "ltss-q-017-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu."
+        }
+      ],
+      "correctAnswerId": "ltss-q-017-a"
+    },
+    {
+      "id": "ltss-q-018",
+      "stt": 18,
+      "nhan": "Câu 18",
+      "question": "Mô hình nào là mô hình đơn luồng lệnh, đơn luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-018-a",
+          "text": "Single Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-018-b",
+          "text": "Multiple Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-018-c",
+          "text": "Single Instruction, Multiple Data."
+        },
+        {
+          "id": "ltss-q-018-d",
+          "text": "Multiple Instruction, Multiple Data."
+        }
+      ],
+      "correctAnswerId": "ltss-q-018-a"
+    },
+    {
+      "id": "ltss-q-019",
+      "stt": 19,
+      "nhan": "Câu 19",
+      "question": "Mô hình nào là mô hình đa luồng lệnh, đơn luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-019-a",
+          "text": "Single Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-019-b",
+          "text": "Multiple Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-019-c",
+          "text": "Single Instruction, Multiple Data."
+        },
+        {
+          "id": "ltss-q-019-d",
+          "text": "Multiple Instruction, Multiple Data."
+        }
+      ],
+      "correctAnswerId": "ltss-q-019-b"
+    },
+    {
+      "id": "ltss-q-020",
+      "stt": 20,
+      "nhan": "Câu 20",
+      "question": "Mô hình nào là mô hình đơn luồng lệnh, đa luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-020-a",
+          "text": "Single Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-020-b",
+          "text": "Multiple Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-020-c",
+          "text": "Single Instruction, Multiple Data."
+        },
+        {
+          "id": "ltss-q-020-d",
+          "text": "Multiple Instruction, Multiple Data."
+        }
+      ],
+      "correctAnswerId": "ltss-q-020-c"
+    },
+    {
+      "id": "ltss-q-021",
+      "stt": 21,
+      "nhan": "Câu 21",
+      "question": "Mô hình nào là mô hình đa luồng lệnh, đa luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-021-a",
+          "text": "Single Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-021-b",
+          "text": "Multiple Instruction, Single Data."
+        },
+        {
+          "id": "ltss-q-021-c",
+          "text": "Single Instruction, Multiple Data."
+        },
+        {
+          "id": "ltss-q-021-d",
+          "text": "Multiple Instruction, Multiple Data."
+        }
+      ],
+      "correctAnswerId": "ltss-q-021-d"
+    },
+    {
+      "id": "ltss-q-022",
+      "stt": 22,
+      "nhan": "Câu 22",
+      "question": "Cách thực hiện nào tối ưu khi thực hiện tính n! trên đồng thời hai máy?",
+      "answers": [
+        {
+          "id": "ltss-q-022-a",
+          "text": "Mỗi máy tính nhân n/2 số."
+        },
+        {
+          "id": "ltss-q-022-b",
+          "text": "Mỗi máy tính nhân n/3 số."
+        },
+        {
+          "id": "ltss-q-022-c",
+          "text": "Mỗi máy tính nhân n/4 số."
+        },
+        {
+          "id": "ltss-q-022-d",
+          "text": "Mỗi máy tính nhân n/5 số."
+        }
+      ],
+      "correctAnswerId": "ltss-q-022-a"
+    },
+    {
+      "id": "ltss-q-023",
+      "stt": 23,
+      "nhan": "Câu 23",
+      "question": "Mỗi máy tính sẽ thực hiện nhân n/4 với n chia hết cho 4 số trong trường hợp nào?",
+      "answers": [
+        {
+          "id": "ltss-q-023-a",
+          "text": "Tính giai thừa n! với 3 máy tính thực hiện đồng thời."
+        },
+        {
+          "id": "ltss-q-023-b",
+          "text": "Tính giai thừa n! với 4 máy tính thực hiện đồng thời."
+        },
+        {
+          "id": "ltss-q-023-c",
+          "text": "Tính giai thừa n! với 5 máy tính thực hiện đồng thời."
+        },
+        {
+          "id": "ltss-q-023-d",
+          "text": "Tính giai thừa n! với 6 máy tính thực hiện đồng thời."
+        }
+      ],
+      "correctAnswerId": "ltss-q-023-b"
+    },
+    {
+      "id": "ltss-q-024",
+      "stt": 24,
+      "nhan": "Câu 24",
+      "question": "Sau khi mỗi máy thực thực hiện n/2 phép tính nhân của bài toán tính giai thừa trên cụm máy sẽ làm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-024-a",
+          "text": "Máy 2 gửi kết quả về máy 1."
+        },
+        {
+          "id": "ltss-q-024-b",
+          "text": "Máy 2 thực hiện phép tính nhân tiếp n/2 số."
+        },
+        {
+          "id": "ltss-q-024-c",
+          "text": "Máy 1 thực hiện phép tính nhân n/2 số."
+        },
+        {
+          "id": "ltss-q-024-d",
+          "text": "Các máy tính không gửi dữ liệu cho nhau."
+        }
+      ],
+      "correctAnswerId": "ltss-q-024-a"
+    },
+    {
+      "id": "ltss-q-025",
+      "stt": 25,
+      "nhan": "Câu 25",
+      "question": "Tìm phần tử x trên mảng A gồm n phần tử, đâu là phương pháp xử lý song song?",
+      "answers": [
+        {
+          "id": "ltss-q-025-a",
+          "text": "Tìm lần lượt từ đầu đến cuối mảng."
+        },
+        {
+          "id": "ltss-q-025-b",
+          "text": "Tìm lần lượt từ cuối đến đầu mảng."
+        },
+        {
+          "id": "ltss-q-025-c",
+          "text": "Tìm từ giữa đến cuối mảng."
+        },
+        {
+          "id": "ltss-q-025-d",
+          "text": "Giả sử có m bộ xử lý mỗi bộ xử lý tìm kiếm trên n/m phần tử."
+        }
+      ],
+      "correctAnswerId": "ltss-q-025-d"
+    },
+    {
+      "id": "ltss-q-026",
+      "stt": 26,
+      "nhan": "Câu 26",
+      "question": "Giả sử có 5 bộ xử lý tìm phần tử x trên mảng A gồm n phần tử, phương pháp nào tối ưu?",
+      "answers": [
+        {
+          "id": "ltss-q-026-a",
+          "text": "Chia mảng A làm 1 đoạn."
+        },
+        {
+          "id": "ltss-q-026-b",
+          "text": "Chia mảng A làm 5 đoạn."
+        },
+        {
+          "id": "ltss-q-026-c",
+          "text": "Chia mảng A làm 11 đoạn."
+        },
+        {
+          "id": "ltss-q-026-d",
+          "text": "Chia mảng A làm 8 đoạn."
+        }
+      ],
+      "correctAnswerId": "ltss-q-026-b"
+    },
+    {
+      "id": "ltss-q-027",
+      "stt": 27,
+      "nhan": "Câu 27",
+      "question": "Song song hóa bài toán tuần tự sẽ làm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-027-a",
+          "text": "Chia bài toán thành bài toán nhỏ hơn, gán mỗi bài toán nhỏ cho mỗi bộ xử lý khác nhau thực hiện."
+        },
+        {
+          "id": "ltss-q-027-b",
+          "text": "Không chia nhỏ bài toán."
+        },
+        {
+          "id": "ltss-q-027-c",
+          "text": "Chia bài toán thành bài toán nhỏ hơn, gán mỗi bài toán nhỏ cho chỉ một bộ xử lý thực hiện."
+        },
+        {
+          "id": "ltss-q-027-d",
+          "text": "Mỗi bộ xử lý sẽ thực hiện cả bài toán đó."
+        }
+      ],
+      "correctAnswerId": "ltss-q-027-a"
+    },
+    {
+      "id": "ltss-q-028",
+      "stt": 28,
+      "nhan": "Câu 28",
+      "question": "Bài toán Fibonaci sẽ thực hiện theo giải thuật song song như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-028-a",
+          "text": "Chia bài toán thành bài toán nhỏ hơn, gán mỗi bài toán nhỏ cho mỗi bộ xử lý khác nhau thực hiện."
+        },
+        {
+          "id": "ltss-q-028-b",
+          "text": "Không xử lý theo giải thuật song song được."
+        },
+        {
+          "id": "ltss-q-028-c",
+          "text": "Chia bài toán thành bài toán nhỏ hơn, gán mỗi bài toán nhỏ cho chỉ một bộ xử lý thực hiện."
+        },
+        {
+          "id": "ltss-q-028-d",
+          "text": "Thực hiện được theo thuật giải song song."
+        }
+      ],
+      "correctAnswerId": "ltss-q-028-b"
+    },
+    {
+      "id": "ltss-q-029",
+      "stt": 29,
+      "nhan": "Câu 29",
+      "question": "Bài toán tính tổng N phần tử trong mảng một chiều?",
+      "answers": [
+        {
+          "id": "ltss-q-029-a",
+          "text": "Có thể thực hiện theo thuật giải song song"
+        },
+        {
+          "id": "ltss-q-029-b",
+          "text": "Không thực hiện theo thuật giải song song được"
+        },
+        {
+          "id": "ltss-q-029-c",
+          "text": "Chỉ có thể thực hiện theo giải thuật tuần tự"
+        },
+        {
+          "id": "ltss-q-029-d",
+          "text": "Bài toán không lập trình được"
+        }
+      ],
+      "correctAnswerId": "ltss-q-029-a"
+    },
+    {
+      "id": "ltss-q-030",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "question": "Chương trình song song theo mô hình bộ nhớ chia sẻ?",
+      "answers": [
+        {
+          "id": "ltss-q-030-a",
+          "text": "Nhiều bộ xử lý dùng chung 1 bộ nhớ"
+        },
+        {
+          "id": "ltss-q-030-b",
+          "text": "Mỗi bộ xử lý có một vùng nhớ riêng"
+        },
+        {
+          "id": "ltss-q-030-c",
+          "text": "Mỗi bộ xử lý có nhiều bộ nhớ"
+        },
+        {
+          "id": "ltss-q-030-d",
+          "text": "Mỗi bộ xử lý không có bộ nhớ nào cả"
+        }
+      ],
+      "correctAnswerId": "ltss-q-030-a"
+    },
+    {
+      "id": "ltss-q-031",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "question": "Nhiều bộ xử lý dùng chung 1 bộ nhớ là đặc trưng của mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-031-a",
+          "text": "Mô hình bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-031-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-031-c",
+          "text": "Không theo mô hình nào cả"
+        },
+        {
+          "id": "ltss-q-031-d",
+          "text": "Chương trình xử lý tuần tự"
+        }
+      ],
+      "correctAnswerId": "ltss-q-031-a"
+    },
+    {
+      "id": "ltss-q-032",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "question": "Chương trình song song theo mô hình truyền thông điệp?",
+      "answers": [
+        {
+          "id": "ltss-q-032-a",
+          "text": "Các bộ xử lý không truyền dữ liệu cho nhau"
+        },
+        {
+          "id": "ltss-q-032-b",
+          "text": "Các bộ xử lý truyền dữ liệu không cần mạng"
+        },
+        {
+          "id": "ltss-q-032-c",
+          "text": "Các bộ xử lý truyền dữ liệu truyền dự liệu thông qua mạng"
+        },
+        {
+          "id": "ltss-q-032-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-032-c"
+    },
+    {
+      "id": "ltss-q-033",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "question": "Hình vẽ trên phát biểu nào sai?",
+      "answers": [
+        {
+          "id": "ltss-q-033-a",
+          "text": "Proc1 có thể truy cập vào dữ liệu của mem1"
+        },
+        {
+          "id": "ltss-q-033-b",
+          "text": "Mỗi bộ xử lý chỉ có thể truy cập vào một vùng bộ nhớ riêng của bộ xử lý đó"
+        },
+        {
+          "id": "ltss-q-033-c",
+          "text": "Mỗi bộ xử lý đều có thể truy cập vào tất cả các bộ nhớ của bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-033-d",
+          "text": "Mỗi bộ xử lý không thể truy cập vào bộ nhớ của bộ xử lý khác"
+        }
+      ],
+      "correctAnswerId": "ltss-q-033-c",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-034",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "question": "Hình vẽ trên khi thiết kế chương trình song song theo mô hình gì?",
+      "answers": [
+        {
+          "id": "ltss-q-034-a",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-034-b",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-034-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-034-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-034-a",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-035",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "question": "Hình vẽ trên từ: proc2 có nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-035-a",
+          "text": "Ổ đĩa 2"
+        },
+        {
+          "id": "ltss-q-035-b",
+          "text": "Bộ nhớ 2"
+        },
+        {
+          "id": "ltss-q-035-c",
+          "text": "Bộ xử lý 2"
+        },
+        {
+          "id": "ltss-q-035-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-035-c",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-036",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "question": "Hình vẽ trên từ: mem2 viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-036-a",
+          "text": "Memory 2"
+        },
+        {
+          "id": "ltss-q-036-b",
+          "text": "Memo 2"
+        },
+        {
+          "id": "ltss-q-036-c",
+          "text": "Member 2"
+        },
+        {
+          "id": "ltss-q-036-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-036-a",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-037",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "question": "Hình trên từ: proc2 viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-037-a",
+          "text": "Processor 2"
+        },
+        {
+          "id": "ltss-q-037-b",
+          "text": "Procedure 2"
+        },
+        {
+          "id": "ltss-q-037-c",
+          "text": "Tất cả đề đúng"
+        },
+        {
+          "id": "ltss-q-037-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-037-a",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-038",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "question": "Hình trên phát biểu nào đúng?",
+      "answers": [
+        {
+          "id": "ltss-q-038-a",
+          "text": "proc1 có thể truy cập vào dữ liệu của mem1, mem2, mem 3"
+        },
+        {
+          "id": "ltss-q-038-b",
+          "text": "proc1 có thể truy cập vào dữ liệu của mem2, mem 3"
+        },
+        {
+          "id": "ltss-q-038-c",
+          "text": "proc1 có thể truy cập vào dữ liệu của mem2"
+        },
+        {
+          "id": "ltss-q-038-d",
+          "text": "proc1 có thể truy cập vào dữ liệu của mem1"
+        }
+      ],
+      "correctAnswerId": "ltss-q-038-d",
+      "image": "img-song-song/fig_01.png"
+    },
+    {
+      "id": "ltss-q-039",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "question": "Hình vẽ trên là theo mô hình song song nào?",
+      "answers": [
+        {
+          "id": "ltss-q-039-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-039-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-039-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-039-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-039-b",
+      "image": "img-song-song/fig_02.png"
+    },
+    {
+      "id": "ltss-q-040",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "question": "Hình vẽ trên là theo mô hình song song nào?",
+      "answers": [
+        {
+          "id": "ltss-q-040-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-040-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-040-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-040-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-040-a",
+      "image": "img-song-song/fig_03.png"
+    },
+    {
+      "id": "ltss-q-041",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "question": "Hình vẽ trên phát biểu nào đúng?",
+      "answers": [
+        {
+          "id": "ltss-q-041-a",
+          "text": "Chỉ có bộ xử lý 1 được phép truy cập vào bộ nhớ"
+        },
+        {
+          "id": "ltss-q-041-b",
+          "text": "Chỉ có bộ xử lý 2 được phép truy cập vào bộ nhớ"
+        },
+        {
+          "id": "ltss-q-041-c",
+          "text": "Chỉ có bộ xử lý 3 được phép truy cập vào bộ nhớ"
+        },
+        {
+          "id": "ltss-q-041-d",
+          "text": "Tất cả bộ xử lý đều được phép truy cập vào bộ nhớ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-041-d",
+      "image": "img-song-song/fig_03.png"
+    },
+    {
+      "id": "ltss-q-042",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "question": "Hình vẽ trên phát biểu nào sai?",
+      "answers": [
+        {
+          "id": "ltss-q-042-a",
+          "text": "Các bộ xử lý không có không gian nhớ riêng"
+        },
+        {
+          "id": "ltss-q-042-b",
+          "text": "Các bộ xử lý đều có quyền truy cập vào bộ nhớ như nhau"
+        },
+        {
+          "id": "ltss-q-042-c",
+          "text": "Các bộ xử lý có không gian nhớ riêng"
+        },
+        {
+          "id": "ltss-q-042-d",
+          "text": "Tất cả bộ xử lý đều được phép truy cập vào bộ nhớ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-042-c",
+      "image": "img-song-song/fig_03.png"
+    },
+    {
+      "id": "ltss-q-043",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "question": "Tiêu chí nào không dùng để đánh giá thuật giải song song?",
+      "answers": [
+        {
+          "id": "ltss-q-043-a",
+          "text": "Các thông số về số bộ xử lý"
+        },
+        {
+          "id": "ltss-q-043-b",
+          "text": "Sơ đồ truyền thông"
+        },
+        {
+          "id": "ltss-q-043-c",
+          "text": "Thao tác I/O"
+        },
+        {
+          "id": "ltss-q-043-d",
+          "text": "Cấu trúc ổ đĩa cứng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-043-d"
+    },
+    {
+      "id": "ltss-q-044",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "question": "Ưu điểm nổi bật của xử lý song song là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-044-a",
+          "text": "Thời gian xử lý công việc nhanh hơn, khối lượng công việc lớn hơn"
+        },
+        {
+          "id": "ltss-q-044-b",
+          "text": "Thời gian xử lý công việc chậm, khối lượng công việc nhỏ"
+        },
+        {
+          "id": "ltss-q-044-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-044-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-044-a"
+    },
+    {
+      "id": "ltss-q-045",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "question": "Một thời điểm có thể thực hiện được nhiều phép toán là đặc điểm của loại xử lý nào?",
+      "answers": [
+        {
+          "id": "ltss-q-045-a",
+          "text": "Xử lý tuần tự"
+        },
+        {
+          "id": "ltss-q-045-b",
+          "text": "Xử lý song song"
+        },
+        {
+          "id": "ltss-q-045-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-045-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-045-b"
+    },
+    {
+      "id": "ltss-q-046",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "question": "Mô hình SISD?",
+      "answers": [
+        {
+          "id": "ltss-q-046-a",
+          "text": "Có 1 CPU"
+        },
+        {
+          "id": "ltss-q-046-b",
+          "text": "Có 2 CPU"
+        },
+        {
+          "id": "ltss-q-046-c",
+          "text": "Có 3 CPU"
+        },
+        {
+          "id": "ltss-q-046-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-046-a"
+    },
+    {
+      "id": "ltss-q-047",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "question": "Mô hình SISD thứ tự thực hiện câu lệnh như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-047-a",
+          "text": "Theo 1 thứ tự nhất định"
+        },
+        {
+          "id": "ltss-q-047-b",
+          "text": "Không theo thứ tự nào cả"
+        },
+        {
+          "id": "ltss-q-047-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-047-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-047-a"
+    },
+    {
+      "id": "ltss-q-048",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "question": "Phát biểu nào sai?",
+      "answers": [
+        {
+          "id": "ltss-q-048-a",
+          "text": "Mô hình SISD thực hiện theo 1 thứ tự nhất định"
+        },
+        {
+          "id": "ltss-q-048-b",
+          "text": "Mô hình SISD thực hiện không theo thứ tự nào cả"
+        },
+        {
+          "id": "ltss-q-048-c",
+          "text": "Mô hình SISD có một bộ xử lý"
+        },
+        {
+          "id": "ltss-q-048-d",
+          "text": "Mô hình SISD thực hiện một lệnh tại một thời điểm"
+        }
+      ],
+      "correctAnswerId": "ltss-q-048-b"
+    },
+    {
+      "id": "ltss-q-049",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "question": "Mô hình trên thuộc loại mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-049-a",
+          "text": "Mô hình SISD"
+        },
+        {
+          "id": "ltss-q-049-b",
+          "text": "Mô hình SIMD"
+        },
+        {
+          "id": "ltss-q-049-c",
+          "text": "Mô hình MISD"
+        },
+        {
+          "id": "ltss-q-049-d",
+          "text": "Mô hình MIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-049-b",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-050",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "question": "Mô hình trên từ nào là ký hiệu của luồng lệnh?",
+      "answers": [
+        {
+          "id": "ltss-q-050-a",
+          "text": "Từ IS"
+        },
+        {
+          "id": "ltss-q-050-b",
+          "text": "Từ DS"
+        },
+        {
+          "id": "ltss-q-050-c",
+          "text": "Từ LM"
+        },
+        {
+          "id": "ltss-q-050-d",
+          "text": "Từ P1"
+        }
+      ],
+      "correctAnswerId": "ltss-q-050-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-051",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "question": "Mô hình trên từ nào là ký hiệu của luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-051-a",
+          "text": "Từ IS"
+        },
+        {
+          "id": "ltss-q-051-b",
+          "text": "Từ DS"
+        },
+        {
+          "id": "ltss-q-051-c",
+          "text": "Từ LM"
+        },
+        {
+          "id": "ltss-q-051-d",
+          "text": "Từ P1"
+        }
+      ],
+      "correctAnswerId": "ltss-q-051-b",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-052",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "question": "Mô hình trên từ nào là ký hiệu của bộ nhớ cục bộ?",
+      "answers": [
+        {
+          "id": "ltss-q-052-a",
+          "text": "Từ IS"
+        },
+        {
+          "id": "ltss-q-052-b",
+          "text": "Từ DS"
+        },
+        {
+          "id": "ltss-q-052-c",
+          "text": "Từ LM"
+        },
+        {
+          "id": "ltss-q-052-d",
+          "text": "Từ P1"
+        }
+      ],
+      "correctAnswerId": "ltss-q-052-c",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-053",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "question": "Mô hình trên từ nào là ký hiệu của bộ xử lý?",
+      "answers": [
+        {
+          "id": "ltss-q-053-a",
+          "text": "Từ IS"
+        },
+        {
+          "id": "ltss-q-053-b",
+          "text": "Từ DS"
+        },
+        {
+          "id": "ltss-q-053-c",
+          "text": "Từ LM"
+        },
+        {
+          "id": "ltss-q-053-d",
+          "text": "Từ P1"
+        }
+      ],
+      "correctAnswerId": "ltss-q-053-d",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-054",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "question": "Mô hình trên từ IS là viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-054-a",
+          "text": "Instruction Stream"
+        },
+        {
+          "id": "ltss-q-054-b",
+          "text": "Input System"
+        },
+        {
+          "id": "ltss-q-054-c",
+          "text": "Input Stream"
+        },
+        {
+          "id": "ltss-q-054-d",
+          "text": "Instruction System"
+        }
+      ],
+      "correctAnswerId": "ltss-q-054-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-055",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "question": "Mô hình trên từ DS là viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-055-a",
+          "text": "Data Stream"
+        },
+        {
+          "id": "ltss-q-055-b",
+          "text": "Data System"
+        },
+        {
+          "id": "ltss-q-055-c",
+          "text": "Diagram Stream"
+        },
+        {
+          "id": "ltss-q-055-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-055-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-056",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "question": "Mô hình trên từ LM là viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-056-a",
+          "text": "Local Memory"
+        },
+        {
+          "id": "ltss-q-056-b",
+          "text": "Look Multiple"
+        },
+        {
+          "id": "ltss-q-056-c",
+          "text": "Local Multiple"
+        },
+        {
+          "id": "ltss-q-056-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-056-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-057",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "question": "Mô hình trên từ P1, P2, ..., Pn là viết tắt của từ nào?",
+      "answers": [
+        {
+          "id": "ltss-q-057-a",
+          "text": "Processor"
+        },
+        {
+          "id": "ltss-q-057-b",
+          "text": "Procedure"
+        },
+        {
+          "id": "ltss-q-057-c",
+          "text": "Product"
+        },
+        {
+          "id": "ltss-q-057-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-057-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-058",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "question": "Căn cứ vào yếu tố nào trong mô hình trên khẳng định đây là mô hình SIMD?",
+      "answers": [
+        {
+          "id": "ltss-q-058-a",
+          "text": "Ký hiệu IS, DS1, DS2, …, DSn"
+        },
+        {
+          "id": "ltss-q-058-b",
+          "text": "Ký hiệu CU, IS"
+        },
+        {
+          "id": "ltss-q-058-c",
+          "text": "Output, Memory"
+        },
+        {
+          "id": "ltss-q-058-d",
+          "text": "Memory IS"
+        }
+      ],
+      "correctAnswerId": "ltss-q-058-a",
+      "image": "img-song-song/fig_04.png"
+    },
+    {
+      "id": "ltss-q-059",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "question": "Mô hình trên thể hiện điều gì?",
+      "answers": [
+        {
+          "id": "ltss-q-059-a",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-059-b",
+          "text": "Đơn luồng dữ liệu, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-059-c",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-059-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-059-a",
+      "image": "img-song-song/fig_05.png"
+    },
+    {
+      "id": "ltss-q-060",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "question": "Mô hình trên là mô hình gì?",
+      "answers": [
+        {
+          "id": "ltss-q-060-a",
+          "text": "Single Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-060-b",
+          "text": "Multiple Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-060-c",
+          "text": "Single Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-060-d",
+          "text": "Multiple Instruction, Multiple Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-060-a",
+      "image": "img-song-song/fig_05.png"
+    },
+    {
+      "id": "ltss-q-061",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "question": "Mô hình trên thuộc loại mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-061-a",
+          "text": "Single Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-061-b",
+          "text": "Multiple Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-061-c",
+          "text": "Single Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-061-d",
+          "text": "Multiple Instruction, Multiple Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-061-b",
+      "image": "img-song-song/fig_06.png"
+    },
+    {
+      "id": "ltss-q-062",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "question": "Mô hình trên có tên gọi là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-062-a",
+          "text": "MISD"
+        },
+        {
+          "id": "ltss-q-062-b",
+          "text": "SISD"
+        },
+        {
+          "id": "ltss-q-062-c",
+          "text": "SIMD"
+        },
+        {
+          "id": "ltss-q-062-d",
+          "text": "MIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-062-a",
+      "image": "img-song-song/fig_06.png"
+    },
+    {
+      "id": "ltss-q-063",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "question": "Mô hình trên có nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-063-a",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-063-b",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-063-c",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu ﻿"
+        },
+        {
+          "id": "ltss-q-063-d",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-063-a",
+      "image": "img-song-song/fig_06.png"
+    },
+    {
+      "id": "ltss-q-064",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "question": "Căn cứ vào yếu tố nào để xác định đây là mô hình đa luồng lệnh?",
+      "answers": [
+        {
+          "id": "ltss-q-064-a",
+          "text": "IS"
+        },
+        {
+          "id": "ltss-q-064-b",
+          "text": "CU"
+        },
+        {
+          "id": "ltss-q-064-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-064-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-064-a",
+      "image": "img-song-song/fig_06.png"
+    },
+    {
+      "id": "ltss-q-065",
+      "stt": 65,
+      "nhan": "Câu 65",
+      "question": "Căn cứ vào yếu tố nào để xác định đây là mô hình đơn luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-065-a",
+          "text": "IS"
+        },
+        {
+          "id": "ltss-q-065-b",
+          "text": "CU"
+        },
+        {
+          "id": "ltss-q-065-c",
+          "text": "DS"
+        },
+        {
+          "id": "ltss-q-065-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-065-c",
+      "image": "img-song-song/fig_06.png"
+    },
+    {
+      "id": "ltss-q-066",
+      "stt": 66,
+      "nhan": "Câu 66",
+      "question": "Từ CU trong mô hình viết tắt của từ gì?",
+      "answers": [
+        {
+          "id": "ltss-q-066-a",
+          "text": "Control Unit"
+        },
+        {
+          "id": "ltss-q-066-b",
+          "text": "Control University"
+        },
+        {
+          "id": "ltss-q-066-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-066-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-066-a"
+    },
+    {
+      "id": "ltss-q-067",
+      "stt": 67,
+      "nhan": "Câu 67",
+      "question": "Hình trên thuộc mô hình gì?",
+      "answers": [
+        {
+          "id": "ltss-q-067-a",
+          "text": "MISD"
+        },
+        {
+          "id": "ltss-q-067-b",
+          "text": "SISD"
+        },
+        {
+          "id": "ltss-q-067-c",
+          "text": "SIMD"
+        },
+        {
+          "id": "ltss-q-067-d",
+          "text": "MIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-067-a",
+      "image": "img-song-song/fig_07.png"
+    },
+    {
+      "id": "ltss-q-068",
+      "stt": 68,
+      "nhan": "Câu 68",
+      "question": "Hình ảnh trên diễn tả điều gì?",
+      "answers": [
+        {
+          "id": "ltss-q-068-a",
+          "text": "Đa dòng lệnh, đơn dòng dữ liệu"
+        },
+        {
+          "id": "ltss-q-068-b",
+          "text": "Đơn dòng lệnh, đơn dòng dữ liệu"
+        },
+        {
+          "id": "ltss-q-068-c",
+          "text": "Đơn dòng lệnh, đa dòng dữ liệu"
+        },
+        {
+          "id": "ltss-q-068-d",
+          "text": "Đa dòng lệnh, đa dòng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-068-a",
+      "image": "img-song-song/fig_07.png"
+    },
+    {
+      "id": "ltss-q-069",
+      "stt": 69,
+      "nhan": "Câu 69",
+      "question": "Hình ảnh trên viết tên gọi đầy đủ là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-069-a",
+          "text": "Multiple Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-069-b",
+          "text": "Multiple Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-069-c",
+          "text": "Single Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-069-d",
+          "text": "Single Instruction, Single Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-069-b",
+      "image": "img-song-song/fig_07.png"
+    },
+    {
+      "id": "ltss-q-070",
+      "stt": 70,
+      "nhan": "Câu 70",
+      "question": "Mô hình MISD thực hiện theo nguyên lý gì?",
+      "answers": [
+        {
+          "id": "ltss-q-070-a",
+          "text": "Nguyên lý Pipeline"
+        },
+        {
+          "id": "ltss-q-070-b",
+          "text": "Nguyên lý thứ tự"
+        },
+        {
+          "id": "ltss-q-070-c",
+          "text": "Nguyên lý vét cạn thông minh"
+        },
+        {
+          "id": "ltss-q-070-d",
+          "text": "Nguyên lý tham lam"
+        }
+      ],
+      "correctAnswerId": "ltss-q-070-a"
+    },
+    {
+      "id": "ltss-q-071",
+      "stt": 71,
+      "nhan": "Câu 71",
+      "question": "Nguyên lý Pipeline là nguyên lý gì?",
+      "answers": [
+        {
+          "id": "ltss-q-071-a",
+          "text": "Là nguyên lý hình ống, dây chuyền"
+        },
+        {
+          "id": "ltss-q-071-b",
+          "text": "Là nguyên lý chọn một thứ tự hợp lý"
+        },
+        {
+          "id": "ltss-q-071-c",
+          "text": "Là nguyên lý giới hạn lại không gian tìm kiếm"
+        },
+        {
+          "id": "ltss-q-071-d",
+          "text": "Là nguyên lý ứng dụng tiêu chuẩn toàn cục theo tiêu chuẩn cục bộ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-071-a"
+    },
+    {
+      "id": "ltss-q-072",
+      "stt": 72,
+      "nhan": "Câu 72",
+      "question": "Nguyên lý nào chia quá trình tính toán thành một số công đoạn nhỏ, giao cho nhiều bộ xử lý thực hiện trong các pha liên tiếp?",
+      "answers": [
+        {
+          "id": "ltss-q-072-a",
+          "text": "Nguyên lý pipeline"
+        },
+        {
+          "id": "ltss-q-072-b",
+          "text": "Nguyên lý vét cạn thông minh"
+        },
+        {
+          "id": "ltss-q-072-c",
+          "text": "Nguyên lý Greedy"
+        },
+        {
+          "id": "ltss-q-072-d",
+          "text": "Nguyên lý thứ tự"
+        }
+      ],
+      "correctAnswerId": "ltss-q-072-a"
+    },
+    {
+      "id": "ltss-q-073",
+      "stt": 73,
+      "nhan": "Câu 73",
+      "question": "Nguyên lý nào chia quá trình tính toán thành một số công đoạn nhỏ, giao cho nhiều bộ xử lý thực hiện trong các pha liên tiếp?",
+      "answers": [
+        {
+          "id": "ltss-q-073-a",
+          "text": "Nguyên lý pipeline"
+        },
+        {
+          "id": "ltss-q-073-b",
+          "text": "Nguyên lý vét cạn thông minh"
+        },
+        {
+          "id": "ltss-q-073-c",
+          "text": "Nguyên lý Greedy"
+        },
+        {
+          "id": "ltss-q-073-d",
+          "text": "Nguyên lý thứ tự"
+        }
+      ],
+      "correctAnswerId": "ltss-q-073-a"
+    },
+    {
+      "id": "ltss-q-074",
+      "stt": 74,
+      "nhan": "Câu 74",
+      "question": "Mô hình nào phức tạp nhất và phổ biến nhất?",
+      "answers": [
+        {
+          "id": "ltss-q-074-a",
+          "text": "Mô hình MIMD"
+        },
+        {
+          "id": "ltss-q-074-b",
+          "text": "Mô hình MISD"
+        },
+        {
+          "id": "ltss-q-074-c",
+          "text": "Mô hình SIMD"
+        },
+        {
+          "id": "ltss-q-074-d",
+          "text": "Mô hình SISD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-074-a"
+    },
+    {
+      "id": "ltss-q-075",
+      "stt": 75,
+      "nhan": "Câu 75",
+      "question": "Mô hình MIMD thực hiện theo đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-075-a",
+          "text": "Mỗi bộ xử lý thực hiện một lệnh riêng trên một mục dữ liệu độc lập với các bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-075-b",
+          "text": "Mỗi bộ xử lý thực hiện một lệnh chung trên một mục dữ liệu độc lập với các bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-075-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-075-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-075-a"
+    },
+    {
+      "id": "ltss-q-076",
+      "stt": 76,
+      "nhan": "Câu 76",
+      "question": "Trong hình trên căn cứ vào đâu để xác định đa luồng lệnh?",
+      "answers": [
+        {
+          "id": "ltss-q-076-a",
+          "text": "Instruction Stream A, Instruction Stream B, Instruction Stream C"
+        },
+        {
+          "id": "ltss-q-076-b",
+          "text": "Data Input Stream AData Input Stream B, Data Input Stream C"
+        },
+        {
+          "id": "ltss-q-076-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-076-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-076-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-077",
+      "stt": 77,
+      "nhan": "Câu 77",
+      "question": "Trong hình trên căn cứ vào đâu để xác định đa luồng dữ liệu?",
+      "answers": [
+        {
+          "id": "ltss-q-077-a",
+          "text": "Instruction Stream A, Instruction Stream B, Instruction Stream C"
+        },
+        {
+          "id": "ltss-q-077-b",
+          "text": "Data Input Stream A, Data Input Stream B, Data Input Stream C"
+        },
+        {
+          "id": "ltss-q-077-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-077-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-077-b",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-078",
+      "stt": 78,
+      "nhan": "Câu 78",
+      "question": "Hình trên thuộc mô hình gì?",
+      "answers": [
+        {
+          "id": "ltss-q-078-a",
+          "text": "Mô hình MIMD"
+        },
+        {
+          "id": "ltss-q-078-b",
+          "text": "Mô hình MISD"
+        },
+        {
+          "id": "ltss-q-078-c",
+          "text": "Mô hình SIMD"
+        },
+        {
+          "id": "ltss-q-078-d",
+          "text": "Mô hình SISD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-078-a",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-079",
+      "stt": 79,
+      "nhan": "Câu 79",
+      "question": "Hình trên tên gọi là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-079-a",
+          "text": "Multiple Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-079-b",
+          "text": "Multiple Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-079-c",
+          "text": "Single Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-079-d",
+          "text": "Single Instruction, Single Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-079-a",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-080",
+      "stt": 80,
+      "nhan": "Câu 80",
+      "question": "Hình trên có thực hiện theo cách thức nào gì?",
+      "answers": [
+        {
+          "id": "ltss-q-080-a",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-080-b",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-080-c",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-080-d",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-080-a",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-081",
+      "stt": 81,
+      "nhan": "Câu 81",
+      "question": "Hình trên tại một thời điểm thực hiện lệnh như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-081-a",
+          "text": "Một mục dữ liệu được xử lý"
+        },
+        {
+          "id": "ltss-q-081-b",
+          "text": "Nhiều mục dữ liệu được xử lý"
+        },
+        {
+          "id": "ltss-q-081-c",
+          "text": "Cụm mục dữ liệu được xử lý"
+        },
+        {
+          "id": "ltss-q-081-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-081-b",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-082",
+      "stt": 82,
+      "nhan": "Câu 82",
+      "question": "Hình trên, một thời điểm thực hiện bao nhiêu lệnh?",
+      "answers": [
+        {
+          "id": "ltss-q-082-a",
+          "text": "Một lệnh"
+        },
+        {
+          "id": "ltss-q-082-b",
+          "text": "Nhiều lệnh"
+        },
+        {
+          "id": "ltss-q-082-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-082-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-082-b",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-083",
+      "stt": 83,
+      "nhan": "Câu 83",
+      "question": "Hình trên phát biểu nào sai?",
+      "answers": [
+        {
+          "id": "ltss-q-083-a",
+          "text": "Một thời điểm các bộ xử lý một mục dữ liệu"
+        },
+        {
+          "id": "ltss-q-083-b",
+          "text": "Một thời điểm các bộ xử lý nhiều mục dữ liệu"
+        },
+        {
+          "id": "ltss-q-083-c",
+          "text": "Các bộ xử lý thực hiện các lệnh khác nhau"
+        },
+        {
+          "id": "ltss-q-083-d",
+          "text": "Mỗi bộ xử lý thực hiện xử lý các dữ liệu khác với bộ xử lý khác"
+        }
+      ],
+      "correctAnswerId": "ltss-q-083-a",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-084",
+      "stt": 84,
+      "nhan": "Câu 84",
+      "question": "Hình trên phát biểu nào đúng?",
+      "answers": [
+        {
+          "id": "ltss-q-084-a",
+          "text": "Các bộ xử lý thực hiện một lệnh giống nhau tại một thời điểm"
+        },
+        {
+          "id": "ltss-q-084-b",
+          "text": "Các bộ xử lý thực hiện xử lý một một mục dữ liệu giống nhau tại một thời điểm"
+        },
+        {
+          "id": "ltss-q-084-c",
+          "text": "Mỗi bộ xử lý thực hiện xử lý các dữ liệu khác với bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-084-d",
+          "text": "Các bộ xử lý thực hiện một lệnh và xử lý một mục dữ liệu giống nhau"
+        }
+      ],
+      "correctAnswerId": "ltss-q-084-c",
+      "image": "img-song-song/fig_09.png"
+    },
+    {
+      "id": "ltss-q-085",
+      "stt": 85,
+      "nhan": "Câu 85",
+      "question": "Hình trên là tên gọi là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-085-a",
+          "text": "Multiple Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-085-b",
+          "text": "Single Instruction, Multiple Data"
+        },
+        {
+          "id": "ltss-q-085-c",
+          "text": "Multiple Instruction, Single Data"
+        },
+        {
+          "id": "ltss-q-085-d",
+          "text": "Single Instruction, Single Data"
+        }
+      ],
+      "correctAnswerId": "ltss-q-085-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-086",
+      "stt": 86,
+      "nhan": "Câu 86",
+      "question": "Hình trên là mô hình gì?",
+      "answers": [
+        {
+          "id": "ltss-q-086-a",
+          "text": "Mô hình MIMD"
+        },
+        {
+          "id": "ltss-q-086-b",
+          "text": "Mô hình MISD"
+        },
+        {
+          "id": "ltss-q-086-c",
+          "text": "Mô hình SISD"
+        },
+        {
+          "id": "ltss-q-086-d",
+          "text": "Mô hình SIMD"
+        }
+      ],
+      "correctAnswerId": "ltss-q-086-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-087",
+      "stt": 87,
+      "nhan": "Câu 87",
+      "question": "Hình trên thực hiện như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-087-a",
+          "text": "Đa luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-087-b",
+          "text": "Đơn luồng lệnh, đa luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-087-c",
+          "text": "Đa luồng lệnh, đơn luồng dữ liệu"
+        },
+        {
+          "id": "ltss-q-087-d",
+          "text": "Đơn luồng lệnh, đơn luồng dữ liệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-087-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-088",
+      "stt": 88,
+      "nhan": "Câu 88",
+      "question": "Hình trên cụm từ: Data Input stream A nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-088-a",
+          "text": "Luồng dữ liệu vào A"
+        },
+        {
+          "id": "ltss-q-088-b",
+          "text": "Luồng dữ liệu ra A"
+        },
+        {
+          "id": "ltss-q-088-c",
+          "text": "Luồng lệnh vào A"
+        },
+        {
+          "id": "ltss-q-088-d",
+          "text": "Luồng lệnh ra A"
+        }
+      ],
+      "correctAnswerId": "ltss-q-088-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-089",
+      "stt": 89,
+      "nhan": "Câu 89",
+      "question": "Hình trên cụm từ: Data Output stream A nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-089-a",
+          "text": "Luồng dữ liệu vào A"
+        },
+        {
+          "id": "ltss-q-089-b",
+          "text": "Luồng dữ liệu ra A"
+        },
+        {
+          "id": "ltss-q-089-c",
+          "text": "Luồng lệnh vào A"
+        },
+        {
+          "id": "ltss-q-089-d",
+          "text": "Luồng lệnh ra A"
+        }
+      ],
+      "correctAnswerId": "ltss-q-089-b",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-090",
+      "stt": 90,
+      "nhan": "Câu 90",
+      "question": "Hình trên cụm từ: Instruction Stream A nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-090-a",
+          "text": "Luồng lệnh A"
+        },
+        {
+          "id": "ltss-q-090-b",
+          "text": "Luồng dữ liệu A"
+        },
+        {
+          "id": "ltss-q-090-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-090-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-090-a",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-091",
+      "stt": 91,
+      "nhan": "Câu 91",
+      "question": "Hình trên cụm từ: Data Output stream A nghĩa là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-091-a",
+          "text": "Luồng dữ liệu vào A"
+        },
+        {
+          "id": "ltss-q-091-b",
+          "text": "Luồng dữ liệu ra A"
+        },
+        {
+          "id": "ltss-q-091-c",
+          "text": "Luồng lệnh vào A"
+        },
+        {
+          "id": "ltss-q-091-d",
+          "text": "Luồng lệnh ra A"
+        }
+      ],
+      "correctAnswerId": "ltss-q-091-b",
+      "image": "img-song-song/fig_08.png"
+    },
+    {
+      "id": "ltss-q-092",
+      "stt": 92,
+      "nhan": "Câu 92",
+      "question": "Máy P-RAM là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-092-a",
+          "text": "Máy tính truy cập ngẫu nhiên song song"
+        },
+        {
+          "id": "ltss-q-092-b",
+          "text": "Máy tính tuần tự"
+        },
+        {
+          "id": "ltss-q-092-c",
+          "text": "Máy server"
+        },
+        {
+          "id": "ltss-q-092-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-092-a"
+    },
+    {
+      "id": "ltss-q-093",
+      "stt": 93,
+      "nhan": "Câu 93",
+      "question": "Máy P-RAM viết tắt của từ gì?",
+      "answers": [
+        {
+          "id": "ltss-q-093-a",
+          "text": "Parallel Random Access Machine"
+        },
+        {
+          "id": "ltss-q-093-b",
+          "text": "Parallel Read Access Machine"
+        },
+        {
+          "id": "ltss-q-093-c",
+          "text": "Processor Random Access Machine"
+        },
+        {
+          "id": "ltss-q-093-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-093-a"
+    },
+    {
+      "id": "ltss-q-094",
+      "stt": 94,
+      "nhan": "Câu 94",
+      "question": "Thuật ngữ nào là tên gọi của máy tính ngẫu nhiên song song?",
+      "answers": [
+        {
+          "id": "ltss-q-094-a",
+          "text": "Parallel Random Access Machine"
+        },
+        {
+          "id": "ltss-q-094-b",
+          "text": "Parallel Read Access Machine"
+        },
+        {
+          "id": "ltss-q-094-c",
+          "text": "Processor Random Access Machine"
+        },
+        {
+          "id": "ltss-q-094-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-094-a"
+    },
+    {
+      "id": "ltss-q-095",
+      "stt": 95,
+      "nhan": "Câu 95",
+      "question": "Cụm từ Parallel Random Access Machine là tên gọi của máy nào?",
+      "answers": [
+        {
+          "id": "ltss-q-095-a",
+          "text": "Máy tính ngẫu nhiên song song"
+        },
+        {
+          "id": "ltss-q-095-b",
+          "text": "Máy chủ"
+        },
+        {
+          "id": "ltss-q-095-c",
+          "text": "Máy khách"
+        },
+        {
+          "id": "ltss-q-095-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-095-a"
+    },
+    {
+      "id": "ltss-q-096",
+      "stt": 96,
+      "nhan": "Câu 96",
+      "question": "Đầu ra của giai đoạn này có thể đầu vào của giai đoạn tiếp theo là đặc điểm của nguyên lý nào?",
+      "answers": [
+        {
+          "id": "ltss-q-096-a",
+          "text": "Nguyên lý hình ống, dây chuyền"
+        },
+        {
+          "id": "ltss-q-096-b",
+          "text": "Nguyên lý thứ tự"
+        },
+        {
+          "id": "ltss-q-096-c",
+          "text": "Nguyên lý tham lam"
+        },
+        {
+          "id": "ltss-q-096-d",
+          "text": "Nguyên lý vét cạn thông minh"
+        }
+      ],
+      "correctAnswerId": "ltss-q-096-a"
+    },
+    {
+      "id": "ltss-q-097",
+      "stt": 97,
+      "nhan": "Câu 97",
+      "question": "Các giai đoạn thực hiện khác nhau của mỗi câu lệnh có thể thực hiện gối đầu nhau?",
+      "answers": [
+        {
+          "id": "ltss-q-097-a",
+          "text": "Nguyên lý hình ống, dây chuyền"
+        },
+        {
+          "id": "ltss-q-097-b",
+          "text": "Nguyên lý thứ tự"
+        },
+        {
+          "id": "ltss-q-097-c",
+          "text": "Nguyên lý tham lam"
+        },
+        {
+          "id": "ltss-q-097-d",
+          "text": "Nguyên lý vét cạn thông minh"
+        }
+      ],
+      "correctAnswerId": "ltss-q-097-a"
+    },
+    {
+      "id": "ltss-q-098",
+      "stt": 98,
+      "nhan": "Câu 98",
+      "question": "Hệ điều hành đa nhiệm thường giải quyết như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-098-a",
+          "text": "Trong cùng một khoảng thời gian, có nhiều tiến trình cùng truy cập vào dữ liệu từ thiết bị vào/ra chung"
+        },
+        {
+          "id": "ltss-q-098-b",
+          "text": "Trong cùng một khoảng thời gian, có một tiến trình truy cập vào dữ liệu từ thiết bị vào/ra chung"
+        },
+        {
+          "id": "ltss-q-098-c",
+          "text": "Theo nguyên lý tham lam"
+        },
+        {
+          "id": "ltss-q-098-d",
+          "text": "Theo nguyên lý vét cạn thông minh"
+        }
+      ],
+      "correctAnswerId": "ltss-q-098-a"
+    },
+    {
+      "id": "ltss-q-099",
+      "stt": 99,
+      "nhan": "Câu 99",
+      "question": "Điều cần lưu ý khi phát triển những thuật toán cho các máy tính song song tổng quát?",
+      "answers": [
+        {
+          "id": "ltss-q-099-a",
+          "text": "Không bị giới hạn về số lượng bộ xử lý"
+        },
+        {
+          "id": "ltss-q-099-b",
+          "text": "Bị giới hạn bởi số lượng bộ xử lý"
+        },
+        {
+          "id": "ltss-q-099-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-099-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-099-a"
+    },
+    {
+      "id": "ltss-q-100",
+      "stt": 100,
+      "nhan": "Câu 100",
+      "question": "Điều cần lưu ý khi phát triển những thuật toán cho các máy tính song song tổng quát?",
+      "answers": [
+        {
+          "id": "ltss-q-100-a",
+          "text": "Thực hiện một thuật giải tuần tự tối ưu"
+        },
+        {
+          "id": "ltss-q-100-b",
+          "text": "Không quan tâm đến thuật giải tuần tự"
+        },
+        {
+          "id": "ltss-q-100-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-100-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-100-a"
+    },
+    {
+      "id": "ltss-q-101",
+      "stt": 101,
+      "nhan": "Câu 101",
+      "question": "Điều cần lưu ý khi phát triển những thuật toán cho các máy tính song song tổng quát?",
+      "answers": [
+        {
+          "id": "ltss-q-101-a",
+          "text": "Mọi vị trí của bộ nhớ đều truy cập được bởi bất kỳ bộ xử lý nào"
+        },
+        {
+          "id": "ltss-q-101-b",
+          "text": "Mọi vị trí của bộ nhớ đều truy cập được bởi một bộ xử lý"
+        },
+        {
+          "id": "ltss-q-101-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-101-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-101-a"
+    },
+    {
+      "id": "ltss-q-102",
+      "stt": 102,
+      "nhan": "Câu 102",
+      "question": "Điều cần lưu ý khi phát triển những thuật toán cho các máy tính song song tổng quát?",
+      "answers": [
+        {
+          "id": "ltss-q-102-a",
+          "text": "Các BXL có thể đọc bất kỳ một vị trí nào của bộ nhớ"
+        },
+        {
+          "id": "ltss-q-102-b",
+          "text": "Các BXL có thể đọc một vị trí của bộ nhớ"
+        },
+        {
+          "id": "ltss-q-102-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-102-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-102-a"
+    },
+    {
+      "id": "ltss-q-103",
+      "stt": 103,
+      "nhan": "Câu 103",
+      "question": "Hình trên là bộ nhớ song song nào?",
+      "answers": [
+        {
+          "id": "ltss-q-103-a",
+          "text": "Bộ nhớ kết hợp"
+        },
+        {
+          "id": "ltss-q-103-b",
+          "text": "Bộ nhớ truy cập ngẫu nhiên song song"
+        },
+        {
+          "id": "ltss-q-103-c",
+          "text": "Bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-103-d",
+          "text": "Bộ nhớ phân tán"
+        }
+      ],
+      "correctAnswerId": "ltss-q-103-a",
+      "image": "img-song-song/fig_10.png"
+    },
+    {
+      "id": "ltss-q-104",
+      "stt": 104,
+      "nhan": "Câu 104",
+      "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu vào?",
+      "answers": [
+        {
+          "id": "ltss-q-104-a",
+          "text": "4 tín hiệu"
+        },
+        {
+          "id": "ltss-q-104-b",
+          "text": "3 tín hiệu"
+        },
+        {
+          "id": "ltss-q-104-c",
+          "text": "2 tín hiệu"
+        },
+        {
+          "id": "ltss-q-104-d",
+          "text": "1 tín hiệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-104-a",
+      "image": "img-song-song/fig_10.png"
+    },
+    {
+      "id": "ltss-q-105",
+      "stt": 105,
+      "nhan": "Câu 105",
+      "question": "Hình trên là loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-105-a",
+          "text": "Bộ nhớ kết hợp"
+        },
+        {
+          "id": "ltss-q-105-b",
+          "text": "Bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-105-c",
+          "text": "Bộ nhớ truy cập ngẫu nhiên song song"
+        },
+        {
+          "id": "ltss-q-105-d",
+          "text": "Bộ nhớ phân tán"
+        }
+      ],
+      "correctAnswerId": "ltss-q-105-b",
+      "image": "img-song-song/fig_11.png"
+    },
+    {
+      "id": "ltss-q-106",
+      "stt": 106,
+      "nhan": "Câu 106",
+      "question": "Hình trên xây dựng theo cách thức nào?",
+      "answers": [
+        {
+          "id": "ltss-q-106-a",
+          "text": "Đầu ra của bộ xử lý này là đầu vào của bộ xử lý kia"
+        },
+        {
+          "id": "ltss-q-106-b",
+          "text": "Đầu ra của bộ xử lý này không là đầu vào của bộ xử lý kia"
+        },
+        {
+          "id": "ltss-q-106-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-106-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-106-a",
+      "image": "img-song-song/fig_12.png"
+    },
+    {
+      "id": "ltss-q-107",
+      "stt": 107,
+      "nhan": "Câu 107",
+      "question": "Hình trên xây dựng theo công thức nào?",
+      "answers": [
+        {
+          "id": "ltss-q-107-a",
+          "text": "S in =S out + a[i]"
+        },
+        {
+          "id": "ltss-q-107-b",
+          "text": "S = S + a[i]"
+        },
+        {
+          "id": "ltss-q-107-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-107-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-107-a",
+      "image": "img-song-song/fig_12.png"
+    },
+    {
+      "id": "ltss-q-108",
+      "stt": 108,
+      "nhan": "Câu 108",
+      "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu ra vào?",
+      "answers": [
+        {
+          "id": "ltss-q-108-a",
+          "text": "4 tín hiệu"
+        },
+        {
+          "id": "ltss-q-108-b",
+          "text": "3 tín hiệu"
+        },
+        {
+          "id": "ltss-q-108-c",
+          "text": "2 tín hiệu"
+        },
+        {
+          "id": "ltss-q-108-d",
+          "text": "1 tín hiệu"
+        }
+      ],
+      "correctAnswerId": "ltss-q-108-c",
+      "image": "img-song-song/fig_10.png"
+    },
+    {
+      "id": "ltss-q-109",
+      "stt": 109,
+      "nhan": "Câu 109",
+      "question": "Hình trên thực hiện theo nguyên lý nào?",
+      "answers": [
+        {
+          "id": "ltss-q-109-a",
+          "text": "Nguyên lý hình ống"
+        },
+        {
+          "id": "ltss-q-109-b",
+          "text": "Nguyên lý Greedy"
+        },
+        {
+          "id": "ltss-q-109-c",
+          "text": "Nguyên lý thứ tự"
+        },
+        {
+          "id": "ltss-q-109-d",
+          "text": "Nguyên lý vét cạn thông minh"
+        }
+      ],
+      "correctAnswerId": "ltss-q-109-a",
+      "image": "img-song-song/fig_12.png"
+    },
+    {
+      "id": "ltss-q-110",
+      "stt": 110,
+      "nhan": "Câu 110",
+      "question": "Hình trên thuộc loại nào?",
+      "answers": [
+        {
+          "id": "ltss-q-110-a",
+          "text": "Hình ống theo đơn vị số học"
+        },
+        {
+          "id": "ltss-q-110-b",
+          "text": "Hình ống theo đơn vị câu lệnh"
+        },
+        {
+          "id": "ltss-q-110-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-110-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-110-b",
+      "image": "img-song-song/fig_13.png"
+    },
+    {
+      "id": "ltss-q-111",
+      "stt": 111,
+      "nhan": "Câu 111",
+      "question": "Hình trên thuộc loại nào?",
+      "answers": [
+        {
+          "id": "ltss-q-111-a",
+          "text": "Hình ống theo đơn vị số học"
+        },
+        {
+          "id": "ltss-q-111-b",
+          "text": "Hình ống theo đơn vị câu lệnh"
+        },
+        {
+          "id": "ltss-q-111-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-111-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-111-a",
+      "image": "img-song-song/fig_13.png"
+    },
+    {
+      "id": "ltss-q-112",
+      "stt": 112,
+      "nhan": "Câu 112",
+      "question": "Đặc điểm của bộ nhớ chia sẻ của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-112-a",
+          "text": "Dung lượng lớn"
+        },
+        {
+          "id": "ltss-q-112-b",
+          "text": "Dung lượng nhỏ"
+        },
+        {
+          "id": "ltss-q-112-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-112-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-112-a"
+    },
+    {
+      "id": "ltss-q-113",
+      "stt": 113,
+      "nhan": "Câu 113",
+      "question": "Đặc điểm của bộ nhớ chia sẻ của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-113-a",
+          "text": "Những thay đổi nội dung ô nhớ được thực hiện bởi một bộ xử lý nào đó sẽ được nhìn thấy bởi các bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-113-b",
+          "text": "Những thay đổi nội dung ô nhớ được thực hiện bởi một bộ xử lý nào đó sẽ không được nhìn thấy bởi các bộ xử lý khác"
+        },
+        {
+          "id": "ltss-q-113-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-113-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-113-a"
+    },
+    {
+      "id": "ltss-q-114",
+      "stt": 114,
+      "nhan": "Câu 114",
+      "question": "Đặc điểm của bộ nhớ chia sẻ của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-114-a",
+          "text": "Các bộ xử lý đều có thể truy cập vào bộ nhớ (Share memory)"
+        },
+        {
+          "id": "ltss-q-114-b",
+          "text": "Chỉ một bộ xử lý được truy cập vào bộ nhớ (Share memory)"
+        },
+        {
+          "id": "ltss-q-114-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-114-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-114-a",
+      "image": "img-song-song/fig_11.png"
+    },
+    {
+      "id": "ltss-q-115",
+      "stt": 115,
+      "nhan": "Câu 115",
+      "question": "Hình trên là loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-115-a",
+          "text": "Bô nhớ kết hợp"
+        },
+        {
+          "id": "ltss-q-115-b",
+          "text": "Bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-115-c",
+          "text": "Bộ nhớ phân tán"
+        },
+        {
+          "id": "ltss-q-115-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-115-c",
+      "image": "img-song-song/fig_14.png"
+    },
+    {
+      "id": "ltss-q-116",
+      "stt": 116,
+      "nhan": "Câu 116",
+      "question": "Đặc điểm bộ nhớ phân tán?",
+      "answers": [
+        {
+          "id": "ltss-q-116-a",
+          "text": "Các bộ xử lý đều có bộ nhớ riêng"
+        },
+        {
+          "id": "ltss-q-116-b",
+          "text": "Các bộ xử lý đều có bộ nhớ chung"
+        },
+        {
+          "id": "ltss-q-116-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-116-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-116-a"
+    },
+    {
+      "id": "ltss-q-117",
+      "stt": 117,
+      "nhan": "Câu 117",
+      "question": "Đặc điểm bộ nhớ phân tán?",
+      "answers": [
+        {
+          "id": "ltss-q-117-a",
+          "text": "Địa chỉ bộ nhớ của một BXL nào đó không được biết bởi BXL khác"
+        },
+        {
+          "id": "ltss-q-117-b",
+          "text": "Địa chỉ bộ nhớ của một BXL nào đó được biết bởi BXL khác"
+        },
+        {
+          "id": "ltss-q-117-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-117-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-117-d"
+    },
+    {
+      "id": "ltss-q-118",
+      "stt": 118,
+      "nhan": "Câu 118",
+      "question": "Trong bộ nhớ lai của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-118-a",
+          "text": "Các bộ xử lý có một vùng nhớ chung"
+        },
+        {
+          "id": "ltss-q-118-b",
+          "text": "Mỗi bộ xử lý có một vùng nhớ riêng"
+        },
+        {
+          "id": "ltss-q-118-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-118-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-118-b",
+      "image": "img-song-song/fig_15.png"
+    },
+    {
+      "id": "ltss-q-119",
+      "stt": 119,
+      "nhan": "Câu 119",
+      "question": "Hình trên thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-119-a",
+          "text": "Bộ nhớ lai"
+        },
+        {
+          "id": "ltss-q-119-b",
+          "text": "Bộ nhớ phân tán"
+        },
+        {
+          "id": "ltss-q-119-c",
+          "text": "Bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-119-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-119-a",
+      "image": "img-song-song/fig_15.png"
+    },
+    {
+      "id": "ltss-q-120",
+      "stt": 120,
+      "nhan": "Câu 120",
+      "question": "Trong bộ nhớ lai của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-120-a",
+          "text": "Có đường mạng kết nối giữa các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-120-b",
+          "text": "Không có đường mạng kết nối giữa các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-120-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-120-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-120-a"
+    },
+    {
+      "id": "ltss-q-121",
+      "stt": 121,
+      "nhan": "Câu 121",
+      "question": "Trong bộ nhớ lai của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-121-a",
+          "text": "Kết hợp giữa kiến trúc chia sẻ bộ nhớ chung và bộ nhớ phân tán."
+        },
+        {
+          "id": "ltss-q-121-b",
+          "text": "Không kết hợp giữa kiến trúc chia sẻ bộ nhớ chung và bộ nhớ phân tán."
+        },
+        {
+          "id": "ltss-q-121-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-121-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-121-a"
+    },
+    {
+      "id": "ltss-q-122",
+      "stt": 122,
+      "nhan": "Câu 122",
+      "question": "Mạng liên kết tĩnh là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-122-a",
+          "text": "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, không thay đổi được"
+        },
+        {
+          "id": "ltss-q-122-b",
+          "text": "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, có thể thay đổi được"
+        },
+        {
+          "id": "ltss-q-122-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-122-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-122-a"
+    },
+    {
+      "id": "ltss-q-123",
+      "stt": 123,
+      "nhan": "Câu 123",
+      "question": "Mạng liên kết động là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-123-a",
+          "text": "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, không thay đổi được"
+        },
+        {
+          "id": "ltss-q-123-b",
+          "text": "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, có thể thay đổi được"
+        },
+        {
+          "id": "ltss-q-123-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-123-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-123-b"
+    },
+    {
+      "id": "ltss-q-124",
+      "stt": 124,
+      "nhan": "Câu 124",
+      "question": "Mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, không thay đổi được?",
+      "answers": [
+        {
+          "id": "ltss-q-124-a",
+          "text": "Mạng liên kết động"
+        },
+        {
+          "id": "ltss-q-124-b",
+          "text": "Mạng liên kết tĩnh"
+        },
+        {
+          "id": "ltss-q-124-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-124-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-124-b"
+    },
+    {
+      "id": "ltss-q-125",
+      "stt": 125,
+      "nhan": "Câu 125",
+      "question": "Hình trên là mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-125-a",
+          "text": "Mô hình mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-125-b",
+          "text": "Mô hình mạng kết vòng"
+        },
+        {
+          "id": "ltss-q-125-c",
+          "text": "Mô hình mạng liên kết lưới 2 chiều"
+        },
+        {
+          "id": "ltss-q-125-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-125-a",
+      "image": "img-song-song/fig_16.png"
+    },
+    {
+      "id": "ltss-q-126",
+      "stt": 126,
+      "nhan": "Câu 126",
+      "question": "Mỗi bộ xử lý Pi 0<i<n có hai láng giềng là Pi-1 và Pi+1, các bộ xử lý đầu và cuối chỉ có một láng giềng là đặc điểm mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-126-a",
+          "text": "Mô hình mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-126-b",
+          "text": "Mô hình mạng kết vòng"
+        },
+        {
+          "id": "ltss-q-126-c",
+          "text": "Mô hình mạng liên kết lưới 2 chiều"
+        },
+        {
+          "id": "ltss-q-126-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-126-a"
+    },
+    {
+      "id": "ltss-q-127",
+      "stt": 127,
+      "nhan": "Câu 127",
+      "question": "Mô hình mạng liên kết tuyến tính có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-127-a",
+          "text": "Mỗi bộ xử lý Pi 0<i<n có hai láng giềng là Pi-1 và Pi+1, các bộ xử lý đầu và cuối chỉ có một láng giềng"
+        },
+        {
+          "id": "ltss-q-127-b",
+          "text": "Mỗi bộ xử lý Pi 0<i<n có một láng giềng"
+        },
+        {
+          "id": "ltss-q-127-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-127-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-127-a"
+    },
+    {
+      "id": "ltss-q-128",
+      "stt": 128,
+      "nhan": "Câu 128",
+      "question": "Mô hình mạng liên kết tuyến tính có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-128-a",
+          "text": "Một đường truyền lần lượt chạy qua các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-128-b",
+          "text": "Không có đường truyền chạy qua các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-128-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-128-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-128-a"
+    },
+    {
+      "id": "ltss-q-129",
+      "stt": 129,
+      "nhan": "Câu 129",
+      "question": "Mô hình mạng liên kết tuyến tính có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-129-a",
+          "text": "Dữ liệu gửi từ bộ xử lý này tới bộ xử lý kia phải lần lượt đi qua các bộ xử lý trung gian"
+        },
+        {
+          "id": "ltss-q-129-b",
+          "text": "Dữ liệu gửi từ bộ xử lý này tới bộ xử lý kia không qua các bộ xử lý trung gian"
+        },
+        {
+          "id": "ltss-q-129-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-129-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-129-a"
+    },
+    {
+      "id": "ltss-q-130",
+      "stt": 130,
+      "nhan": "Câu 130",
+      "question": "Mô hình mạng liên kết tuyến tính mạng đơn có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-130-a",
+          "text": "Thông tin có thể chạy trên đường truyền theo một chiều"
+        },
+        {
+          "id": "ltss-q-130-b",
+          "text": "Thông tin có thể chạy trên đường truyền theo hai chiều"
+        },
+        {
+          "id": "ltss-q-130-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-130-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-130-a"
+    },
+    {
+      "id": "ltss-q-131",
+      "stt": 131,
+      "nhan": "Câu 131",
+      "question": "Mô hình mạng liên kết tuyến tính mạng kép có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-131-a",
+          "text": "Thông tin có thể chạy trên đường truyền theo một chiều"
+        },
+        {
+          "id": "ltss-q-131-b",
+          "text": "Thông tin có thể chạy trên đường truyền theo hai chiều"
+        },
+        {
+          "id": "ltss-q-131-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-131-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-131-b"
+    },
+    {
+      "id": "ltss-q-132",
+      "stt": 132,
+      "nhan": "Câu 132",
+      "question": "Hình trên là mô hình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-132-a",
+          "text": "Mô hình mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-132-b",
+          "text": "Mô hình mạng liên kết vòng"
+        },
+        {
+          "id": "ltss-q-132-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-132-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-132-b",
+      "image": "img-song-song/fig_17.png"
+    },
+    {
+      "id": "ltss-q-133",
+      "stt": 133,
+      "nhan": "Câu 133",
+      "question": "Mô hình mạng liên kết vòng có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-133-a",
+          "text": "Một đường truyền lần lượt chạy qua các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-133-b",
+          "text": "Không có đường truyền lần lượt chạy qua các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-133-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-133-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-133-a"
+    },
+    {
+      "id": "ltss-q-134",
+      "stt": 134,
+      "nhan": "Câu 134",
+      "question": "Mô hình mạng liên kết vòng có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-134-a",
+          "text": "Mỗi bộ xử lý Pi 0<i<n có hai láng giềng"
+        },
+        {
+          "id": "ltss-q-134-b",
+          "text": "Mỗi bộ xử lý Pi 0<i<n có một láng giềng"
+        },
+        {
+          "id": "ltss-q-134-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-134-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-134-a"
+    },
+    {
+      "id": "ltss-q-135",
+      "stt": 135,
+      "nhan": "Câu 135",
+      "question": "Mô hình mạng liên kết vòng có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-135-a",
+          "text": "Sự truyền thông trong mạng liên kết vòng, nhất là giữa những BXL ở xa nhau thì cũng vẫn bị trễ"
+        },
+        {
+          "id": "ltss-q-135-b",
+          "text": "Sự truyền thông trong mạng liên kết vòng, nhất là giữa những BXL ở xa nhau thì cũng không bị trễ"
+        },
+        {
+          "id": "ltss-q-135-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-135-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-135-a"
+    },
+    {
+      "id": "ltss-q-136",
+      "stt": 136,
+      "nhan": "Câu 136",
+      "question": "Mô hình mạng liên kết vòng có đặc điểm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-136-a",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-136-b",
+          "text": "Sự truyền thông trong mạng liên kết vòng, nhất là giữa những BXL ở xa nhau thì cũng vẫn bị trễ"
+        },
+        {
+          "id": "ltss-q-136-c",
+          "text": "Sự trao đổi giữa các bộ xử lý có thể thực hiện theo một chiều gọi là mạng đơn"
+        },
+        {
+          "id": "ltss-q-136-d",
+          "text": "Sự trao đổi giữa các bộ xử lý có thể thực hiện theo nhiều chiều gọi là mạng kép"
+        }
+      ],
+      "correctAnswerId": "ltss-q-136-a"
+    },
+    {
+      "id": "ltss-q-137",
+      "stt": 137,
+      "nhan": "Câu 137",
+      "question": "Đặc điểm của mạng liên kết nhị phân?",
+      "answers": [
+        {
+          "id": "ltss-q-137-a",
+          "text": "Mỗi BXL là một node của cây, có N=2k-1 nodes"
+        },
+        {
+          "id": "ltss-q-137-b",
+          "text": "Cụm BXL là một node của cây, có N=2k-1 nodes"
+        },
+        {
+          "id": "ltss-q-137-c",
+          "text": "Ba BXL là một node của cây, có N=2k-1 nodes"
+        },
+        {
+          "id": "ltss-q-137-d",
+          "text": "Bốn BXL là một node của cây, có N=2k-1 nodes"
+        }
+      ],
+      "correctAnswerId": "ltss-q-137-a",
+      "image": "img-song-song/fig_18.png"
+    },
+    {
+      "id": "ltss-q-138",
+      "stt": 138,
+      "nhan": "Câu 138",
+      "question": "Hình trên thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-138-a",
+          "text": "Mạng liên kết xáo trộn hoàn hảo quay vòng"
+        },
+        {
+          "id": "ltss-q-138-b",
+          "text": "Mạng liên kết hình hộp"
+        },
+        {
+          "id": "ltss-q-138-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-138-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-138-b",
+      "image": "img-song-song/fig_19.png"
+    },
+    {
+      "id": "ltss-q-139",
+      "stt": 139,
+      "nhan": "Câu 139",
+      "question": "Hình 2 thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-139-a",
+          "text": "Mạng liên kết lưới không quay vòng"
+        },
+        {
+          "id": "ltss-q-139-b",
+          "text": "Mạng liên kết lưới quay vòng"
+        },
+        {
+          "id": "ltss-q-139-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-139-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-139-b",
+      "image": "img-song-song/fig_20.png"
+    },
+    {
+      "id": "ltss-q-140",
+      "stt": 140,
+      "nhan": "Câu 140",
+      "question": "Hình 3 thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-140-a",
+          "text": "Mạng liên kết lưới không quay vòng"
+        },
+        {
+          "id": "ltss-q-140-b",
+          "text": "Mạng liên kết lưới quay vòng"
+        },
+        {
+          "id": "ltss-q-140-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-140-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-140-b",
+      "image": "img-song-song/fig_20.png"
+    },
+    {
+      "id": "ltss-q-141",
+      "stt": 141,
+      "nhan": "Câu 141",
+      "question": "Hình trên thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-141-a",
+          "text": "Mạng liên kết xáo trộn hoàn hảo quay vòng"
+        },
+        {
+          "id": "ltss-q-141-b",
+          "text": "Mạng liên kết hình hộp"
+        },
+        {
+          "id": "ltss-q-141-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-141-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-141-a",
+      "image": "img-song-song/fig_21.png"
+    },
+    {
+      "id": "ltss-q-142",
+      "stt": 142,
+      "nhan": "Câu 142",
+      "question": "Hình trên thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-142-a",
+          "text": "Mạng liên kết xáo trộn hoàn hảo quay vòng"
+        },
+        {
+          "id": "ltss-q-142-b",
+          "text": "Mạng liên kết hình hộp"
+        },
+        {
+          "id": "ltss-q-142-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-142-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-142-d",
+      "image": "img-song-song/fig_18.png"
+    },
+    {
+      "id": "ltss-q-143",
+      "stt": 143,
+      "nhan": "Câu 143",
+      "question": "Hình trên thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-143-a",
+          "text": "Mạng liên kết lưới hai chiều"
+        },
+        {
+          "id": "ltss-q-143-b",
+          "text": "Mạng liên kết vòng"
+        },
+        {
+          "id": "ltss-q-143-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-143-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-143-a",
+      "image": "img-song-song/fig_20.png"
+    },
+    {
+      "id": "ltss-q-144",
+      "stt": 144,
+      "nhan": "Câu 144",
+      "question": "Hình 1 thuộc mô hình mạng liên kết gì?",
+      "answers": [
+        {
+          "id": "ltss-q-144-a",
+          "text": "Mạng liên kết lưới không quay vòng"
+        },
+        {
+          "id": "ltss-q-144-b",
+          "text": "Mạng liên kết lưới quay vòng"
+        },
+        {
+          "id": "ltss-q-144-c",
+          "text": "Mạng liên kết tuyến tính"
+        },
+        {
+          "id": "ltss-q-144-d",
+          "text": "Mạng liên kết nhị phân"
+        }
+      ],
+      "correctAnswerId": "ltss-q-144-a",
+      "image": "img-song-song/fig_20.png"
+    },
+    {
+      "id": "ltss-q-145",
+      "stt": 145,
+      "nhan": "Câu 145",
+      "question": "Trong thuật giải song song thuật ngữ Speedup là?",
+      "answers": [
+        {
+          "id": "ltss-q-145-a",
+          "text": "Hệ số tăng tốc"
+        },
+        {
+          "id": "ltss-q-145-b",
+          "text": "Hiệu quả"
+        },
+        {
+          "id": "ltss-q-145-c",
+          "text": "Tính quy mô"
+        },
+        {
+          "id": "ltss-q-145-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-145-a"
+    },
+    {
+      "id": "ltss-q-146",
+      "stt": 146,
+      "nhan": "Câu 146",
+      "question": "Trong thuật giải song song thuật ngữ Efficiency là?",
+      "answers": [
+        {
+          "id": "ltss-q-146-a",
+          "text": "Hệ số tăng tốc"
+        },
+        {
+          "id": "ltss-q-146-b",
+          "text": "Hiệu quả"
+        },
+        {
+          "id": "ltss-q-146-c",
+          "text": "Tính quy mô"
+        },
+        {
+          "id": "ltss-q-146-d",
+          "text": "giá"
+        }
+      ],
+      "correctAnswerId": "ltss-q-146-b"
+    },
+    {
+      "id": "ltss-q-147",
+      "stt": 147,
+      "nhan": "Câu 147",
+      "question": "Trong thuật giải song song Speedup được tính thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-147-a",
+          "text": "Là tỷ số giữa thời gian thực hiện trong tình huống xấu nhất của thuật toán tuần tự tốt nhất và thời gian thực hiện cũng công việc đó của thuật toán song song"
+        },
+        {
+          "id": "ltss-q-147-b",
+          "text": "Là tỷ số giữa thời gian thực hiện cũng công việc đó của thuật toán song song và thời gian thực hiện trong tình huống xấu nhất của thuật toán tuần tự tốt nhất"
+        },
+        {
+          "id": "ltss-q-147-c",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "ltss-q-147-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-147-a"
+    },
+    {
+      "id": "ltss-q-148",
+      "stt": 148,
+      "nhan": "Câu 148",
+      "question": "Trong thuật giải song song thuật ngữ Flop là?",
+      "answers": [
+        {
+          "id": "ltss-q-148-a",
+          "text": "Là đơn vị đo tốc độ cua máy tính song song"
+        },
+        {
+          "id": "ltss-q-148-b",
+          "text": "Là tỷ số giữa thời gian thực hiện cũng công việc đó của thuật toán song song và thời gian thực hiện trong tình huống xấu nhất của thuật toán tuần tự tốt nhất"
+        },
+        {
+          "id": "ltss-q-148-c",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "ltss-q-148-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-148-a"
+    },
+    {
+      "id": "ltss-q-149",
+      "stt": 149,
+      "nhan": "Câu 149",
+      "question": "Trong thuật giải song song thuật ngữ Scalability là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-149-a",
+          "text": "Tính quy mô"
+        },
+        {
+          "id": "ltss-q-149-b",
+          "text": "Tính hiệu quả"
+        },
+        {
+          "id": "ltss-q-149-c",
+          "text": "Tất cả đều sai"
+        },
+        {
+          "id": "ltss-q-149-d",
+          "text": "Đơn vị đo tốc độ máy tính song song"
+        }
+      ],
+      "correctAnswerId": "ltss-q-149-a"
+    },
+    {
+      "id": "ltss-q-150",
+      "stt": 150,
+      "nhan": "Câu 150",
+      "question": "Trong thuật giải song song: Giá cost của quá trình tính toán trên PRAM là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-150-a",
+          "text": "Giá = Độ phức tạp tính toán x Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-150-b",
+          "text": "Giá = Độ phức tạp tính toán + Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-150-c",
+          "text": "Giá = Độ phức tạp tính toán - Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-150-d",
+          "text": "Giá = Độ phức tạp tính toán * Số lượng bộ xử lý tham gia tính"
+        }
+      ],
+      "correctAnswerId": "ltss-q-150-a"
+    },
+    {
+      "id": "ltss-q-151",
+      "stt": 151,
+      "nhan": "Câu 151",
+      "question": "Trong thuật giải song song: Giá cost của quá trình tính toán trên PRAM là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-151-a",
+          "text": "Giá = Độ phức tạp tính toán x Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-151-b",
+          "text": "Giá = Độ phức tạp tính toán / Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-151-c",
+          "text": "Giá = Độ phức tạp tính toán + Số lượng bộ xử lý tham gia tính"
+        },
+        {
+          "id": "ltss-q-151-d",
+          "text": "Giá = Độ phức tạp tính toán * Số lượng bộ xử lý tham gia tính"
+        }
+      ],
+      "correctAnswerId": "ltss-q-151-a"
+    },
+    {
+      "id": "ltss-q-152",
+      "stt": 152,
+      "nhan": "Câu 152",
+      "question": "Giả sử có 3 bộ xử lý tham gia chương trình song song, trong đó: bộ xử lý P1 thực hiện 5 thao tác, P2 thực hiện 4 thao tác, P3 thực hiện 8 thao tác, giá bằng bao nhiêu?",
+      "answers": [
+        {
+          "id": "ltss-q-152-a",
+          "text": "17"
+        },
+        {
+          "id": "ltss-q-152-b",
+          "text": "5"
+        },
+        {
+          "id": "ltss-q-152-c",
+          "text": "8"
+        },
+        {
+          "id": "ltss-q-152-d",
+          "text": "24"
+        }
+      ],
+      "correctAnswerId": "ltss-q-152-d"
+    },
+    {
+      "id": "ltss-q-153",
+      "stt": 153,
+      "nhan": "Câu 153",
+      "question": "Độ phức tạp tính toán hay thời gian tính toán là gì ?",
+      "answers": [
+        {
+          "id": "ltss-q-153-a",
+          "text": "Số bước cần thực hiện các thao tác"
+        },
+        {
+          "id": "ltss-q-153-b",
+          "text": "Số lượng bộ xử lý tham gia tính toán"
+        },
+        {
+          "id": "ltss-q-153-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-153-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-153-a"
+    },
+    {
+      "id": "ltss-q-154",
+      "stt": 154,
+      "nhan": "Câu 154",
+      "question": "Thuật toán song song tối ưu về chi phí là gì ?",
+      "answers": [
+        {
+          "id": "ltss-q-154-a",
+          "text": "Là thuật toán có chi phí độ phức tạp, thời gian tính tương đương với thuật toán tuần tự tốt nhất."
+        },
+        {
+          "id": "ltss-q-154-b",
+          "text": "Là thuật toán có chi phí độ phức tạp, thời gian tính tương đương với thuật toán tuần tự xấu nhất."
+        },
+        {
+          "id": "ltss-q-154-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-154-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-154-a"
+    },
+    {
+      "id": "ltss-q-155",
+      "stt": 155,
+      "nhan": "Câu 155",
+      "question": "Cơ chế dữ liệu song song là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-155-a",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng cùng một thao tác lên nhiều mục dữ liệu khác nhau"
+        },
+        {
+          "id": "ltss-q-155-b",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng nhiều thao tác lên nhiều mục dữ liệu khác nhau"
+        },
+        {
+          "id": "ltss-q-155-c",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng nhiều thao tác khác nhau lên các thành phần khác nhau của một mục dữ liệu"
+        },
+        {
+          "id": "ltss-q-155-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-155-a"
+    },
+    {
+      "id": "ltss-q-156",
+      "stt": 156,
+      "nhan": "Câu 156",
+      "question": "Cơ chế dây chuyền là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-156-a",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng cùng một thao tác lên nhiều mục dữ liệu khác nhau"
+        },
+        {
+          "id": "ltss-q-156-b",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng nhiều thao tác lên nhiều mục dữ liệu khác nhau"
+        },
+        {
+          "id": "ltss-q-156-c",
+          "text": "Nhiều bộ xử lý đồng thời áp dụng nhiều thao tác khác nhau lên các thành phần khác nhau của một mục dữ liệu"
+        },
+        {
+          "id": "ltss-q-156-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-156-c"
+    },
+    {
+      "id": "ltss-q-157",
+      "stt": 157,
+      "nhan": "Câu 157",
+      "question": "Một kiến trúc máy tính song song như thế nào gọi là có tính quy mô?",
+      "answers": [
+        {
+          "id": "ltss-q-157-a",
+          "text": "Khi kích thước bài toán tăng lên như bằng cách tăng số bộ xử lý."
+        },
+        {
+          "id": "ltss-q-157-b",
+          "text": "Khi kích thước bài toán tăng lên như không tăng số bộ xử lý."
+        },
+        {
+          "id": "ltss-q-157-c",
+          "text": "Khi kích thước bài toán tăng lên như bằng cách giảm số bộ xử lý."
+        },
+        {
+          "id": "ltss-q-157-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-157-a"
+    },
+    {
+      "id": "ltss-q-158",
+      "stt": 158,
+      "nhan": "Câu 158",
+      "question": "Một kiến trúc máy tính song song như thế nào gọi là có tính quy mô?",
+      "answers": [
+        {
+          "id": "ltss-q-158-a",
+          "text": "Có thể làm cho phần việc của mỗi bộ xử lý không thay đổi."
+        },
+        {
+          "id": "ltss-q-158-b",
+          "text": "Có thể làm cho phần việc của mỗi bộ xử lý thay đổi."
+        },
+        {
+          "id": "ltss-q-158-c",
+          "text": "Có thể làm cho phần việc của mỗi bộ xử lý nhiều lên."
+        },
+        {
+          "id": "ltss-q-158-d",
+          "text": "Có thể làm cho phần việc của mỗi bộ xử lý ít đi."
+        }
+      ],
+      "correctAnswerId": "ltss-q-158-a"
+    },
+    {
+      "id": "ltss-q-159",
+      "stt": 159,
+      "nhan": "Câu 159",
+      "question": "Để chương trình xử lý song song chạy đạt hiệu quả cao nhất cần bao nhiêu CPU là đủ?",
+      "answers": [
+        {
+          "id": "ltss-q-159-a",
+          "text": "Cần có một số lượng CPU nhất định"
+        },
+        {
+          "id": "ltss-q-159-b",
+          "text": "Cần có số lượng CPU càng nhiều chương trình càng hiệu quả"
+        },
+        {
+          "id": "ltss-q-159-c",
+          "text": "Chỉ cần một CPU"
+        },
+        {
+          "id": "ltss-q-159-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-159-a"
+    },
+    {
+      "id": "ltss-q-160",
+      "stt": 160,
+      "nhan": "Câu 160",
+      "question": "Người dùng thường ngày tìm kiếm thông tin trên mạng internet thông qua Google Search sử dụng công nghệ gì?",
+      "answers": [
+        {
+          "id": "ltss-q-160-a",
+          "text": "Cloud computing"
+        },
+        {
+          "id": "ltss-q-160-b",
+          "text": "Grid computing"
+        },
+        {
+          "id": "ltss-q-160-c",
+          "text": "Điện toán mạng lưới"
+        },
+        {
+          "id": "ltss-q-160-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-160-a"
+    },
+    {
+      "id": "ltss-q-161",
+      "stt": 161,
+      "nhan": "Câu 161",
+      "question": "Grid computing thực hiện xử lý song song như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-161-a",
+          "text": "Một nhóm máy chủ mà trên đó nhiệm vụ lớn có thể được chia thành những nhiệm vụ nhỏ để chạy song song."
+        },
+        {
+          "id": "ltss-q-161-b",
+          "text": "Chỉ có một máy chủ mà trên đó nhiệm vụ lớn có thể được chia thành những nhiệm vụ nhỏ để chạy song song."
+        },
+        {
+          "id": "ltss-q-161-c",
+          "text": "Một nhóm máy chủ mà trên đó nhiệm vụ lớn không chia thành những nhiệm vụ nhỏ."
+        },
+        {
+          "id": "ltss-q-161-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-161-a"
+    },
+    {
+      "id": "ltss-q-162",
+      "stt": 162,
+      "nhan": "Câu 162",
+      "question": "Chương trình tìm phần tử lớn nhất trên ma trận viết bằng ngôn ngữ lập trình MPI thực hiện như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-162-a",
+          "text": "Có sử dụng truyền thông điệp giữa các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-162-b",
+          "text": "Không sử dụng truyền thông điệp giữa các bộ xử lý"
+        },
+        {
+          "id": "ltss-q-162-c",
+          "text": "Sử dụng bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-162-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-162-a"
+    },
+    {
+      "id": "ltss-q-163",
+      "stt": 163,
+      "nhan": "Câu 163",
+      "question": "Lập trình Pthread thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-163-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-163-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-163-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-163-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-163-a"
+    },
+    {
+      "id": "ltss-q-164",
+      "stt": 164,
+      "nhan": "Câu 164",
+      "question": "Lập trình OpenMP thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-164-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-164-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-164-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-164-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-164-a"
+    },
+    {
+      "id": "ltss-q-165",
+      "stt": 165,
+      "nhan": "Câu 165",
+      "question": "Lập trình MPI thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-165-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-165-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-165-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-165-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-165-b"
+    },
+    {
+      "id": "ltss-q-166",
+      "stt": 166,
+      "nhan": "Câu 166",
+      "question": "Lập trình PVM thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-166-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-166-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-166-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-166-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-166-b"
+    },
+    {
+      "id": "ltss-q-167",
+      "stt": 167,
+      "nhan": "Câu 167",
+      "question": "Lập trình Pthead thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-167-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-167-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-167-c",
+          "text": "Mô hình kết hợp"
+        },
+        {
+          "id": "ltss-q-167-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-167-a"
+    },
+    {
+      "id": "ltss-q-168",
+      "stt": 168,
+      "nhan": "Câu 168",
+      "question": "Lập trình OpenMP thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-168-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-168-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-168-c",
+          "text": "Mô hình kết hợp"
+        },
+        {
+          "id": "ltss-q-168-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-168-a"
+    },
+    {
+      "id": "ltss-q-169",
+      "stt": 169,
+      "nhan": "Câu 169",
+      "question": "Lập trình PVM thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-169-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-169-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-169-c",
+          "text": "Mô hình kết hợp"
+        },
+        {
+          "id": "ltss-q-169-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-169-b"
+    },
+    {
+      "id": "ltss-q-170",
+      "stt": 170,
+      "nhan": "Câu 170",
+      "question": "Lập trình MPI thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-170-a",
+          "text": "Mô hình chia sẻ bộ nhớ"
+        },
+        {
+          "id": "ltss-q-170-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-170-c",
+          "text": "Mô hình kết hợp"
+        },
+        {
+          "id": "ltss-q-170-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-170-b"
+    },
+    {
+      "id": "ltss-q-171",
+      "stt": 171,
+      "nhan": "Câu 171",
+      "question": "Shared Memory Model gồm có ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-171-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-171-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-171-c",
+          "text": "Lập trình MPI, lập trình Pthread"
+        },
+        {
+          "id": "ltss-q-171-d",
+          "text": "Lập trình OpenMP, lập trình PVM"
+        }
+      ],
+      "correctAnswerId": "ltss-q-171-a"
+    },
+    {
+      "id": "ltss-q-172",
+      "stt": 172,
+      "nhan": "Câu 172",
+      "question": "Message Passing Model gồm có ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-172-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-172-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-172-c",
+          "text": "Lập trình MPI, lập trình Pthread"
+        },
+        {
+          "id": "ltss-q-172-d",
+          "text": "Lập trình OpenMP, lập trình PVM"
+        }
+      ],
+      "correctAnswerId": "ltss-q-172-b"
+    },
+    {
+      "id": "ltss-q-173",
+      "stt": 173,
+      "nhan": "Câu 173",
+      "question": "Hybrid Model gồm có các ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-173-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-173-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-173-c",
+          "text": "Lập trình OpenMP, lập trình MPI"
+        },
+        {
+          "id": "ltss-q-173-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-173-c"
+    },
+    {
+      "id": "ltss-q-174",
+      "stt": 174,
+      "nhan": "Câu 174",
+      "question": "Mô hình bộ nhớ chia sẻ gồm có các ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-174-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-174-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-174-c",
+          "text": "Lập trình OpenMP, lập trình MPI"
+        },
+        {
+          "id": "ltss-q-174-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-174-a"
+    },
+    {
+      "id": "ltss-q-175",
+      "stt": 175,
+      "nhan": "Câu 175",
+      "question": "Mô hình truyền thông điệp gồm có các ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-175-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-175-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-175-c",
+          "text": "Lập trình OpenMP, lập trình MPI"
+        },
+        {
+          "id": "ltss-q-175-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-175-b"
+    },
+    {
+      "id": "ltss-q-176",
+      "stt": 176,
+      "nhan": "Câu 176",
+      "question": "Mô hình bộ nhớ lai gồm có các ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "ltss-q-176-a",
+          "text": "Lập trình Pthread, lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-176-b",
+          "text": "Lập trình MPI, lập trình PVM"
+        },
+        {
+          "id": "ltss-q-176-c",
+          "text": "Lập trình OpenMP, lập trình MPI"
+        },
+        {
+          "id": "ltss-q-176-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-176-c"
+    },
+    {
+      "id": "ltss-q-177",
+      "stt": 177,
+      "nhan": "Câu 177",
+      "question": "UMA Uniform Memory Access thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-177-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-177-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-177-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-177-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-177-a"
+    },
+    {
+      "id": "ltss-q-178",
+      "stt": 178,
+      "nhan": "Câu 178",
+      "question": "Non Uniform Memory Access NUMA thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-178-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-178-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-178-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-178-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-178-a"
+    },
+    {
+      "id": "ltss-q-179",
+      "stt": 179,
+      "nhan": "Câu 179",
+      "question": "Bộ nhớ chia sẻ tập trung thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-179-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-179-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-179-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-179-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-179-a"
+    },
+    {
+      "id": "ltss-q-180",
+      "stt": 180,
+      "nhan": "Câu 180",
+      "question": "Bộ nhớ chia sẻ phân tán thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-180-a",
+          "text": "Shared Memory Model"
+        },
+        {
+          "id": "ltss-q-180-b",
+          "text": "Message Passing Model"
+        },
+        {
+          "id": "ltss-q-180-c",
+          "text": "Hybrid Model"
+        },
+        {
+          "id": "ltss-q-180-d",
+          "text": "Object and Service Oriented Models"
+        }
+      ],
+      "correctAnswerId": "ltss-q-180-a"
+    },
+    {
+      "id": "ltss-q-181",
+      "stt": 181,
+      "nhan": "Câu 181",
+      "question": "UMA Uniform Memory Access thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-181-a",
+          "text": "Mô hình bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-181-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-181-c",
+          "text": "Mô hình lai"
+        },
+        {
+          "id": "ltss-q-181-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-181-a"
+    },
+    {
+      "id": "ltss-q-182",
+      "stt": 182,
+      "nhan": "Câu 182",
+      "question": "Non Uniform Memory Access NUMA thuộc loại bộ nhớ nào của máy tính song song?",
+      "answers": [
+        {
+          "id": "ltss-q-182-a",
+          "text": "Mô hình bộ nhớ chia sẻ"
+        },
+        {
+          "id": "ltss-q-182-b",
+          "text": "Mô hình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-182-c",
+          "text": "Mô hình lai"
+        },
+        {
+          "id": "ltss-q-182-d",
+          "text": "Mô hình hướng đối tượng trên máy chủ"
+        }
+      ],
+      "correctAnswerId": "ltss-q-182-a"
+    },
+    {
+      "id": "ltss-q-183",
+      "stt": 183,
+      "nhan": "Câu 183",
+      "question": "Non Uniform Memory Access NUMA là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-183-a",
+          "text": "Bộ nhớ chia sẻ tập trung"
+        },
+        {
+          "id": "ltss-q-183-b",
+          "text": "Bộ nhớ chia sẻ không tập trung"
+        },
+        {
+          "id": "ltss-q-183-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-183-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-183-b"
+    },
+    {
+      "id": "ltss-q-184",
+      "stt": 184,
+      "nhan": "Câu 184",
+      "question": "UMA Uniform Memory Access là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-184-a",
+          "text": "Bộ nhớ chia sẻ tập trung"
+        },
+        {
+          "id": "ltss-q-184-b",
+          "text": "Bộ nhớ chia sẻ không tập trung"
+        },
+        {
+          "id": "ltss-q-184-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-184-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-184-a"
+    },
+    {
+      "id": "ltss-q-185",
+      "stt": 185,
+      "nhan": "Câu 185",
+      "question": "Nhược điểm của bộ nhớ chia sẻ là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-185-a",
+          "text": "Khó mở rộng bộ nhớ và CPU"
+        },
+        {
+          "id": "ltss-q-185-b",
+          "text": "Không gian địa chỉ toàn cục cho phép việc sử dụng bộ nhớ trở nên thân thiện, dễ dàng hơn"
+        },
+        {
+          "id": "ltss-q-185-c",
+          "text": "Việc chia sẻ dữ liệu giữa các tác vụ nhanh và dễ dàng hơn"
+        },
+        {
+          "id": "ltss-q-185-d",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-185-a"
+    },
+    {
+      "id": "ltss-q-186",
+      "stt": 186,
+      "nhan": "Câu 186",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, Exclusive Read + Exclusive Write là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-186-a",
+          "text": "Loại trừ vấn đề xung đột đọc/ghi"
+        },
+        {
+          "id": "ltss-q-186-b",
+          "text": "Cho phép đọc đồng thời, nhưng không cho phép xung đột khi ghi"
+        },
+        {
+          "id": "ltss-q-186-c",
+          "text": "Cho phép đọc, ghi đồng thời"
+        },
+        {
+          "id": "ltss-q-186-d",
+          "text": "Cho phép ghi đồng thời, nhưng không cho phép xung đột khi đọc"
+        }
+      ],
+      "correctAnswerId": "ltss-q-186-a"
+    },
+    {
+      "id": "ltss-q-187",
+      "stt": 187,
+      "nhan": "Câu 187",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, Concurrent Read + Exclusive Write là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-187-a",
+          "text": "Loại trừ vấn đề xung đột đọc/ghi"
+        },
+        {
+          "id": "ltss-q-187-b",
+          "text": "Cho phép đọc đồng thời, nhưng không cho phép xung đột khi ghi"
+        },
+        {
+          "id": "ltss-q-187-c",
+          "text": "Cho phép đọc, ghi đồng thời"
+        },
+        {
+          "id": "ltss-q-187-d",
+          "text": "Cho phép ghi đồng thời, nhưng không cho phép xung đột khi đọc"
+        }
+      ],
+      "correctAnswerId": "ltss-q-187-b"
+    },
+    {
+      "id": "ltss-q-188",
+      "stt": 188,
+      "nhan": "Câu 188",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, Concurrent Read + Concurrent Write là gì?",
+      "answers": [
+        {
+          "id": "ltss-q-188-a",
+          "text": "Loại trừ vấn đề xung đột đọc/ghi"
+        },
+        {
+          "id": "ltss-q-188-b",
+          "text": "Cho phép đọc đồng thời, nhưng không cho phép xung đột khi ghi"
+        },
+        {
+          "id": "ltss-q-188-c",
+          "text": "Cho phép đọc, ghi đồng thời"
+        },
+        {
+          "id": "ltss-q-188-d",
+          "text": "Cho phép ghi đồng thời, nhưng không cho phép xung đột khi đọc"
+        }
+      ],
+      "correctAnswerId": "ltss-q-188-c"
+    },
+    {
+      "id": "ltss-q-189",
+      "stt": 189,
+      "nhan": "Câu 189",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, điều kiện nào loại trừ vấn đề xung đột đọc/ghi",
+      "answers": [
+        {
+          "id": "ltss-q-189-a",
+          "text": "Exclusive Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-189-b",
+          "text": "Concurrent Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-189-c",
+          "text": "Concurrent Read + Concurrent Write"
+        },
+        {
+          "id": "ltss-q-189-d",
+          "text": "Exclusive Read + Concurrent Write"
+        }
+      ],
+      "correctAnswerId": "ltss-q-189-a"
+    },
+    {
+      "id": "ltss-q-190",
+      "stt": 190,
+      "nhan": "Câu 190",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, điều kiện nào cho phép đọc đồng thời, nhưng không cho phép xung đột khi ghi",
+      "answers": [
+        {
+          "id": "ltss-q-190-a",
+          "text": "Exclusive Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-190-b",
+          "text": "Concurrent Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-190-c",
+          "text": "Concurrent Read + Concurrent Write"
+        },
+        {
+          "id": "ltss-q-190-d",
+          "text": "Exclusive Read + Concurrent Write"
+        }
+      ],
+      "correctAnswerId": "ltss-q-190-b"
+    },
+    {
+      "id": "ltss-q-191",
+      "stt": 191,
+      "nhan": "Câu 191",
+      "question": "Khi phát triển những thuật toán cho các MTSS tổng quát, điều kiện nào cho phép đọc, ghi đồng thời",
+      "answers": [
+        {
+          "id": "ltss-q-191-a",
+          "text": "Exclusive Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-191-b",
+          "text": "Concurrent Read + Exclusive Write"
+        },
+        {
+          "id": "ltss-q-191-c",
+          "text": "Concurrent Read + Concurrent Write"
+        },
+        {
+          "id": "ltss-q-191-d",
+          "text": "Exclusive Read + Concurrent Write"
+        }
+      ],
+      "correctAnswerId": "ltss-q-191-c"
+    },
+    {
+      "id": "ltss-q-192",
+      "stt": 192,
+      "nhan": "Câu 192",
+      "question": "Bài toán sàng Eratosthenes sàng số nguyên tố tìm số nguyên tố <n thực hiện thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-192-a",
+          "text": "Loại khỏi dãy các bội < n của số nguyên tố a hiện có, bắt đầu từ a=2, số nguyên tố tiếp theo sau a thực hiện giống như trên."
+        },
+        {
+          "id": "ltss-q-192-b",
+          "text": "Xây dựng hàm kiểm tra số nguyên tố, sau đó kiểm tra từng số từ 2 đến n-1 theo hàm đã xây dựng"
+        },
+        {
+          "id": "ltss-q-192-c",
+          "text": "Xây dựng hàm kiểm tra số nguyên tố, sau đó kiểm tra từng số từ 2 đến n/2 theo hàm đã xây dựng"
+        },
+        {
+          "id": "ltss-q-192-d",
+          "text": "Xây dựng hàm kiểm tra số nguyên tố, sau đó kiểm tra từng số từ 2 đến căn bậc hai của n theo hàm đã xây dựng"
+        }
+      ],
+      "correctAnswerId": "ltss-q-192-a"
+    },
+    {
+      "id": "ltss-q-193",
+      "stt": 193,
+      "nhan": "Câu 193",
+      "question": "Bài toán sàng Eratosthenes sàng số nguyên tố tìm số nguyên tố <n thực hiện song song hóa thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-193-a",
+          "text": "Bộ xử lý P1 xóa bội số của 2, P2 xóa bội của 3, P3 xóa bội của 5 …"
+        },
+        {
+          "id": "ltss-q-193-b",
+          "text": "Chia thành nhiều đoạn, mỗi bộ xử lý tìm trên một đoạn bằng hàm kiểm tra"
+        },
+        {
+          "id": "ltss-q-193-c",
+          "text": "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ dưới lên"
+        },
+        {
+          "id": "ltss-q-193-d",
+          "text": "Một bộ xử lý tìm từ đầu xuống, một bộ bộ xử lý tìm từ giữa đến cuối"
+        }
+      ],
+      "correctAnswerId": "ltss-q-193-a"
+    },
+    {
+      "id": "ltss-q-194",
+      "stt": 194,
+      "nhan": "Câu 194",
+      "question": "Bài toán sàng Eratosthenes sàng số nguyên tố tìm số nguyên tố <n thực hiện song song hóa thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-194-a",
+          "text": "Bộ xử lý P1 xóa bội số của 2, P2 xóa bội của 3, P3 xóa bội của 5 …"
+        },
+        {
+          "id": "ltss-q-194-b",
+          "text": "Chia thành nhiều đoạn, mỗi bộ xử lý tìm trên một đoạn bằng hàm kiểm tra"
+        },
+        {
+          "id": "ltss-q-194-c",
+          "text": "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ dưới lên"
+        },
+        {
+          "id": "ltss-q-194-d",
+          "text": "Một bộ xử lý tìm từ đầu xuống, một bộ bộ xử lý tìm từ giữa đến cuối"
+        }
+      ],
+      "correctAnswerId": "ltss-q-194-a"
+    },
+    {
+      "id": "ltss-q-195",
+      "stt": 195,
+      "nhan": "Câu 195",
+      "question": "Thuật toán song song nào tối ưu khi tìm số nguyên tố <n?",
+      "answers": [
+        {
+          "id": "ltss-q-195-a",
+          "text": "Bộ xử lý P1 xóa bội số của 2, P2 xóa bội của 3, P3 xóa bội của 5 …"
+        },
+        {
+          "id": "ltss-q-195-b",
+          "text": "Chia thành nhiều đoạn, mỗi bộ xử lý tìm trên một đoạn bằng hàm kiểm tra"
+        },
+        {
+          "id": "ltss-q-195-c",
+          "text": "Tất cả bộ xử lý xóa bội số của 2, sau đó tất cả bộ xử lý tập trung xóa bội của 3, …"
+        },
+        {
+          "id": "ltss-q-195-d",
+          "text": "Bộ xử lý P1, P2 xóa bội số của 2, P3, P5 xóa bội của 3, …"
+        }
+      ],
+      "correctAnswerId": "ltss-q-195-a"
+    },
+    {
+      "id": "ltss-q-196",
+      "stt": 196,
+      "nhan": "Câu 196",
+      "question": "Thuật giải tuần tự nào có thể thực hiện song hóa khi tìm số nguyên tố <n?",
+      "answers": [
+        {
+          "id": "ltss-q-196-a",
+          "text": "Loại khỏi dãy các bội < n của số nguyên tố a hiện có, bắt đầu từ a=2, số nguyên tố tiếp theo sau a thực hiện giống như trên."
+        },
+        {
+          "id": "ltss-q-196-b",
+          "text": "Xây dựng hàm kiểm tra số nguyên tố, sau đó kiểm tra từng số từ 2 đến n-1 theo hàm đã xây dựng"
+        },
+        {
+          "id": "ltss-q-196-c",
+          "text": "Cả hai thuật giải đã đưa ra đều thiết kế được thuật giải song song"
+        },
+        {
+          "id": "ltss-q-196-d",
+          "text": "Cả hai thuật giải đã đưa ra đều không thiết kế được thuật giải song song"
+        }
+      ],
+      "correctAnswerId": "ltss-q-196-c"
+    },
+    {
+      "id": "ltss-q-197",
+      "stt": 197,
+      "nhan": "Câu 197",
+      "question": "Lập trình Pthread Posix theo hình thức nào",
+      "answers": [
+        {
+          "id": "ltss-q-197-a",
+          "text": "Lập trình theo luồng"
+        },
+        {
+          "id": "ltss-q-197-b",
+          "text": "Lập trình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-197-c",
+          "text": "Lập trình theo luồng và truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-197-d",
+          "text": "Không theo lập trình luồng và không theo hình thức truyền thông điệp"
+        }
+      ],
+      "correctAnswerId": "ltss-q-197-a"
+    },
+    {
+      "id": "ltss-q-198",
+      "stt": 198,
+      "nhan": "Câu 198",
+      "question": "Lập trình OpenMP theo hình thức nào",
+      "answers": [
+        {
+          "id": "ltss-q-198-a",
+          "text": "Lập trình theo luồng"
+        },
+        {
+          "id": "ltss-q-198-b",
+          "text": "Lập trình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-198-c",
+          "text": "Lập trình theo luồng và truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-198-d",
+          "text": "Không theo lập trình luồng và không truyền thông điệp"
+        }
+      ],
+      "correctAnswerId": "ltss-q-198-a"
+    },
+    {
+      "id": "ltss-q-199",
+      "stt": 199,
+      "nhan": "Câu 199",
+      "question": "Lập trình MPI theo hình thức nào",
+      "answers": [
+        {
+          "id": "ltss-q-199-a",
+          "text": "Lập trình theo luồng"
+        },
+        {
+          "id": "ltss-q-199-b",
+          "text": "Lập trình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-199-c",
+          "text": "Lập trình theo luồng và truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-199-d",
+          "text": "Không theo lập trình luồng và không truyền thông điệp"
+        }
+      ],
+      "correctAnswerId": "ltss-q-199-b"
+    },
+    {
+      "id": "ltss-q-200",
+      "stt": 200,
+      "nhan": "Câu 200",
+      "question": "Lập trình PVM theo hình thức nào",
+      "answers": [
+        {
+          "id": "ltss-q-200-a",
+          "text": "Lập trình theo luồng"
+        },
+        {
+          "id": "ltss-q-200-b",
+          "text": "Lập trình truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-200-c",
+          "text": "Lập trình theo luồng và truyền thông điệp"
+        },
+        {
+          "id": "ltss-q-200-d",
+          "text": "Không theo lập trình luồng và không truyền thông điệp"
+        }
+      ],
+      "correctAnswerId": "ltss-q-200-a"
+    },
+    {
+      "id": "ltss-q-201",
+      "stt": 201,
+      "nhan": "Câu 201",
+      "question": "Đâu không phải lập trình song song",
+      "answers": [
+        {
+          "id": "ltss-q-201-a",
+          "text": "Lập trình Pthread Posix"
+        },
+        {
+          "id": "ltss-q-201-b",
+          "text": "Lập trình MPI"
+        },
+        {
+          "id": "ltss-q-201-c",
+          "text": "Lập trình OpenMP"
+        },
+        {
+          "id": "ltss-q-201-d",
+          "text": "Cshasp"
+        }
+      ],
+      "correctAnswerId": "ltss-q-201-d"
+    },
+    {
+      "id": "ltss-q-202",
+      "stt": 202,
+      "nhan": "Câu 202",
+      "question": "Lập trình Pthread Posix có thể chạy trên môi trường nào",
+      "answers": [
+        {
+          "id": "ltss-q-202-a",
+          "text": "VC++6.0"
+        },
+        {
+          "id": "ltss-q-202-b",
+          "text": "Pascal"
+        },
+        {
+          "id": "ltss-q-202-c",
+          "text": "Turbo C++"
+        },
+        {
+          "id": "ltss-q-202-d",
+          "text": "Prolog"
+        }
+      ],
+      "correctAnswerId": "ltss-q-202-a"
+    },
+    {
+      "id": "ltss-q-203",
+      "stt": 203,
+      "nhan": "Câu 203",
+      "question": "Lập trình Pthread Posix có thể chạy trên môi trường nào",
+      "answers": [
+        {
+          "id": "ltss-q-203-a",
+          "text": "VC++6.0"
+        },
+        {
+          "id": "ltss-q-203-b",
+          "text": "Pascal"
+        },
+        {
+          "id": "ltss-q-203-c",
+          "text": "Turbo C++"
+        },
+        {
+          "id": "ltss-q-203-d",
+          "text": "Prolog"
+        }
+      ],
+      "correctAnswerId": "ltss-q-203-a"
+    },
+    {
+      "id": "ltss-q-204",
+      "stt": 204,
+      "nhan": "Câu 204",
+      "question": "Lập trình Pthread Posix, sau khi viết xong chương trình muốn chạy chương trình cần cấu hình trong Project trong VC++, gõ nội dung gì vào Object/library modules",
+      "answers": [
+        {
+          "id": "ltss-q-204-a",
+          "text": "Pthread.lib"
+        },
+        {
+          "id": "ltss-q-204-b",
+          "text": "Pthread.h"
+        },
+        {
+          "id": "ltss-q-204-c",
+          "text": "PthreadVC.h"
+        },
+        {
+          "id": "ltss-q-204-d",
+          "text": "PthreadVC.lib"
+        }
+      ],
+      "correctAnswerId": "ltss-q-204-a"
+    },
+    {
+      "id": "ltss-q-205",
+      "stt": 205,
+      "nhan": "Câu 205",
+      "question": "Lập trình Pthread Posix, sau khi viết xong chương trình muốn chạy chương trình cần cấu hình trong Project trong VC++ như thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-205-a",
+          "text": "Chọn Project → Settings → Link"
+        },
+        {
+          "id": "ltss-q-205-b",
+          "text": "Chọn Project → Link"
+        },
+        {
+          "id": "ltss-q-205-c",
+          "text": "Settings → Link"
+        },
+        {
+          "id": "ltss-q-205-d",
+          "text": "Project → Option"
+        }
+      ],
+      "correctAnswerId": "ltss-q-205-a"
+    },
+    {
+      "id": "ltss-q-206",
+      "stt": 206,
+      "nhan": "Câu 206",
+      "question": "Tên gọi nào dưới đây dùng để lập trình song song?",
+      "answers": [
+        {
+          "id": "ltss-q-206-a",
+          "text": "Prolog"
+        },
+        {
+          "id": "ltss-q-206-b",
+          "text": "VB.Net"
+        },
+        {
+          "id": "ltss-q-206-c",
+          "text": "Cshasp"
+        },
+        {
+          "id": "ltss-q-206-d",
+          "text": "Pthread Posix"
+        }
+      ],
+      "correctAnswerId": "ltss-q-206-d"
+    },
+    {
+      "id": "ltss-q-207",
+      "stt": 207,
+      "nhan": "Câu 207",
+      "question": "Cho đoạn lệnh sau:\n\n```c\nfor (i = 0; i < nthreads; i++)\n    pthread_join(threads[i], NULL);\n```\n\nHàm pthread_join(threads[i], NULL) dùng để làm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-207-a",
+          "text": "Thu hồi và kết thúc Thread"
+        },
+        {
+          "id": "ltss-q-207-b",
+          "text": "Kết nối Thread"
+        },
+        {
+          "id": "ltss-q-207-c",
+          "text": "Khởi tạo Thread"
+        },
+        {
+          "id": "ltss-q-207-d",
+          "text": "Khai báo Thread"
+        }
+      ],
+      "correctAnswerId": "ltss-q-207-a"
+    },
+    {
+      "id": "ltss-q-208",
+      "stt": 208,
+      "nhan": "Câu 208",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một định danh ID duy nhất cho thread mới?",
+      "answers": [
+        {
+          "id": "ltss-q-208-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-208-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-208-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-208-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-208-a"
+    },
+    {
+      "id": "ltss-q-209",
+      "stt": 209,
+      "nhan": "Câu 209",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới?",
+      "answers": [
+        {
+          "id": "ltss-q-209-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-209-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-209-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-209-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-209-c"
+    },
+    {
+      "id": "ltss-q-210",
+      "stt": 210,
+      "nhan": "Câu 210",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một tham số của chương trình con?",
+      "answers": [
+        {
+          "id": "ltss-q-210-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-210-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-210-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-210-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-210-d"
+    },
+    {
+      "id": "ltss-q-211",
+      "stt": 211,
+      "nhan": "Câu 211",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nGiá trị nào là tham số của Thread mới?",
+      "answers": [
+        {
+          "id": "ltss-q-211-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-211-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-211-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-211-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-211-b"
+    },
+    {
+      "id": "ltss-q-212",
+      "stt": 212,
+      "nhan": "Câu 212",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo Thread để làm gì",
+      "answers": [
+        {
+          "id": "ltss-q-212-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-212-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-212-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-212-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-212-a"
+    },
+    {
+      "id": "ltss-q-213",
+      "stt": 213,
+      "nhan": "Câu 213",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo start_routine để làm gì",
+      "answers": [
+        {
+          "id": "ltss-q-213-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-213-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-213-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-213-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-213-c"
+    },
+    {
+      "id": "ltss-q-214",
+      "stt": 214,
+      "nhan": "Câu 214",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo arg để làm gì",
+      "answers": [
+        {
+          "id": "ltss-q-214-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-214-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-214-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-214-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-214-d"
+    },
+    {
+      "id": "ltss-q-215",
+      "stt": 215,
+      "nhan": "Câu 215",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo attr để làm gì?",
+      "answers": [
+        {
+          "id": "ltss-q-215-a",
+          "text": "Một định danh ID duy nhất cho thread mới"
+        },
+        {
+          "id": "ltss-q-215-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-215-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-215-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-215-b"
+    },
+    {
+      "id": "ltss-q-216",
+      "stt": 216,
+      "nhan": "Câu 216",
+      "question": "Lệnh nào để tạo ra Thread mới?",
+      "answers": [
+        {
+          "id": "ltss-q-216-a",
+          "text": "threads = new pthread_t[nthreads];"
+        },
+        {
+          "id": "ltss-q-216-b",
+          "text": "pthread_create(threads + i, NULL, worker, NULL);"
+        },
+        {
+          "id": "ltss-q-216-c",
+          "text": "pthread_join(threads[i], NULL);"
+        },
+        {
+          "id": "ltss-q-216-d",
+          "text": "pthread_mutex_destroy(&mut);"
+        }
+      ],
+      "correctAnswerId": "ltss-q-216-b"
+    },
+    {
+      "id": "ltss-q-217",
+      "stt": 217,
+      "nhan": "Câu 217",
+      "question": "Lệnh nào để thu hồi và kết thúc Thread?",
+      "answers": [
+        {
+          "id": "ltss-q-217-a",
+          "text": "threads = new pthread_t[nthreads];"
+        },
+        {
+          "id": "ltss-q-217-b",
+          "text": "pthread_create(threads + i, NULL, worker, NULL);"
+        },
+        {
+          "id": "ltss-q-217-c",
+          "text": "pthread_join(threads[i], NULL);"
+        },
+        {
+          "id": "ltss-q-217-d",
+          "text": "pthread_mutex_destroy(&mut);"
+        }
+      ],
+      "correctAnswerId": "ltss-q-217-c"
+    },
+    {
+      "id": "ltss-q-218",
+      "stt": 218,
+      "nhan": "Câu 218",
+      "question": "Trong lập trình đa luồng?",
+      "answers": [
+        {
+          "id": "ltss-q-218-a",
+          "text": "Các thread có thể được tạo ra hoặc hủy bỏ, nhưng chương trình chính sẽ vẫn hiện diện để cung cấp các tài nguyên chia sẻ cần thiết cho đến khi ứng dụng kết thúc."
+        },
+        {
+          "id": "ltss-q-218-b",
+          "text": "Các thread có thể được tạo ra không thể hủy bỏ."
+        },
+        {
+          "id": "ltss-q-218-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-218-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-218-a"
+    },
+    {
+      "id": "ltss-q-219",
+      "stt": 219,
+      "nhan": "Câu 219",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ tiến trình đầu đến tiến trình cuối",
+      "answers": [
+        {
+          "id": "ltss-q-219-a",
+          "text": "nrow"
+        },
+        {
+          "id": "ltss-q-219-b",
+          "text": "oldrow"
+        },
+        {
+          "id": "ltss-q-219-c",
+          "text": "j"
+        },
+        {
+          "id": "ltss-q-219-d",
+          "text": "t"
+        }
+      ],
+      "correctAnswerId": "ltss-q-219-a"
+    },
+    {
+      "id": "ltss-q-220",
+      "stt": 220,
+      "nhan": "Câu 220",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ phần tử đầu đến phần tử cuối trong mỗi tiến trình",
+      "answers": [
+        {
+          "id": "ltss-q-220-a",
+          "text": "nrow"
+        },
+        {
+          "id": "ltss-q-220-b",
+          "text": "oldrow"
+        },
+        {
+          "id": "ltss-q-220-c",
+          "text": "j"
+        },
+        {
+          "id": "ltss-q-220-d",
+          "text": "t"
+        }
+      ],
+      "correctAnswerId": "ltss-q-220-b"
+    },
+    {
+      "id": "ltss-q-221",
+      "stt": 221,
+      "nhan": "Câu 221",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nĐoạn lệnh trên thực hiện song song hóa như thế nào ?",
+      "answers": [
+        {
+          "id": "ltss-q-221-a",
+          "text": "Đồng thời từng dòng của ma trận nhân với véc tơ"
+        },
+        {
+          "id": "ltss-q-221-b",
+          "text": "Đồng thời từng đoạn của dòng ma trận nhân với các tọa độ của véc tơ"
+        },
+        {
+          "id": "ltss-q-221-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-221-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-221-b"
+    },
+    {
+      "id": "ltss-q-222",
+      "stt": 222,
+      "nhan": "Câu 222",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào dùng để lưu tọa độ vecto kết quả ?",
+      "answers": [
+        {
+          "id": "ltss-q-222-a",
+          "text": "Biến t"
+        },
+        {
+          "id": "ltss-q-222-b",
+          "text": "Biến j"
+        },
+        {
+          "id": "ltss-q-222-c",
+          "text": "Biến P"
+        },
+        {
+          "id": "ltss-q-222-d",
+          "text": "Biến nrow"
+        }
+      ],
+      "correctAnswerId": "ltss-q-222-a"
+    },
+    {
+      "id": "ltss-q-223",
+      "stt": 223,
+      "nhan": "Câu 223",
+      "question": "Thuật toán sắp xếp theo kiểu đếm, sắp xếp mảng a[N] tăng dần thực hiện thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-223-a",
+          "text": "Với mỗi phần tử của mảng A, đếm số phần tử nhỏ hơn nó, sau đó đặt đúng vị trí ở mảng B"
+        },
+        {
+          "id": "ltss-q-223-b",
+          "text": "Phân làm các đoạn nhỏ sau đó sắp xếp trong từng đoạn"
+        },
+        {
+          "id": "ltss-q-223-c",
+          "text": "Đổi chỗ 2 phần tử kế cận"
+        },
+        {
+          "id": "ltss-q-223-d",
+          "text": "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
+        }
+      ],
+      "correctAnswerId": "ltss-q-223-c"
+    },
+    {
+      "id": "ltss-q-224",
+      "stt": 224,
+      "nhan": "Câu 224",
+      "question": "Thuật toán sắp xếp theo kiểu đếm, sắp xếp mảng a[N] tăng dần thực hiện, có n bộ xử lý thực hiện song song hóa thế nào?",
+      "answers": [
+        {
+          "id": "ltss-q-224-a",
+          "text": "Mỗi bộ xử lý được giao một phần tử trong mảng A và tìm số phần tử nhỏ hơn nó và đặt vào mảng B"
+        },
+        {
+          "id": "ltss-q-224-b",
+          "text": "Mỗi bộ xử lý so sánh với 2 kết quả lân cận và đổi chỗ"
+        },
+        {
+          "id": "ltss-q-224-c",
+          "text": "Mỗi bộ xử lý làm nhiệm vụ đi tìm các phần tử nhỏ hơn và đổi chỗ"
+        },
+        {
+          "id": "ltss-q-224-d",
+          "text": "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
+        }
+      ],
+      "correctAnswerId": "ltss-q-224-c"
+    },
+    {
+      "id": "ltss-q-225",
+      "stt": 225,
+      "nhan": "Câu 225",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn sửa đoạn lệnh trên thành cộng cuối ma trận thì sửa dòng lệnh nào ?",
+      "answers": [
+        {
+          "id": "ltss-q-225-a",
+          "text": "Dòng 4"
+        },
+        {
+          "id": "ltss-q-225-b",
+          "text": "Dòng 2"
+        },
+        {
+          "id": "ltss-q-225-c",
+          "text": "Dòng 8"
+        },
+        {
+          "id": "ltss-q-225-d",
+          "text": "Dòng 9"
+        }
+      ],
+      "correctAnswerId": "ltss-q-225-c"
+    },
+    {
+      "id": "ltss-q-226",
+      "stt": 226,
+      "nhan": "Câu 226",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh ở vị trí nào ?",
+      "answers": [
+        {
+          "id": "ltss-q-226-a",
+          "text": "Trước dòng 4"
+        },
+        {
+          "id": "ltss-q-226-b",
+          "text": "Sau dòng 10"
+        },
+        {
+          "id": "ltss-q-226-c",
+          "text": "Sau dòng 7"
+        },
+        {
+          "id": "ltss-q-226-d",
+          "text": "Trước dòng 7"
+        }
+      ],
+      "correctAnswerId": "ltss-q-226-c"
+    },
+    {
+      "id": "ltss-q-227",
+      "stt": 227,
+      "nhan": "Câu 227",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
+      "answers": [
+        {
+          "id": "ltss-q-227-a",
+          "text": "if Max< A[oldrow * N + j] Max= A[oldrow * N + j]"
+        },
+        {
+          "id": "ltss-q-227-b",
+          "text": "if Max> A[oldrow * N + j] Max= A[oldrow * N + j]"
+        },
+        {
+          "id": "ltss-q-227-c",
+          "text": "if Max< A[oldrow, j] Max= A[oldrow,j]"
+        },
+        {
+          "id": "ltss-q-227-d",
+          "text": "if Max< A[nrow, j] Max= A[nrow,j]"
+        }
+      ],
+      "correctAnswerId": "ltss-q-227-a"
+    },
+    {
+      "id": "ltss-q-228",
+      "stt": 228,
+      "nhan": "Câu 228",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm tọa độ lớn nhất của vec tơ kết quả thì thêm 1 dòng lệnh ở vị trí nào ?",
+      "answers": [
+        {
+          "id": "ltss-q-228-a",
+          "text": "Trước dòng 4"
+        },
+        {
+          "id": "ltss-q-228-b",
+          "text": "Trước dòng 7"
+        },
+        {
+          "id": "ltss-q-228-c",
+          "text": "Sau dòng 8"
+        },
+        {
+          "id": "ltss-q-228-d",
+          "text": "Sau dòng10"
+        }
+      ],
+      "correctAnswerId": "ltss-q-228-c"
+    }
+  ]
+}

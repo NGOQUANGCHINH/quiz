@@ -54,6 +54,9 @@ export const formatQuestionText = (text: string) => {
     return `__CODE_BLOCK_${codeBlocks.length - 1}__`;
   });
 
+  // Escape các ký tự HTML đặc biệt (<, >, &) ngoài code block để biểu thức như 0<i<n hoặc <n hiển thị chuẩn xác
+  html = escapeHtml(html);
+
   // Bôi đậm từ khóa trong phần text thường (đã bảo vệ span và code blocks)
   html = html.replace(importantKeywords, '<strong>$&</strong>');
 
@@ -384,6 +387,11 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                   <Timer size={15} /> {formatTime(timeLeft)}
                 </div>
               )}
+              {progress.answers[currentQuestion.id] && progress.config.mode === 'practice' && (
+                <button className="quiz-tool-btn" onClick={handleClearAnswer} title="Làm lại câu này">
+                  <RotateCcw size={15} /> <span>Làm lại câu</span>
+                </button>
+              )}
               <button 
                 className={classNames('quiz-tool-btn', progress.markedQuestions.includes(currentQuestion.id) && 'btn-marked')} 
                 onClick={toggleMark}
@@ -395,42 +403,39 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                   <span className="desktop-shortcut"> (B)</span>
                 </span>
               </button>
+              <button className="quiz-tool-btn" onClick={handleRestart} title="Làm lại toàn bộ bài thi">
+                <RefreshCw size={15} /> <span>Làm lại</span>
+              </button>
             </div>
           </div>
 
-          {/* Hàng công cụ thao tác: Làm lại, Gợi ý, Làm lại câu */}
-          <div className="quiz-header-tools-bar">
-            <button className="quiz-tool-btn" onClick={handleRestart} title="Làm lại toàn bộ bài thi">
-              <RefreshCw size={15} /> <span>Làm lại</span>
-            </button>
-            {currentQuestion.hint && (
-              <button 
-                className={classNames('quiz-tool-btn', showHint && 'btn-active-hint')} 
-                onClick={() => setShowHint(!showHint)}
-                title="Bật/tắt gợi ý câu hỏi"
-              >
-                <Lightbulb size={15} /> <span>Gợi ý</span>
-              </button>
-            )}
-            {progress.answers[currentQuestion.id] && progress.config.mode === 'practice' && (
-              <button className="quiz-tool-btn" onClick={handleClearAnswer} title="Làm lại câu này">
-                <RotateCcw size={15} /> <span>Làm lại câu</span>
-              </button>
-            )}
-            {isEnglishVocab && (
-              <button 
-                className="quiz-tool-btn" 
-                onClick={handleToggleQuestionDirection} 
-                title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
-              >
-                <ArrowLeftRight size={15} /> 
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-                  Đảo câu: {currentEffectiveDirection === 'vi-en' ? <>Việt <ArrowRight size={12} /> Anh</> : <>Anh <ArrowRight size={12} /> Việt</>}
-                </span>
-              </button>
-            )}
-            {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
-          </div>
+          {/* Hàng công cụ thao tác phụ (chỉ hiện khi có Gợi ý / Đảo câu / Đang cập nhật) */}
+          {(currentQuestion.hint || isEnglishVocab || isReloading) && (
+            <div className="quiz-header-tools-bar">
+              {currentQuestion.hint && (
+                <button 
+                  className={classNames('quiz-tool-btn', showHint && 'btn-active-hint')} 
+                  onClick={() => setShowHint(!showHint)}
+                  title="Bật/tắt gợi ý câu hỏi"
+                >
+                  <Lightbulb size={15} /> <span>Gợi ý</span>
+                </button>
+              )}
+              {isEnglishVocab && (
+                <button 
+                  className="quiz-tool-btn" 
+                  onClick={handleToggleQuestionDirection} 
+                  title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
+                >
+                  <ArrowLeftRight size={15} /> 
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                    Đảo câu: {currentEffectiveDirection === 'vi-en' ? <>Việt <ArrowRight size={12} /> Anh</> : <>Anh <ArrowRight size={12} /> Việt</>}
+                  </span>
+                </button>
+              )}
+              {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
+            </div>
+          )}
         </div>
 
         <div className="card" style={{ flex: 1, marginBottom: '1.5rem', display: 'flex', flexDirection: 'column' }}>
@@ -595,11 +600,21 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
               />
               {currentQuestion.image && (
                 <div style={{ marginBottom: '2rem', display: 'flex', justifyContent: 'center' }}>
-                  <img
-                    src={`${import.meta.env.BASE_URL}${currentQuestion.image.startsWith('/') ? currentQuestion.image.slice(1) : currentQuestion.image}`}
-                    alt="Question figure"
-                    style={{ maxWidth: '100%', maxHeight: '400px', objectFit: 'contain' }}
-                  />
+                  <div style={{
+                    backgroundColor: '#ffffff',
+                    padding: '0.65rem',
+                    borderRadius: '0.75rem',
+                    border: '1px solid var(--border-color)',
+                    display: 'inline-flex',
+                    justifyContent: 'center',
+                    maxWidth: '100%'
+                  }}>
+                    <img
+                      src={`${import.meta.env.BASE_URL}${currentQuestion.image.startsWith('/') ? currentQuestion.image.slice(1) : currentQuestion.image}`}
+                      alt="Hình minh họa câu hỏi"
+                      style={{ maxWidth: '100%', maxHeight: '400px', objectFit: 'contain', display: 'block' }}
+                    />
+                  </div>
                 </div>
               )}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0 }}>
@@ -673,9 +688,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
                         }}>
                           {LABELS[idx]}
                         </div>
-                        <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '3px' }}
-                          dangerouslySetInnerHTML={{ __html: diffHighlighted[idx] }}
-                        />
+                        <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '3px' }}>
+                          {diffHighlighted[idx]}
+                        </div>
                         {progress.config.mode === 'practice' && hasAnswered && (
                           <>
                             {isActuallyCorrect && (

@@ -75,7 +75,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
         {
           id: 'quiz',
           label: 'Ôn tập Quiz',
-          desc: 'Luyện đề trắc nghiệm lập trình & thi thử',
+          desc: 'Luyện đề trắc nghiệm & thi thử',
           icon: BookOpen,
           isActive: currentPage === 'dashboard' && activeTab === 'materials',
           onClick: () => handleItemClick(() => {

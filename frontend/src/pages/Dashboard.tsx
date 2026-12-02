@@ -90,9 +90,9 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
 
   if (loading) return <div>Đang tải dữ liệu...</div>;
 
-  // Filter quizzes according to active tab
   const materialQuizzes = quizzes.filter(q => q.category !== 'english');
   const englishDisplayList = quizzes.filter(q => q.category === 'english');
+  const validQuizIds = new Set(quizzes.map(q => q.id));
 
   // Helper to determine if a quiz belongs to English tab
   const isEnglishQuiz = (quizId: string, title?: string): boolean => {
@@ -106,11 +106,10 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
            lowerTitle.includes('ielts');
   };
 
-  // Filter all valid in-progress quizzes
-  const allActiveProgress = progressList.filter(p => p && p.answers && Object.keys(p.answers).length > 0);
-
-  // Hiển thị riêng bài đang làm cho từng tab: tab nào chỉ hiển thị bài đang làm của tab đó
-  const tabActiveProgress = allActiveProgress.filter(p => {
+  // Chỉ hiển thị bài đang làm thuộc tab hiện tại và bộ đề vẫn còn tồn tại
+  const tabActiveProgress = progressList.filter(p => {
+    if (!p || !p.answers || Object.keys(p.answers).length === 0) return false;
+    if (!validQuizIds.has(p.quizId)) return false;
     const isEng = isEnglishQuiz(p.quizId, p.title);
     return activeTab === 'english' ? isEng : !isEng;
   });
@@ -184,7 +183,7 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
         </div>
       )}
 
-      {/* Khung nội dung chính với hiệu ứng mượt mà và triệt tiêu giật layout */}
+      {/* Khung nội dung chính */}
       <div key={activeTab} className="tab-pane">
         <div className="dashboard-section-header">
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>

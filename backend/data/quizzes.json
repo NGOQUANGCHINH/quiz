@@ -1,37 +1,11 @@
 [
   {
-    "id": "9ded75fa-c744-4e8a-a594-03ec54ec4eda",
-    "title": "Điện toán đám mây và ứng dụng HUBT - Update 2025",
-    "fileUrl": "dien-toan-dam-may.json",
-    "questionCount": 226
-  },
-  {
-    "id": "2d83d1d8-5acc-415e-8d75-92a4f9b5ce2d",
-    "title": "Mã nguồn mở HUBT - Update 2025",
-    "fileUrl": "ma-nguon-mo.json",
-    "questionCount": 261
-  },
-  {
-    "id": "544ae8be-7678-4ffc-808f-9fa265a53eca",
-    "title": "Cơ sở dữ liệu",
-    "fileUrl": "co-so-du-lieu.json",
-    "questionCount": 231
-  },
-  {
-    "id": "c-plus-plus-nang-cao",
-    "title": "C++ Nâng Cao",
-    "description": "229 Câu trắc nghiệm C++ Nâng cao",
-    "questionCount": 229,
-    "timeLimitMinutes": 60,
-    "fileUrl": "c-plus-plus-nang-cao.json"
-  },
-  {
-    "id": "csdl-huong-doi-tuong",
-    "title": "Tập ôn môn CSDL hướng đối tượng",
-    "description": "62 Câu trắc nghiệm CSDL Hướng đối tượng",
-    "questionCount": 62,
-    "timeLimitMinutes": 60,
-    "fileUrl": "tap_on_csdl_oo.json"
+    "id": "lap-trinh-song-song",
+    "title": "Lập trình & Xử lý song song",
+    "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (có hình vẽ và đoạn code)",
+    "questionCount": 228,
+    "category": "materials",
+    "fileUrl": "lap-trinh-song-song.json"
   },
   {
     "id": "english-family",

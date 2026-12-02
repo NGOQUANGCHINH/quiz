@@ -99,6 +99,25 @@ export default function QuizReview({ progress, navigate }: Props) {
                 )}
               </div>
 
+              {q.image && (
+                <div style={{ marginBottom: '1.5rem', display: 'flex', justifyContent: 'center' }}>
+                  <div style={{
+                    backgroundColor: '#ffffff',
+                    padding: '0.5rem',
+                    borderRadius: '0.65rem',
+                    border: '1px solid var(--border-color)',
+                    display: 'inline-flex',
+                    maxWidth: '100%'
+                  }}>
+                    <img
+                      src={`${import.meta.env.BASE_URL}${q.image.startsWith('/') ? q.image.slice(1) : q.image}`}
+                      alt="Hình minh họa câu hỏi"
+                      style={{ maxWidth: '100%', maxHeight: '360px', objectFit: 'contain', display: 'block' }}
+                    />
+                  </div>
+                </div>
+              )}
+
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                 {activeAnswers.map((ans, aIdx) => {
                   const isSelected = selectedId === ans.id;
