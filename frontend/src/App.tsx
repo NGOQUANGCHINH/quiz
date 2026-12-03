@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
+import { Routes, Route, Navigate, Link, useLocation, useNavigate } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
 import ImportQuiz from './pages/ImportQuiz';
 import QuizSetup from './pages/QuizSetup';
@@ -10,28 +11,26 @@ import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
 import GrammarTopicPage from './pages/GrammarTopicPage';
 import PrepositionsPage from './pages/PrepositionsPage';
-import type { ProgressData } from './types';
 import { Menu, Moon, Sun, Search } from 'lucide-react';
 
 import TopNav from './components/TopNav';
 import MobileBottomNav from './components/MobileBottomNav';
 
 function App() {
-  const [currentPage, setCurrentPage] = useState<string>(() => sessionStorage.getItem('quiz-current-page') || 'dashboard');
-  const [selectedQuizId, setSelectedQuizId] = useState<string | null>(() => sessionStorage.getItem('quiz-selected-id'));
-  const [progressData, setProgressData] = useState<ProgressData | null>(() => {
-    const saved = sessionStorage.getItem('quiz-progress-data');
-    return saved ? JSON.parse(saved) : null;
-  });
-  const [activeTab, setActiveTab] = useState<'materials' | 'english'>(() => {
-    const saved = localStorage.getItem('study_tab_mode');
-    return (saved === 'english' || saved === 'materials') ? saved : 'materials';
-  });
+  const location = useLocation();
+  const navigate = useNavigate();
+  const pathname = location.pathname;
+
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState<boolean>(false);
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(prev => !prev);
   };
+
+  // Tự động cuộn lên đầu trang khi đổi đường dẫn URL
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+  }, [pathname]);
 
   // Khóa cuộn nền khi mở menu ngăn kéo trên điện thoại / máy tính bảng
   useEffect(() => {
@@ -50,22 +49,6 @@ function App() {
     };
   }, [isMobileMenuOpen]);
 
-  const handleTabChange = (tab: 'materials' | 'english') => {
-    setActiveTab(tab);
-    localStorage.setItem('study_tab_mode', tab);
-    if (currentPage !== 'dashboard') {
-      navigate('dashboard');
-    }
-  };
-
-  // Handle broken state where page requires progressData but it's null
-  useEffect(() => {
-    if (['taking', 'result', 'review'].includes(currentPage) && !progressData) {
-      setCurrentPage('dashboard');
-      sessionStorage.setItem('quiz-current-page', 'dashboard');
-    }
-  }, [currentPage, progressData]);
-
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     const saved = localStorage.getItem('quiz-theme');
     return (saved === 'dark' || saved === 'light') ? saved : 'dark';
@@ -77,52 +60,16 @@ function App() {
   }, [theme]);
 
   const toggleTheme = () => {
-    setTheme(prev => prev === 'light' ? 'dark' : 'light');
+    setTheme(prev => (prev === 'light' ? 'dark' : 'light'));
   };
-
-  const [hasSavedProgress, setHasSavedProgress] = useState<boolean>(() => {
-    try {
-      const raw = localStorage.getItem('quiz_progress');
-      if (!raw) return false;
-      const list = JSON.parse(raw);
-      return Array.isArray(list) && list.some((p: any) => p && p.answers && Object.keys(p.answers).length > 0);
-    } catch {
-      return false;
-    }
-  });
-
-  const checkSavedProgress = () => {
-    try {
-      const raw = localStorage.getItem('quiz_progress');
-      if (!raw) {
-        setHasSavedProgress(false);
-        return;
-      }
-      const list = JSON.parse(raw);
-      const has = Array.isArray(list) && list.some((p: any) => p && p.answers && Object.keys(p.answers).length > 0);
-      setHasSavedProgress(has);
-    } catch {
-      setHasSavedProgress(false);
-    }
-  };
-
-  useEffect(() => {
-    checkSavedProgress();
-    window.addEventListener('progress-updated', checkSavedProgress);
-    window.addEventListener('storage', checkSavedProgress);
-    return () => {
-      window.removeEventListener('progress-updated', checkSavedProgress);
-      window.removeEventListener('storage', checkSavedProgress);
-    };
-  }, [currentPage]);
 
   // Phím tắt toàn cục Command + / (Mac) hoặc Ctrl + / (Windows) để mở ngay tra cứu & tìm kiếm
   useEffect(() => {
     const handleGlobalKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && (e.key === '/' || e.code === 'Slash')) {
         e.preventDefault();
-        if (currentPage !== 'irregular-verbs') {
-          navigate('irregular-verbs');
+        if (pathname !== '/irregular-verbs') {
+          navigate('/irregular-verbs');
         }
         setTimeout(() => {
           window.dispatchEvent(new CustomEvent('focus-irregular-search'));
@@ -132,79 +79,40 @@ function App() {
 
     window.addEventListener('keydown', handleGlobalKeyDown);
     return () => window.removeEventListener('keydown', handleGlobalKeyDown);
-  }, [currentPage]);
-
-  const navigate = (page: string, params?: any) => {
-    if (params?.quizId) {
-      setSelectedQuizId(params.quizId);
-      sessionStorage.setItem('quiz-selected-id', params.quizId);
-    } else {
-      setSelectedQuizId(null);
-      sessionStorage.removeItem('quiz-selected-id');
-    }
-
-    if (params?.progress) {
-      setProgressData(params.progress);
-      sessionStorage.setItem('quiz-progress-data', JSON.stringify(params.progress));
-    } else if (page !== 'taking' && page !== 'result' && page !== 'review') {
-      setProgressData(null);
-      sessionStorage.removeItem('quiz-progress-data');
-    }
-
-    setCurrentPage(page);
-    sessionStorage.setItem('quiz-current-page', page);
-    if (typeof window !== 'undefined') {
-      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-    }
-  };
+  }, [pathname, navigate]);
 
   const getMobileHeaderTitle = () => {
-    switch (currentPage) {
-      case 'dashboard':
-        return activeTab === 'english' ? 'Tài liệu Tiếng Anh' : 'Quiz Local';
-      case 'tenses':
-        return '12 Thì Tiếng Anh';
-      case 'irregular-verbs':
-        return 'Động từ BQT';
-      case 'this-that':
-        return 'This / That / These / Those';
-      case 'prepositions':
-        return 'Giới từ';
-      case 'countable':
-        return 'Đếm được & Không đếm được';
-      case 'a-an':
-        return 'Mạo từ A / An';
-      case 'ed-rules':
-        return 'Quy tắc đuôi -ed';
-      case 'setup':
-        return 'Cấu hình bài thi';
-      case 'taking':
-        return 'Làm bài thi';
-      case 'result':
-        return 'Kết quả bài thi';
-      case 'review':
-        return 'Xem lại bài làm';
-      case 'import':
-        return 'Thêm bộ đề';
-      default:
-        return 'Quiz Local';
-    }
+    if (pathname === '/') return 'Quiz Local';
+    if (pathname === '/english') return 'Tài liệu Tiếng Anh';
+    if (pathname.startsWith('/tenses')) return '12 Thì Tiếng Anh';
+    if (pathname.startsWith('/irregular-verbs')) return 'Động từ BQT';
+    if (pathname.startsWith('/prepositions')) return 'Giới từ';
+    if (pathname === '/ed-rules') return 'Quy tắc đuôi -ed';
+    if (pathname === '/grammar/this-that') return 'This / That / These / Those';
+    if (pathname === '/grammar/countable') return 'Đếm được & Không đếm được';
+    if (pathname === '/grammar/a-an') return 'Mạo từ A / An';
+    if (pathname === '/grammar/how-much-many') return 'How much & How many';
+    if (pathname === '/grammar/some-any-a-an') return 'Some / Any / A / An';
+    if (pathname.startsWith('/setup')) return 'Cấu hình bài thi';
+    if (pathname.startsWith('/taking')) return 'Làm bài thi';
+    if (pathname.startsWith('/result')) return 'Kết quả bài thi';
+    if (pathname.startsWith('/review')) return 'Xem lại bài làm';
+    if (pathname === '/import') return 'Thêm bộ đề';
+    return 'Quiz Local';
   };
 
-  const showMobileBottomNav = currentPage !== 'taking';
+  const isSetupPage = pathname.startsWith('/setup');
+  const isTakingPage = pathname.startsWith('/taking');
+  const isDashboardPage = pathname === '/' || pathname === '/english';
+  const showMobileBottomNav = !isTakingPage;
 
   return (
-    <div className={`app top-nav-layout ${currentPage === 'setup' ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
+    <div className={`app top-nav-layout ${isSetupPage ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
       {/* Thân ứng dụng với thanh điều hướng ngang phía trên */}
       <div className="app-layout">
         <TopNav
           isMobileMenuOpen={isMobileMenuOpen}
           onToggleMobileMenu={toggleMobileMenu}
-          currentPage={currentPage}
-          activeTab={activeTab}
-          selectedQuizId={selectedQuizId}
-          onNavigate={navigate}
-          onTabChange={handleTabChange}
           currentTheme={theme}
           onToggleTheme={toggleTheme}
         />
@@ -212,7 +120,7 @@ function App() {
         {/* Mobile Top Header (only visible on mobile <= 1023px) */}
         <header className="mobile-header">
           <div className="mobile-header-left">
-            <button 
+            <button
               type="button"
               className="mobile-hamburger-btn"
               onClick={toggleMobileMenu}
@@ -220,26 +128,21 @@ function App() {
             >
               <Menu size={20} />
             </button>
-            <div 
-              className="mobile-header-title-wrap"
-              onClick={() => { if (currentPage !== 'dashboard') navigate('dashboard'); }}
-            >
-              <span className="mobile-header-logo">
-                {getMobileHeaderTitle()}
-              </span>
-              {currentPage !== 'dashboard' && (
+            <Link to="/" className="mobile-header-title-wrap">
+              <span className="mobile-header-logo">{getMobileHeaderTitle()}</span>
+              {!isDashboardPage && (
                 <span className="mobile-header-brand-sub">Quiz Local</span>
               )}
-            </div>
+            </Link>
           </div>
 
           <div className="mobile-header-actions">
-            {currentPage !== 'irregular-verbs' && currentPage !== 'taking' && (
+            {pathname !== '/irregular-verbs' && !isTakingPage && (
               <button
                 type="button"
                 className="mobile-theme-btn"
                 onClick={() => {
-                  navigate('irregular-verbs');
+                  navigate('/irregular-verbs');
                   setTimeout(() => {
                     window.dispatchEvent(new CustomEvent('focus-irregular-search'));
                   }, 120);
@@ -250,7 +153,7 @@ function App() {
                 <Search size={18} />
               </button>
             )}
-            <button 
+            <button
               type="button"
               className="mobile-theme-btn"
               onClick={toggleTheme}
@@ -261,30 +164,30 @@ function App() {
           </div>
         </header>
 
-        <main className={`container ${currentPage === 'setup' ? 'container-setup-100vh' : ''}`}>
-          {currentPage === 'dashboard' && <Dashboard navigate={navigate} activeTab={activeTab} onTabChange={handleTabChange} />}
-          {currentPage === 'import' && <ImportQuiz navigate={navigate} />}
-          {currentPage === 'setup' && selectedQuizId && <QuizSetup quizId={selectedQuizId} navigate={navigate} />}
-          {currentPage === 'taking' && progressData && <QuizTaking progress={progressData} navigate={navigate} />}
-          {currentPage === 'result' && progressData && <QuizResult progress={progressData} navigate={navigate} />}
-          {currentPage === 'review' && progressData && <QuizReview progress={progressData} navigate={navigate} />}
-          {currentPage === 'irregular-verbs' && <IrregularVerbsTable navigate={navigate} />}
-          {currentPage === 'ed-rules' && <PronunciationEdPage navigate={navigate} />}
-          {currentPage === 'this-that' && <GrammarTopicPage topic="this-that" navigate={navigate} />}
-          {currentPage === 'prepositions' && <PrepositionsPage navigate={navigate} />}
-          {currentPage === 'countable' && <GrammarTopicPage topic="countable" navigate={navigate} />}
-          {currentPage === 'a-an' && <GrammarTopicPage topic="a-an" navigate={navigate} />}
-          {currentPage === 'tenses' && <EnglishTensesPage navigate={navigate} />}
+        <main className={`container ${isSetupPage ? 'container-setup-100vh' : ''}`}>
+          <Routes>
+            <Route path="/" element={<Dashboard activeTab="materials" />} />
+            <Route path="/english" element={<Dashboard activeTab="english" />} />
+            <Route path="/import" element={<ImportQuiz />} />
+            <Route path="/setup/:quizId" element={<QuizSetup />} />
+            <Route path="/taking/:progressId" element={<QuizTaking />} />
+            <Route path="/result/:progressId" element={<QuizResult />} />
+            <Route path="/review/:progressId" element={<QuizReview />} />
+            <Route path="/irregular-verbs" element={<IrregularVerbsTable />} />
+            <Route path="/ed-rules" element={<PronunciationEdPage />} />
+            <Route path="/tenses" element={<EnglishTensesPage />} />
+            <Route path="/tenses/:tenseId" element={<EnglishTensesPage />} />
+            <Route path="/prepositions" element={<PrepositionsPage />} />
+            <Route path="/prepositions/:prepId" element={<PrepositionsPage />} />
+            <Route path="/grammar/:topic" element={<GrammarTopicPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
         </main>
 
         {/* Thanh điều hướng dưới đáy cho điện thoại (ẩn khi đang làm bài thi) */}
         {showMobileBottomNav && (
           <MobileBottomNav
-            currentPage={currentPage}
-            activeTab={activeTab}
             isSidebarOpen={isMobileMenuOpen}
-            onNavigate={navigate}
-            onTabChange={handleTabChange}
             onToggleMenu={toggleMobileMenu}
           />
         )}

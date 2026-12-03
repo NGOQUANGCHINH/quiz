@@ -1,15 +1,11 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import type {  ProgressData, Question  } from '../types';
+import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
+import type { ProgressData, Question } from '../types';
 import { api } from '../utils/api';
 import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, AlertTriangle, ArrowLeft, ArrowRight, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2, Timer } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, stopAudio } from '../utils/tts';
-
-interface Props {
-  progress: ProgressData;
-  navigate: (page: string, params?: any) => void;
-}
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -69,7 +65,21 @@ export const formatQuestionText = (text: string) => {
 };
 
 
-export default function QuizTaking({ progress: initialProgress, navigate }: Props) {
+export default function QuizTaking() {
+  const { progressId } = useParams<{ progressId: string }>();
+  const location = useLocation();
+  const stateProgress = (location.state as { progress?: ProgressData } | null)?.progress;
+  const initialProgress = stateProgress || (progressId ? api.getProgressByIdSync(progressId) : null);
+
+  if (!initialProgress) {
+    return <Navigate to="/" replace />;
+  }
+
+  return <QuizTakingInner key={initialProgress.id} initialProgress={initialProgress} />;
+}
+
+function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData }) {
+  const navigate = useNavigate();
   const [progress, setProgress] = useState<ProgressData>(initialProgress);
   const [timeLeft, setTimeLeft] = useState<number | null>(() => {
     if (initialProgress.timeLeftSeconds !== undefined && initialProgress.timeLeftSeconds !== null) {
@@ -189,7 +199,7 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
         currentQuestionIndex: currentQIndexRef.current
       });
     }
-    navigate('dashboard');
+    navigate(progress.quizId.startsWith('english-') ? '/english' : '/');
   };
 
   useEffect(() => {
@@ -339,9 +349,9 @@ export default function QuizTaking({ progress: initialProgress, navigate }: Prop
     if (unansweredCount > 0 && !force) {
       setShowSubmitConfirm(true);
     } else {
-      // API call to delete progress since it's done
+      api.saveCompletedProgressSync(progress);
       api.deleteProgress(progress.id).then(() => {
-        navigate('result', { progress });
+        navigate(`/result/${progress.id}`, { state: { progress }, replace: true });
       });
     }
   };

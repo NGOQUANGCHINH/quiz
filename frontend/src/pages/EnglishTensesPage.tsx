@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
 import { 
   Search, 
   SearchX,
@@ -18,10 +19,6 @@ import {
   Circle
 } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
-
-interface Props {
-  navigate: (page: string, params?: any) => void;
-}
 
 interface Example {
   en: string;
@@ -72,16 +69,21 @@ interface TenseItem {
   note?: string;
 }
 
-export default function EnglishTensesPage({ navigate }: Props) {
-  // Đọc mã thì từ hash URL (nếu có, ví dụ: #tense=past-simple)
-  const getInitialTenseId = () => {
-    if (typeof window !== 'undefined' && window.location.hash.startsWith('#tense=')) {
-      return window.location.hash.replace('#tense=', '');
-    }
-    return null;
-  };
+export default function EnglishTensesPage() {
+  const { tenseId } = useParams<{ tenseId?: string }>();
+  const navigate = useNavigate();
 
-  const [selectedTenseId, setSelectedTenseId] = useState<string | null>(getInitialTenseId);
+  // Tương thích link cũ dạng #tense=past-simple -> tự chuyển sang URL /tenses/past-simple
+  useEffect(() => {
+    if (!tenseId && typeof window !== 'undefined' && window.location.hash.startsWith('#tense=')) {
+      const hashId = window.location.hash.replace('#tense=', '');
+      if (hashId) {
+        navigate(`/tenses/${hashId}`, { replace: true });
+      }
+    }
+  }, [tenseId, navigate]);
+
+  const selectedTenseId = tenseId || null;
   const [searchQuery, setSearchQuery] = useState('');
   const [activeSpeaking, setActiveSpeaking] = useState<string | null>(null);
 
@@ -818,27 +820,23 @@ export default function EnglishTensesPage({ navigate }: Props) {
   }, [selectedTenseId, tensesList]);
 
   const handleOpenTense = (id: string) => {
-    setSelectedTenseId(id);
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    navigate(`/tenses/${id}`);
   };
 
   const handleBackToList = () => {
-    setSelectedTenseId(null);
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    navigate('/tenses');
   };
 
   const goToPrevTense = () => {
     if (currentIndex === -1) return;
     const prevIdx = (currentIndex - 1 + tensesList.length) % tensesList.length;
-    setSelectedTenseId(tensesList[prevIdx].id);
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    navigate(`/tenses/${tensesList[prevIdx].id}`);
   };
 
   const goToNextTense = () => {
     if (currentIndex === -1) return;
     const nextIdx = (currentIndex + 1) % tensesList.length;
-    setSelectedTenseId(tensesList[nextIdx].id);
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    navigate(`/tenses/${tensesList[nextIdx].id}`);
   };
 
   // Phím tắt bàn phím: Esc để quay lại danh sách, mũi tên trái / phải để chuyển thì kế tiếp

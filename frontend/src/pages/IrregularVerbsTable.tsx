@@ -24,11 +24,7 @@ interface VerbItem {
   term: string;
 }
 
-interface Props {
-  navigate: (page: string, params?: any) => void;
-}
-
-export default function IrregularVerbsTable({ navigate }: Props) {
+export default function IrregularVerbsTable() {
   const [verbs, setVerbs] = useState<VerbItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');

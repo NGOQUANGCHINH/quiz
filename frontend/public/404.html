@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đang chuyển hướng...</title>
+    <script>
+      (function () {
+        var l = window.location;
+        var base = '/quiz/';
+        var path = l.pathname.startsWith(base) ? l.pathname : base;
+        var target = path + l.search + l.hash;
+        try {
+          sessionStorage.setItem('spa-redirect', target);
+        } catch (e) {}
+        l.replace(l.origin + base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

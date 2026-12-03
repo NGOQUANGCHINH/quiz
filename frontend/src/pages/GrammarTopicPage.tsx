@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import { Navigate, useParams } from 'react-router-dom';
 import { Volume2 } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
-export type GrammarTopicId = 'this-that' | 'countable' | 'a-an';
+export type GrammarTopicId = 'this-that' | 'countable' | 'a-an' | 'how-much-many' | 'some-any-a-an';
 
 interface Example { en: string; vi: string; }
 interface Section {
@@ -186,16 +187,207 @@ const TOPICS: Record<GrammarTopicId, Topic> = {
       'Chữ viết tắt cũng theo âm đọc: an FBI agent (ef-bi-ai), a UFO (yu-ef-ou).',
     ],
   },
+
+  'how-much-many': {
+    title: 'How much & How many',
+    intro: 'Dùng để hỏi về số lượng ("bao nhiêu"). Nguyên tắc vàng: sau HOW MANY danh từ đếm được LUÔN ở dạng số nhiều (thêm -s / -es hoặc bất quy tắc); sau HOW MUCH là danh từ không đếm được (KHÔNG có -s) hoặc dùng để hỏi giá tiền.',
+    table: {
+      head: ['Tiêu chí', 'HOW MANY', 'HOW MUCH'],
+      rows: [
+        ['Loại danh từ', 'Đếm được số nhiều (BẮT BUỘC có -s / -es hoặc số nhiều BQT)', 'Không đếm được (KHÔNG thêm -s / -es)'],
+        ['Ví dụ danh từ', 'apples, books, students, boxes, people, children', 'water, milk, rice, sugar, money, time, coffee'],
+        ['Công thức hỏi số lượng', 'How many + N(s/es) + are there / do you have...?', 'How much + N (không đếm được) + is there / do you need...?'],
+        ['Động từ đi kèm', 'Số nhiều: are, were, do...', 'Số ít: is, was, does...'],
+        ['Hỏi giá tiền', 'Không dùng', 'How much is/are + N? / How much does/do + S + cost?'],
+        ['Lỗi thường gặp', '✗ How many book...? → ✓ How many books...?', '✗ How much waters...? → ✓ How much water...?'],
+      ],
+    },
+    sections: [
+      {
+        title: '1. HOW MANY + Danh từ số nhiều (LUÔN CÓ -s / -es)',
+        color: '#10b981',
+        rules: [
+          {
+            rule: 'Sau How many, danh từ đếm được PHẢI chia số nhiều (thêm -s / -es): How many + N(s/es) + are there...?',
+            examples: [
+              { en: 'How many students are there in your class?', vi: 'Có bao nhiêu học sinh trong lớp bạn? (students có -s)' },
+              { en: 'How many apples do you want?', vi: 'Bạn muốn bao nhiêu quả táo? (apples có -s)' },
+              { en: 'How many boxes did he carry?', vi: 'Anh ấy đã mang bao nhiêu cái hộp? (boxes thêm -es)' },
+            ],
+          },
+          {
+            rule: 'Với danh từ số nhiều bất quy tắc (không thêm -s nhưng vẫn là số nhiều): people, children, men, women, teeth, feet, mice',
+            examples: [
+              { en: 'How many people live in your house?', vi: 'Có bao nhiêu người sống trong nhà bạn?' },
+              { en: 'How many children do they have?', vi: 'Họ có bao nhiêu người con?' },
+            ],
+          },
+        ],
+      },
+      {
+        title: '2. HOW MUCH + Danh từ không đếm được & Hỏi giá tiền',
+        color: '#f59e0b',
+        rules: [
+          {
+            rule: 'Hỏi lượng (danh từ không đếm được — KHÔNG thêm -s): How much + N + is there / do(es) + S + V0?',
+            examples: [
+              { en: 'How much water do you drink every day?', vi: 'Bạn uống bao nhiêu nước mỗi ngày?' },
+              { en: 'How much sugar is there in the jar?', vi: 'Có bao nhiêu đường trong lọ?' },
+              { en: 'How much money do you need?', vi: 'Bạn cần bao nhiêu tiền?' },
+            ],
+          },
+          {
+            rule: 'Hỏi giá tiền: How much is + N (số ít)? / How much are + N (số nhiều)? / How much does + S + cost?',
+            examples: [
+              { en: 'How much is this shirt?', vi: 'Cái áo sơ mi này giá bao nhiêu?' },
+              { en: 'How much are these shoes?', vi: 'Đôi giày này giá bao nhiêu?' },
+              { en: 'How much does a ticket cost?', vi: 'Một chiếc vé giá bao nhiêu?' },
+            ],
+          },
+        ],
+      },
+      {
+        title: '3. Mẹo đổi giữa How much và How many bằng đơn vị đo',
+        color: '#3b82f6',
+        rules: [
+          {
+            rule: 'Hỏi chất liệu/chất lỏng trực tiếp → dùng How much; hỏi theo đơn vị đếm được (có -s) → dùng How many',
+            examples: [
+              { en: 'How much coffee do you drink? ↔ How many cups of coffee do you drink?', vi: 'Bạn uống bao nhiêu cà phê? ↔ Bạn uống bao nhiêu tách cà phê?' },
+              { en: 'How much milk is left? ↔ How many bottles of milk are left?', vi: 'Còn bao nhiêu sữa? ↔ Còn bao nhiêu chai sữa?' },
+            ],
+          },
+        ],
+      },
+    ],
+    notes: [
+      'Nhớ kỹ: sau "How many" KHÔNG BAO GIỜ để danh từ số ít (✗ How many pen → ✓ How many pens; ✗ How many day → ✓ How many days).',
+      'Money (tiền) là không đếm được → How much money; nhưng đơn vị tiền đếm được (dollars, euros) → How many dollars.',
+      'Time (thời gian) không đếm được → How much time; nhưng time (số lần) đếm được → How many times (bao nhiêu lần).',
+      'Khi hỏi giá, chia động từ is/are theo món đồ: How much is this bag? (số ít) ≠ How much are those apples? (số nhiều).',
+    ],
+  },
+
+  'some-any-a-an': {
+    title: 'Some / Any / A / An',
+    intro: 'Bốn từ chỉ số lượng & mạo từ cơ bản nhất trong tiếng Anh. Phân biệt nhanh dựa vào 2 câu hỏi: (1) Danh từ là số ít, số nhiều hay không đếm được? và (2) Câu là khẳng định (+), phủ định (-) hay nghi vấn (?)?',
+    table: {
+      head: ['Từ', 'Danh từ đi kèm', 'Loại câu thường dùng', 'Ví dụ'],
+      rows: [
+        ['A', 'Đếm được SỐ ÍT (âm phụ âm)', '(+), (-), (?)', 'a book, a dog, a university'],
+        ['AN', 'Đếm được SỐ ÍT (âm nguyên âm)', '(+), (-), (?)', 'an apple, an egg, an hour'],
+        ['SOME', 'Đếm được SỐ NHIỀU (-s/-es) & Không đếm được', 'Khẳng định (+) & câu mời / yêu cầu lịch sự', 'some apples, some water, Would you like some tea?'],
+        ['ANY', 'Đếm được SỐ NHIỀU (-s/-es) & Không đếm được', 'Phủ định (-) & Câu hỏi (?); trong (+) = "bất kỳ"', 'any books, any milk, Do you have any questions?'],
+      ],
+    },
+    sections: [
+      {
+        title: '1. A / AN — Chỉ dùng cho danh từ đếm được SỐ ÍT (nghĩa "một")',
+        color: '#10b981',
+        rules: [
+          {
+            rule: 'Dùng được trong cả câu (+), (-), (?): "a" trước âm phụ âm, "an" trước âm nguyên âm (u, e, o, a, i)',
+            examples: [
+              { en: 'I have a pen and an eraser.', vi: 'Tôi có một cây bút và một cục tẩy.' },
+              { en: 'She doesn\'t have a car.', vi: 'Cô ấy không có xe hơi.' },
+              { en: 'Do you need an umbrella?', vi: 'Bạn có cần một chiếc ô không?' },
+            ],
+          },
+          {
+            rule: 'KHÔNG dùng a / an trước danh từ số nhiều (có -s) hoặc danh từ không đếm được',
+            examples: [
+              { en: '✓ I need some water. (✗ a water)', vi: 'Tôi cần một ít nước.' },
+              { en: '✓ He bought some oranges. (✗ an oranges)', vi: 'Anh ấy đã mua vài quả cam.' },
+            ],
+          },
+        ],
+      },
+      {
+        title: '2. SOME — Một vài / một ít (Câu khẳng định + & Lời mời)',
+        color: '#f59e0b',
+        rules: [
+          {
+            rule: 'Dùng trong câu khẳng định (+) với N số nhiều (có -s/-es) hoặc N không đếm được',
+            examples: [
+              { en: 'There are some books on the desk.', vi: 'Có vài quyển sách trên bàn.' },
+              { en: 'I bought some milk and some eggs.', vi: 'Tôi đã mua một ít sữa và vài quả trứng.' },
+            ],
+          },
+          {
+            rule: 'Dùng trong câu hỏi mang tính MỜI, ĐỀ NGHỊ, XIN PHÉP (mong câu trả lời "Có")',
+            examples: [
+              { en: 'Would you like some coffee?', vi: 'Bạn có muốn uống chút cà phê không?' },
+              { en: 'Can I have some water, please?', vi: 'Làm ơn cho tôi xin một ít nước được không?' },
+            ],
+          },
+        ],
+      },
+      {
+        title: '3. ANY — Chút nào / Nào (Câu phủ định - & Câu hỏi ?)',
+        color: '#3b82f6',
+        rules: [
+          {
+            rule: 'Dùng trong câu phủ định (-) và câu hỏi (?) với N số nhiều (có -s/-es) hoặc N không đếm được',
+            examples: [
+              { en: 'I don\'t have any brothers or sisters.', vi: 'Tôi không có anh chị em nào.' },
+              { en: 'There isn\'t any sugar in the kitchen.', vi: 'Không còn chút đường nào trong bếp.' },
+              { en: 'Do you have any questions?', vi: 'Bạn có câu hỏi nào không?' },
+            ],
+          },
+          {
+            rule: 'Dùng trong câu khẳng định (+) khi mang nghĩa "bất kỳ ... nào" (thường đi với N số ít hoặc không đếm được)',
+            examples: [
+              { en: 'You can take any bus to the station.', vi: 'Bạn có thể bắt bất kỳ chuyến xe buýt nào ra ga.' },
+              { en: 'Call me any time if you need help.', vi: 'Gọi cho tôi bất cứ lúc nào nếu bạn cần giúp.' },
+            ],
+          },
+        ],
+      },
+      {
+        title: '4. Đối chiếu nhanh trên cùng một câu (A/An – Some – Any)',
+        color: '#8b5cf6',
+        rules: [
+          {
+            rule: 'Đếm được số ít (dùng a / an cho cả 3 thể)',
+            examples: [
+              { en: '(+) There is an apple. / (-) There isn\'t an apple. / (?) Is there an apple?', vi: 'Có / Không có / Có ... một quả táo không?' },
+            ],
+          },
+          {
+            rule: 'Đếm được số nhiều (khẳng định: some + N-s; phủ định & hỏi: any + N-s)',
+            examples: [
+              { en: '(+) There are some apples. / (-) There aren\'t any apples. / (?) Are there any apples?', vi: 'Có vài quả táo / Không có quả táo nào / Có quả táo nào không?' },
+            ],
+          },
+          {
+            rule: 'Không đếm được (khẳng định: some + N; phủ định & hỏi: any + N; động từ luôn số ít)',
+            examples: [
+              { en: '(+) There is some milk. / (-) There isn\'t any milk. / (?) Is there any milk?', vi: 'Có một ít sữa / Không có chút sữa nào / Có chút sữa nào không?' },
+            ],
+          },
+        ],
+      },
+    ],
+    notes: [
+      'Sau some và any, nếu là danh từ đếm được thì nhớ chia SỐ NHIỀU (có -s / -es): some friends, any pencils.',
+      'Dùng ANY sau các từ mang nghĩa phủ định ẩn như: without, never, hardly, seldom, rarely (VD: He went out without any money.).',
+      'Mẹo chọn nhanh khi làm trắc nghiệm: Danh từ số ít đếm được → a/an; Số nhiều hoặc không đếm được → câu (+) chọn some, câu (-)/(?) chọn any (trừ lời mời Would you like some...?).',
+    ],
+  },
 };
 
-interface Props {
-  topic: GrammarTopicId;
-  navigate?: (page: string, params?: any) => void;
-}
+const isValidTopic = (value: string | undefined): value is GrammarTopicId =>
+  !!value && Object.prototype.hasOwnProperty.call(TOPICS, value);
 
-export default function GrammarTopicPage({ topic }: Props) {
-  const data = TOPICS[topic];
+export default function GrammarTopicPage() {
+  const { topic } = useParams<{ topic: string }>();
   const [speaking, setSpeaking] = useState<string | null>(null);
+
+  if (!isValidTopic(topic)) {
+    return <Navigate to="/english" replace />;
+  }
+
+  const data = TOPICS[topic];
 
   const speak = (text: string) => {
     setSpeaking(text);

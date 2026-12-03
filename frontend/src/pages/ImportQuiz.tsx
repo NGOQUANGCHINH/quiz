@@ -1,13 +1,11 @@
 import React, { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { api } from '../utils/api';
 import type {  Quiz  } from '../types';
 import { UploadCloud, CheckCircle, AlertTriangle, ArrowLeft, FileCheck } from 'lucide-react';
 
-interface Props {
-  navigate: (page: string) => void;
-}
-
-export default function ImportQuiz({ navigate }: Props) {
+export default function ImportQuiz() {
+  const navigate = useNavigate();
   const [file, setFile] = useState<File | null>(null);
   const [loading, setLoading] = useState(false);
   const [previewQuiz, setPreviewQuiz] = useState<Quiz | null>(null);
@@ -40,7 +38,7 @@ export default function ImportQuiz({ navigate }: Props) {
     setLoading(true);
     try {
       await api.saveQuiz(previewQuiz);
-      navigate('dashboard');
+      navigate('/');
     } catch (err: any) {
       setError(err.message || 'Lỗi khi lưu bộ đề');
       setLoading(false);
@@ -49,9 +47,9 @@ export default function ImportQuiz({ navigate }: Props) {
 
   return (
     <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-      <button className="btn btn-neutral" style={{ marginBottom: '1.5rem' }} onClick={() => navigate('dashboard')}>
+      <Link to="/" className="btn btn-neutral" style={{ marginBottom: '1.5rem' }}>
         <ArrowLeft /> Quay lại
-      </button>
+      </Link>
 
       <div className="card">
         <h2 style={{ marginBottom: '1.5rem' }}>Import bộ đề mới</h2>

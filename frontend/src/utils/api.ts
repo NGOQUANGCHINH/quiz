@@ -37,6 +37,36 @@ export const api = {
     }
   },
 
+  getProgressByIdSync: (id: string): ProgressData | null => {
+    try {
+      const raw = localStorage.getItem('quiz_progress');
+      if (raw) {
+        const list: ProgressData[] = JSON.parse(raw);
+        const found = list.find(p => p.id === id);
+        if (found) return found;
+      }
+      const completed = sessionStorage.getItem(`quiz-completed-${id}`);
+      if (completed) return JSON.parse(completed);
+      const last = sessionStorage.getItem('quiz-progress-data');
+      if (last) {
+        const parsed: ProgressData = JSON.parse(last);
+        if (parsed.id === id) return parsed;
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  },
+
+  saveCompletedProgressSync: (progress: ProgressData): void => {
+    try {
+      sessionStorage.setItem(`quiz-completed-${progress.id}`, JSON.stringify(progress));
+      sessionStorage.setItem('quiz-progress-data', JSON.stringify(progress));
+    } catch (err) {
+      console.error('Failed to save completed progress:', err);
+    }
+  },
+
   saveProgressSync: (progress: ProgressData): void => {
     try {
       const raw = localStorage.getItem('quiz_progress');

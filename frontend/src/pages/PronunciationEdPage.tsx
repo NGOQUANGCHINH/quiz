@@ -2,10 +2,6 @@ import React, { useState } from 'react';
 import { Volume2, BookOpen, AlertTriangle, Sparkles, Flame, ArrowRight } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 
-interface Props {
-  navigate?: (page: string, params?: any) => void;
-}
-
 interface ExampleWord {
   base: string;
   word: string;
@@ -14,7 +10,7 @@ interface ExampleWord {
   mnemonicTag?: string;
 }
 
-export default function PronunciationEdPage({ navigate }: Props) {
+export default function PronunciationEdPage() {
   const [activeSpeaking, setActiveSpeaking] = useState<string | null>(null);
 
   const speak = (text: string) => {

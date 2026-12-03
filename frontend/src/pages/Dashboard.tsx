@@ -1,26 +1,19 @@
 import React, { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
 import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock } from 'lucide-react';
 
 interface Props {
-  navigate: (page: string, params?: any) => void;
-  activeTab?: 'materials' | 'english';
-  onTabChange?: (tab: 'materials' | 'english') => void;
+  activeTab: 'materials' | 'english';
 }
 
-export default function Dashboard({ navigate, activeTab: propActiveTab }: Props) {
+export default function Dashboard({ activeTab }: Props) {
   const [quizzes, setQuizzes] = useState<QuizSummary[]>([]);
   const [progressList, setProgressList] = useState<ProgressData[]>([]);
   const [loading, setLoading] = useState(true);
   const [deleteConfirmId, setDeleteConfirmId] = useState<string | null>(null);
   const deleteConfirmBtnRef = React.useRef<HTMLButtonElement>(null);
-  const [internalTab] = useState<'materials' | 'english'>(() => {
-    const saved = localStorage.getItem('study_tab_mode');
-    return (saved === 'english' || saved === 'materials') ? saved : 'materials';
-  });
-
-  const activeTab = propActiveTab || internalTab;
 
   const loadData = async () => {
     try {
@@ -33,10 +26,6 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
     } finally {
       setLoading(false);
     }
-  };
-
-  const resumeProgress = (progress: ProgressData) => {
-    navigate('taking', { progress });
   };
 
   const confirmDelete = async () => {
@@ -124,9 +113,9 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
           </h2>
         </div>
 
-        <button className="btn btn-primary dashboard-add-btn" style={{ minWidth: '155px' }} onClick={() => navigate('import')}>
+        <Link to="/import" className="btn btn-primary dashboard-add-btn" style={{ minWidth: '155px' }}>
           <Plus /> {activeTab === 'materials' ? 'Thêm bộ đề' : 'Thêm tài liệu'}
-        </button>
+        </Link>
       </div>
 
       {/* Hiển thị bài đang làm riêng cho từng tab (không để chung) */}
@@ -169,9 +158,14 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                   </div>
 
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                    <button className="btn btn-primary" style={{ flex: 1, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem' }} onClick={() => resumeProgress(p)}>
+                    <Link
+                      to={`/taking/${p.id}`}
+                      state={{ progress: p }}
+                      className="btn btn-primary"
+                      style={{ flex: 1, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem' }}
+                    >
                       <Play size={16} /> Tiếp tục làm
-                    </button>
+                    </Link>
                     <button className="btn btn-outline" style={{ padding: '0.5rem 0.75rem' }} onClick={() => setDeleteConfirmId(p.id)} title="Xóa bài dở này">
                       <Trash2 size={16} />
                     </button>
@@ -205,13 +199,13 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                   <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{quiz.title}</h3>
                   <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>{quiz.questionCount} câu hỏi</p>
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                    <button 
+                    <Link 
+                      to={`/setup/${quiz.id}`}
                       className="btn btn-primary" 
                       style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 1rem' }} 
-                      onClick={() => navigate('setup', { quizId: quiz.id })}
                     >
                       <Play size={16} /> Bắt đầu làm
-                    </button>
+                    </Link>
                   </div>
                 </div>
               ))}
@@ -231,43 +225,43 @@ export default function Dashboard({ navigate, activeTab: propActiveTab }: Props)
                 <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
                   {/* Trường hợp đặc biệt: Quy tắc phát âm -ed là cẩm nang tra cứu lý thuyết trực quan */}
                   {topic.id === 'english-ed-pronunciation' ? (
-                    <button 
+                    <Link 
+                      to="/ed-rules"
                       className="btn btn-primary" 
                       style={{ width: '100%', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', padding: '0.65rem 1rem' }} 
-                      onClick={() => navigate('ed-rules')}
                     >
                       <Sparkles size={16} /> Xem quy tắc phát âm
-                    </button>
+                    </Link>
                   ) : topic.questionCount && topic.questionCount > 0 ? (
                     <>
-                      <button 
+                      <Link 
+                        to={`/setup/${topic.id}`}
                         className="btn btn-primary" 
                         style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 0.85rem' }} 
-                        onClick={() => navigate('setup', { quizId: topic.id })}
                       >
                         <Play size={16} /> Bắt đầu làm
-                      </button>
+                      </Link>
                       
                       {topic.id === 'english-irregular-verbs' && (
-                        <button 
+                        <Link 
+                          to="/irregular-verbs"
                           className="btn btn-outline" 
                           style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
                           title="Tra cứu bảng 100 động từ bất quy tắc (Cmd/Ctrl + /)"
-                          onClick={() => navigate('irregular-verbs')}
                         >
                           <Search size={16} />
-                        </button>
+                        </Link>
                       )}
 
                       {topic.id === 'english-12-tenses' && (
-                        <button 
+                        <Link 
+                          to="/tenses"
                           className="btn btn-outline" 
                           style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
                           title="Xem cẩm nang chi tiết 12 thì tiếng Anh"
-                          onClick={() => navigate('tenses')}
                         >
                           <Clock size={16} />
-                        </button>
+                        </Link>
                       )}
                     </>
                   ) : null}

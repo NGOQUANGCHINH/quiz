@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   BookOpen,
   GraduationCap,
@@ -17,44 +18,49 @@ import {
   Layers,
   Hash,
   Type,
-  ChevronDown
+  ChevronDown,
+  HelpCircle,
+  ListChecks,
+  ArrowRight,
+  Users,
+  FileCheck2
 } from 'lucide-react';
 
 interface TopNavProps {
   isMobileMenuOpen: boolean;
   onToggleMobileMenu: () => void;
-  currentPage: string;
-  activeTab: 'materials' | 'english';
-  selectedQuizId?: string | null;
-  onNavigate: (page: string, params?: any) => void;
-  onTabChange: (tab: 'materials' | 'english') => void;
   currentTheme: 'light' | 'dark';
   onToggleTheme: () => void;
 }
 
-interface NavItem {
+interface NavLinkItem {
   id: string;
+  to: string;
   label: string;
   desc: string;
   icon: React.ComponentType<{ size?: number; className?: string }>;
+  iconTone?: 'red' | 'blue' | 'green' | 'amber' | 'purple' | 'teal';
   isActive: boolean;
   badge?: React.ReactNode;
-  onClick: () => void;
+}
+
+interface MegaColumn {
+  title: string;
+  items: NavLinkItem[];
 }
 
 export const TopNav: React.FC<TopNavProps> = ({
   isMobileMenuOpen,
   onToggleMobileMenu,
-  currentPage,
-  activeTab,
-  selectedQuizId,
-  onNavigate,
-  onTabChange,
   currentTheme,
   onToggleTheme
 }) => {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const pathname = location.pathname;
+
   const [openDropdown, setOpenDropdown] = useState<'grammar' | null>(null);
-  const dropdownRef = useRef<HTMLDivElement | null>(null);
+  const headerRef = useRef<HTMLElement | null>(null);
   const hoverTimerRef = useRef<number | null>(null);
 
   const clearHoverTimer = useCallback(() => {
@@ -73,12 +79,12 @@ export const TopNav: React.FC<TopNavProps> = ({
     clearHoverTimer();
     hoverTimerRef.current = window.setTimeout(() => {
       setOpenDropdown(null);
-    }, 140);
+    }, 150);
   }, [clearHoverTimer]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
         clearHoverTimer();
         setOpenDropdown(null);
       }
@@ -106,288 +112,285 @@ export const TopNav: React.FC<TopNavProps> = ({
     }
   };
 
-  const runNav = (fn: () => void) => {
-    fn();
-    closeMenus();
-  };
-
   const handleUpdate = () => {
-    runNav(() => {
-      if (currentPage === 'taking' || currentPage === 'review') {
-        window.dispatchEvent(new CustomEvent('global-update'));
-      } else {
-        window.location.reload();
-      }
-    });
+    closeMenus();
+    if (pathname.startsWith('/taking') || pathname.startsWith('/review')) {
+      window.dispatchEvent(new CustomEvent('global-update'));
+    } else {
+      window.location.reload();
+    }
   };
 
   const openVerbSearch = () => {
-    runNav(() => {
-      if (currentPage !== 'irregular-verbs') {
-        onNavigate('irregular-verbs');
-      }
-      setTimeout(() => {
-        window.dispatchEvent(new CustomEvent('focus-irregular-search'));
-      }, 80);
-    });
+    closeMenus();
+    if (pathname !== '/irregular-verbs') {
+      navigate('/irregular-verbs');
+    }
+    setTimeout(() => {
+      window.dispatchEvent(new CustomEvent('focus-irregular-search'));
+    }, 80);
   };
 
-  const isIrregularQuizActive =
-    (currentPage === 'setup' || currentPage === 'taking' || currentPage === 'review') &&
-    selectedQuizId === 'english-irregular-verbs';
-
-  const grammarDropdownItems: NavItem[] = [
+  // Mega menu 4 cột điều hướng trực tiếp bằng URL (<Link>)
+  const megaColumns: MegaColumn[] = [
     {
-      id: 'ed-rules',
-      label: 'Quy tắc đọc đuôi -ed',
-      desc: 'Mẹo nhớ /t/, /d/, /ɪd/ & thần chú',
-      icon: Sparkles,
-      isActive: currentPage === 'ed-rules',
-      onClick: () => runNav(() => onNavigate('ed-rules'))
+      title: 'Thì & Tra cứu',
+      items: [
+        {
+          id: 'mega-tenses',
+          to: '/tenses',
+          label: '12 Thì trong Tiếng Anh',
+          desc: 'Công thức (+, -, ?), cách dùng & dấu hiệu',
+          icon: Clock,
+          iconTone: 'red',
+          isActive: pathname.startsWith('/tenses')
+        },
+        {
+          id: 'mega-ed-rules',
+          to: '/ed-rules',
+          label: 'Quy tắc đọc đuôi -ed',
+          desc: 'Mẹo nhớ /t/, /d/, /ɪd/ & thần chú',
+          icon: Sparkles,
+          iconTone: 'amber',
+          isActive: pathname === '/ed-rules'
+        },
+        {
+          id: 'mega-verbs-table',
+          to: '/irregular-verbs',
+          label: 'Tra cứu động từ BQT',
+          desc: 'Bảng tra cứu 100 từ V1 – V2 – V3',
+          icon: Search,
+          iconTone: 'teal',
+          badge: (
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '1px' }}>
+              <Command size={10} />/
+            </span>
+          ),
+          isActive: pathname === '/irregular-verbs'
+        }
+      ]
     },
     {
-      id: 'this-that',
-      label: 'This / That / These / Those',
-      desc: 'Chỉ định gần – xa, số ít – số nhiều',
-      icon: Type,
-      isActive: currentPage === 'this-that',
-      onClick: () => runNav(() => onNavigate('this-that'))
+      title: 'Mạo từ & Lượng từ',
+      items: [
+        {
+          id: 'mega-a-an',
+          to: '/grammar/a-an',
+          label: 'Mạo từ A / An',
+          desc: 'Cách chọn a hay an theo âm đầu & ngoại lệ',
+          icon: Hash,
+          iconTone: 'green',
+          isActive: pathname === '/grammar/a-an'
+        },
+        {
+          id: 'mega-some-any',
+          to: '/grammar/some-any-a-an',
+          label: 'Some / Any / A / An',
+          desc: 'Phân biệt theo câu (+), (-), (?) & lời mời',
+          icon: ListChecks,
+          iconTone: 'blue',
+          isActive: pathname === '/grammar/some-any-a-an'
+        },
+        {
+          id: 'mega-how-much-many',
+          to: '/grammar/how-much-many',
+          label: 'How much & How many',
+          desc: 'Sau How many có -s/-es, hỏi lượng & giá',
+          icon: HelpCircle,
+          iconTone: 'amber',
+          isActive: pathname === '/grammar/how-much-many'
+        },
+        {
+          id: 'mega-countable',
+          to: '/grammar/countable',
+          label: 'Đếm được & Không đếm được',
+          desc: 'Countable / Uncountable, much – many',
+          icon: Layers,
+          iconTone: 'purple',
+          isActive: pathname === '/grammar/countable'
+        }
+      ]
     },
     {
-      id: 'countable',
-      label: 'Đếm được & Không đếm được',
-      desc: 'Countable / Uncountable, much – many',
-      icon: Layers,
-      isActive: currentPage === 'countable',
-      onClick: () => runNav(() => onNavigate('countable'))
+      title: 'Giới từ & Chỉ định',
+      items: [
+        {
+          id: 'mega-prepositions',
+          to: '/prepositions',
+          label: 'Giới từ trong Tiếng Anh',
+          desc: '6 nhóm cơ bản, thời gian, nơi chốn & cụm từ',
+          icon: MapPin,
+          iconTone: 'blue',
+          isActive: pathname.startsWith('/prepositions')
+        },
+        {
+          id: 'mega-this-that',
+          to: '/grammar/this-that',
+          label: 'This / That / These / Those',
+          desc: 'Chỉ định gần – xa, số ít – số nhiều',
+          icon: Type,
+          iconTone: 'green',
+          isActive: pathname === '/grammar/this-that'
+        }
+      ]
     },
     {
-      id: 'a-an',
-      label: 'Mạo từ A / An',
-      desc: 'Cách chọn a hay an theo âm đầu',
-      icon: Hash,
-      isActive: currentPage === 'a-an',
-      onClick: () => runNav(() => onNavigate('a-an'))
-    },
-    {
-      id: 'english-irregular-verbs',
-      label: '100 Động từ bất quy tắc',
-      desc: 'Luyện trắc nghiệm V1 – V2 – V3',
-      icon: Languages,
-      isActive: isIrregularQuizActive,
-      onClick: () =>
-        runNav(() => {
-          onTabChange('english');
-          onNavigate('setup', { quizId: 'english-irregular-verbs' });
-        })
-    },
-    {
-      id: 'irregular-verbs-table',
-      label: 'Tra cứu động từ BQT',
-      desc: 'Bảng tra cứu 100 từ có tìm kiếm',
-      icon: Search,
-      badge: (
-        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '1px' }}>
-          <Command size={10} />/
-        </span>
-      ),
-      isActive: currentPage === 'irregular-verbs',
-      onClick: () => runNav(() => onNavigate('irregular-verbs'))
+      title: 'Luyện đề Tiếng Anh',
+      items: [
+        {
+          id: 'mega-quiz-verbs',
+          to: '/setup/english-irregular-verbs',
+          label: '100 Động từ bất quy tắc',
+          desc: 'Trắc nghiệm 100 câu V1 – V2 – V3',
+          icon: Languages,
+          iconTone: 'red',
+          isActive: pathname === '/setup/english-irregular-verbs'
+        },
+        {
+          id: 'mega-quiz-tenses',
+          to: '/setup/english-12-tenses',
+          label: 'Trắc nghiệm 12 Thì',
+          desc: '20 câu nhận biết & chia động từ',
+          icon: FileCheck2,
+          iconTone: 'blue',
+          isActive: pathname === '/setup/english-12-tenses'
+        },
+        {
+          id: 'mega-quiz-ed',
+          to: '/setup/english-ed-pronunciation',
+          label: 'Trắc nghiệm đuôi -ed',
+          desc: '20 câu phát âm /t/, /d/, /ɪd/',
+          icon: Sparkles,
+          iconTone: 'purple',
+          isActive: pathname === '/setup/english-ed-pronunciation'
+        },
+        {
+          id: 'mega-quiz-family',
+          to: '/setup/english-family',
+          label: 'Từ vựng: Family',
+          desc: '29 từ vựng gia đình kèm phát âm',
+          icon: Users,
+          iconTone: 'teal',
+          isActive: pathname === '/setup/english-family'
+        }
+      ]
     }
   ];
 
   const isGrammarDropdownActive =
-    ['ed-rules', 'this-that', 'countable', 'a-an'].includes(currentPage) || isIrregularQuizActive;
+    pathname.startsWith('/grammar/') ||
+    pathname === '/ed-rules' ||
+    pathname.startsWith('/setup/english-');
 
   const primaryLinks = [
     {
       id: 'quiz',
+      to: '/',
       label: 'Ôn tập Quiz',
       icon: BookOpen,
-      isActive: currentPage === 'dashboard' && activeTab === 'materials',
-      onClick: () =>
-        runNav(() => {
-          onTabChange('materials');
-          if (currentPage !== 'dashboard') onNavigate('dashboard');
-        })
+      isActive: pathname === '/'
     },
     {
       id: 'english',
+      to: '/english',
       label: 'Tiếng Anh',
       icon: GraduationCap,
-      isActive: currentPage === 'dashboard' && activeTab === 'english',
-      onClick: () =>
-        runNav(() => {
-          onTabChange('english');
-          if (currentPage !== 'dashboard') onNavigate('dashboard');
-        })
+      isActive: pathname === '/english'
     },
     {
       id: 'tenses',
+      to: '/tenses',
       label: '12 Thì',
       icon: Clock,
-      isActive: currentPage === 'tenses',
-      onClick: () => runNav(() => onNavigate('tenses'))
+      isActive: pathname.startsWith('/tenses')
     },
     {
       id: 'prepositions',
+      to: '/prepositions',
       label: 'Giới từ',
       icon: MapPin,
-      isActive: currentPage === 'prepositions',
-      onClick: () => runNav(() => onNavigate('prepositions'))
+      isActive: pathname.startsWith('/prepositions')
     },
     {
       id: 'irregular-verbs',
+      to: '/irregular-verbs',
       label: 'Động từ BQT',
       icon: Search,
-      isActive: currentPage === 'irregular-verbs',
-      onClick: () => runNav(() => onNavigate('irregular-verbs'))
+      isActive: pathname === '/irregular-verbs'
     }
   ];
 
-  const mobileGroups: { title: string; items: NavItem[] }[] = [
+  const mobileLinkGroups: { title: string; items: NavLinkItem[] }[] = [
     {
       title: 'Học tập & Ôn thi',
       items: [
         {
           id: 'm-quiz',
+          to: '/',
           label: 'Ôn tập Quiz',
           desc: 'Luyện đề trắc nghiệm & thi thử',
           icon: BookOpen,
-          isActive: currentPage === 'dashboard' && activeTab === 'materials',
-          onClick: () =>
-            runNav(() => {
-              onTabChange('materials');
-              if (currentPage !== 'dashboard') onNavigate('dashboard');
-            })
+          isActive: pathname === '/'
         },
         {
           id: 'm-english',
+          to: '/english',
           label: 'Tài liệu Tiếng Anh',
           desc: 'Ngữ pháp, từ vựng & bài đọc hiểu',
           icon: GraduationCap,
-          isActive: currentPage === 'dashboard' && activeTab === 'english',
-          onClick: () =>
-            runNav(() => {
-              onTabChange('english');
-              if (currentPage !== 'dashboard') onNavigate('dashboard');
-            })
+          isActive: pathname === '/english'
         }
       ]
     },
-    {
-      title: 'Công cụ Tiếng Anh',
-      items: [
-        {
-          id: 'm-tenses',
-          label: '12 Thì trong Tiếng Anh',
-          desc: 'Công thức (+, -, ?), cách dùng & ví dụ',
-          icon: Clock,
-          isActive: currentPage === 'tenses',
-          onClick: () => runNav(() => onNavigate('tenses'))
-        },
-        {
-          id: 'm-prepositions',
-          label: 'Giới từ trong Tiếng Anh',
-          desc: 'Thời gian, nơi chốn, chuyển động & đi kèm',
-          icon: MapPin,
-          isActive: currentPage === 'prepositions',
-          onClick: () => runNav(() => onNavigate('prepositions'))
-        },
-        ...grammarDropdownItems
-      ]
-    },
-    {
-      title: 'Quản lý & Hệ thống',
-      items: [
-        {
-          id: 'm-import',
-          label: 'Thêm bộ đề mới',
-          desc: 'Nạp tệp JSON câu hỏi hoặc bài học',
-          icon: Plus,
-          isActive: currentPage === 'import',
-          onClick: () => runNav(() => onNavigate('import'))
-        },
-        {
-          id: 'm-update',
-          label: 'Update',
-          desc: 'Đồng bộ & làm mới hệ thống',
-          icon: RefreshCw,
-          isActive: false,
-          onClick: handleUpdate
-        },
-        {
-          id: 'm-home',
-          label: 'Về trang chủ',
-          desc: 'Quay lại danh sách bộ đề chính',
-          icon: Home,
-          isActive: false,
-          onClick: () =>
-            runNav(() => {
-              onTabChange('materials');
-              if (currentPage !== 'dashboard') onNavigate('dashboard');
-            })
-        },
-        {
-          id: 'm-theme',
-          label: currentTheme === 'light' ? 'Chế độ Tối' : 'Chế độ Sáng',
-          desc: currentTheme === 'light' ? 'Chuyển sang nền tối dịu mắt' : 'Chuyển sang nền sáng',
-          icon: currentTheme === 'light' ? Moon : Sun,
-          isActive: false,
-          onClick: () => onToggleTheme()
-        }
-      ]
-    }
+    ...megaColumns
   ];
 
   return (
     <>
       {/* Thanh điều hướng ngang phía trên (Desktop >= 1024px) */}
-      <header className="top-nav" aria-label="Thanh điều hướng ngang">
+      <header className="top-nav" ref={headerRef} aria-label="Thanh điều hướng ngang">
         <div className="top-nav-inner">
           {/* Logo bên trái */}
-          <button
-            type="button"
+          <Link
+            to="/"
             className="top-nav-brand"
-            onClick={() =>
-              runNav(() => {
-                onTabChange('materials');
-                if (currentPage !== 'dashboard') onNavigate('dashboard');
-              })
-            }
+            onClick={closeMenus}
             title="Quiz Local - Về trang chủ"
           >
             <span className="top-nav-brand-title">Quiz Local</span>
-          </button>
+          </Link>
 
           {/* Danh sách mục điều hướng ngang ở giữa */}
           <nav className="top-nav-links" aria-label="Điều hướng chính">
             {primaryLinks.map(link => {
               const IconComp = link.icon;
               return (
-                <button
+                <Link
                   key={link.id}
-                  type="button"
+                  to={link.to}
                   className={`top-nav-item ${link.isActive ? 'active' : ''}`}
-                  onClick={link.onClick}
+                  onClick={closeMenus}
+                  onMouseEnter={() => {
+                    clearHoverTimer();
+                    setOpenDropdown(null);
+                  }}
                   aria-current={link.isActive ? 'page' : undefined}
                 >
                   <IconComp size={16} className="top-nav-item-icon" />
                   <span>{link.label}</span>
-                </button>
+                </Link>
               );
             })}
 
-            {/* Menu thả xuống cho các chủ đề Ngữ pháp & Công cụ */}
+            {/* Nút kích hoạt Mega Menu 4 cột */}
             <div
-              className="top-nav-dropdown-wrap"
-              ref={dropdownRef}
+              className="top-nav-mega-trigger-wrap"
               onMouseEnter={handleDropdownEnter}
               onMouseLeave={handleDropdownLeave}
             >
               <button
                 type="button"
-                className={`top-nav-item ${isGrammarDropdownActive || openDropdown === 'grammar' ? 'active' : ''}`}
+                className={`top-nav-item top-nav-mega-trigger ${isGrammarDropdownActive || openDropdown === 'grammar' ? 'active' : ''} ${openDropdown === 'grammar' ? 'is-open' : ''}`}
                 onClick={() => {
                   clearHoverTimer();
                   setOpenDropdown(prev => (prev === 'grammar' ? null : 'grammar'));
@@ -402,41 +405,6 @@ export const TopNav: React.FC<TopNavProps> = ({
                   className={`top-nav-chevron ${openDropdown === 'grammar' ? 'open' : ''}`}
                 />
               </button>
-
-              {openDropdown === 'grammar' && (
-                <div className="top-nav-dropdown-panel" role="menu">
-                  <div className="top-nav-dropdown-header">
-                    Ngữ pháp &amp; Công cụ Tiếng Anh
-                  </div>
-                  <div className="top-nav-dropdown-grid">
-                    {grammarDropdownItems.map(item => {
-                      const IconComp = item.icon;
-                      return (
-                        <button
-                          key={item.id}
-                          type="button"
-                          role="menuitem"
-                          className={`top-nav-dropdown-item ${item.isActive ? 'active' : ''}`}
-                          onClick={item.onClick}
-                        >
-                          <span className="top-nav-dropdown-icon">
-                            <IconComp size={17} />
-                          </span>
-                          <span className="top-nav-dropdown-text">
-                            <span className="top-nav-dropdown-label">
-                              {item.label}
-                              {item.badge && (
-                                <span className="top-nav-kbd-badge">{item.badge}</span>
-                              )}
-                            </span>
-                            <span className="top-nav-dropdown-desc">{item.desc}</span>
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
             </div>
           </nav>
 
@@ -455,15 +423,15 @@ export const TopNav: React.FC<TopNavProps> = ({
               </span>
             </button>
 
-            <button
-              type="button"
-              className={`top-nav-icon-btn ${currentPage === 'import' ? 'active' : ''}`}
-              onClick={() => runNav(() => onNavigate('import'))}
+            <Link
+              to="/import"
+              className={`top-nav-icon-btn ${pathname === '/import' ? 'active' : ''}`}
+              onClick={closeMenus}
               title="Thêm bộ đề mới"
               aria-label="Thêm bộ đề mới"
             >
               <Plus size={17} />
-            </button>
+            </Link>
 
             <button
               type="button"
@@ -487,7 +455,74 @@ export const TopNav: React.FC<TopNavProps> = ({
             </button>
           </div>
         </div>
+
+        {/* Mega Menu 4 cột tràn ngang gắn sát dưới thanh nav */}
+        {openDropdown === 'grammar' && (
+          <div
+            className="top-nav-mega-panel"
+            role="menu"
+            onMouseEnter={handleDropdownEnter}
+            onMouseLeave={handleDropdownLeave}
+          >
+            <div className="top-nav-mega-container">
+              <div className="top-nav-mega-columns">
+                {megaColumns.map((col, cIdx) => (
+                  <div key={cIdx} className="top-nav-mega-col">
+                    <div className="top-nav-mega-col-title">{col.title}</div>
+                    <div className="top-nav-mega-col-list">
+                      {col.items.map(item => {
+                        const IconComp = item.icon;
+                        return (
+                          <Link
+                            key={item.id}
+                            to={item.to}
+                            role="menuitem"
+                            className={`top-nav-mega-item ${item.isActive ? 'active' : ''}`}
+                            onClick={closeMenus}
+                          >
+                            <span className={`top-nav-mega-icon tone-${item.iconTone || 'red'}`}>
+                              <IconComp size={18} />
+                            </span>
+                            <span className="top-nav-mega-text">
+                              <span className="top-nav-mega-label">
+                                {item.label}
+                                {item.badge && (
+                                  <span className="top-nav-kbd-badge">{item.badge}</span>
+                                )}
+                              </span>
+                              <span className="top-nav-mega-desc">{item.desc}</span>
+                            </span>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="top-nav-mega-footer">
+                <Link
+                  to="/english"
+                  className="top-nav-mega-view-all"
+                  onClick={closeMenus}
+                >
+                  <span>Xem tất cả</span>
+                  <ArrowRight size={15} />
+                </Link>
+              </div>
+            </div>
+          </div>
+        )}
       </header>
+
+      {/* Lớp phủ mờ nhẹ phía dưới khi mở Mega Menu */}
+      {openDropdown === 'grammar' && (
+        <div
+          className="top-nav-mega-backdrop"
+          onClick={() => setOpenDropdown(null)}
+          aria-hidden="true"
+        />
+      )}
 
       {/* Mobile / Tablet Drawer (<= 1023px) */}
       <div
@@ -501,17 +536,9 @@ export const TopNav: React.FC<TopNavProps> = ({
         aria-label="Menu điều hướng di động"
       >
         <div className="mega-sidebar-header">
-          <div
-            className="mega-sidebar-brand"
-            onClick={() =>
-              runNav(() => {
-                onTabChange('materials');
-                if (currentPage !== 'dashboard') onNavigate('dashboard');
-              })
-            }
-          >
+          <Link to="/" className="mega-sidebar-brand" onClick={closeMenus}>
             <span className="brand-title">Quiz Local</span>
-          </div>
+          </Link>
           <div className="mega-sidebar-menu-wrapper">
             <button
               type="button"
@@ -525,7 +552,7 @@ export const TopNav: React.FC<TopNavProps> = ({
         </div>
 
         <div className="mega-sidebar-content">
-          {mobileGroups.map((group, idx) => (
+          {mobileLinkGroups.map((group, idx) => (
             <div key={idx} className="mega-sidebar-group">
               <div className="mega-sidebar-group-title">{group.title}</div>
               <div className="mega-sidebar-group-divider" />
@@ -534,21 +561,56 @@ export const TopNav: React.FC<TopNavProps> = ({
                   const IconComp = item.icon;
                   return (
                     <div key={item.id} className="mega-sidebar-item-wrapper">
-                      <button
-                        type="button"
+                      <Link
+                        to={item.to}
                         className={`mega-sidebar-item ${item.isActive ? 'active' : ''}`}
-                        onClick={item.onClick}
+                        onClick={closeMenus}
                       >
                         <IconComp size={19} className="item-icon" />
                         <span className="item-label">{item.label}</span>
                         {item.badge && <span className="item-badge">{item.badge}</span>}
-                      </button>
+                      </Link>
                     </div>
                   );
                 })}
               </div>
             </div>
           ))}
+
+          <div className="mega-sidebar-group">
+            <div className="mega-sidebar-group-title">Quản lý &amp; Hệ thống</div>
+            <div className="mega-sidebar-group-divider" />
+            <div className="mega-sidebar-items">
+              <div className="mega-sidebar-item-wrapper">
+                <Link
+                  to="/import"
+                  className={`mega-sidebar-item ${pathname === '/import' ? 'active' : ''}`}
+                  onClick={closeMenus}
+                >
+                  <Plus size={19} className="item-icon" />
+                  <span className="item-label">Thêm bộ đề mới</span>
+                </Link>
+              </div>
+              <div className="mega-sidebar-item-wrapper">
+                <button type="button" className="mega-sidebar-item" onClick={handleUpdate}>
+                  <RefreshCw size={19} className="item-icon" />
+                  <span className="item-label">Update</span>
+                </button>
+              </div>
+              <div className="mega-sidebar-item-wrapper">
+                <Link to="/" className="mega-sidebar-item" onClick={closeMenus}>
+                  <Home size={19} className="item-icon" />
+                  <span className="item-label">Về trang chủ</span>
+                </Link>
+              </div>
+              <div className="mega-sidebar-item-wrapper">
+                <button type="button" className="mega-sidebar-item" onClick={onToggleTheme}>
+                  {currentTheme === 'light' ? <Moon size={19} className="item-icon" /> : <Sun size={19} className="item-icon" />}
+                  <span className="item-label">{currentTheme === 'light' ? 'Chế độ Tối' : 'Chế độ Sáng'}</span>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
       </aside>
     </>

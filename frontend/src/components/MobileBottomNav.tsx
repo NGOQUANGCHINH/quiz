@@ -1,106 +1,93 @@
 import React from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { BookOpen, GraduationCap, Clock, Search, Menu } from 'lucide-react';
 
 interface MobileBottomNavProps {
-  currentPage: string;
-  activeTab: 'materials' | 'english';
   isSidebarOpen: boolean;
-  onNavigate: (page: string, params?: any) => void;
-  onTabChange: (tab: 'materials' | 'english') => void;
   onToggleMenu: () => void;
 }
 
 export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
-  currentPage,
-  activeTab,
   isSidebarOpen,
-  onNavigate,
-  onTabChange,
   onToggleMenu,
 }) => {
+  const { pathname } = useLocation();
+
   const closeDrawerIfOpen = () => {
     if (isSidebarOpen) {
       onToggleMenu();
     }
   };
 
-  const tabs = [
+  const linkTabs = [
     {
       id: 'quiz',
+      to: '/',
       label: 'Ôn Quiz',
       icon: BookOpen,
-      isActive: currentPage === 'dashboard' && activeTab === 'materials' && !isSidebarOpen,
-      onClick: () => {
-        closeDrawerIfOpen();
-        onTabChange('materials');
-        if (currentPage !== 'dashboard') onNavigate('dashboard');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      },
+      isActive: pathname === '/' && !isSidebarOpen,
     },
     {
       id: 'english',
+      to: '/english',
       label: 'Tiếng Anh',
       icon: GraduationCap,
-      isActive: currentPage === 'dashboard' && activeTab === 'english' && !isSidebarOpen,
-      onClick: () => {
-        closeDrawerIfOpen();
-        onTabChange('english');
-        if (currentPage !== 'dashboard') onNavigate('dashboard');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      },
+      isActive: pathname === '/english' && !isSidebarOpen,
     },
     {
       id: 'tenses',
+      to: '/tenses',
       label: '12 Thì',
       icon: Clock,
-      isActive: currentPage === 'tenses' && !isSidebarOpen,
-      onClick: () => {
-        closeDrawerIfOpen();
-        onNavigate('tenses');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      },
+      isActive: pathname.startsWith('/tenses') && !isSidebarOpen,
     },
     {
       id: 'verbs',
+      to: '/irregular-verbs',
       label: 'Động từ',
       icon: Search,
-      isActive: currentPage === 'irregular-verbs' && !isSidebarOpen,
-      onClick: () => {
-        closeDrawerIfOpen();
-        onNavigate('irregular-verbs');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      },
-    },
-    {
-      id: 'menu',
-      label: 'Thêm',
-      icon: Menu,
-      isActive: isSidebarOpen || ['ed-rules','this-that','prepositions','countable','a-an'].includes(currentPage) || currentPage === 'import',
-      onClick: () => {
-        onToggleMenu();
-      },
+      isActive: pathname === '/irregular-verbs' && !isSidebarOpen,
     },
   ];
 
+  const isMenuActive =
+    isSidebarOpen ||
+    pathname === '/ed-rules' ||
+    pathname.startsWith('/prepositions') ||
+    pathname.startsWith('/grammar/') ||
+    pathname === '/import';
+
   return (
     <nav className="mobile-bottom-nav" aria-label="Điều hướng nhanh trên điện thoại">
-      {tabs.map((tab) => {
+      {linkTabs.map((tab) => {
         const IconComp = tab.icon;
         return (
-          <button
+          <Link
             key={tab.id}
-            type="button"
+            to={tab.to}
             className={`mobile-bottom-nav-item ${tab.isActive ? 'active' : ''}`}
-            onClick={tab.onClick}
+            onClick={closeDrawerIfOpen}
             aria-current={tab.isActive ? 'page' : undefined}
           >
             <span className="mobile-bottom-nav-icon-wrap">
               <IconComp size={20} strokeWidth={tab.isActive ? 2.4 : 1.9} />
             </span>
             <span className="mobile-bottom-nav-label">{tab.label}</span>
-          </button>
+          </Link>
         );
       })}
+
+      <button
+        type="button"
+        className={`mobile-bottom-nav-item ${isMenuActive ? 'active' : ''}`}
+        onClick={onToggleMenu}
+        aria-expanded={isSidebarOpen}
+      >
+        <span className="mobile-bottom-nav-icon-wrap">
+          <Menu size={20} strokeWidth={isMenuActive ? 2.4 : 1.9} />
+        </span>
+        <span className="mobile-bottom-nav-label">Thêm</span>
+      </button>
     </nav>
   );
 };

@@ -1,16 +1,26 @@
-import React, { useState } from 'react';
-import type {  ProgressData  } from '../types';
+import { useState } from 'react';
+import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
+import type { ProgressData } from '../types';
+import { api } from '../utils/api';
 import { ArrowLeft, Check, X } from 'lucide-react';
 import { formatQuestionText } from './QuizTaking';
 
-interface Props {
-  progress: ProgressData;
-  navigate: (page: string, params?: any) => void;
-}
-
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
-export default function QuizReview({ progress, navigate }: Props) {
+export default function QuizReview() {
+  const { progressId } = useParams<{ progressId: string }>();
+  const location = useLocation();
+  const stateProgress = (location.state as { progress?: ProgressData } | null)?.progress;
+  const progress = stateProgress || (progressId ? api.getProgressByIdSync(progressId) : null);
+
+  if (!progress) {
+    return <Navigate to="/" replace />;
+  }
+
+  return <QuizReviewInner progress={progress} />;
+}
+
+function QuizReviewInner({ progress }: { progress: ProgressData }) {
   const [filter, setFilter] = useState<'all' | 'correct' | 'wrong' | 'unanswered'>('all');
 
   const questions = progress.questions.filter(q => {
@@ -39,9 +49,9 @@ export default function QuizReview({ progress, navigate }: Props) {
         padding: '1rem 0',
         borderBottom: '1px solid var(--border-color)'
       }}>
-        <button className="btn btn-neutral" onClick={() => navigate('result', { progress })}>
+        <Link to={`/result/${progress.id}`} state={{ progress }} className="btn btn-neutral">
           <ArrowLeft /> Quay lại kết quả
-        </button>
+        </Link>
       </div>
 
       <h2 style={{ marginBottom: '1.5rem' }}>Xem lại bài: {progress.title}</h2>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { Quiz, QuizConfig, ProgressData } from '../types';
 import { v4 as uuidv4 } from 'uuid';
@@ -22,12 +23,9 @@ import {
 } from 'lucide-react';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 
-interface Props {
-  quizId: string;
-  navigate: (page: string, params?: any) => void;
-}
-
-export default function QuizSetup({ quizId, navigate }: Props) {
+export default function QuizSetup() {
+  const { quizId = '' } = useParams<{ quizId: string }>();
+  const navigate = useNavigate();
   const [quiz, setQuiz] = useState<Quiz | null>(null);
   const [config, setConfig] = useState<QuizConfig>({
     questionCount: 'all',
@@ -93,16 +91,16 @@ export default function QuizSetup({ quizId, navigate }: Props) {
     };
 
     await api.saveProgress(newProgress);
-    navigate('taking', { progress: newProgress });
+    navigate(`/taking/${newProgress.id}`, { state: { progress: newProgress } });
   };
 
   if (error) return (
     <div style={{ textAlign: 'center', padding: '3rem 1rem' }}>
       <AlertTriangle size={48} color="var(--wrong-color)" style={{ marginBottom: '1rem' }} />
       <h3 style={{ color: 'var(--wrong-color)' }}>{error}</h3>
-      <button className="btn btn-primary" style={{ marginTop: '1rem' }} onClick={() => navigate('dashboard')}>
+      <Link to="/" className="btn btn-primary" style={{ marginTop: '1rem' }}>
         Quay lại trang chủ
-      </button>
+      </Link>
     </div>
   );
 
@@ -147,13 +145,12 @@ export default function QuizSetup({ quizId, navigate }: Props) {
               <span>Tổng cộng <strong>{totalQuestions}</strong> câu hỏi trắc nghiệm</span>
             </div>
           </div>
-          <button 
-            type="button"
-            className="btn btn-neutral setup-back-btn" 
-            onClick={() => navigate('dashboard')}
+          <Link
+            to={isEnglishQuiz ? '/english' : '/'}
+            className="btn btn-neutral setup-back-btn"
           >
             <ArrowLeft size={16} /> Quay lại trang chủ
-          </button>
+          </Link>
         </div>
 
         {/* Scrollable / Flexible content area */}

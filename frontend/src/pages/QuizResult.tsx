@@ -1,16 +1,26 @@
-import React, { useMemo } from 'react';
-import type {  ProgressData, QuizResult as ResultType  } from '../types';
+import { useMemo } from 'react';
+import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
+import type { ProgressData, QuizResult as ResultType } from '../types';
 import { ArrowLeft, RotateCcw, Eye, XCircle } from 'lucide-react';
 import { v4 as uuidv4 } from 'uuid';
 import { api } from '../utils/api';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 
-interface Props {
-  progress: ProgressData;
-  navigate: (page: string, params?: any) => void;
+export default function QuizResult() {
+  const { progressId } = useParams<{ progressId: string }>();
+  const location = useLocation();
+  const stateProgress = (location.state as { progress?: ProgressData } | null)?.progress;
+  const progress = stateProgress || (progressId ? api.getProgressByIdSync(progressId) : null);
+
+  if (!progress) {
+    return <Navigate to="/" replace />;
+  }
+
+  return <QuizResultInner progress={progress} />;
 }
 
-export default function QuizResult({ progress, navigate }: Props) {
+function QuizResultInner({ progress }: { progress: ProgressData }) {
+  const navigate = useNavigate();
   const result = useMemo<ResultType>(() => {
     let correct = 0;
     let wrong = 0;
@@ -59,7 +69,7 @@ export default function QuizResult({ progress, navigate }: Props) {
       timestamp: Date.now()
     };
     await api.saveProgress(newProgress);
-    navigate('taking', { progress: newProgress });
+    navigate(`/taking/${newProgress.id}`, { state: { progress: newProgress } });
   };
 
   const handleRetakeWrong = async () => {
@@ -96,7 +106,7 @@ export default function QuizResult({ progress, navigate }: Props) {
       }
     };
     await api.saveProgress(newProgress);
-    navigate('taking', { progress: newProgress });
+    navigate(`/taking/${newProgress.id}`, { state: { progress: newProgress } });
   };
 
   const formatTime = (seconds: number) => {
@@ -105,11 +115,13 @@ export default function QuizResult({ progress, navigate }: Props) {
     return `${m} phút ${s} giây`;
   };
 
+  const homePath = progress.quizId.startsWith('english-') ? '/english' : '/';
+
   return (
     <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-      <button className="btn btn-neutral" style={{ marginBottom: '1.5rem' }} onClick={() => navigate('dashboard')}>
+      <Link to={homePath} className="btn btn-neutral" style={{ marginBottom: '1.5rem' }}>
         <ArrowLeft /> Về trang chủ
-      </button>
+      </Link>
 
       <div className="card quiz-result-card" style={{ textAlign: 'center', padding: '3rem 2rem' }}>
         <h2 className="quiz-result-title" style={{ marginBottom: '2rem', fontSize: '2rem', color: 'var(--primary-color)' }}>KẾT QUẢ BÀI THI</h2>
@@ -141,9 +153,9 @@ export default function QuizResult({ progress, navigate }: Props) {
         </div>
 
         <div className="quiz-result-actions" style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-          <button className="btn btn-primary" onClick={() => navigate('review', { progress })}>
+          <Link to={`/review/${progress.id}`} state={{ progress }} className="btn btn-primary">
             <Eye /> Xem lại bài
-          </button>
+          </Link>
           <button className="btn btn-outline" onClick={handleRetakeWrong} disabled={result.wrong + result.unanswered === 0}>
             <XCircle /> Làm lại câu sai
           </button>

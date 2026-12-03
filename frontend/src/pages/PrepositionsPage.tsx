@@ -1,12 +1,9 @@
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
 import { Search, SearchX, Volume2, ArrowLeft, ArrowRight, Sparkles, X, Target, KeyRound, Sigma, Circle, SlidersHorizontal, BookOpen } from 'lucide-react';
 import { playGoogleVoice } from '../utils/tts';
 import { PREPOSITIONS, PREP_GROUPS } from './prepositionsData';
 import type { PrepItem } from './prepositionsData';
-
-interface Props {
-  navigate: (page: string, params?: any) => void;
-}
 
 const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
 
@@ -14,8 +11,10 @@ const count = (i: PrepItem) => i.table ? i.table.length : i.words.length;
 
 const quickChips = ['at', 'on', 'in', 'since', 'for', 'by', 'until', 'between', 'into', 'because of', 'depend on', 'on time'];
 
-export default function PrepositionsPage({ navigate }: Props) {
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+export default function PrepositionsPage() {
+  const { prepId } = useParams<{ prepId?: string }>();
+  const navigate = useNavigate();
+  const selectedId = prepId || null;
   const [query, setQuery] = useState('');
   const [speaking, setSpeaking] = useState<string | null>(null);
 
@@ -28,12 +27,10 @@ export default function PrepositionsPage({ navigate }: Props) {
   const currentIndex = current ? PREPOSITIONS.findIndex(p => p.id === current.id) : -1;
 
   const open = (id: string) => {
-    setSelectedId(id);
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    navigate(`/prepositions/${id}`);
   };
   const back = () => {
-    setSelectedId(null);
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    navigate('/prepositions');
   };
 
   const matchInfo = (item: PrepItem, q: string): string | null => {
