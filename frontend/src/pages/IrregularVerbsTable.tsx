@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { 
   Search, 
   X, 
@@ -6,25 +7,25 @@ import {
   Filter,
   Menu,
   Lightbulb,
-  Command
+  Command,
+  Keyboard,
+  ArrowLeftRight
 } from 'lucide-react';
-import { playGoogleVoice, stopAudio } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
+import IrregularVerbsDrill from '../components/IrregularVerbsDrill';
+import IrregularVerbsSort from '../components/IrregularVerbsSort';
+import type { IrregularVerbItem } from '../utils/irregularVerbDrill';
 
-interface VerbItem {
-  stt: number;
-  v1: string;
-  v2: string;
-  v3: string;
-  ipa1?: string;
-  ipa2?: string;
-  ipa3?: string;
-  ipa?: string;
-  pronunciationNote?: string;
-  meaning: string;
-  term: string;
-}
+type VerbItem = IrregularVerbItem;
 
 export default function IrregularVerbsTable() {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const activeMode: 'table' | 'practice' | 'sort' = location.pathname.endsWith('/sort')
+    ? 'sort'
+    : location.pathname.endsWith('/practice')
+      ? 'practice'
+      : 'table';
   const [verbs, setVerbs] = useState<VerbItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
@@ -40,6 +41,11 @@ export default function IrregularVerbsTable() {
   });
   const searchInputRef = useRef<HTMLInputElement>(null);
 
+  const handleSpeechRateChange = (rate: number) => {
+    setSpeechRate(rate);
+    localStorage.setItem('tts_playback_rate', String(rate));
+  };
+
   useEffect(() => {
     const focusSearch = () => {
       setTimeout(() => {
@@ -50,12 +56,18 @@ export default function IrregularVerbsTable() {
 
     // Lắng nghe sự kiện Command + / toàn cục hoặc cục bộ trên trang này
     const handleFocusEvent = () => {
+      if (activeMode !== 'table') {
+        navigate('/irregular-verbs');
+      }
       focusSearch();
     };
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && (e.key === '/' || e.code === 'Slash')) {
         e.preventDefault();
+        if (activeMode !== 'table') {
+          navigate('/irregular-verbs');
+        }
         focusSearch();
       }
     };
@@ -67,7 +79,7 @@ export default function IrregularVerbsTable() {
       window.removeEventListener('focus-irregular-search', handleFocusEvent);
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, []);
+  }, [activeMode, navigate]);
 
   useEffect(() => {
     return () => {
@@ -159,6 +171,12 @@ export default function IrregularVerbsTable() {
     });
   }, [verbs, searchQuery, categoryFilter]);
 
+  // Tải trước âm thanh của vài động từ đầu danh sách đang hiển thị
+  useEffect(() => {
+    if (filteredVerbs.length === 0) return;
+    preloadGoogleVoices(filteredVerbs.slice(0, 6).map(v => ({ text: v.term })));
+  }, [filteredVerbs]);
+
   const counts = useMemo(() => {
     return {
       all: verbs.length,
@@ -171,6 +189,77 @@ export default function IrregularVerbsTable() {
 
   return (
     <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3rem' }}>
+      {/* Thanh chuyển chế độ: Tra cứu bảng, Nhập 2 dạng & Kéo thả V1-V2-V3 */}
+      <div className="verbs-mode-tabs three-tabs" role="tablist" aria-label="Chế độ học động từ bất quy tắc">
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeMode === 'table'}
+          className={`verbs-mode-tab-btn ${activeMode === 'table' ? 'active' : ''}`}
+          onClick={() => {
+            stopAudio();
+            if (activeMode !== 'table') navigate('/irregular-verbs');
+          }}
+        >
+          <Search size={15} />
+          <span>Tra cứu 100 từ</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeMode === 'practice'}
+          className={`verbs-mode-tab-btn ${activeMode === 'practice' ? 'active' : ''}`}
+          onClick={() => {
+            stopAudio();
+            if (activeMode !== 'practice') navigate('/irregular-verbs/practice');
+          }}
+        >
+          <Keyboard size={15} />
+          <span>Nhập 2 dạng</span>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeMode === 'sort'}
+          className={`verbs-mode-tab-btn ${activeMode === 'sort' ? 'active' : ''}`}
+          onClick={() => {
+            stopAudio();
+            if (activeMode !== 'sort') navigate('/irregular-verbs/sort');
+          }}
+        >
+          <ArrowLeftRight size={15} />
+          <span>Kéo thả thì</span>
+        </button>
+      </div>
+
+      {activeMode === 'practice' ? (
+        loading ? (
+          <div className="card" style={{ textAlign: 'center', padding: '3rem' }}>
+            Đang tải dữ liệu 100 động từ bất quy tắc...
+          </div>
+        ) : (
+          <IrregularVerbsDrill
+            verbs={verbs}
+            speechRate={speechRate}
+            onChangeSpeechRate={handleSpeechRateChange}
+          />
+        )
+      ) : activeMode === 'sort' ? (
+        loading ? (
+          <div className="card" style={{ textAlign: 'center', padding: '3rem' }}>
+            Đang tải dữ liệu 100 động từ bất quy tắc...
+          </div>
+        ) : (
+          <IrregularVerbsSort
+            verbs={verbs}
+            speechRate={speechRate}
+            onChangeSpeechRate={handleSpeechRateChange}
+          />
+        )
+      ) : (
+        <>
       {/* Search & Category Filter Section */}
       <div className="card" style={{ marginBottom: '1.5rem', padding: '1rem 1.25rem' }}>
         {/* Top Search Row with 3-line Hamburger Toggle Button */}
@@ -402,10 +491,7 @@ export default function IrregularVerbsTable() {
                   type="button"
                   className={`btn ${speechRate === item.rate ? 'btn-primary' : 'btn-neutral'}`}
                   style={{ padding: '0.3rem 0.65rem', fontSize: '0.82rem', borderRadius: '0.4rem' }}
-                  onClick={() => {
-                    setSpeechRate(item.rate);
-                    localStorage.setItem('tts_playback_rate', String(item.rate));
-                  }}
+                  onClick={() => handleSpeechRateChange(item.rate)}
                 >
                   {item.label}
                 </button>
@@ -490,6 +576,7 @@ export default function IrregularVerbsTable() {
                         transition: 'background-color 0.15s ease'
                       }}
                       className="verb-table-row"
+                      onPointerEnter={() => preloadGoogleVoice(item.term)}
                     >
                       <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
                         {item.stt}
@@ -498,6 +585,8 @@ export default function IrregularVerbsTable() {
                       {/* Cột V1 */}
                       <td 
                         style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onPointerEnter={() => preloadGoogleVoice(item.v1, 'v1')}
+                        onTouchStart={() => preloadGoogleVoice(item.v1, 'v1')}
                         onClick={(e) => speakSingle(e, item, 'v1')}
                         title={`Bấm để nghe phát âm V1 (${item.v1})`}
                       >
@@ -528,6 +617,8 @@ export default function IrregularVerbsTable() {
                       {/* Cột V2 */}
                       <td 
                         style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onPointerEnter={() => preloadGoogleVoice(item.v2, 'v2')}
+                        onTouchStart={() => preloadGoogleVoice(item.v2, 'v2')}
                         onClick={(e) => speakSingle(e, item, 'v2')}
                         title={`Bấm để nghe phát âm V2 (${item.v2})`}
                       >
@@ -558,6 +649,8 @@ export default function IrregularVerbsTable() {
                       {/* Cột V3 */}
                       <td 
                         style={{ padding: '0.75rem 1rem', cursor: 'pointer', verticalAlign: 'middle' }}
+                        onPointerEnter={() => preloadGoogleVoice(item.v3, 'v3')}
+                        onTouchStart={() => preloadGoogleVoice(item.v3, 'v3')}
                         onClick={(e) => speakSingle(e, item, 'v3')}
                         title={`Bấm để nghe phát âm V3 (${item.v3})`}
                       >
@@ -610,6 +703,8 @@ export default function IrregularVerbsTable() {
                       {/* Nút phát âm chuỗi cả 3 dạng */}
                       <td style={{ padding: '0.85rem 0.5rem', textAlign: 'center', verticalAlign: 'middle' }}>
                         <button
+                          onPointerEnter={() => preloadGoogleVoice(item.term)}
+                          onTouchStart={() => preloadGoogleVoice(item.term)}
                           onClick={() => speakVerb(item)}
                           className="btn btn-neutral"
                           style={{
@@ -655,6 +750,8 @@ export default function IrregularVerbsTable() {
                   </div>
                   <button
                     type="button"
+                    onPointerEnter={() => preloadGoogleVoice(item.term)}
+                    onTouchStart={() => preloadGoogleVoice(item.term)}
                     onClick={() => speakVerb(item)}
                     className={`verb-mobile-speak-all ${isRowSpeaking ? 'speaking' : ''}`}
                     aria-label={`Nghe phát âm ${item.v1} ${item.v2} ${item.v3}`}
@@ -668,6 +765,8 @@ export default function IrregularVerbsTable() {
                   <button
                     type="button"
                     className={`verb-form-pill v1 ${isV1Speaking ? 'speaking' : ''}`}
+                    onPointerEnter={() => preloadGoogleVoice(item.v1, 'v1')}
+                    onTouchStart={() => preloadGoogleVoice(item.v1, 'v1')}
                     onClick={(e) => speakSingle(e, item, 'v1')}
                   >
                     <div className="verb-form-pill-top">
@@ -681,6 +780,8 @@ export default function IrregularVerbsTable() {
                   <button
                     type="button"
                     className={`verb-form-pill v2 ${isV2Speaking ? 'speaking' : ''}`}
+                    onPointerEnter={() => preloadGoogleVoice(item.v2, 'v2')}
+                    onTouchStart={() => preloadGoogleVoice(item.v2, 'v2')}
                     onClick={(e) => speakSingle(e, item, 'v2')}
                   >
                     <div className="verb-form-pill-top">
@@ -694,6 +795,8 @@ export default function IrregularVerbsTable() {
                   <button
                     type="button"
                     className={`verb-form-pill v3 ${isV3Speaking ? 'speaking' : ''}`}
+                    onPointerEnter={() => preloadGoogleVoice(item.v3, 'v3')}
+                    onTouchStart={() => preloadGoogleVoice(item.v3, 'v3')}
                     onClick={(e) => speakSingle(e, item, 'v3')}
                   >
                     <div className="verb-form-pill-top">
@@ -715,6 +818,8 @@ export default function IrregularVerbsTable() {
             );
           })}
         </div>
+        </>
+      )}
         </>
       )}
     </div>

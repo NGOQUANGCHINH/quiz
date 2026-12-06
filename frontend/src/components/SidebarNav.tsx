@@ -20,7 +20,9 @@ import {
   Hash,
   Type,
   HelpCircle,
-  ListChecks
+  ListChecks,
+  Keyboard,
+  ArrowLeftRight
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -65,6 +67,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
     {
       title: 'Công cụ Tiếng Anh',
       items: [
+        { id: 'english-tong-hop', to: '/setup/english-tong-hop', label: 'Tiếng anh tổng hợp', icon: BookOpen, isActive: pathname === '/setup/english-tong-hop' },
         { id: 'english-irregular-verbs', to: '/setup/english-irregular-verbs', label: '100 Động từ bất quy tắc', icon: Languages, isActive: pathname === '/setup/english-irregular-verbs' },
         {
           id: 'irregular-verbs-table',
@@ -73,6 +76,20 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           icon: Search,
           badge: <span style={{ display: 'inline-flex', alignItems: 'center', gap: '1px' }}><Command size={10} />/</span>,
           isActive: pathname === '/irregular-verbs'
+        },
+        {
+          id: 'irregular-verbs-practice',
+          to: '/irregular-verbs/practice',
+          label: 'Nhập 2 dạng còn lại (BQT)',
+          icon: Keyboard,
+          isActive: pathname === '/irregular-verbs/practice'
+        },
+        {
+          id: 'irregular-verbs-sort',
+          to: '/irregular-verbs/sort',
+          label: 'Kéo thả V1 – V2 – V3',
+          icon: ArrowLeftRight,
+          isActive: pathname === '/irregular-verbs/sort'
         },
         { id: 'ed-rules', to: '/ed-rules', label: 'Quy tắc đọc đuôi -ed', icon: Sparkles, isActive: pathname === '/ed-rules' },
         { id: 'tenses', to: '/tenses', label: '12 Thì trong Tiếng Anh', icon: Clock, isActive: pathname.startsWith('/tenses') },
@@ -88,20 +105,24 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
       title: 'Quản lý bộ đề',
       items: [
         { id: 'import', to: '/import', label: 'Thêm bộ đề mới', icon: Plus, isActive: pathname === '/import' },
-        {
-          id: 'update',
-          label: 'Update',
-          icon: RefreshCw,
-          isActive: false,
-          onClick: () => {
-            closeIfMobile();
-            if (pathname.startsWith('/taking') || pathname.startsWith('/review')) {
-              window.dispatchEvent(new CustomEvent('global-update'));
-            } else {
-              window.location.reload();
-            }
-          }
-        }
+        ...(import.meta.env.DEV
+          ? [
+              {
+                id: 'update',
+                label: 'Update',
+                icon: RefreshCw,
+                isActive: false,
+                onClick: () => {
+                  closeIfMobile();
+                  if (pathname.startsWith('/taking') || pathname.startsWith('/review')) {
+                    window.dispatchEvent(new CustomEvent('global-update'));
+                  } else {
+                    window.location.reload();
+                  }
+                }
+              }
+            ]
+          : [])
       ]
     },
     {

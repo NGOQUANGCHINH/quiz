@@ -46,7 +46,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
       to: '/irregular-verbs',
       label: 'Động từ',
       icon: Search,
-      isActive: pathname === '/irregular-verbs' && !isSidebarOpen,
+      isActive: pathname.startsWith('/irregular-verbs') && !isSidebarOpen,
     },
   ];
 

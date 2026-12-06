@@ -34,6 +34,67 @@ function getSpeechTextForVerb(text: string): string {
   return trimmed.replace(/\s*-\s*/g, ', ').replace(/\//g, ' or ');
 }
 
+// Cache in-memory cho Google Translate TTS để phát lại tức thì (~1ms)
+const TTS_CACHE_MAX = 500;
+const ttsCache = new Map<string, Buffer>();
+const ttsInFlight = new Map<string, Promise<Buffer>>();
+
+function setTtsCache(key: string, buffer: Buffer) {
+  if (ttsCache.has(key)) {
+    ttsCache.delete(key);
+  } else if (ttsCache.size >= TTS_CACHE_MAX) {
+    const oldestKey = ttsCache.keys().next().value;
+    if (oldestKey !== undefined) {
+      ttsCache.delete(oldestKey);
+    }
+  }
+  ttsCache.set(key, buffer);
+}
+
+async function fetchGoogleTtsBuffer(cleanText: string): Promise<Buffer> {
+  const cached = ttsCache.get(cleanText);
+  if (cached) {
+    // Refresh LRU order
+    ttsCache.delete(cleanText);
+    ttsCache.set(cleanText, cached);
+    return cached;
+  }
+
+  const existing = ttsInFlight.get(cleanText);
+  if (existing) {
+    return existing;
+  }
+
+  const promise = (async () => {
+    const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(cleanText)}`;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 4000);
+    try {
+      const response = await fetch(googleUrl, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'
+        },
+        signal: controller.signal
+      });
+      if (!response.ok) {
+        throw new Error(`Google TTS HTTP ${response.status}`);
+      }
+      const arrayBuffer = await response.arrayBuffer();
+      const buffer = Buffer.from(arrayBuffer);
+      if (buffer.length > 0) {
+        setTtsCache(cleanText, buffer);
+      }
+      return buffer;
+    } finally {
+      clearTimeout(timer);
+      ttsInFlight.delete(cleanText);
+    }
+  })();
+
+  ttsInFlight.set(cleanText, promise);
+  return promise;
+}
+
 // Google Translate Text-To-Speech Proxy
 app.get('/api/tts', async (req, res) => {
   try {
@@ -43,22 +104,34 @@ app.get('/api/tts', async (req, res) => {
       return;
     }
     const cleanText = getSpeechTextForVerb(text);
-    const googleUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(cleanText)}`;
-    const response = await fetch(googleUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'
-      }
-    });
-    if (!response.ok) {
-      res.status(response.status).send('Failed to fetch from Google');
-      return;
-    }
+    const buffer = await fetchGoogleTtsBuffer(cleanText);
+
     res.setHeader('Content-Type', 'audio/mpeg');
-    res.setHeader('Cache-Control', 'public, max-age=86400');
-    const arrayBuffer = await response.arrayBuffer();
-    res.send(Buffer.from(arrayBuffer));
+    res.setHeader('Accept-Ranges', 'bytes');
+    res.setHeader('Cache-Control', 'public, max-age=604800, immutable');
+
+    const range = req.headers.range;
+    if (range) {
+      const match = /bytes=(\d*)-(\d*)/.exec(range);
+      if (match) {
+        const total = buffer.length;
+        const start = match[1] ? parseInt(match[1], 10) : 0;
+        const end = match[2] ? Math.min(parseInt(match[2], 10), total - 1) : total - 1;
+        if (start >= 0 && start <= end && start < total) {
+          const chunk = buffer.subarray(start, end + 1);
+          res.status(206);
+          res.setHeader('Content-Range', `bytes ${start}-${end}/${total}`);
+          res.setHeader('Content-Length', String(chunk.length));
+          res.send(chunk);
+          return;
+        }
+      }
+    }
+
+    res.setHeader('Content-Length', String(buffer.length));
+    res.send(buffer);
   } catch (err: any) {
-    res.status(500).send(err.message || 'TTS Error');
+    res.status(502).send(err?.message || 'TTS Error');
   }
 });
 
@@ -73,4 +146,6 @@ app.use((req, res) => {
 
 app.listen(PORT, () => {
   console.log(`Backend is running on http://localhost:${PORT}`);
+  // Làm ấm kết nối & cache TTS ngầm khi khởi động
+  fetchGoogleTtsBuffer('ok').catch(() => {});
 });

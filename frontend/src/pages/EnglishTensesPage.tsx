@@ -18,7 +18,7 @@ import {
   Pin,
   Circle
 } from 'lucide-react';
-import { playGoogleVoice } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice } from '../utils/tts';
 
 interface Example {
   en: string;
@@ -1088,6 +1088,8 @@ export default function EnglishTensesPage() {
                                 </div>
                                 <button
                                   type="button"
+                                  onPointerEnter={() => preloadGoogleVoice(ex.en)}
+                                  onTouchStart={() => preloadGoogleVoice(ex.en)}
                                   onClick={() => speak(ex.en)}
                                   style={{
                                     width: '28px',
@@ -1259,6 +1261,8 @@ export default function EnglishTensesPage() {
                         </div>
                         <button
                           type="button"
+                          onPointerEnter={() => preloadGoogleVoice(cmp.en.split('≠')[0].trim())}
+                          onTouchStart={() => preloadGoogleVoice(cmp.en.split('≠')[0].trim())}
                           onClick={() => speak(cmp.en.split('≠')[0].trim())}
                           style={{
                             width: '28px',
@@ -1477,6 +1481,8 @@ export default function EnglishTensesPage() {
 
                     <button
                       type="button"
+                      onPointerEnter={() => preloadGoogleVoice(ex.en)}
+                      onTouchStart={() => preloadGoogleVoice(ex.en)}
                       onClick={() => speak(ex.en)}
                       className="btn btn-neutral"
                       style={{

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Volume2, BookOpen, AlertTriangle, Sparkles, Flame, ArrowRight } from 'lucide-react';
-import { playGoogleVoice } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice } from '../utils/tts';
 
 interface ExampleWord {
   base: string;
@@ -131,6 +131,8 @@ export default function PronunciationEdPage() {
       <div 
         key={ex.word}
         className="ed-word-card"
+        onPointerEnter={() => preloadGoogleVoice(ex.word)}
+        onTouchStart={() => preloadGoogleVoice(ex.word)}
         onClick={() => speak(ex.word)}
         style={{
           display: 'flex',

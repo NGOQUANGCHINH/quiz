@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
 import { Volume2 } from 'lucide-react';
-import { playGoogleVoice } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice } from '../utils/tts';
 
 export type GrammarTopicId = 'this-that' | 'countable' | 'a-an' | 'how-much-many' | 'some-any-a-an';
 
@@ -439,6 +439,8 @@ export default function GrammarTopicPage() {
                     </div>
                     <button
                       type="button"
+                      onPointerEnter={() => preloadGoogleVoice(ex.en)}
+                      onTouchStart={() => preloadGoogleVoice(ex.en)}
                       onClick={() => speak(ex.en)}
                       aria-label="Nghe phát âm"
                       style={{ flexShrink: 0, border: '1px solid var(--border-color)', background: speaking === ex.en ? sec.color : 'transparent', color: speaking === ex.en ? '#fff' : sec.color, borderRadius: 8, width: 32, height: 32, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}

@@ -17,7 +17,7 @@
   },
   {
     "id": "english-family",
-    "title": "Family",
+    "title": "Từ vựng",
     "questionCount": 29,
     "category": "english",
     "fileUrl": "english-family.json"
@@ -45,5 +45,13 @@
     "questionCount": 20,
     "category": "english",
     "fileUrl": "english-12-tenses.json"
+  },
+  {
+    "id": "english-tong-hop",
+    "title": "Tiếng anh tổng hợp",
+    "description": "100 từ vựng động từ nguyên mẫu (V1) kèm phiên âm IPA, phát âm chuẩn và luyện trắc nghiệm Anh – Việt / Việt – Anh",
+    "questionCount": 100,
+    "category": "english",
+    "fileUrl": "english-tong-hop.json"
   }
 ]

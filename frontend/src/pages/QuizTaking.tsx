@@ -5,7 +5,7 @@ import { api } from '../utils/api';
 import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, AlertTriangle, ArrowLeft, ArrowRight, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2, Timer } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
-import { playGoogleVoice, stopAudio } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -97,8 +97,9 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
   const [isReloading, setIsReloading] = useState(false);
   const [showHint, setShowHint] = useState(false);
 
-  // Detect English vocab question
+  // Detect English vocab / English quiz
   const isEnglishVocab = !!(currentQuestion.term && currentQuestion.definition);
+  const isEnglishQuiz = progress.quizId.startsWith('english-') || isEnglishVocab;
 
   // Vocabulary direction configured in QuizSetup: 'en-vi' (default), 'vi-en', or 'mixed'
   const baseVocabDirection: 'en-vi' | 'vi-en' | 'mixed' = 
@@ -130,6 +131,17 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
       stopAudio();
     };
   }, []);
+
+  // Tải trước âm thanh của câu hiện tại và 3 câu kế tiếp để bấm nút loa là phát TỨC THÌ
+  useEffect(() => {
+    if (!isEnglishVocab) return;
+    const upcoming = progress.questions
+      .slice(currentQIndex, currentQIndex + 4)
+      .map(q => q.term || q.question)
+      .filter((t): t is string => !!t)
+      .map(text => ({ text }));
+    preloadGoogleVoices(upcoming);
+  }, [isEnglishVocab, currentQIndex, progress.questions]);
 
   const handleToggleQuestionDirection = () => {
     const nextDir: 'en-vi' | 'vi-en' = currentEffectiveDirection === 'vi-en' ? 'en-vi' : 'vi-en';
@@ -397,6 +409,19 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                   <Timer size={15} /> {formatTime(timeLeft)}
                 </div>
               )}
+              {isEnglishVocab && (
+                <button 
+                  className="quiz-tool-btn" 
+                  onClick={handleToggleQuestionDirection} 
+                  title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
+                >
+                  <ArrowLeftRight size={15} /> 
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                    <span className="desktop-shortcut">Đảo câu: </span>
+                    {currentEffectiveDirection === 'vi-en' ? <>Việt <ArrowRight size={12} /> Anh</> : <>Anh <ArrowRight size={12} /> Việt</>}
+                  </span>
+                </button>
+              )}
               {progress.answers[currentQuestion.id] && progress.config.mode === 'practice' && (
                 <button className="quiz-tool-btn" onClick={handleClearAnswer} title="Làm lại câu này">
                   <RotateCcw size={15} /> <span>Làm lại câu</span>
@@ -419,28 +444,16 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
             </div>
           </div>
 
-          {/* Hàng công cụ thao tác phụ (chỉ hiện khi có Gợi ý / Đảo câu / Đang cập nhật) */}
-          {(currentQuestion.hint || isEnglishVocab || isReloading) && (
+          {/* Hàng công cụ thao tác phụ (ẩn Gợi ý ở phần Tiếng Anh) */}
+          {((!isEnglishQuiz && currentQuestion.hint) || isReloading) && (
             <div className="quiz-header-tools-bar">
-              {currentQuestion.hint && (
+              {!isEnglishQuiz && currentQuestion.hint && (
                 <button 
                   className={classNames('quiz-tool-btn', showHint && 'btn-active-hint')} 
                   onClick={() => setShowHint(!showHint)}
                   title="Bật/tắt gợi ý câu hỏi"
                 >
                   <Lightbulb size={15} /> <span>Gợi ý</span>
-                </button>
-              )}
-              {isEnglishVocab && (
-                <button 
-                  className="quiz-tool-btn" 
-                  onClick={handleToggleQuestionDirection} 
-                  title="Đảo chiều câu hỏi: Tiếng Anh ⇄ Tiếng Việt"
-                >
-                  <ArrowLeftRight size={15} /> 
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-                    Đảo câu: {currentEffectiveDirection === 'vi-en' ? <>Việt <ArrowRight size={12} /> Anh</> : <>Anh <ArrowRight size={12} /> Việt</>}
-                  </span>
                 </button>
               )}
               {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
@@ -453,7 +466,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
             /* ─── Quizlet-style vocab layout ─── */
             <div className="quizlet-card-container">
               {/* Hint Box (if toggled on) */}
-              {showHint && currentQuestion.hint && (
+              {!isEnglishQuiz && showHint && currentQuestion.hint && (
                 <div className="quizlet-hint-box">
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
                     <span style={{ fontWeight: 600, fontSize: '0.9rem', color: '#f59e0b', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
@@ -491,6 +504,8 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                         type="button"
                         className="btn btn-neutral"
                         style={{ padding: '0.35rem', borderRadius: '50%', width: '34px', height: '34px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                        onPointerEnter={() => preloadGoogleVoice(currentQuestion.term || currentQuestion.question)}
+                        onTouchStart={() => preloadGoogleVoice(currentQuestion.term || currentQuestion.question)}
                         onClick={() => playGoogleVoice(currentQuestion.term || currentQuestion.question)}
                         title="Phát âm chuẩn giọng Google Dịch"
                       >
@@ -588,7 +603,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
           ) : (
             /* ─── Standard CNTT layout ─── */
             <>
-              {showHint && currentQuestion.hint && (
+              {!isEnglishQuiz && showHint && currentQuestion.hint && (
                 <div className="quizlet-hint-box" style={{ marginBottom: '1.5rem' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
                     <span style={{ fontWeight: 600, fontSize: '0.95rem', color: '#f59e0b', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>

@@ -63,7 +63,9 @@ function App() {
     setTheme(prev => (prev === 'light' ? 'dark' : 'light'));
   };
 
-  // Phím tắt toàn cục Command + / (Mac) hoặc Ctrl + / (Windows) để mở ngay tra cứu & tìm kiếm
+  // Phím tắt toàn cục:
+  // - Command + / (Mac) hoặc Ctrl + / (Windows): mở tra cứu 100 động từ BQT & focus ô tìm kiếm
+  // - Command + . (Mac) hoặc Ctrl + . (Windows): mở chế độ "Nhập 2 dạng còn lại" & focus ngay vào ô nhập
   useEffect(() => {
     const handleGlobalKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && (e.key === '/' || e.code === 'Slash')) {
@@ -73,6 +75,14 @@ function App() {
         }
         setTimeout(() => {
           window.dispatchEvent(new CustomEvent('focus-irregular-search'));
+        }, 50);
+      } else if ((e.metaKey || e.ctrlKey) && (e.key === '.' || e.code === 'Period')) {
+        e.preventDefault();
+        if (pathname !== '/irregular-verbs/practice') {
+          navigate('/irregular-verbs/practice');
+        }
+        setTimeout(() => {
+          window.dispatchEvent(new CustomEvent('focus-irregular-drill'));
         }, 50);
       }
     };
@@ -85,6 +95,8 @@ function App() {
     if (pathname === '/') return 'Quiz Local';
     if (pathname === '/english') return 'Tài liệu Tiếng Anh';
     if (pathname.startsWith('/tenses')) return '12 Thì Tiếng Anh';
+    if (pathname === '/irregular-verbs/practice') return 'Nhập 2 dạng BQT';
+    if (pathname === '/irregular-verbs/sort') return 'Kéo thả V1–V2–V3';
     if (pathname.startsWith('/irregular-verbs')) return 'Động từ BQT';
     if (pathname.startsWith('/prepositions')) return 'Giới từ';
     if (pathname === '/ed-rules') return 'Quy tắc đuôi -ed';
@@ -174,6 +186,8 @@ function App() {
             <Route path="/result/:progressId" element={<QuizResult />} />
             <Route path="/review/:progressId" element={<QuizReview />} />
             <Route path="/irregular-verbs" element={<IrregularVerbsTable />} />
+            <Route path="/irregular-verbs/practice" element={<IrregularVerbsTable />} />
+            <Route path="/irregular-verbs/sort" element={<IrregularVerbsTable />} />
             <Route path="/ed-rules" element={<PronunciationEdPage />} />
             <Route path="/tenses" element={<EnglishTensesPage />} />
             <Route path="/tenses/:tenseId" element={<EnglishTensesPage />} />

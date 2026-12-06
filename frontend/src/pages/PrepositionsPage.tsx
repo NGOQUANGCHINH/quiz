@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { Search, SearchX, Volume2, ArrowLeft, ArrowRight, Sparkles, X, Target, KeyRound, Sigma, Circle, SlidersHorizontal, BookOpen } from 'lucide-react';
-import { playGoogleVoice } from '../utils/tts';
+import { playGoogleVoice, preloadGoogleVoice } from '../utils/tts';
 import { PREPOSITIONS, PREP_GROUPS } from './prepositionsData';
 import type { PrepItem } from './prepositionsData';
 
@@ -55,6 +55,8 @@ export default function PrepositionsPage() {
   const speakBtn = (text: string, color: string) => (
     <button
       type="button"
+      onPointerEnter={() => preloadGoogleVoice(text)}
+      onTouchStart={() => preloadGoogleVoice(text)}
       onClick={(e) => { e.stopPropagation(); speak(text); }}
       aria-label="Nghe phát âm"
       style={{ flexShrink: 0, border: '1px solid var(--border-color)', background: speaking === text ? color : 'transparent', color: speaking === text ? '#fff' : color, borderRadius: 8, width: 32, height: 32, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}

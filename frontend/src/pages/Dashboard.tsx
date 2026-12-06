@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard, ArrowLeftRight } from 'lucide-react';
 
 interface Props {
   activeTab: 'materials' | 'english';
@@ -243,14 +243,32 @@ export default function Dashboard({ activeTab }: Props) {
                       </Link>
                       
                       {topic.id === 'english-irregular-verbs' && (
-                        <Link 
-                          to="/irregular-verbs"
-                          className="btn btn-outline" 
-                          style={{ padding: '0.65rem 0.75rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
-                          title="Tra cứu bảng 100 động từ bất quy tắc (Cmd/Ctrl + /)"
-                        >
-                          <Search size={16} />
-                        </Link>
+                        <>
+                          <Link 
+                            to="/irregular-verbs/practice"
+                            className="btn btn-outline" 
+                            style={{ padding: '0.65rem 0.65rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                            title="Luyện tập: Nhập 2 dạng còn lại (V1 – V2 – V3)"
+                          >
+                            <Keyboard size={16} />
+                          </Link>
+                          <Link 
+                            to="/irregular-verbs/sort"
+                            className="btn btn-outline" 
+                            style={{ padding: '0.65rem 0.65rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                            title="Luyện tập: Kéo thả 3 dạng V1 – V2 – V3 vào đúng cột thì"
+                          >
+                            <ArrowLeftRight size={16} />
+                          </Link>
+                          <Link 
+                            to="/irregular-verbs"
+                            className="btn btn-outline" 
+                            style={{ padding: '0.65rem 0.65rem', flexShrink: 0, display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+                            title="Tra cứu bảng 100 động từ bất quy tắc (Cmd/Ctrl + /)"
+                          >
+                            <Search size={16} />
+                          </Link>
+                        </>
                       )}
 
                       {topic.id === 'english-12-tenses' && (

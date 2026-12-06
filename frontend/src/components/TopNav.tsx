@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import React, { useState, useRef, useEffect, useCallback } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   BookOpen,
   GraduationCap,
@@ -23,13 +23,15 @@ import {
   ListChecks,
   ArrowRight,
   Users,
-  FileCheck2
-} from 'lucide-react';
+  FileCheck2,
+  Keyboard,
+  ArrowLeftRight,
+} from "lucide-react";
 
 interface TopNavProps {
   isMobileMenuOpen: boolean;
   onToggleMobileMenu: () => void;
-  currentTheme: 'light' | 'dark';
+  currentTheme: "light" | "dark";
   onToggleTheme: () => void;
 }
 
@@ -39,27 +41,22 @@ interface NavLinkItem {
   label: string;
   desc: string;
   icon: React.ComponentType<{ size?: number; className?: string }>;
-  iconTone?: 'red' | 'blue' | 'green' | 'amber' | 'purple' | 'teal';
+  iconTone?: "red" | "blue" | "green" | "amber" | "purple" | "teal";
   isActive: boolean;
   badge?: React.ReactNode;
-}
-
-interface MegaColumn {
-  title: string;
-  items: NavLinkItem[];
 }
 
 export const TopNav: React.FC<TopNavProps> = ({
   isMobileMenuOpen,
   onToggleMobileMenu,
   currentTheme,
-  onToggleTheme
+  onToggleTheme,
 }) => {
   const location = useLocation();
   const navigate = useNavigate();
   const pathname = location.pathname;
 
-  const [openDropdown, setOpenDropdown] = useState<'grammar' | null>(null);
+  const [openDropdown, setOpenDropdown] = useState<"grammar" | null>(null);
   const headerRef = useRef<HTMLElement | null>(null);
   const hoverTimerRef = useRef<number | null>(null);
 
@@ -72,7 +69,7 @@ export const TopNav: React.FC<TopNavProps> = ({
 
   const handleDropdownEnter = useCallback(() => {
     clearHoverTimer();
-    setOpenDropdown('grammar');
+    setOpenDropdown("grammar");
   }, [clearHoverTimer]);
 
   const handleDropdownLeave = useCallback(() => {
@@ -90,18 +87,18 @@ export const TopNav: React.FC<TopNavProps> = ({
       }
     };
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (e.key === "Escape") {
         clearHoverTimer();
         setOpenDropdown(null);
         if (isMobileMenuOpen) onToggleMobileMenu();
       }
     };
-    document.addEventListener('mousedown', handleClickOutside);
-    document.addEventListener('keydown', handleKeyDown);
+    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("keydown", handleKeyDown);
     return () => {
       clearHoverTimer();
-      document.removeEventListener('mousedown', handleClickOutside);
-      document.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("keydown", handleKeyDown);
     };
   }, [isMobileMenuOpen, onToggleMobileMenu, clearHoverTimer]);
 
@@ -114,8 +111,8 @@ export const TopNav: React.FC<TopNavProps> = ({
 
   const handleUpdate = () => {
     closeMenus();
-    if (pathname.startsWith('/taking') || pathname.startsWith('/review')) {
-      window.dispatchEvent(new CustomEvent('global-update'));
+    if (pathname.startsWith("/taking") || pathname.startsWith("/review")) {
+      window.dispatchEvent(new CustomEvent("global-update"));
     } else {
       window.location.reload();
     }
@@ -123,232 +120,256 @@ export const TopNav: React.FC<TopNavProps> = ({
 
   const openVerbSearch = () => {
     closeMenus();
-    if (pathname !== '/irregular-verbs') {
-      navigate('/irregular-verbs');
+    if (pathname !== "/irregular-verbs") {
+      navigate("/irregular-verbs");
     }
     setTimeout(() => {
-      window.dispatchEvent(new CustomEvent('focus-irregular-search'));
+      window.dispatchEvent(new CustomEvent("focus-irregular-search"));
     }, 80);
   };
 
-  // Mega menu 4 cột điều hướng trực tiếp bằng URL (<Link>)
-  const megaColumns: MegaColumn[] = [
+  // Danh sách phẳng tất cả tính năng trong Mega Menu (không chia tiêu đề cột).
+  // QUY TẮC: Bất kỳ tính năng mới nào thêm vào dự án đều phải thêm vào danh sách này để tìm nhanh.
+  const megaItems: NavLinkItem[] = [
     {
-      title: 'Thì & Tra cứu',
-      items: [
-        {
-          id: 'mega-tenses',
-          to: '/tenses',
-          label: '12 Thì trong Tiếng Anh',
-          desc: 'Công thức (+, -, ?), cách dùng & dấu hiệu',
-          icon: Clock,
-          iconTone: 'red',
-          isActive: pathname.startsWith('/tenses')
-        },
-        {
-          id: 'mega-ed-rules',
-          to: '/ed-rules',
-          label: 'Quy tắc đọc đuôi -ed',
-          desc: 'Mẹo nhớ /t/, /d/, /ɪd/ & thần chú',
-          icon: Sparkles,
-          iconTone: 'amber',
-          isActive: pathname === '/ed-rules'
-        },
-        {
-          id: 'mega-verbs-table',
-          to: '/irregular-verbs',
-          label: 'Tra cứu động từ BQT',
-          desc: 'Bảng tra cứu 100 từ V1 – V2 – V3',
-          icon: Search,
-          iconTone: 'teal',
-          badge: (
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '1px' }}>
-              <Command size={10} />/
-            </span>
-          ),
-          isActive: pathname === '/irregular-verbs'
-        }
-      ]
+      id: "mega-verbs-drill",
+      to: "/irregular-verbs/practice",
+      label: "Nhập 2 dạng còn lại (BQT)",
+      desc: "Gõ V1 – V2 – V3 & ôn từ yếu tự động",
+      icon: Keyboard,
+      iconTone: "amber",
+      badge: (
+        <span
+          style={{ display: "inline-flex", alignItems: "center", gap: "1px" }}
+        >
+          <Command size={10} />.
+        </span>
+      ),
+      isActive: pathname === "/irregular-verbs/practice",
     },
     {
-      title: 'Mạo từ & Lượng từ',
-      items: [
-        {
-          id: 'mega-a-an',
-          to: '/grammar/a-an',
-          label: 'Mạo từ A / An',
-          desc: 'Cách chọn a hay an theo âm đầu & ngoại lệ',
-          icon: Hash,
-          iconTone: 'green',
-          isActive: pathname === '/grammar/a-an'
-        },
-        {
-          id: 'mega-some-any',
-          to: '/grammar/some-any-a-an',
-          label: 'Some / Any / A / An',
-          desc: 'Phân biệt theo câu (+), (-), (?) & lời mời',
-          icon: ListChecks,
-          iconTone: 'blue',
-          isActive: pathname === '/grammar/some-any-a-an'
-        },
-        {
-          id: 'mega-how-much-many',
-          to: '/grammar/how-much-many',
-          label: 'How much & How many',
-          desc: 'Sau How many có -s/-es, hỏi lượng & giá',
-          icon: HelpCircle,
-          iconTone: 'amber',
-          isActive: pathname === '/grammar/how-much-many'
-        },
-        {
-          id: 'mega-countable',
-          to: '/grammar/countable',
-          label: 'Đếm được & Không đếm được',
-          desc: 'Countable / Uncountable, much – many',
-          icon: Layers,
-          iconTone: 'purple',
-          isActive: pathname === '/grammar/countable'
-        }
-      ]
+      id: "mega-verbs-sort",
+      to: "/irregular-verbs/sort",
+      label: "Kéo thả V1 – V2 – V3",
+      desc: "Sắp xếp 3 dạng động từ vào đúng cột thì",
+      icon: ArrowLeftRight,
+      iconTone: "green",
+      isActive: pathname === "/irregular-verbs/sort",
     },
     {
-      title: 'Giới từ & Chỉ định',
-      items: [
-        {
-          id: 'mega-prepositions',
-          to: '/prepositions',
-          label: 'Giới từ trong Tiếng Anh',
-          desc: '6 nhóm cơ bản, thời gian, nơi chốn & cụm từ',
-          icon: MapPin,
-          iconTone: 'blue',
-          isActive: pathname.startsWith('/prepositions')
-        },
-        {
-          id: 'mega-this-that',
-          to: '/grammar/this-that',
-          label: 'This / That / These / Those',
-          desc: 'Chỉ định gần – xa, số ít – số nhiều',
-          icon: Type,
-          iconTone: 'green',
-          isActive: pathname === '/grammar/this-that'
-        }
-      ]
+      id: "mega-verbs-table",
+      to: "/irregular-verbs",
+      label: "Tra cứu động từ BQT",
+      desc: "Bảng tra cứu 100 từ V1 – V2 – V3",
+      icon: Search,
+      iconTone: "teal",
+      badge: (
+        <span
+          style={{ display: "inline-flex", alignItems: "center", gap: "1px" }}
+        >
+          <Command size={10} />/
+        </span>
+      ),
+      isActive: pathname === "/irregular-verbs",
     },
     {
-      title: 'Luyện đề Tiếng Anh',
-      items: [
-        {
-          id: 'mega-quiz-verbs',
-          to: '/setup/english-irregular-verbs',
-          label: '100 Động từ bất quy tắc',
-          desc: 'Trắc nghiệm 100 câu V1 – V2 – V3',
-          icon: Languages,
-          iconTone: 'red',
-          isActive: pathname === '/setup/english-irregular-verbs'
-        },
-        {
-          id: 'mega-quiz-tenses',
-          to: '/setup/english-12-tenses',
-          label: 'Trắc nghiệm 12 Thì',
-          desc: '20 câu nhận biết & chia động từ',
-          icon: FileCheck2,
-          iconTone: 'blue',
-          isActive: pathname === '/setup/english-12-tenses'
-        },
-        {
-          id: 'mega-quiz-ed',
-          to: '/setup/english-ed-pronunciation',
-          label: 'Trắc nghiệm đuôi -ed',
-          desc: '20 câu phát âm /t/, /d/, /ɪd/',
-          icon: Sparkles,
-          iconTone: 'purple',
-          isActive: pathname === '/setup/english-ed-pronunciation'
-        },
-        {
-          id: 'mega-quiz-family',
-          to: '/setup/english-family',
-          label: 'Từ vựng: Family',
-          desc: '29 từ vựng gia đình kèm phát âm',
-          icon: Users,
-          iconTone: 'teal',
-          isActive: pathname === '/setup/english-family'
-        }
-      ]
-    }
+      id: "mega-quiz-verbs",
+      to: "/setup/english-irregular-verbs",
+      label: "100 Động từ bất quy tắc",
+      desc: "Trắc nghiệm 100 câu V1 – V2 – V3",
+      icon: Languages,
+      iconTone: "red",
+      isActive: pathname === "/setup/english-irregular-verbs",
+    },
+    {
+      id: "mega-tenses",
+      to: "/tenses",
+      label: "12 Thì trong Tiếng Anh",
+      desc: "Công thức (+, -, ?), cách dùng & dấu hiệu",
+      icon: Clock,
+      iconTone: "red",
+      isActive: pathname.startsWith("/tenses"),
+    },
+    {
+      id: "mega-quiz-tenses",
+      to: "/setup/english-12-tenses",
+      label: "Trắc nghiệm 12 Thì",
+      desc: "20 câu nhận biết & chia động từ",
+      icon: FileCheck2,
+      iconTone: "blue",
+      isActive: pathname === "/setup/english-12-tenses",
+    },
+    {
+      id: "mega-ed-rules",
+      to: "/ed-rules",
+      label: "Quy tắc đọc đuôi -ed",
+      desc: "Mẹo nhớ /t/, /d/, /ɪd/ & thần chú",
+      icon: Sparkles,
+      iconTone: "amber",
+      isActive: pathname === "/ed-rules",
+    },
+    {
+      id: "mega-quiz-ed",
+      to: "/setup/english-ed-pronunciation",
+      label: "Trắc nghiệm đuôi -ed",
+      desc: "20 câu phát âm /t/, /d/, /ɪd/",
+      icon: Sparkles,
+      iconTone: "purple",
+      isActive: pathname === "/setup/english-ed-pronunciation",
+    },
+    {
+      id: "mega-prepositions",
+      to: "/prepositions",
+      label: "Giới từ trong Tiếng Anh",
+      desc: "6 nhóm cơ bản, thời gian, nơi chốn & cụm từ",
+      icon: MapPin,
+      iconTone: "blue",
+      isActive: pathname.startsWith("/prepositions"),
+    },
+    {
+      id: "mega-a-an",
+      to: "/grammar/a-an",
+      label: "Mạo từ A / An",
+      desc: "Cách chọn a hay an theo âm đầu & ngoại lệ",
+      icon: Hash,
+      iconTone: "green",
+      isActive: pathname === "/grammar/a-an",
+    },
+    {
+      id: "mega-some-any",
+      to: "/grammar/some-any-a-an",
+      label: "Some / Any / A / An",
+      desc: "Phân biệt theo câu (+), (-), (?) & lời mời",
+      icon: ListChecks,
+      iconTone: "blue",
+      isActive: pathname === "/grammar/some-any-a-an",
+    },
+    {
+      id: "mega-how-much-many",
+      to: "/grammar/how-much-many",
+      label: "How much & How many",
+      desc: "Sau How many có -s/-es, hỏi lượng & giá",
+      icon: HelpCircle,
+      iconTone: "amber",
+      isActive: pathname === "/grammar/how-much-many",
+    },
+    {
+      id: "mega-countable",
+      to: "/grammar/countable",
+      label: "Đếm được & Không đếm được",
+      desc: "Countable / Uncountable, much – many",
+      icon: Layers,
+      iconTone: "purple",
+      isActive: pathname === "/grammar/countable",
+    },
+    {
+      id: "mega-this-that",
+      to: "/grammar/this-that",
+      label: "This / That / These / Those",
+      desc: "Chỉ định gần – xa, số ít – số nhiều",
+      icon: Type,
+      iconTone: "green",
+      isActive: pathname === "/grammar/this-that",
+    },
+    {
+      id: "mega-quiz-tong-hop",
+      to: "/setup/english-tong-hop",
+      label: "Tiếng anh tổng hợp",
+      desc: "100 từ vựng động từ V1 kèm IPA & phát âm",
+      icon: BookOpen,
+      iconTone: "green",
+      isActive: pathname === "/setup/english-tong-hop",
+    },
+    {
+      id: "mega-quiz-family",
+      to: "/setup/english-family",
+      label: "Từ vựng",
+      desc: "29 từ vựng gia đình kèm phát âm",
+      icon: Users,
+      iconTone: "teal",
+      isActive: pathname === "/setup/english-family",
+    },
   ];
 
   const isGrammarDropdownActive =
-    pathname.startsWith('/grammar/') ||
-    pathname === '/ed-rules' ||
-    pathname.startsWith('/setup/english-');
+    pathname.startsWith("/grammar/") ||
+    pathname === "/ed-rules" ||
+    pathname.startsWith("/setup/english-");
 
   const primaryLinks = [
     {
-      id: 'quiz',
-      to: '/',
-      label: 'Ôn tập Quiz',
+      id: "quiz",
+      to: "/",
+      label: "Ôn tập Quiz",
       icon: BookOpen,
-      isActive: pathname === '/'
+      isActive: pathname === "/",
     },
     {
-      id: 'english',
-      to: '/english',
-      label: 'Tiếng Anh',
+      id: "english",
+      to: "/english",
+      label: "Tiếng Anh",
       icon: GraduationCap,
-      isActive: pathname === '/english'
+      isActive: pathname === "/english",
     },
     {
-      id: 'tenses',
-      to: '/tenses',
-      label: '12 Thì',
+      id: "tenses",
+      to: "/tenses",
+      label: "12 Thì",
       icon: Clock,
-      isActive: pathname.startsWith('/tenses')
+      isActive: pathname.startsWith("/tenses"),
     },
     {
-      id: 'prepositions',
-      to: '/prepositions',
-      label: 'Giới từ',
+      id: "prepositions",
+      to: "/prepositions",
+      label: "Giới từ",
       icon: MapPin,
-      isActive: pathname.startsWith('/prepositions')
+      isActive: pathname.startsWith("/prepositions"),
     },
     {
-      id: 'irregular-verbs',
-      to: '/irregular-verbs',
-      label: 'Động từ BQT',
+      id: "irregular-verbs",
+      to: "/irregular-verbs",
+      label: "Động từ BQT",
       icon: Search,
-      isActive: pathname === '/irregular-verbs'
+      isActive: pathname.startsWith('/irregular-verbs')
     }
   ];
 
   const mobileLinkGroups: { title: string; items: NavLinkItem[] }[] = [
     {
-      title: 'Học tập & Ôn thi',
+      title: "Học tập & Ôn thi",
       items: [
         {
-          id: 'm-quiz',
-          to: '/',
-          label: 'Ôn tập Quiz',
-          desc: 'Luyện đề trắc nghiệm & thi thử',
+          id: "m-quiz",
+          to: "/",
+          label: "Ôn tập Quiz",
+          desc: "Luyện đề trắc nghiệm & thi thử",
           icon: BookOpen,
-          isActive: pathname === '/'
+          isActive: pathname === "/",
         },
         {
-          id: 'm-english',
-          to: '/english',
-          label: 'Tài liệu Tiếng Anh',
-          desc: 'Ngữ pháp, từ vựng & bài đọc hiểu',
+          id: "m-english",
+          to: "/english",
+          label: "Tài liệu Tiếng Anh",
+          desc: "Ngữ pháp, từ vựng & bài đọc hiểu",
           icon: GraduationCap,
-          isActive: pathname === '/english'
-        }
-      ]
+          isActive: pathname === "/english",
+        },
+      ],
     },
-    ...megaColumns
+    {
+      title: "Tính năng & Luyện tập",
+      items: megaItems,
+    },
   ];
 
   return (
     <>
       {/* Thanh điều hướng ngang phía trên (Desktop >= 1024px) */}
-      <header className="top-nav" ref={headerRef} aria-label="Thanh điều hướng ngang">
+      <header
+        className="top-nav"
+        ref={headerRef}
+        aria-label="Thanh điều hướng ngang"
+      >
         <div className="top-nav-inner">
           {/* Logo bên trái */}
           <Link
@@ -362,19 +383,19 @@ export const TopNav: React.FC<TopNavProps> = ({
 
           {/* Danh sách mục điều hướng ngang ở giữa */}
           <nav className="top-nav-links" aria-label="Điều hướng chính">
-            {primaryLinks.map(link => {
+            {primaryLinks.map((link) => {
               const IconComp = link.icon;
               return (
                 <Link
                   key={link.id}
                   to={link.to}
-                  className={`top-nav-item ${link.isActive ? 'active' : ''}`}
+                  className={`top-nav-item ${link.isActive ? "active" : ""}`}
                   onClick={closeMenus}
                   onMouseEnter={() => {
                     clearHoverTimer();
                     setOpenDropdown(null);
                   }}
-                  aria-current={link.isActive ? 'page' : undefined}
+                  aria-current={link.isActive ? "page" : undefined}
                 >
                   <IconComp size={16} className="top-nav-item-icon" />
                   <span>{link.label}</span>
@@ -390,19 +411,21 @@ export const TopNav: React.FC<TopNavProps> = ({
             >
               <button
                 type="button"
-                className={`top-nav-item top-nav-mega-trigger ${isGrammarDropdownActive || openDropdown === 'grammar' ? 'active' : ''} ${openDropdown === 'grammar' ? 'is-open' : ''}`}
+                className={`top-nav-item top-nav-mega-trigger ${isGrammarDropdownActive || openDropdown === "grammar" ? "active" : ""} ${openDropdown === "grammar" ? "is-open" : ""}`}
                 onClick={() => {
                   clearHoverTimer();
-                  setOpenDropdown(prev => (prev === 'grammar' ? null : 'grammar'));
+                  setOpenDropdown((prev) =>
+                    prev === "grammar" ? null : "grammar",
+                  );
                 }}
-                aria-expanded={openDropdown === 'grammar'}
+                aria-expanded={openDropdown === "grammar"}
                 aria-haspopup="menu"
               >
                 <Sparkles size={16} className="top-nav-item-icon" />
                 <span>Ngữ pháp</span>
                 <ChevronDown
                   size={15}
-                  className={`top-nav-chevron ${openDropdown === 'grammar' ? 'open' : ''}`}
+                  className={`top-nav-chevron ${openDropdown === "grammar" ? "open" : ""}`}
                 />
               </button>
             </div>
@@ -425,7 +448,7 @@ export const TopNav: React.FC<TopNavProps> = ({
 
             <Link
               to="/import"
-              className={`top-nav-icon-btn ${pathname === '/import' ? 'active' : ''}`}
+              className={`top-nav-icon-btn ${pathname === "/import" ? "active" : ""}`}
               onClick={closeMenus}
               title="Thêm bộ đề mới"
               aria-label="Thêm bộ đề mới"
@@ -433,31 +456,41 @@ export const TopNav: React.FC<TopNavProps> = ({
               <Plus size={17} />
             </Link>
 
-            <button
-              type="button"
-              className="top-nav-update-btn"
-              onClick={handleUpdate}
-              title="Đồng bộ & cập nhật dữ liệu mới nhất"
-              aria-label="Update dữ liệu"
-            >
-              <RefreshCw size={15} />
-              <span>Update</span>
-            </button>
+            {import.meta.env.DEV && (
+              <button
+                type="button"
+                className="top-nav-update-btn"
+                onClick={handleUpdate}
+                title="Đồng bộ & cập nhật dữ liệu mới nhất"
+                aria-label="Update dữ liệu"
+              >
+                <RefreshCw size={15} />
+                <span>Update</span>
+              </button>
+            )}
 
             <button
               type="button"
               className="top-nav-icon-btn"
               onClick={onToggleTheme}
-              title={currentTheme === 'light' ? 'Chuyển sang Chế độ Tối' : 'Chuyển sang Chế độ Sáng'}
+              title={
+                currentTheme === "light"
+                  ? "Chuyển sang Chế độ Tối"
+                  : "Chuyển sang Chế độ Sáng"
+              }
               aria-label="Đổi giao diện sáng tối"
             >
-              {currentTheme === 'light' ? <Moon size={17} /> : <Sun size={17} />}
+              {currentTheme === "light" ? (
+                <Moon size={17} />
+              ) : (
+                <Sun size={17} />
+              )}
             </button>
           </div>
         </div>
 
-        {/* Mega Menu 4 cột tràn ngang gắn sát dưới thanh nav */}
-        {openDropdown === 'grammar' && (
+        {/* Mega Menu dạng lưới phẳng không tiêu đề cột */}
+        {openDropdown === "grammar" && (
           <div
             className="top-nav-mega-panel"
             role="menu"
@@ -465,39 +498,36 @@ export const TopNav: React.FC<TopNavProps> = ({
             onMouseLeave={handleDropdownLeave}
           >
             <div className="top-nav-mega-container">
-              <div className="top-nav-mega-columns">
-                {megaColumns.map((col, cIdx) => (
-                  <div key={cIdx} className="top-nav-mega-col">
-                    <div className="top-nav-mega-col-title">{col.title}</div>
-                    <div className="top-nav-mega-col-list">
-                      {col.items.map(item => {
-                        const IconComp = item.icon;
-                        return (
-                          <Link
-                            key={item.id}
-                            to={item.to}
-                            role="menuitem"
-                            className={`top-nav-mega-item ${item.isActive ? 'active' : ''}`}
-                            onClick={closeMenus}
-                          >
-                            <span className={`top-nav-mega-icon tone-${item.iconTone || 'red'}`}>
-                              <IconComp size={18} />
+              <div className="top-nav-mega-grid">
+                {megaItems.map((item) => {
+                  const IconComp = item.icon;
+                  return (
+                    <Link
+                      key={item.id}
+                      to={item.to}
+                      role="menuitem"
+                      className={`top-nav-mega-item ${item.isActive ? "active" : ""}`}
+                      onClick={closeMenus}
+                    >
+                      <span
+                        className={`top-nav-mega-icon tone-${item.iconTone || "red"}`}
+                      >
+                        <IconComp size={18} />
+                      </span>
+                      <span className="top-nav-mega-text">
+                        <span className="top-nav-mega-label">
+                          {item.label}
+                          {item.badge && (
+                            <span className="top-nav-kbd-badge">
+                              {item.badge}
                             </span>
-                            <span className="top-nav-mega-text">
-                              <span className="top-nav-mega-label">
-                                {item.label}
-                                {item.badge && (
-                                  <span className="top-nav-kbd-badge">{item.badge}</span>
-                                )}
-                              </span>
-                              <span className="top-nav-mega-desc">{item.desc}</span>
-                            </span>
-                          </Link>
-                        );
-                      })}
-                    </div>
-                  </div>
-                ))}
+                          )}
+                        </span>
+                        <span className="top-nav-mega-desc">{item.desc}</span>
+                      </span>
+                    </Link>
+                  );
+                })}
               </div>
 
               <div className="top-nav-mega-footer">
@@ -516,7 +546,7 @@ export const TopNav: React.FC<TopNavProps> = ({
       </header>
 
       {/* Lớp phủ mờ nhẹ phía dưới khi mở Mega Menu */}
-      {openDropdown === 'grammar' && (
+      {openDropdown === "grammar" && (
         <div
           className="top-nav-mega-backdrop"
           onClick={() => setOpenDropdown(null)}
@@ -526,13 +556,13 @@ export const TopNav: React.FC<TopNavProps> = ({
 
       {/* Mobile / Tablet Drawer (<= 1023px) */}
       <div
-        className={`mega-sidebar-backdrop ${isMobileMenuOpen ? 'active' : ''}`}
+        className={`mega-sidebar-backdrop ${isMobileMenuOpen ? "active" : ""}`}
         onClick={onToggleMobileMenu}
         aria-hidden="true"
       />
 
       <aside
-        className={`mega-sidebar top-nav-mobile-drawer ${isMobileMenuOpen ? 'expanded' : 'collapsed'}`}
+        className={`mega-sidebar top-nav-mobile-drawer ${isMobileMenuOpen ? "expanded" : "collapsed"}`}
         aria-label="Menu điều hướng di động"
       >
         <div className="mega-sidebar-header">
@@ -557,18 +587,17 @@ export const TopNav: React.FC<TopNavProps> = ({
               <div className="mega-sidebar-group-title">{group.title}</div>
               <div className="mega-sidebar-group-divider" />
               <div className="mega-sidebar-items">
-                {group.items.map(item => {
+                {group.items.map((item) => {
                   const IconComp = item.icon;
                   return (
                     <div key={item.id} className="mega-sidebar-item-wrapper">
                       <Link
                         to={item.to}
-                        className={`mega-sidebar-item ${item.isActive ? 'active' : ''}`}
+                        className={`mega-sidebar-item ${item.isActive ? "active" : ""}`}
                         onClick={closeMenus}
                       >
                         <IconComp size={19} className="item-icon" />
                         <span className="item-label">{item.label}</span>
-                        {item.badge && <span className="item-badge">{item.badge}</span>}
                       </Link>
                     </div>
                   );
@@ -578,25 +607,33 @@ export const TopNav: React.FC<TopNavProps> = ({
           ))}
 
           <div className="mega-sidebar-group">
-            <div className="mega-sidebar-group-title">Quản lý &amp; Hệ thống</div>
+            <div className="mega-sidebar-group-title">
+              Quản lý &amp; Hệ thống
+            </div>
             <div className="mega-sidebar-group-divider" />
             <div className="mega-sidebar-items">
               <div className="mega-sidebar-item-wrapper">
                 <Link
                   to="/import"
-                  className={`mega-sidebar-item ${pathname === '/import' ? 'active' : ''}`}
+                  className={`mega-sidebar-item ${pathname === "/import" ? "active" : ""}`}
                   onClick={closeMenus}
                 >
                   <Plus size={19} className="item-icon" />
                   <span className="item-label">Thêm bộ đề mới</span>
                 </Link>
               </div>
-              <div className="mega-sidebar-item-wrapper">
-                <button type="button" className="mega-sidebar-item" onClick={handleUpdate}>
-                  <RefreshCw size={19} className="item-icon" />
-                  <span className="item-label">Update</span>
-                </button>
-              </div>
+              {import.meta.env.DEV && (
+                <div className="mega-sidebar-item-wrapper">
+                  <button
+                    type="button"
+                    className="mega-sidebar-item"
+                    onClick={handleUpdate}
+                  >
+                    <RefreshCw size={19} className="item-icon" />
+                    <span className="item-label">Update</span>
+                  </button>
+                </div>
+              )}
               <div className="mega-sidebar-item-wrapper">
                 <Link to="/" className="mega-sidebar-item" onClick={closeMenus}>
                   <Home size={19} className="item-icon" />
@@ -604,9 +641,19 @@ export const TopNav: React.FC<TopNavProps> = ({
                 </Link>
               </div>
               <div className="mega-sidebar-item-wrapper">
-                <button type="button" className="mega-sidebar-item" onClick={onToggleTheme}>
-                  {currentTheme === 'light' ? <Moon size={19} className="item-icon" /> : <Sun size={19} className="item-icon" />}
-                  <span className="item-label">{currentTheme === 'light' ? 'Chế độ Tối' : 'Chế độ Sáng'}</span>
+                <button
+                  type="button"
+                  className="mega-sidebar-item"
+                  onClick={onToggleTheme}
+                >
+                  {currentTheme === "light" ? (
+                    <Moon size={19} className="item-icon" />
+                  ) : (
+                    <Sun size={19} className="item-icon" />
+                  )}
+                  <span className="item-label">
+                    {currentTheme === "light" ? "Chế độ Tối" : "Chế độ Sáng"}
+                  </span>
                 </button>
               </div>
             </div>
