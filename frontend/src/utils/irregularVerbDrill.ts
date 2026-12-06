@@ -64,12 +64,44 @@ export interface SortTileItem {
   text: string;
 }
 
+const PERMUTATION_INDICES: Array<[number, number, number]> = [
+  [0, 1, 2],
+  [0, 2, 1],
+  [1, 0, 2],
+  [1, 2, 0],
+  [2, 0, 1],
+  [2, 1, 0]
+];
+
 /**
- * Tạo 3 thẻ từ (V1, V2, V3) đã xáo trộn cho chế độ kéo thả:
- * - Luôn đảm bảo thứ tự trong khay KHÁC thứ tự đáp án [V1, V2, V3] nếu động từ có ít nhất 2 dạng khác nhau
+ * Tạo chữ ký trực quan của thứ tự 3 thẻ từ (gom các dạng viết giống nhau như V2=V3 về cùng ký hiệu)
+ * để so sánh tránh lặp lại cùng 1 kiểu sắp xếp giữa 2 câu liền kề.
+ */
+export function getVerbTilesVisualSignature(
+  tiles: SortTileItem[],
+  verb: IrregularVerbItem
+): string {
+  const v1 = normalizeVerbInput(verb.v1);
+  const v2 = normalizeVerbInput(verb.v2);
+  const v3 = normalizeVerbInput(verb.v3);
+  const canonicalOf = (text: string) => {
+    const n = normalizeVerbInput(text);
+    if (n === v1) return 'a';
+    if (n === v2) return 'b';
+    if (n === v3) return 'c';
+    return n;
+  };
+  return tiles.map(t => canonicalOf(t.text)).join('-');
+}
+
+/**
+ * Tạo 3 thẻ từ (V1, V2, V3) đã xáo trộn ngẫu nhiên cho chế độ kéo thả:
+ * - Luôn KHÁC thứ tự đáp án gốc [V1, V2, V3]
+ * - Luôn KHÁC thứ tự hiển thị của câu ngay trước đó (`prevSignature`) để không bị lặp khuôn
  */
 export function buildScrambledVerbTiles(
   verb: IrregularVerbItem,
+  prevSignature?: string | null,
   rng: () => number = Math.random
 ): SortTileItem[] {
   const base: SortTileItem[] = [
@@ -78,30 +110,47 @@ export function buildScrambledVerbTiles(
     { id: `${verb.stt}-v3`, originForm: 'v3', text: verb.v3 }
   ];
 
-  const distinctTexts = new Set(base.map(t => normalizeVerbInput(t.text)));
-  if (distinctTexts.size <= 1) {
-    return shuffleArray(base, rng);
-  }
+  const answerSig = getVerbTilesVisualSignature(base, verb);
 
-  for (let attempt = 0; attempt < 12; attempt++) {
-    const candidate = shuffleArray(base, rng);
-    const sameAsAnswer =
-      normalizeVerbInput(candidate[0].text) === normalizeVerbInput(verb.v1) &&
-      normalizeVerbInput(candidate[1].text) === normalizeVerbInput(verb.v2) &&
-      normalizeVerbInput(candidate[2].text) === normalizeVerbInput(verb.v3);
-    if (!sameAsAnswer) {
-      return candidate;
+  // Liệt kê tất cả các hoán vị trực quan khác biệt và khác đáp án gốc
+  const uniqueBySig = new Map<string, SortTileItem[]>();
+  for (const [i, j, k] of PERMUTATION_INDICES) {
+    const perm = [base[i], base[j], base[k]];
+    const sig = getVerbTilesVisualSignature(perm, verb);
+    if (sig === answerSig) continue;
+    if (!uniqueBySig.has(sig)) {
+      uniqueBySig.set(sig, perm);
     }
   }
 
-  // Fallback chắc chắn khác thứ tự gốc (đảo 2 phần tử khác nhau đầu tiên)
-  const fallback = [...base];
-  if (normalizeVerbInput(fallback[0].text) !== normalizeVerbInput(fallback[1].text)) {
-    [fallback[0], fallback[1]] = [fallback[1], fallback[0]];
-  } else {
-    [fallback[0], fallback[2]] = [fallback[2], fallback[0]];
+  const allValid = Array.from(uniqueBySig.entries());
+  if (allValid.length === 0) {
+    return shuffleArray(base, rng);
   }
-  return fallback;
+
+  // Loại bỏ thứ tự giống hệt câu ngay trước đó
+  let candidates = prevSignature
+    ? allValid.filter(([sig]) => sig !== prevSignature)
+    : allValid;
+
+  if (candidates.length === 0) {
+    candidates = allValid;
+  }
+
+  // Nếu còn nhiều lựa chọn, ưu tiên đổi luôn cả vị trí của V1 ('a') so với câu trước
+  if (prevSignature && candidates.length > 1) {
+    const prevParts = prevSignature.split('-');
+    const prevAIdx = prevParts.indexOf('a');
+    if (prevAIdx !== -1) {
+      const diffV1Pos = candidates.filter(([sig]) => sig.split('-').indexOf('a') !== prevAIdx);
+      if (diffV1Pos.length > 0) {
+        candidates = diffV1Pos;
+      }
+    }
+  }
+
+  const [, chosen] = candidates[Math.floor(rng() * candidates.length)];
+  return chosen;
 }
 
 /** Chấm 1 ô trong chế độ kéo thả theo nội dung chữ (tránh chấm sai khi V2 = V3 như bought/bought) */

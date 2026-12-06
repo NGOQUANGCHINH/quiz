@@ -23,6 +23,7 @@ import {
   buildScrambledVerbTiles,
   clearDrillProgress,
   createInitialDrillState,
+  getVerbTilesVisualSignature,
   isSortSlotCorrect,
   loadDrillProgress,
   normalizeVerbInput,
@@ -137,6 +138,7 @@ export default function IrregularVerbsSort({
   });
   const trayRef = useRef<HTMLDivElement | null>(null);
   const lastScopeKeyRef = useRef<string>(`${scope}:${eligibleVerbs.length}`);
+  const lastOrderSigRef = useRef<string | null>(null);
 
   // Đồng bộ lại state khi dữ liệu verbs vừa tải xong hoặc khi đổi phạm vi lọc từ
   useEffect(() => {
@@ -169,10 +171,12 @@ export default function IrregularVerbsSort({
   const currentCard = drillState.currentCard;
   const currentVerb = currentCard ? verbMap.get(currentCard.stt) || null : null;
 
-  // Tạo lại 3 thẻ xáo trộn mỗi khi đổi câu hỏi mới (không chạy lại khi bấm Kiểm tra cùng câu)
+  // Tạo lại 3 thẻ xáo trộn mỗi khi đổi câu hỏi mới (luôn khác thứ tự câu trước và khác đáp án gốc)
   useEffect(() => {
     if (!currentVerb) return;
-    setTiles(buildScrambledVerbTiles(currentVerb));
+    const nextTiles = buildScrambledVerbTiles(currentVerb, lastOrderSigRef.current);
+    lastOrderSigRef.current = getVerbTilesVisualSignature(nextTiles, currentVerb);
+    setTiles(nextTiles);
     setSlots(EMPTY_SLOTS);
     setCheckResult(null);
     setPhase('input');
