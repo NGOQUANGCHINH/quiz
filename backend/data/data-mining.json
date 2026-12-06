@@ -1,0 +1,6844 @@
+{
+  "id": "data-mining",
+  "title": "Khai phá dữ liệu (Data Mining)",
+  "category": "materials",
+  "description": "270 câu trắc nghiệm Khai phá dữ liệu (158 câu lý thuyết + 112 câu có hình vẽ)",
+  "questions": [
+    {
+      "id": "dm-q-001",
+      "stt": 1,
+      "nhan": "Câu 1",
+      "question": "Data Mining được định nghĩa là gì ?",
+      "answers": [
+        {
+          "id": "dm-q-001-a",
+          "text": "Là một quy trình tìm kiếm, phát hiện các tri thức mới, tiềm ẩn, hữu dụng trong cơ sở dữ liệu lớn"
+        },
+        {
+          "id": "dm-q-001-b",
+          "text": "Khai phá dữ liệu"
+        },
+        {
+          "id": "dm-q-001-c",
+          "text": "Khai khoáng dữ liệu"
+        },
+        {
+          "id": "dm-q-001-d",
+          "text": "Tìm kiếm thông tin trên Internet"
+        }
+      ],
+      "correctAnswerId": "dm-q-001-a"
+    },
+    {
+      "id": "dm-q-002",
+      "stt": 2,
+      "nhan": "Câu 2",
+      "question": "Thuật ngữ Data Mining dịch ra tiếng Việt có nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-002-a",
+          "text": "Khai phá dữ liệu hoặc Khai thác dữ liệu"
+        },
+        {
+          "id": "dm-q-002-b",
+          "text": "Khai phá luật kết hợp"
+        },
+        {
+          "id": "dm-q-002-c",
+          "text": "Khai phá tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-002-d",
+          "text": "Khai phá tri thức từ dữ liệu lớn"
+        }
+      ],
+      "correctAnswerId": "dm-q-002-a"
+    },
+    {
+      "id": "dm-q-003",
+      "stt": 3,
+      "nhan": "Câu 3",
+      "question": "Thuật ngữ Knowledge Discovery from Databases – KDD có nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-003-a",
+          "text": "Trích chọn các mẫu hoặc tri thức hấp dẫn (không tầm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn"
+        },
+        {
+          "id": "dm-q-003-b",
+          "text": "Khai phá dữ liệu"
+        },
+        {
+          "id": "dm-q-003-c",
+          "text": "Khai thác dữ liệu"
+        },
+        {
+          "id": "dm-q-003-d",
+          "text": "Tìm kiếm dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-003-a"
+    },
+    {
+      "id": "dm-q-004",
+      "stt": 4,
+      "nhan": "Câu 4",
+      "question": "Phát biểu nào sau đây là đúng ?",
+      "answers": [
+        {
+          "id": "dm-q-004-a",
+          "text": "Data Mining là một bước trong quá trình khai phá tri thức-KDD"
+        },
+        {
+          "id": "dm-q-004-b",
+          "text": "Thuật ngữ Data Mining đồng nghĩa với thuật ngữ Knowledge Discovery from Databases"
+        },
+        {
+          "id": "dm-q-004-c",
+          "text": "Data Mining là quá trình tìm kiếm thông tin có ích trên Internet"
+        },
+        {
+          "id": "dm-q-004-d",
+          "text": "Tiền xử lí dữ liệu là qua trình tìm kiếm thông tin có ích từ cơ sở dữ liệu lớn"
+        }
+      ],
+      "correctAnswerId": "dm-q-004-a"
+    },
+    {
+      "id": "dm-q-005",
+      "stt": 5,
+      "nhan": "Câu 5",
+      "question": "Hiện nay, Data Mining đã được ứng dụng trong:",
+      "answers": [
+        {
+          "id": "dm-q-005-a",
+          "text": "Hệ quản trị CSDL SQL Server"
+        },
+        {
+          "id": "dm-q-005-b",
+          "text": "Hệ quản trị CSDL Access"
+        },
+        {
+          "id": "dm-q-005-c",
+          "text": "Hệ quản trị CSDL Foxpro"
+        },
+        {
+          "id": "dm-q-005-d",
+          "text": "Microsoft Word 2010"
+        }
+      ],
+      "correctAnswerId": "dm-q-005-a"
+    },
+    {
+      "id": "dm-q-006",
+      "stt": 6,
+      "nhan": "Câu 6",
+      "question": "Thuật ngữ Tiền xử lí dữ liệu bằng tiếng Anh là:",
+      "answers": [
+        {
+          "id": "dm-q-006-a",
+          "text": "Data Preprocessing"
+        },
+        {
+          "id": "dm-q-006-b",
+          "text": "Data Processing"
+        },
+        {
+          "id": "dm-q-006-c",
+          "text": "Preprocessing in Database"
+        },
+        {
+          "id": "dm-q-006-d",
+          "text": "Data Process"
+        }
+      ],
+      "correctAnswerId": "dm-q-006-a"
+    },
+    {
+      "id": "dm-q-007",
+      "stt": 7,
+      "nhan": "Câu 7",
+      "question": "Cho CSDL Giao tác như hình vẽ\nSố lượng giao dịch trong cơ sở dữ liệu là:",
+      "answers": [
+        {
+          "id": "dm-q-007-a",
+          "text": "5"
+        },
+        {
+          "id": "dm-q-007-b",
+          "text": "16"
+        },
+        {
+          "id": "dm-q-007-c",
+          "text": "6"
+        },
+        {
+          "id": "dm-q-007-d",
+          "text": "10"
+        }
+      ],
+      "correctAnswerId": "dm-q-007-a",
+      "image": "img-data-mining/cau_007_1.jpg"
+    },
+    {
+      "id": "dm-q-008",
+      "stt": 8,
+      "nhan": "Câu 8",
+      "question": "Cho CSDL giao dịch như hình vẽ,\nĐộ hỗ trợ của tập mục X={A, M} là:",
+      "answers": [
+        {
+          "id": "dm-q-008-a",
+          "text": "3 (60%)"
+        },
+        {
+          "id": "dm-q-008-b",
+          "text": "(80%)"
+        },
+        {
+          "id": "dm-q-008-c",
+          "text": "(100%)"
+        },
+        {
+          "id": "dm-q-008-d",
+          "text": "2 (40%)"
+        }
+      ],
+      "correctAnswerId": "dm-q-008-a",
+      "image": "img-data-mining/cau_008_1.jpg"
+    },
+    {
+      "id": "dm-q-009",
+      "stt": 9,
+      "nhan": "Câu 9",
+      "question": "Thuật toán Apriori có nhược điểm chính là:",
+      "answers": [
+        {
+          "id": "dm-q-009-a",
+          "text": "Tốn nhiều bộ nhớ và thời gian. Không thích hợp với các mẫu lớn. Chi phí để duyệt CSDL nhiều."
+        },
+        {
+          "id": "dm-q-009-b",
+          "text": "Không tìm được các tập thường xuyên"
+        },
+        {
+          "id": "dm-q-009-c",
+          "text": "Kết quả của thuật toán không ứng dụng được trong các bài toán thực tế"
+        },
+        {
+          "id": "dm-q-009-d",
+          "text": "Thuật toán quá phức tạp, khó hiểu"
+        }
+      ],
+      "correctAnswerId": "dm-q-009-a"
+    },
+    {
+      "id": "dm-q-010",
+      "stt": 10,
+      "nhan": "Câu 10",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên thỏa Min_support:",
+      "answers": [
+        {
+          "id": "dm-q-010-a",
+          "text": "{A,C}"
+        },
+        {
+          "id": "dm-q-010-b",
+          "text": "{D}"
+        },
+        {
+          "id": "dm-q-010-c",
+          "text": "{A,D}"
+        },
+        {
+          "id": "dm-q-010-d",
+          "text": "{B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-010-a",
+      "image": "img-data-mining/cau_010_1.jpg"
+    },
+    {
+      "id": "dm-q-011",
+      "stt": 11,
+      "nhan": "Câu 11",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục không thường xuyên thỏa Min_support:",
+      "answers": [
+        {
+          "id": "dm-q-011-a",
+          "text": "{A,C,D}"
+        },
+        {
+          "id": "dm-q-011-b",
+          "text": "{A,E}"
+        },
+        {
+          "id": "dm-q-011-c",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-011-d",
+          "text": "{B,E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-011-a",
+      "image": "img-data-mining/cau_011_1.jpg"
+    },
+    {
+      "id": "dm-q-012",
+      "stt": 12,
+      "nhan": "Câu 12",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào không là tập mục thường xuyên:",
+      "answers": [
+        {
+          "id": "dm-q-012-a",
+          "text": "{D}"
+        },
+        {
+          "id": "dm-q-012-b",
+          "text": "{A,E}"
+        },
+        {
+          "id": "dm-q-012-c",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-012-d",
+          "text": "{B,E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-012-a",
+      "image": "img-data-mining/cau_012_1.jpg"
+    },
+    {
+      "id": "dm-q-013",
+      "stt": 13,
+      "nhan": "Câu 13",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori, sau lần duyệt thứ nhất, tập mục chứa 1-item bị loại bỏ là:",
+      "answers": [
+        {
+          "id": "dm-q-013-a",
+          "text": "{D}"
+        },
+        {
+          "id": "dm-q-013-b",
+          "text": "{A}"
+        },
+        {
+          "id": "dm-q-013-c",
+          "text": "{B}"
+        },
+        {
+          "id": "dm-q-013-d",
+          "text": "{A}, {D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-013-a",
+      "image": "img-data-mining/cau_013_1.jpg"
+    },
+    {
+      "id": "dm-q-014",
+      "stt": 14,
+      "nhan": "Câu 14",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào không là tập mục thường xuyên:",
+      "answers": [
+        {
+          "id": "dm-q-014-a",
+          "text": "{B, D}"
+        },
+        {
+          "id": "dm-q-014-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-014-c",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-014-d",
+          "text": "{B, E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-014-a",
+      "image": "img-data-mining/cau_014_1.png"
+    },
+    {
+      "id": "dm-q-015",
+      "stt": 15,
+      "nhan": "Câu 15",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là 75%:",
+      "answers": [
+        {
+          "id": "dm-q-015-a",
+          "text": "{B,E}"
+        },
+        {
+          "id": "dm-q-015-b",
+          "text": "{A,E}"
+        },
+        {
+          "id": "dm-q-015-c",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-015-d",
+          "text": "{B,C}"
+        }
+      ],
+      "correctAnswerId": "dm-q-015-a",
+      "image": "img-data-mining/cau_015_1.jpg"
+    },
+    {
+      "id": "dm-q-016",
+      "stt": 16,
+      "nhan": "Câu 16",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là = 70%",
+      "answers": [
+        {
+          "id": "dm-q-016-a",
+          "text": "Không có tập nào"
+        },
+        {
+          "id": "dm-q-016-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-016-c",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-016-d",
+          "text": "{B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-016-a",
+      "image": "img-data-mining/cau_016_1.jpg"
+    },
+    {
+      "id": "dm-q-017",
+      "stt": 17,
+      "nhan": "Câu 17",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào thỏa mãn các điều kiện đã cho:",
+      "answers": [
+        {
+          "id": "dm-q-017-a",
+          "text": "A-->C"
+        },
+        {
+          "id": "dm-q-017-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-017-c",
+          "text": "A--> E"
+        },
+        {
+          "id": "dm-q-017-d",
+          "text": "AB-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-017-a",
+      "image": "img-data-mining/cau_017_1.jpg"
+    },
+    {
+      "id": "dm-q-018",
+      "stt": 18,
+      "nhan": "Câu 18",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào thỏa mãn các điều kiện đã cho:",
+      "answers": [
+        {
+          "id": "dm-q-018-a",
+          "text": "B-->E"
+        },
+        {
+          "id": "dm-q-018-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-018-c",
+          "text": "A--> E"
+        },
+        {
+          "id": "dm-q-018-d",
+          "text": "AB-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-018-a",
+      "image": "img-data-mining/cau_018_1.jpg"
+    },
+    {
+      "id": "dm-q-019",
+      "stt": 19,
+      "nhan": "Câu 19",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào thỏa mãn các điều kiện đã cho:",
+      "answers": [
+        {
+          "id": "dm-q-019-a",
+          "text": "A-->C"
+        },
+        {
+          "id": "dm-q-019-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-019-c",
+          "text": "A--> E"
+        },
+        {
+          "id": "dm-q-019-d",
+          "text": "AB-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-019-a",
+      "image": "img-data-mining/cau_019_1.png"
+    },
+    {
+      "id": "dm-q-020",
+      "stt": 20,
+      "nhan": "Câu 20",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào có độ tin cậy = 100%",
+      "answers": [
+        {
+          "id": "dm-q-020-a",
+          "text": "A-->C"
+        },
+        {
+          "id": "dm-q-020-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-020-c",
+          "text": "AD-->E"
+        },
+        {
+          "id": "dm-q-020-d",
+          "text": "AB-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-020-a",
+      "image": "img-data-mining/cau_020_1.jpg"
+    },
+    {
+      "id": "dm-q-021",
+      "stt": 21,
+      "nhan": "Câu 21",
+      "question": "Cho tập mục thường xuyên X={A, B}, từ tập X có thể sinh ra các luật kết hợp sau:",
+      "answers": [
+        {
+          "id": "dm-q-021-a",
+          "text": "A--> B, B--> A, không tính luật AB -->  và  --> AB"
+        },
+        {
+          "id": "dm-q-021-b",
+          "text": "A-->B, B--> A, A-->  và  --> B"
+        },
+        {
+          "id": "dm-q-021-c",
+          "text": "A--> B"
+        },
+        {
+          "id": "dm-q-021-d",
+          "text": "B--> A"
+        }
+      ],
+      "correctAnswerId": "dm-q-021-a"
+    },
+    {
+      "id": "dm-q-022",
+      "stt": 22,
+      "nhan": "Câu 22",
+      "question": "Cho FP-Tree như hình vẽ, có mấy đường đi kết thúc ở nút m",
+      "answers": [
+        {
+          "id": "dm-q-022-a",
+          "text": "2 đường đi"
+        },
+        {
+          "id": "dm-q-022-b",
+          "text": "1 đường đi"
+        },
+        {
+          "id": "dm-q-022-c",
+          "text": "3 đường đi"
+        },
+        {
+          "id": "dm-q-022-d",
+          "text": "4 đường đi"
+        }
+      ],
+      "correctAnswerId": "dm-q-022-a",
+      "image": "img-data-mining/cau_022_1.jpg"
+    },
+    {
+      "id": "dm-q-023",
+      "stt": 23,
+      "nhan": "Câu 23",
+      "question": "Cho FP-Tree như hình vẽ, có mấy đường đi kết thúc ở nút p",
+      "answers": [
+        {
+          "id": "dm-q-023-a",
+          "text": "2 đường đi"
+        },
+        {
+          "id": "dm-q-023-b",
+          "text": "1 đường đi"
+        },
+        {
+          "id": "dm-q-023-c",
+          "text": "3 đường đi"
+        },
+        {
+          "id": "dm-q-023-d",
+          "text": "4 đường đi"
+        }
+      ],
+      "correctAnswerId": "dm-q-023-a",
+      "image": "img-data-mining/cau_023_1.jpg"
+    },
+    {
+      "id": "dm-q-024",
+      "stt": 24,
+      "nhan": "Câu 24",
+      "question": "Hai thuật toán FP-Growth và Apriori dùng để:",
+      "answers": [
+        {
+          "id": "dm-q-024-a",
+          "text": "Tìm các tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-024-b",
+          "text": "Tìm các luật kết hợp"
+        },
+        {
+          "id": "dm-q-024-c",
+          "text": "Tìm các tập mục có k - item"
+        },
+        {
+          "id": "dm-q-024-d",
+          "text": "Thực hiện công việc khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-024-a"
+    },
+    {
+      "id": "dm-q-025",
+      "stt": 25,
+      "nhan": "Câu 25",
+      "question": "Phương pháp nào không phải là phương pháp phân lớp:",
+      "answers": [
+        {
+          "id": "dm-q-025-a",
+          "text": "Chia các đối tượng thành từng lớp để giảng dạy"
+        },
+        {
+          "id": "dm-q-025-b",
+          "text": "Phân lớp dựa trên Cây quyết định"
+        },
+        {
+          "id": "dm-q-025-c",
+          "text": "Phân lớp dựa trên xác suất Bayes"
+        },
+        {
+          "id": "dm-q-025-d",
+          "text": "Phân lớp dựa trên Mạng Nơron"
+        }
+      ],
+      "correctAnswerId": "dm-q-025-a"
+    },
+    {
+      "id": "dm-q-026",
+      "stt": 26,
+      "nhan": "Câu 26",
+      "question": "Cho tập ví dụ học như bảng. Có bao nhiêu thuộc tính để phân lớp ?",
+      "answers": [
+        {
+          "id": "dm-q-026-a",
+          "text": "4 thuộc tính"
+        },
+        {
+          "id": "dm-q-026-b",
+          "text": "3 thuộc tính"
+        },
+        {
+          "id": "dm-q-026-c",
+          "text": "5 thuộc tính"
+        },
+        {
+          "id": "dm-q-026-d",
+          "text": "6 thuộc tính"
+        }
+      ],
+      "correctAnswerId": "dm-q-026-a",
+      "image": "img-data-mining/cau_026_1.jpg"
+    },
+    {
+      "id": "dm-q-027",
+      "stt": 27,
+      "nhan": "Câu 27",
+      "question": "Cho tập ví dụ học như bảng. Thuộc tính kết luận Play Ball có bao nhiêu giá trị:",
+      "answers": [
+        {
+          "id": "dm-q-027-a",
+          "text": "2 giá trị"
+        },
+        {
+          "id": "dm-q-027-b",
+          "text": "3 giá trị"
+        },
+        {
+          "id": "dm-q-027-c",
+          "text": "5 giá trị"
+        },
+        {
+          "id": "dm-q-027-d",
+          "text": "1 giá trị"
+        }
+      ],
+      "correctAnswerId": "dm-q-027-a",
+      "image": "img-data-mining/cau_027_1.jpg"
+    },
+    {
+      "id": "dm-q-028",
+      "stt": 28,
+      "nhan": "Câu 28",
+      "question": "Cho tập ví dụ học như bảng. Các thuộc tính dùng để phân lớp là:",
+      "answers": [
+        {
+          "id": "dm-q-028-a",
+          "text": "Outlook, Temperature, Humidity, Wind"
+        },
+        {
+          "id": "dm-q-028-b",
+          "text": "Outlook, Temperature, Humidity, Wind, Play Ball"
+        },
+        {
+          "id": "dm-q-028-c",
+          "text": "Day, Outlook, Temperature, Humidity, Wind"
+        },
+        {
+          "id": "dm-q-028-d",
+          "text": "Day, Outlook, Temperature, Humidity, Wind, Play Ball"
+        }
+      ],
+      "correctAnswerId": "dm-q-028-a",
+      "image": "img-data-mining/cau_028_1.jpg"
+    },
+    {
+      "id": "dm-q-029",
+      "stt": 29,
+      "nhan": "Câu 29",
+      "question": "Khi chọn 1 thuộc tính A để làm gốc cây quyết định. Nếu thuộc tính A có 3 giá trị thì cây quyết định có bao nhiêu nhánh?",
+      "answers": [
+        {
+          "id": "dm-q-029-a",
+          "text": "3 nhánh"
+        },
+        {
+          "id": "dm-q-029-b",
+          "text": "2 nhánh"
+        },
+        {
+          "id": "dm-q-029-c",
+          "text": "Nhiều nhánh"
+        },
+        {
+          "id": "dm-q-029-d",
+          "text": "Phải biết kết luận C có bao nhiêu giá trị thì mới phân nhánh được"
+        }
+      ],
+      "correctAnswerId": "dm-q-029-a"
+    },
+    {
+      "id": "dm-q-030",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "question": "Sử dụng thuật toán ILA, khi kết luận C có n giá trị thì ta cần chia bảng chứa các ví dụ học thành mấy bảng con:",
+      "answers": [
+        {
+          "id": "dm-q-030-a",
+          "text": "n bảng con"
+        },
+        {
+          "id": "dm-q-030-b",
+          "text": "2 bảng con"
+        },
+        {
+          "id": "dm-q-030-c",
+          "text": "không phải chia"
+        },
+        {
+          "id": "dm-q-030-d",
+          "text": "Thành nhiều bảng tùy theo giá trị của n"
+        }
+      ],
+      "correctAnswerId": "dm-q-030-a"
+    },
+    {
+      "id": "dm-q-031",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA, cần chia bảng ví dụ học này thành mấy bảng con:",
+      "answers": [
+        {
+          "id": "dm-q-031-a",
+          "text": "2 bảng"
+        },
+        {
+          "id": "dm-q-031-b",
+          "text": "3 bảng"
+        },
+        {
+          "id": "dm-q-031-c",
+          "text": "không cần chia"
+        },
+        {
+          "id": "dm-q-031-d",
+          "text": "Tùy theo thuộc tính được chọn"
+        }
+      ],
+      "correctAnswerId": "dm-q-031-a",
+      "image": "img-data-mining/cau_031_1.jpg"
+    },
+    {
+      "id": "dm-q-032",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "question": "Cho giá trị của A là 3500, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, giá trị của A sau khi chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-032-a",
+          "text": "0.35"
+        },
+        {
+          "id": "dm-q-032-b",
+          "text": "3.5"
+        },
+        {
+          "id": "dm-q-032-c",
+          "text": "0.015"
+        }
+      ],
+      "correctAnswerId": "dm-q-032-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-033",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "question": "ID3 sử dụng hàm hàm nào để xác định thuộc tính làm gốc phân nhánh trong quá trình xây dựng cây quyết định:",
+      "answers": [
+        {
+          "id": "dm-q-033-a",
+          "text": "Emtropy và Gain"
+        },
+        {
+          "id": "dm-q-033-b",
+          "text": "Entropy"
+        },
+        {
+          "id": "dm-q-033-c",
+          "text": "Gain"
+        },
+        {
+          "id": "dm-q-033-d",
+          "text": "Gainratio"
+        }
+      ],
+      "correctAnswerId": "dm-q-033-a"
+    },
+    {
+      "id": "dm-q-034",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "question": "Đường kính của cụm được định nghĩa là khoảng cách giữa 2 phần tử xa nhau nhất trong cùng 1 cụm. Cho 1 cụm gồm các phần tử C={x1, x2, x3, x4} với x1(0,0), x2(1,0), x3(6,0), x4(10, 0)",
+      "answers": [
+        {
+          "id": "dm-q-034-a",
+          "text": "d=10"
+        },
+        {
+          "id": "dm-q-034-b",
+          "text": "d=4"
+        },
+        {
+          "id": "dm-q-034-c",
+          "text": "d=6"
+        },
+        {
+          "id": "dm-q-034-d",
+          "text": "d=1"
+        }
+      ],
+      "correctAnswerId": "dm-q-034-a"
+    },
+    {
+      "id": "dm-q-035",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "question": "Cho miền giá trị của A từ -186 đến 917. Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, miền giá trị của A sau khi chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-035-a",
+          "text": "- 0.186 đến 0.917"
+        },
+        {
+          "id": "dm-q-035-b",
+          "text": "0.0 đến 1.0"
+        },
+        {
+          "id": "dm-q-035-c",
+          "text": "0.0 đến 9.17"
+        },
+        {
+          "id": "dm-q-035-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-035-a"
+    },
+    {
+      "id": "dm-q-036",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "question": "Gom cụm (clustering) gì:",
+      "answers": [
+        {
+          "id": "dm-q-036-a",
+          "text": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử trong cùng một nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử của nhóm này với các phần tử của nhóm khác."
+        },
+        {
+          "id": "dm-q-036-b",
+          "text": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử khác nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử trong cùng một nhóm"
+        },
+        {
+          "id": "dm-q-036-c",
+          "text": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao dễ sử dụng nhất."
+        },
+        {
+          "id": "dm-q-036-d",
+          "text": "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia các đối tượng thành từng nhóm sau cho số nhóm là ít nhất."
+        }
+      ],
+      "correctAnswerId": "dm-q-036-a"
+    },
+    {
+      "id": "dm-q-037",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "question": "Thuật ngữ tiếng Anh nào có nghĩa là phân cụm dữ liệu",
+      "answers": [
+        {
+          "id": "dm-q-037-a",
+          "text": "Data Clustering"
+        },
+        {
+          "id": "dm-q-037-b",
+          "text": "Data Classification"
+        },
+        {
+          "id": "dm-q-037-c",
+          "text": "Association Rule"
+        },
+        {
+          "id": "dm-q-037-d",
+          "text": "Data Mining"
+        }
+      ],
+      "correctAnswerId": "dm-q-037-a"
+    },
+    {
+      "id": "dm-q-038",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "question": "Thuật ngữ tiếng Anh nào có nghĩa là Khai phá dữ liệu",
+      "answers": [
+        {
+          "id": "dm-q-038-a",
+          "text": "Data Mining"
+        },
+        {
+          "id": "dm-q-038-b",
+          "text": "Data Clustering"
+        },
+        {
+          "id": "dm-q-038-c",
+          "text": "Data Classification"
+        },
+        {
+          "id": "dm-q-038-d",
+          "text": "Association Rule"
+        }
+      ],
+      "correctAnswerId": "dm-q-038-a"
+    },
+    {
+      "id": "dm-q-039",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "question": "Thuật ngữ tiếng Anh nào có nghĩa là Phân lớp dữ liệu",
+      "answers": [
+        {
+          "id": "dm-q-039-a",
+          "text": "Data Classification"
+        },
+        {
+          "id": "dm-q-039-b",
+          "text": "Data Clustering"
+        },
+        {
+          "id": "dm-q-039-c",
+          "text": "Data Mining"
+        },
+        {
+          "id": "dm-q-039-d",
+          "text": "Association Rule"
+        }
+      ],
+      "correctAnswerId": "dm-q-039-a"
+    },
+    {
+      "id": "dm-q-040",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "question": "Có N phần tử cần chia thành 1 cụm. Hỏi có bao nhiêu cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-040-a",
+          "text": "1 cách"
+        },
+        {
+          "id": "dm-q-040-b",
+          "text": "0 cách"
+        },
+        {
+          "id": "dm-q-040-c",
+          "text": "2 cách"
+        },
+        {
+          "id": "dm-q-040-d",
+          "text": "N cách"
+        }
+      ],
+      "correctAnswerId": "dm-q-040-a"
+    },
+    {
+      "id": "dm-q-041",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "question": "Có N phần tử cần chia thành m cụm, với m>N. Hỏi có bao nhiêu cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-041-a",
+          "text": "0 cách"
+        },
+        {
+          "id": "dm-q-041-b",
+          "text": "m cách"
+        },
+        {
+          "id": "dm-q-041-c",
+          "text": "2 cách"
+        },
+        {
+          "id": "dm-q-041-d",
+          "text": "N cách"
+        }
+      ],
+      "correctAnswerId": "dm-q-041-a"
+    },
+    {
+      "id": "dm-q-042",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "question": "Có bao nhiêu thuật toán phân cụm:",
+      "answers": [
+        {
+          "id": "dm-q-042-a",
+          "text": "Rất nhiều"
+        },
+        {
+          "id": "dm-q-042-b",
+          "text": "Chỉ có 3 thuật toán Liên kết đơn, liên kết đầy đủ, k-mean"
+        },
+        {
+          "id": "dm-q-042-c",
+          "text": "Chỉ có 2 thuật toán Liên kết đơn và liên kết đầy đủ"
+        },
+        {
+          "id": "dm-q-042-d",
+          "text": "Chỉ có 2 thuật toán Liên kết đơn và k-mean"
+        }
+      ],
+      "correctAnswerId": "dm-q-042-a"
+    },
+    {
+      "id": "dm-q-043",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "question": "Trong thuật toán phân cụm k-mean, ban đầu k tâm được chọn:",
+      "answers": [
+        {
+          "id": "dm-q-043-a",
+          "text": "Chọn ngẫu nhiên"
+        },
+        {
+          "id": "dm-q-043-b",
+          "text": "Chọn k phần tử nằm ở tâm"
+        },
+        {
+          "id": "dm-q-043-c",
+          "text": "Chọn k các phần tử có giá trị nhỏ nhất"
+        },
+        {
+          "id": "dm-q-043-d",
+          "text": "Chọn k phần tử có giá trị bằng giá trị trung bình của các phần tử trong tập dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-043-a"
+    },
+    {
+      "id": "dm-q-044",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "question": "Sử dụng thuật toán k-mean để chia N điểm vào k cụm, khi đó:",
+      "answers": [
+        {
+          "id": "dm-q-044-a",
+          "text": "k<=N"
+        },
+        {
+          "id": "dm-q-044-b",
+          "text": "k=N"
+        },
+        {
+          "id": "dm-q-044-c",
+          "text": "k>N"
+        },
+        {
+          "id": "dm-q-044-d",
+          "text": "k khác N"
+        }
+      ],
+      "correctAnswerId": "dm-q-044-a"
+    },
+    {
+      "id": "dm-q-045",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Khoảng cách giữa 2 phần tử x1 và x2 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-045-a",
+          "text": "bằng 1"
+        },
+        {
+          "id": "dm-q-045-b",
+          "text": "bằng 2"
+        },
+        {
+          "id": "dm-q-045-c",
+          "text": "bằng 0"
+        },
+        {
+          "id": "dm-q-045-d",
+          "text": "bằng 9"
+        }
+      ],
+      "correctAnswerId": "dm-q-045-a",
+      "image": "img-data-mining/cau_045_1.jpg"
+    },
+    {
+      "id": "dm-q-046",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Khoảng cách giữa 2 phần tử x1 và x5 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-046-a",
+          "text": "bằng 5"
+        },
+        {
+          "id": "dm-q-046-b",
+          "text": "bằng 2"
+        },
+        {
+          "id": "dm-q-046-c",
+          "text": "bằng 0"
+        },
+        {
+          "id": "dm-q-046-d",
+          "text": "bằng 9"
+        }
+      ],
+      "correctAnswerId": "dm-q-046-a",
+      "image": "img-data-mining/cau_046_1.jpg"
+    },
+    {
+      "id": "dm-q-047",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đơn (Single Linkage), bước đầu tiên 2 phần tử nào được chọn để gom thành 1 cụm:",
+      "answers": [
+        {
+          "id": "dm-q-047-a",
+          "text": "x1 và x2"
+        },
+        {
+          "id": "dm-q-047-b",
+          "text": "x1 và x3"
+        },
+        {
+          "id": "dm-q-047-c",
+          "text": "x2 và x3"
+        },
+        {
+          "id": "dm-q-047-d",
+          "text": "x3 và x5"
+        }
+      ],
+      "correctAnswerId": "dm-q-047-a",
+      "image": "img-data-mining/cau_047_1.jpg"
+    },
+    {
+      "id": "dm-q-048",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự.\nSử dụng thuật toán liên kết đầy đủ (Complete Linkage), bước đầu tiên 2 phần tử nào được chọn để gom thành 1 cụm:",
+      "answers": [
+        {
+          "id": "dm-q-048-a",
+          "text": "x1 và x2"
+        },
+        {
+          "id": "dm-q-048-b",
+          "text": "x1 và x3"
+        },
+        {
+          "id": "dm-q-048-c",
+          "text": "x2 và x3"
+        },
+        {
+          "id": "dm-q-048-d",
+          "text": "x3 và x5"
+        }
+      ],
+      "correctAnswerId": "dm-q-048-a",
+      "image": "img-data-mining/cau_048_1.jpg"
+    },
+    {
+      "id": "dm-q-049",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng\n2.5 hỏi có mấy cụm được sinh ra:",
+      "answers": [
+        {
+          "id": "dm-q-049-a",
+          "text": "3 cụm"
+        },
+        {
+          "id": "dm-q-049-b",
+          "text": "2 cụm"
+        },
+        {
+          "id": "dm-q-049-c",
+          "text": "1 cụm"
+        },
+        {
+          "id": "dm-q-049-d",
+          "text": "4 cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-049-a",
+      "image": "img-data-mining/cau_049_1.jpg"
+    },
+    {
+      "id": "dm-q-050",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 5 hỏi có mấy cụm được sinh ra:",
+      "answers": [
+        {
+          "id": "dm-q-050-a",
+          "text": "1 cụm"
+        },
+        {
+          "id": "dm-q-050-b",
+          "text": "2 cụm"
+        },
+        {
+          "id": "dm-q-050-c",
+          "text": "3 cụm"
+        },
+        {
+          "id": "dm-q-050-d",
+          "text": "4 cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-050-a",
+      "image": "img-data-mining/cau_050_1.jpg"
+    },
+    {
+      "id": "dm-q-051",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng\n3.5 hỏi có mấy cụm được sinh ra:",
+      "answers": [
+        {
+          "id": "dm-q-051-a",
+          "text": "2 cụm"
+        },
+        {
+          "id": "dm-q-051-b",
+          "text": "1 cụm"
+        },
+        {
+          "id": "dm-q-051-c",
+          "text": "4 cụm"
+        },
+        {
+          "id": "dm-q-051-d",
+          "text": "3 cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-051-a",
+      "image": "img-data-mining/cau_051_1.jpg"
+    },
+    {
+      "id": "dm-q-052",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 1.5 hỏi có mấy cụm được sinh ra:",
+      "answers": [
+        {
+          "id": "dm-q-052-a",
+          "text": "4 cụm"
+        },
+        {
+          "id": "dm-q-052-b",
+          "text": "2 cụm"
+        },
+        {
+          "id": "dm-q-052-c",
+          "text": "1 cụm"
+        },
+        {
+          "id": "dm-q-052-d",
+          "text": "cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-052-a",
+      "image": "img-data-mining/cau_052_1.jpg"
+    },
+    {
+      "id": "dm-q-053",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng\n0.5 hỏi có mấy cụm được sinh ra:",
+      "answers": [
+        {
+          "id": "dm-q-053-a",
+          "text": "5 cụm"
+        },
+        {
+          "id": "dm-q-053-b",
+          "text": "2 cụm"
+        },
+        {
+          "id": "dm-q-053-c",
+          "text": "4 cụm"
+        },
+        {
+          "id": "dm-q-053-d",
+          "text": "1 cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-053-a",
+      "image": "img-data-mining/cau_053_1.jpg"
+    },
+    {
+      "id": "dm-q-054",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "question": "ID3 viết tắt của cụm từ nào?",
+      "answers": [
+        {
+          "id": "dm-q-054-a",
+          "text": "Interactive Dichotomizer 3"
+        },
+        {
+          "id": "dm-q-054-b",
+          "text": "Interface Dictionary 3"
+        },
+        {
+          "id": "dm-q-054-c",
+          "text": "Items Desc 3"
+        },
+        {
+          "id": "dm-q-054-d",
+          "text": "3 Interacty Rich"
+        }
+      ],
+      "correctAnswerId": "dm-q-054-a"
+    },
+    {
+      "id": "dm-q-055",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "question": "Nhiệm vụ của thuật toán ID3 là?",
+      "answers": [
+        {
+          "id": "dm-q-055-a",
+          "text": "Đưa ra cây quyết định từ một tập dữ liệu huấn luyện"
+        },
+        {
+          "id": "dm-q-055-b",
+          "text": "Không giả quyết vấn đề liên quan tới cây quyết định"
+        },
+        {
+          "id": "dm-q-055-c",
+          "text": "Tìm ra một tập trong cây"
+        },
+        {
+          "id": "dm-q-055-d",
+          "text": "Không có cây quyết định được tìm ra"
+        }
+      ],
+      "correctAnswerId": "dm-q-055-a"
+    },
+    {
+      "id": "dm-q-056",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "question": "Phần mềm nào sau đây sử dụng minh họa thuật toán Apriori",
+      "answers": [
+        {
+          "id": "dm-q-056-a",
+          "text": "Phần mềm Weka"
+        },
+        {
+          "id": "dm-q-056-b",
+          "text": "Phần mềm Project"
+        },
+        {
+          "id": "dm-q-056-c",
+          "text": "Phần mềm Prolog"
+        },
+        {
+          "id": "dm-q-056-d",
+          "text": "Phần mềm Spy bot"
+        }
+      ],
+      "correctAnswerId": "dm-q-056-a"
+    },
+    {
+      "id": "dm-q-057",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "question": "Phần mềm Weka cài đặt một số thuật toán trong lĩnh vực nào?",
+      "answers": [
+        {
+          "id": "dm-q-057-a",
+          "text": "Data Mining"
+        },
+        {
+          "id": "dm-q-057-b",
+          "text": "Tìm kiếm văn bản"
+        },
+        {
+          "id": "dm-q-057-c",
+          "text": "Trí tuệ nhân tạo"
+        },
+        {
+          "id": "dm-q-057-d",
+          "text": "Học máy"
+        }
+      ],
+      "correctAnswerId": "dm-q-057-a"
+    },
+    {
+      "id": "dm-q-058",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "question": "Đầu vào của thuật toán FPgrowth là gì?",
+      "answers": [
+        {
+          "id": "dm-q-058-a",
+          "text": "Một CSDL giao dịch, min_sup_count"
+        },
+        {
+          "id": "dm-q-058-b",
+          "text": "Tập các mục thường xuyên"
+        },
+        {
+          "id": "dm-q-058-c",
+          "text": "Độ tin cậy"
+        },
+        {
+          "id": "dm-q-058-d",
+          "text": "Độ hỗ trợ"
+        }
+      ],
+      "correctAnswerId": "dm-q-058-a"
+    },
+    {
+      "id": "dm-q-059",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "question": "Đầu ra của thuật toán FP_growth là gì?",
+      "answers": [
+        {
+          "id": "dm-q-059-a",
+          "text": "Tập các mục thường xuyên"
+        },
+        {
+          "id": "dm-q-059-b",
+          "text": "Một CSDL giao dịch, min_sup_count"
+        },
+        {
+          "id": "dm-q-059-c",
+          "text": "Support"
+        },
+        {
+          "id": "dm-q-059-d",
+          "text": "Độ hỗ trợ"
+        }
+      ],
+      "correctAnswerId": "dm-q-059-a"
+    },
+    {
+      "id": "dm-q-060",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "question": "Giá trị Gain của thuộc tính A trong tập S ký hiệu là?",
+      "answers": [
+        {
+          "id": "dm-q-060-a",
+          "text": "Gain(S,A)"
+        },
+        {
+          "id": "dm-q-060-b",
+          "text": "Gain(A,S)"
+        },
+        {
+          "id": "dm-q-060-c",
+          "text": "Gain(entropy,S, A)"
+        },
+        {
+          "id": "dm-q-060-d",
+          "text": "Gain(S,A,entropy)"
+        }
+      ],
+      "correctAnswerId": "dm-q-060-a"
+    },
+    {
+      "id": "dm-q-061",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "question": "Quá trình khai phá tri thức trong CSDL (KDD) có thể phân chia thành các giai đoạn sau:",
+      "answers": [
+        {
+          "id": "dm-q-061-a",
+          "text": "Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức"
+        },
+        {
+          "id": "dm-q-061-b",
+          "text": "Tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức"
+        },
+        {
+          "id": "dm-q-061-c",
+          "text": "Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, khai phá luật kết hợp"
+        },
+        {
+          "id": "dm-q-061-d",
+          "text": "Tiền xử lý dữ liệu, phân lớp, phân cụm, đánh giá và biểu diễn tri thức"
+        }
+      ],
+      "correctAnswerId": "dm-q-061-a"
+    },
+    {
+      "id": "dm-q-062",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "question": "Các loại đặc trưng của dữ liệu:",
+      "answers": [
+        {
+          "id": "dm-q-062-a",
+          "text": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ"
+        },
+        {
+          "id": "dm-q-062-b",
+          "text": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng theo khối lượng"
+        },
+        {
+          "id": "dm-q-062-c",
+          "text": "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng theo chiều dài"
+        },
+        {
+          "id": "dm-q-062-d",
+          "text": "Đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ"
+        }
+      ],
+      "correctAnswerId": "dm-q-062-a"
+    },
+    {
+      "id": "dm-q-063",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "question": "Một số bài toán điển hình trong khai phá dữ liệu là:",
+      "answers": [
+        {
+          "id": "dm-q-063-a",
+          "text": "Khai phá luật kết hợp, phân loại, phân cụm, hồi qui..."
+        },
+        {
+          "id": "dm-q-063-b",
+          "text": "Khai phá luật kết hợp, xây dựng máy tìm kiếm..."
+        },
+        {
+          "id": "dm-q-063-c",
+          "text": "Web mining, Text mining, mạng nơron…"
+        },
+        {
+          "id": "dm-q-063-d",
+          "text": "Bài toán nhận dạng, bài toán tìm kiếm thông tin, bài toán lựa chọn đặc trưng..."
+        }
+      ],
+      "correctAnswerId": "dm-q-063-a"
+    },
+    {
+      "id": "dm-q-064",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "question": "Một số thách thức lớn trong quá trình khai phá dữ liệu là (chọn đáp án đúng nhất):",
+      "answers": [
+        {
+          "id": "dm-q-064-a",
+          "text": "Dữ liệu quá lớn, dữ liệu bị thiếu hoặc nhiễu, sự phức tạp của dữ liệu, dữ liệu thường xuyên thay đổi..."
+        },
+        {
+          "id": "dm-q-064-b",
+          "text": "Trình độ của con người còn hạn chế, dữ liệu không được lưu trữ tập trung..."
+        },
+        {
+          "id": "dm-q-064-c",
+          "text": "Dữ liệu quá lớn, máy khai phá dữ liệu có tốc độ hạn chế..."
+        },
+        {
+          "id": "dm-q-064-d",
+          "text": "Tốc độ xử lý của máy tính còn hạn chế, dữ liệu thường xuyên thay đổi..."
+        }
+      ],
+      "correctAnswerId": "dm-q-064-a"
+    },
+    {
+      "id": "dm-q-065",
+      "stt": 65,
+      "nhan": "Câu 65",
+      "question": "Một số lĩnh vực liên quan đến khai phá tri thức – KDD là:",
+      "answers": [
+        {
+          "id": "dm-q-065-a",
+          "text": "Machine Learning, Visualization, Statistics, Databases…"
+        },
+        {
+          "id": "dm-q-065-b",
+          "text": "Machine Learning, Programming, Statistics, Databases…"
+        },
+        {
+          "id": "dm-q-065-c",
+          "text": "Machine Learning, Visualization, Statistics, BioInfomatics…"
+        },
+        {
+          "id": "dm-q-065-d",
+          "text": "Support Vector Machine, Clustering, Statistics, Databases…"
+        }
+      ],
+      "correctAnswerId": "dm-q-065-a"
+    },
+    {
+      "id": "dm-q-066",
+      "stt": 66,
+      "nhan": "Câu 66",
+      "question": "Khai phá dữ liệu có lợi ích gì?",
+      "answers": [
+        {
+          "id": "dm-q-066-a",
+          "text": "Cung cấp hỗ trợ ra quyết định, dự báo, khái quát dữ liệu..."
+        },
+        {
+          "id": "dm-q-066-b",
+          "text": "Tìm kiếm các quy luật, tìm kiếm các cụm và phân loại dữ liệu"
+        },
+        {
+          "id": "dm-q-066-c",
+          "text": "Tìm kiếm nhanh thông tin, thống kê dữ liệu, chọn đặc trưng của dữ liệu..."
+        },
+        {
+          "id": "dm-q-066-d",
+          "text": "Tạo ra cơ sở tri thức mới, hỗ trợ dự báo thời tiết, dự báo động đất, dự báo sóng thần..."
+        }
+      ],
+      "correctAnswerId": "dm-q-066-a"
+    },
+    {
+      "id": "dm-q-067",
+      "stt": 67,
+      "nhan": "Câu 67",
+      "question": "Làm sạch dữ liệu (Data Cleaning) là quá trình:",
+      "answers": [
+        {
+          "id": "dm-q-067-a",
+          "text": "Loại bỏ nhiễu và dữ liệu không nhất quán"
+        },
+        {
+          "id": "dm-q-067-b",
+          "text": "Tìm kiếm dữ liệu có ích"
+        },
+        {
+          "id": "dm-q-067-c",
+          "text": "Tìm kiếm dữ liệu có ích trong cơ sở dữ liệu lớn"
+        },
+        {
+          "id": "dm-q-067-d",
+          "text": "Tổ hợp nhiều nguồn dữ liệu khác nhau"
+        }
+      ],
+      "correctAnswerId": "dm-q-067-a"
+    },
+    {
+      "id": "dm-q-068",
+      "stt": 68,
+      "nhan": "Câu 68",
+      "question": "Một số ứng dụng tiềm năng của Khai phá dữ liệu:",
+      "answers": [
+        {
+          "id": "dm-q-068-a",
+          "text": "Phân tích và quản lý thị trường, Quản lý và phân tích rủi ro, Quản lý và phân tích các sai hỏng, Khai thác Web, Khai thác văn bản (text mining)…"
+        },
+        {
+          "id": "dm-q-068-b",
+          "text": "Tìm kiếm văn bản, Tìm kiếm hình ảnh, Tìm kiếm tri thức mới trên Internet..."
+        },
+        {
+          "id": "dm-q-068-c",
+          "text": "Phân tích tâm lí khách hàng, Hỗ trợ kinh doanh, tối ưu hóa phần cứng máy tính..."
+        },
+        {
+          "id": "dm-q-068-d",
+          "text": "Phân tích thị trường chứng khoán, bất động sản, tìm kiếm dữ liệu bằng các máy tìm kiếm..."
+        }
+      ],
+      "correctAnswerId": "dm-q-068-a"
+    },
+    {
+      "id": "dm-q-069",
+      "stt": 69,
+      "nhan": "Câu 69",
+      "question": "Các cơ sở dữ liệu cần khai phá là:",
+      "answers": [
+        {
+          "id": "dm-q-069-a",
+          "text": "Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian, Text, XML, Multi- media, WWW, …"
+        },
+        {
+          "id": "dm-q-069-b",
+          "text": "Text, XML, Multi-media, WWW, …"
+        },
+        {
+          "id": "dm-q-069-c",
+          "text": "Cơ sở dữ liệu khách hàng, cơ sở dữ liệu nghiên cứu không gian, cơ sở dữ liệu trong ngân hàng, cơ sở dữ liệu thống kê…"
+        },
+        {
+          "id": "dm-q-069-d",
+          "text": "Cơ sở dữ liệu tuyển sinh đại học, cơ sở dữ liệu dự báo thời tiết, cơ sở dữ liệu thống kê dân số…"
+        }
+      ],
+      "correctAnswerId": "dm-q-069-a"
+    },
+    {
+      "id": "dm-q-070",
+      "stt": 70,
+      "nhan": "Câu 70",
+      "question": "Thuật ngữ Big Data có nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-070-a",
+          "text": "Big data nói đến các tập dữ liệu rất lớn và phức tạp tới mức các kỹ thuật IT truyền thống không xử lí nổi."
+        },
+        {
+          "id": "dm-q-070-b",
+          "text": "Dữ liệu rất lớn"
+        },
+        {
+          "id": "dm-q-070-c",
+          "text": "Dữ liệu được tích hợp từ nhiều nguồn khác nhau"
+        },
+        {
+          "id": "dm-q-070-d",
+          "text": "Dữ liệu khổng lồ trên Internet"
+        }
+      ],
+      "correctAnswerId": "dm-q-070-a"
+    },
+    {
+      "id": "dm-q-071",
+      "stt": 71,
+      "nhan": "Câu 71",
+      "question": "Thuật ngữ BioInfomatics có nghĩa là",
+      "answers": [
+        {
+          "id": "dm-q-071-a",
+          "text": "Giải quyết các bài toán sinh học bằng việc sử dụng các phương pháp của khoa học tính toán Sinh học phân tử"
+        },
+        {
+          "id": "dm-q-071-b",
+          "text": "Tìm kiếm dữ liệu mới từ sinh học"
+        },
+        {
+          "id": "dm-q-071-c",
+          "text": "Khai thác các thông tin có ích trong lĩnh vực y học"
+        }
+      ],
+      "correctAnswerId": "dm-q-071-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-072",
+      "stt": 72,
+      "nhan": "Câu 72",
+      "question": "Phát biểu nào sau đây là đúng",
+      "answers": [
+        {
+          "id": "dm-q-072-a",
+          "text": "Data Mining là một bước quan trọng trong quá trình khai phá tri thức từ dữ liệu – KDD"
+        },
+        {
+          "id": "dm-q-072-b",
+          "text": "Tiền xử lí dữ liệu là chọn ra các đặc trưng tiêu biểu trong tập dữ liệu lớn"
+        },
+        {
+          "id": "dm-q-072-c",
+          "text": "Mọi dữ liệu đều có thể tìm kiếm được bằng máy tìm kiếm của Google"
+        },
+        {
+          "id": "dm-q-072-d",
+          "text": "Data Mining là công cụ giúp các lập trình viên dễ dàng tìm kiếm thông tin hơn"
+        }
+      ],
+      "correctAnswerId": "dm-q-072-a"
+    },
+    {
+      "id": "dm-q-073",
+      "stt": 73,
+      "nhan": "Câu 73",
+      "question": "Làm sạch dữ liệu là:",
+      "answers": [
+        {
+          "id": "dm-q-073-a",
+          "text": "Điền giá trị thiếu, làm trơn dữ liệu nhiễu, định danh hoặc xóa ngoại lai, và khử tính không nhất quán"
+        },
+        {
+          "id": "dm-q-073-b",
+          "text": "Chuẩn hóa và tổng hợp"
+        },
+        {
+          "id": "dm-q-073-c",
+          "text": "Bước cuối cùng trong quá trình Data Mining"
+        },
+        {
+          "id": "dm-q-073-d",
+          "text": "Tích hợp CSDL, khối dữ liệu hoặc tập tin phức"
+        }
+      ],
+      "correctAnswerId": "dm-q-073-a"
+    },
+    {
+      "id": "dm-q-074",
+      "stt": 74,
+      "nhan": "Câu 74",
+      "question": "Các bài toán thuộc làm sạch dữ liệu là:",
+      "answers": [
+        {
+          "id": "dm-q-074-a",
+          "text": "Xử lý giá trị thiếu, Dữ liệu nhiễu: định danh ngoại lai và làm trơn, Chỉnh sửa dữ liệu không nhất quán, Giải quyết tính dư thừa tạo ra sau tích hợp dữ liệu."
+        },
+        {
+          "id": "dm-q-074-b",
+          "text": "Làm trơn theo biên, phương pháp đóng thùng, điền giá trị thiếu, Giải quyết tính dư thừa tạo ra sau tích hợp dữ liệu."
+        },
+        {
+          "id": "dm-q-074-c",
+          "text": "Phân cụm, phân lớp, hồi quy, biểu diễn dữ liệu."
+        },
+        {
+          "id": "dm-q-074-d",
+          "text": "Phân cụm, tìm luật kết hợp, tìm kiếm đặc trưng"
+        }
+      ],
+      "correctAnswerId": "dm-q-074-a"
+    },
+    {
+      "id": "dm-q-075",
+      "stt": 75,
+      "nhan": "Câu 75",
+      "question": "Cho một tập dữ liệu có n đặc trưng. Có bao nhiêu tập con không rỗng chứa các đặc trưng được lựa chọn:",
+      "answers": [
+        {
+          "id": "dm-q-075-a",
+          "text": "2^n -1"
+        },
+        {
+          "id": "dm-q-075-b",
+          "text": "2^n"
+        },
+        {
+          "id": "dm-q-075-c",
+          "text": "Vô số tập con"
+        },
+        {
+          "id": "dm-q-075-d",
+          "text": "n^2"
+        }
+      ],
+      "correctAnswerId": "dm-q-075-a"
+    },
+    {
+      "id": "dm-q-076",
+      "stt": 76,
+      "nhan": "Câu 76",
+      "question": "Một số phương pháp loại bỏ dữ liệu nhiễu là:",
+      "answers": [
+        {
+          "id": "dm-q-076-a",
+          "text": "Bỏ qua bản ghi có dữ liệu bị thiếu, điền giá trị thiếu bằng tay, điền giá trị tự động"
+        },
+        {
+          "id": "dm-q-076-b",
+          "text": "Loại bỏ dựa trên quan sát, loại bỏ khi lựa chọn đặc trưng"
+        },
+        {
+          "id": "dm-q-076-c",
+          "text": "Loại bỏ toàn bộ dữ liệu bị nhiễu và thay thế bằng tập dữ liệu mới, lựa chọn các đặc trưng quan trọng"
+        },
+        {
+          "id": "dm-q-076-d",
+          "text": "Sử dụng các thuật toán phân lớp, phân cụm, tìm luật kết hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-076-a"
+    },
+    {
+      "id": "dm-q-077",
+      "stt": 77,
+      "nhan": "Câu 77",
+      "question": "Cho bản ghi dữ liệu, giá trị của các thuộc tính như sau: X=(6, 2, 5, 7, 5, ?). Dấu hỏi là giá trị của thuộc tính bị thiếu. Sử dụng phương pháp tính trung bình giá trị của các thuộc tính của bản ghi hiện có, hãy cho biết vị trí dấu hỏi điền giá trị là bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-077-a",
+          "text": "5"
+        },
+        {
+          "id": "dm-q-077-b",
+          "text": "6"
+        },
+        {
+          "id": "dm-q-077-c",
+          "text": "9"
+        },
+        {
+          "id": "dm-q-077-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-077-a"
+    },
+    {
+      "id": "dm-q-078",
+      "stt": 78,
+      "nhan": "Câu 78",
+      "question": "Khi xử lý thiếu giá trị của các bản ghi dữ liệu, phương pháp ‘Bỏ qua bản ghi có giá trị thiếuʼ chỉ thích hợp khi:",
+      "answers": [
+        {
+          "id": "dm-q-078-a",
+          "text": "Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ nhỏ trong toàn bộ dữ liệu"
+        },
+        {
+          "id": "dm-q-078-b",
+          "text": "Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ lớn trong toàn bộ dữ liệu"
+        },
+        {
+          "id": "dm-q-078-c",
+          "text": "Có thể bỏ qua tất cả các bản ghi bị thiếu"
+        },
+        {
+          "id": "dm-q-078-d",
+          "text": "Không thể bỏ qua, phải tìm các giá trị để điền vào các bản ghi bị thiếu"
+        }
+      ],
+      "correctAnswerId": "dm-q-078-a"
+    },
+    {
+      "id": "dm-q-079",
+      "stt": 79,
+      "nhan": "Câu 79",
+      "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X là một tập chứa các mục thuộc I. Giao dịch hỗ trợ X là giao dịch chứa tất cả các mục có trong X. Độ hỗ trợ của tập mục X được định nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-079-a",
+          "text": "Support(X)=Số lượng giao dịch hỗ trợ X / N"
+        },
+        {
+          "id": "dm-q-079-b",
+          "text": "Support(X)=Số lượng giao dịch hỗ trợ X"
+        },
+        {
+          "id": "dm-q-079-c",
+          "text": "Support(X)=Số lượng giao dịch hỗ trợ X / N * |I|, trong đó |I| là tổng số mục trong CSDL"
+        },
+        {
+          "id": "dm-q-079-d",
+          "text": "Support(X)=Số lượng giao dịch hỗ trợ X *100%"
+        }
+      ],
+      "correctAnswerId": "dm-q-079-a"
+    },
+    {
+      "id": "dm-q-080",
+      "stt": 80,
+      "nhan": "Câu 80",
+      "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X, Y là tập chứa các mục thuộc I. Độ tin cậy của luật kết hợp X Y được định nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-080-a",
+          "text": "Confidence(X Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X"
+        },
+        {
+          "id": "dm-q-080-b",
+          "text": "Confidence(X Y)=Số lượng giao dịch hỗ trợ X / Số lượng giao dịch hỗi trợ Y"
+        },
+        {
+          "id": "dm-q-080-c",
+          "text": "Confidence(X Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ Y"
+        },
+        {
+          "id": "dm-q-080-d",
+          "text": "Confidence(X Y)=Số lượng giao dịch hỗ trợ cả X và Y /N"
+        }
+      ],
+      "correctAnswerId": "dm-q-080-a"
+    },
+    {
+      "id": "dm-q-081",
+      "stt": 81,
+      "nhan": "Câu 81",
+      "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. X, Y là tập chứa các mục thuộc I. Độ hỗ trợ của luật kết hợp X Y được định nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-081-a",
+          "text": "Support(X Y)=Số lượng giao dịch hỗ trợ cả X và Y / N"
+        },
+        {
+          "id": "dm-q-081-b",
+          "text": "Support(X Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ Y"
+        },
+        {
+          "id": "dm-q-081-c",
+          "text": "Support(X Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X"
+        },
+        {
+          "id": "dm-q-081-d",
+          "text": "Support(X Y)=Số lượng giao dịch hỗ trợ cả X / Số lượng giao dịch hỗ trợ Y"
+        }
+      ],
+      "correctAnswerId": "dm-q-081-a"
+    },
+    {
+      "id": "dm-q-082",
+      "stt": 82,
+      "nhan": "Câu 82",
+      "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. Min_Supp là độ hỗ trợ tối thiểu. X là tập chứa các mục thuộc I. Tập mục X được gọi là tập mục thường xuyên (frequent itemset) nếu:",
+      "answers": [
+        {
+          "id": "dm-q-082-a",
+          "text": "Support(X)>=Min_Supp"
+        },
+        {
+          "id": "dm-q-082-b",
+          "text": "Support(X)<=Min_Supp Support(X)=Min_Supp"
+        },
+        {
+          "id": "dm-q-082-c",
+          "text": "Support(X: Min_Supp/N"
+        }
+      ],
+      "correctAnswerId": "dm-q-082-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-083",
+      "stt": 83,
+      "nhan": "Câu 83",
+      "question": "Cho cơ sở dữ liệu giao dịch gồm N giao dịch (bản ghi). I là tập chứa tất cả các mục (item) trong CSDL. Min_Supp là độ hỗ trợ tối thiểu, Min_Conf là độ tin cậy tối thiểu. X, Y là tập chứa các mục thuộc I. Luật kết hợp X Y được chọn nếu:",
+      "answers": [
+        {
+          "id": "dm-q-083-a",
+          "text": "Support(X⇒Y)>=Min_Supp, Confidence(X⇒Y)>=Min_Conf"
+        },
+        {
+          "id": "dm-q-083-b",
+          "text": "Support(X⇒Y)=Min_Supp, Confidence(X⇒Y)=Min_Conf"
+        },
+        {
+          "id": "dm-q-083-c",
+          "text": "Support(X⇒Y)<Min_Supp, Confidence(X⇒Y)<Min_Conf"
+        }
+      ],
+      "correctAnswerId": "dm-q-083-a",
+      "needsReview": "đáp án ở dạng bảng, ký hiệu mũi tên bị mất, đã dựng lại"
+    },
+    {
+      "id": "dm-q-084",
+      "stt": 84,
+      "nhan": "Câu 84",
+      "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nCác tập mục thường xuyên có 1 mục thỏa mãn Min_Supp là:",
+      "answers": [
+        {
+          "id": "dm-q-084-a",
+          "text": "F:4, C:4, A:3, C:3, M:3, P:3"
+        },
+        {
+          "id": "dm-q-084-b",
+          "text": "C:4, A:3, C:3, M:3, P:3"
+        },
+        {
+          "id": "dm-q-084-c",
+          "text": "F:4, C:4"
+        },
+        {
+          "id": "dm-q-084-d",
+          "text": "A:3, C:3, M:3, P:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-084-a",
+      "image": "img-data-mining/cau_084_1.jpg"
+    },
+    {
+      "id": "dm-q-085",
+      "stt": 85,
+      "nhan": "Câu 85",
+      "question": "Cho CDSL giao dịch như hình vẽ, Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nTập mục thường xuyên có 4 mục thỏa mãn Min_Supp là:",
+      "answers": [
+        {
+          "id": "dm-q-085-a",
+          "text": "FCAM:3"
+        },
+        {
+          "id": "dm-q-085-b",
+          "text": "FCAM:2"
+        },
+        {
+          "id": "dm-q-085-c",
+          "text": "FC:4"
+        },
+        {
+          "id": "dm-q-085-d",
+          "text": "FCAM:4"
+        }
+      ],
+      "correctAnswerId": "dm-q-085-a",
+      "image": "img-data-mining/cau_085_1.jpg"
+    },
+    {
+      "id": "dm-q-086",
+      "stt": 86,
+      "nhan": "Câu 86",
+      "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nCơ sở điều kiện của nút M là:",
+      "answers": [
+        {
+          "id": "dm-q-086-a",
+          "text": "{F:2, C:2, A:2} và { F:1, C:1, A:1, B:1}"
+        },
+        {
+          "id": "dm-q-086-b",
+          "text": "{F:2, C:2, A:2}"
+        },
+        {
+          "id": "dm-q-086-c",
+          "text": "F:1, C:1, A:1"
+        },
+        {
+          "id": "dm-q-086-d",
+          "text": "F: 3, C:3, A:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-086-a",
+      "image": "img-data-mining/cau_086_1.jpg"
+    },
+    {
+      "id": "dm-q-087",
+      "stt": 87,
+      "nhan": "Câu 87",
+      "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nCơ sở điều kiện của nút M là:",
+      "answers": [
+        {
+          "id": "dm-q-087-a",
+          "text": "{F:2, C:2, A:2, M:2} và { C:1, B:1}"
+        },
+        {
+          "id": "dm-q-087-b",
+          "text": "{F:2, C:2, A:2, M:2}"
+        },
+        {
+          "id": "dm-q-087-c",
+          "text": "C:3"
+        },
+        {
+          "id": "dm-q-087-d",
+          "text": "F: 3, C:3, A:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-087-a",
+      "image": "img-data-mining/cau_087_1.jpg"
+    },
+    {
+      "id": "dm-q-088",
+      "stt": 88,
+      "nhan": "Câu 88",
+      "question": "Cho CDSL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nCây điều kiện FP của P là:",
+      "answers": [
+        {
+          "id": "dm-q-088-a",
+          "text": "{C:3}| p"
+        },
+        {
+          "id": "dm-q-088-b",
+          "text": "{CF:3}|p"
+        },
+        {
+          "id": "dm-q-088-c",
+          "text": "{C:4}|p"
+        },
+        {
+          "id": "dm-q-088-d",
+          "text": "Cây điều kiện là rỗng"
+        }
+      ],
+      "correctAnswerId": "dm-q-088-a",
+      "image": "img-data-mining/cau_088_1.jpg"
+    },
+    {
+      "id": "dm-q-089",
+      "stt": 89,
+      "nhan": "Câu 89",
+      "question": "Cho CSDL giao dịch như hình vẽ. Độ hỗ trợ tối thiểu Min_Support = 3 (60%) và độ tin cậy tối thiểu Min_Confidence = 100%.\nCây điều kiện FP của A là:",
+      "answers": [
+        {
+          "id": "dm-q-089-a",
+          "text": "{F:3, C:3}| p"
+        },
+        {
+          "id": "dm-q-089-b",
+          "text": "{CF:3}|p"
+        },
+        {
+          "id": "dm-q-089-c",
+          "text": "{C:4}|p"
+        },
+        {
+          "id": "dm-q-089-d",
+          "text": "Cây điều kiện là rỗng"
+        }
+      ],
+      "correctAnswerId": "dm-q-089-a",
+      "image": "img-data-mining/cau_089_1.jpg"
+    },
+    {
+      "id": "dm-q-090",
+      "stt": 90,
+      "nhan": "Câu 90",
+      "question": "Cho CSDL giao dịch gồm N mục phân biệt, tổng số các tập mục được sinh ra (không tính tập rỗng) là:",
+      "answers": [
+        {
+          "id": "dm-q-090-a",
+          "text": "2^N - 1"
+        },
+        {
+          "id": "dm-q-090-b",
+          "text": "2^N"
+        },
+        {
+          "id": "dm-q-090-c",
+          "text": "N"
+        },
+        {
+          "id": "dm-q-090-d",
+          "text": "Vô số tập mục"
+        }
+      ],
+      "correctAnswerId": "dm-q-090-a"
+    },
+    {
+      "id": "dm-q-091",
+      "stt": 91,
+      "nhan": "Câu 91",
+      "question": "Cho A, B, C, D là các item và A-->BC là luật kết hợp thỏa mãn độ hỗ trợ tối thiểu Min_Sup và độ tin cậy tối thiểu Min_Conf. Hãy cho biết luật kết hợp nào sau đây chắc chắn thỏa mãn Min_Sup và Min_Conf mà không cần phải tính độ hỗ trợ và độ tin cậy:",
+      "answers": [
+        {
+          "id": "dm-q-091-a",
+          "text": "AB-->C"
+        },
+        {
+          "id": "dm-q-091-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-091-c",
+          "text": "ABD-->C"
+        },
+        {
+          "id": "dm-q-091-d",
+          "text": "D-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-091-a"
+    },
+    {
+      "id": "dm-q-092",
+      "stt": 92,
+      "nhan": "Câu 92",
+      "question": "Cho A, B, C, là các item và A-->BC là luật kết hợp thỏa mãn độ hỗ trợ tối thiểu Min_Sup và độ tin cậy tối thiểu Min_Conf. Ta thấy rằng luật kết hợp AB-->C cũng thỏa mãn điều kiện về độ hỗ trợ tối thiểu và độ tin cậy tối thiểu vì:",
+      "answers": [
+        {
+          "id": "dm-q-092-a",
+          "text": "Conference(AB-->C) >= Conference(A-->BC)"
+        },
+        {
+          "id": "dm-q-092-b",
+          "text": "Conference(AB-->C) <= Conference(A-->BC)"
+        },
+        {
+          "id": "dm-q-092-c",
+          "text": "Conference(AB-->C: Conference(A-->BC)"
+        },
+        {
+          "id": "dm-q-092-d",
+          "text": "Chưa kết luận được AB-->C có thỏa độ hỗ trợ tối tiểu và độ tin cậy tối thiểu hay không"
+        }
+      ],
+      "correctAnswerId": "dm-q-092-a"
+    },
+    {
+      "id": "dm-q-093",
+      "stt": 93,
+      "nhan": "Câu 93",
+      "question": "Cho A, B, C, D là các mục trong cơ sở dữ liệu giao dịch. Kết luận nào sau đây là sai:",
+      "answers": [
+        {
+          "id": "dm-q-093-a",
+          "text": "Support(ABC) < Support(ABCD)"
+        },
+        {
+          "id": "dm-q-093-b",
+          "text": "Support(ABC) >= Support(ABCD)"
+        },
+        {
+          "id": "dm-q-093-c",
+          "text": "Support(AB) >= Support(ABC)"
+        },
+        {
+          "id": "dm-q-093-d",
+          "text": "Support(AB) <= Support(A)"
+        }
+      ],
+      "correctAnswerId": "dm-q-093-a"
+    },
+    {
+      "id": "dm-q-094",
+      "stt": 94,
+      "nhan": "Câu 94",
+      "question": "Phát biểu nào sau đây là đúng:",
+      "answers": [
+        {
+          "id": "dm-q-094-a",
+          "text": "Confidence(AC--> B) >= Confidence(A--> BC)"
+        },
+        {
+          "id": "dm-q-094-b",
+          "text": "Confidence(AC--> B: Confidence(A--> BC)"
+        },
+        {
+          "id": "dm-q-094-c",
+          "text": "Confidence(A--> AB)>=Confidence(AC-->C)"
+        },
+        {
+          "id": "dm-q-094-d",
+          "text": "Confidence(AB--> C) >= Confidence(AC--> B)"
+        }
+      ],
+      "correctAnswerId": "dm-q-094-a"
+    },
+    {
+      "id": "dm-q-095",
+      "stt": 95,
+      "nhan": "Câu 95",
+      "question": "Giả sử ta có các tập mục thường xuyên {A,B}, {A,C}, {B,D} chứa 2-item. Sử dụng thuật toán Apriori để ghép các tập mục có 2-item thành các tập mục có 3-item , các ứng viên sinh ra có 3-item là:",
+      "answers": [
+        {
+          "id": "dm-q-095-a",
+          "text": "{A, B, C}, {A, B, D}"
+        },
+        {
+          "id": "dm-q-095-b",
+          "text": "{A, B, C}, {A, B, D}, {A, B, C, D}"
+        },
+        {
+          "id": "dm-q-095-c",
+          "text": "{A, B, C}, {B, C, D}"
+        },
+        {
+          "id": "dm-q-095-d",
+          "text": "{A, B, C}, {C, B, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-095-a"
+    },
+    {
+      "id": "dm-q-096",
+      "stt": 96,
+      "nhan": "Câu 96",
+      "question": "Trong thuật toán Apriori, tập mục chứa k-item được tạo ra bằng cách nào trong các cách sau:",
+      "answers": [
+        {
+          "id": "dm-q-096-a",
+          "text": "Tạo ra từ tập chứa k-1 item bằng cách ghép 2 tập k-1 item với nhau với điều kiện là 2 tập k-1 item này phải có chung nhau k-2 item"
+        },
+        {
+          "id": "dm-q-096-b",
+          "text": "Tổ hợp k item từ các item có trong cơ sở dữ liệu giao dịch."
+        },
+        {
+          "id": "dm-q-096-c",
+          "text": "Lấy ngẫu nhiên k item sau đó ghép lại với nhau."
+        },
+        {
+          "id": "dm-q-096-d",
+          "text": "Sinh mọi tập con có k item từ các item có trong cơ sở dữ liệu giao dịch"
+        }
+      ],
+      "correctAnswerId": "dm-q-096-a"
+    },
+    {
+      "id": "dm-q-097",
+      "stt": 97,
+      "nhan": "Câu 97",
+      "question": "Cho tập L3={abc, abd, ade, ace} là các tập mục thường xuyên chứa 3-item. Để tạo các ứng viên chứa 4-item abcd, ta cần ghép các tập chứa 3-item nào với nhau?",
+      "answers": [
+        {
+          "id": "dm-q-097-a",
+          "text": "abc và abd"
+        },
+        {
+          "id": "dm-q-097-b",
+          "text": "abc và ade"
+        },
+        {
+          "id": "dm-q-097-c",
+          "text": "abc và ace"
+        },
+        {
+          "id": "dm-q-097-d",
+          "text": "abd và ade"
+        }
+      ],
+      "correctAnswerId": "dm-q-097-a"
+    },
+    {
+      "id": "dm-q-098",
+      "stt": 98,
+      "nhan": "Câu 98",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào không thỏa mãn điều kiện đề bài:",
+      "answers": [
+        {
+          "id": "dm-q-098-a",
+          "text": "BA-->E"
+        },
+        {
+          "id": "dm-q-098-b",
+          "text": "BC -->E"
+        },
+        {
+          "id": "dm-q-098-c",
+          "text": "C--> E"
+        },
+        {
+          "id": "dm-q-098-d",
+          "text": "B-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-098-a",
+      "image": "img-data-mining/cau_098_1.jpg"
+    },
+    {
+      "id": "dm-q-099",
+      "stt": 99,
+      "nhan": "Câu 99",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào có độ tin cậy = 100%",
+      "answers": [
+        {
+          "id": "dm-q-099-a",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-099-b",
+          "text": "C--> E"
+        },
+        {
+          "id": "dm-q-099-c",
+          "text": "AB-->C"
+        },
+        {
+          "id": "dm-q-099-d",
+          "text": "B-->E"
+        }
+      ],
+      "correctAnswerId": "dm-q-099-d",
+      "image": "img-data-mining/cau_099_1.jpg"
+    },
+    {
+      "id": "dm-q-100",
+      "stt": 100,
+      "nhan": "Câu 100",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%), Min_Cofidence = 50%.\nLuật kết hợp nào có độ tin cậy = 75%",
+      "answers": [
+        {
+          "id": "dm-q-100-a",
+          "text": "B-->CE"
+        },
+        {
+          "id": "dm-q-100-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-100-c",
+          "text": "C--> E"
+        },
+        {
+          "id": "dm-q-100-d",
+          "text": "AB-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-100-a",
+      "image": "img-data-mining/cau_100_1.jpg"
+    },
+    {
+      "id": "dm-q-101",
+      "stt": 101,
+      "nhan": "Câu 101",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là 50%:",
+      "answers": [
+        {
+          "id": "dm-q-101-a",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-101-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-101-c",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-101-d",
+          "text": "{B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-101-a",
+      "image": "img-data-mining/cau_101_1.jpg"
+    },
+    {
+      "id": "dm-q-102",
+      "stt": 102,
+      "nhan": "Câu 102",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên có độ hỗ trợ cao nhất:",
+      "answers": [
+        {
+          "id": "dm-q-102-a",
+          "text": "{B, E}"
+        },
+        {
+          "id": "dm-q-102-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-102-c",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-102-d",
+          "text": "{B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-102-a",
+      "image": "img-data-mining/cau_102_1.jpg"
+    },
+    {
+      "id": "dm-q-103",
+      "stt": 103,
+      "nhan": "Câu 103",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là 100%:",
+      "answers": [
+        {
+          "id": "dm-q-103-a",
+          "text": "Không có tập nào"
+        },
+        {
+          "id": "dm-q-103-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-103-c",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-103-d",
+          "text": "{B, E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-103-a",
+      "image": "img-data-mining/cau_103_1.jpg"
+    },
+    {
+      "id": "dm-q-104",
+      "stt": 104,
+      "nhan": "Câu 104",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là 25%:",
+      "answers": [
+        {
+          "id": "dm-q-104-a",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-104-b",
+          "text": "{A, C}"
+        },
+        {
+          "id": "dm-q-104-c",
+          "text": "{E, B}"
+        },
+        {
+          "id": "dm-q-104-d",
+          "text": "{B, C}"
+        }
+      ],
+      "correctAnswerId": "dm-q-104-a",
+      "image": "img-data-mining/cau_104_1.jpg"
+    },
+    {
+      "id": "dm-q-105",
+      "stt": 105,
+      "nhan": "Câu 105",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%),Min_Cofidence = 50%.\nCác luật kết hợp nào có độ tin cậy = 100%",
+      "answers": [
+        {
+          "id": "dm-q-105-a",
+          "text": "{BC-->E, B-->E}"
+        },
+        {
+          "id": "dm-q-105-b",
+          "text": "A-->D"
+        },
+        {
+          "id": "dm-q-105-c",
+          "text": "AC--> E"
+        },
+        {
+          "id": "dm-q-105-d",
+          "text": "B-->C"
+        }
+      ],
+      "correctAnswerId": "dm-q-105-a",
+      "image": "img-data-mining/cau_105_1.jpg"
+    },
+    {
+      "id": "dm-q-106",
+      "stt": 106,
+      "nhan": "Câu 106",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori, sau lần duyệt thứ nhất, các danh sách L1 chứa các tập mục thường xuyên có 1-item được tạo ra là",
+      "answers": [
+        {
+          "id": "dm-q-106-a",
+          "text": "L1={{A}, {B}, {C}, {E}}"
+        },
+        {
+          "id": "dm-q-106-b",
+          "text": "L1={{A}, {B}, {C}, {D}}"
+        },
+        {
+          "id": "dm-q-106-c",
+          "text": "L1={{A}, {B}, {D}, {E}}"
+        },
+        {
+          "id": "dm-q-106-d",
+          "text": "L1={{A}, {D}, {C}}"
+        }
+      ],
+      "correctAnswerId": "dm-q-106-a",
+      "image": "img-data-mining/cau_106_1.jpg"
+    },
+    {
+      "id": "dm-q-107",
+      "stt": 107,
+      "nhan": "Câu 107",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nTập nào là tập mục thường xuyên với độ hỗ trợ là = 70%",
+      "answers": [
+        {
+          "id": "dm-q-107-a",
+          "text": "Không có tập nào"
+        },
+        {
+          "id": "dm-q-107-b",
+          "text": "{A, E}"
+        },
+        {
+          "id": "dm-q-107-c",
+          "text": "{A, C, D}"
+        },
+        {
+          "id": "dm-q-107-d",
+          "text": "{B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-107-a",
+      "image": "img-data-mining/cau_107_1.jpg"
+    },
+    {
+      "id": "dm-q-108",
+      "stt": 108,
+      "nhan": "Câu 108",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori để tìm các tập mục thường xuyên, số lần duyệt CSDL là:",
+      "answers": [
+        {
+          "id": "dm-q-108-a",
+          "text": "3 lần"
+        },
+        {
+          "id": "dm-q-108-b",
+          "text": "2 lần"
+        },
+        {
+          "id": "dm-q-108-c",
+          "text": "4 lần"
+        },
+        {
+          "id": "dm-q-108-d",
+          "text": "1 lần"
+        }
+      ],
+      "correctAnswerId": "dm-q-108-a",
+      "image": "img-data-mining/cau_108_1.jpg"
+    },
+    {
+      "id": "dm-q-109",
+      "stt": 109,
+      "nhan": "Câu 109",
+      "question": "Cho FP-Tree như hình vẽ, mũi tên nét đứt biểu thị cho:",
+      "answers": [
+        {
+          "id": "dm-q-109-a",
+          "text": "Con trỏ xuất phát từ bảng đầu mục, trỏ vào nút sinh ra đầu tiên có cùng tên. Nút sinh ra sau có con trỏ từ nút cùng tên sinh ra ngay trước đó trỏ vào"
+        },
+        {
+          "id": "dm-q-109-b",
+          "text": "Đường đi trên cây"
+        },
+        {
+          "id": "dm-q-109-c",
+          "text": "Nút sinh ra sau trỏ vào nút cùng tên sinh ra trước"
+        },
+        {
+          "id": "dm-q-109-d",
+          "text": "Hướng để duyệt cây"
+        }
+      ],
+      "correctAnswerId": "dm-q-109-a",
+      "image": "img-data-mining/cau_109_1.jpg"
+    },
+    {
+      "id": "dm-q-110",
+      "stt": 110,
+      "nhan": "Câu 110",
+      "question": "Cho FP-Tree như hình vẽ, cơ sở điều kiện của nút P là:",
+      "answers": [
+        {
+          "id": "dm-q-110-a",
+          "text": "{f:2, c:2, a:2, m:2} và {c:1, b:1}"
+        },
+        {
+          "id": "dm-q-110-b",
+          "text": "{f:3, c:3, a:3, m:2}"
+        },
+        {
+          "id": "dm-q-110-c",
+          "text": "{f:4, c:3, a:3, m:2}"
+        },
+        {
+          "id": "dm-q-110-d",
+          "text": "{f:2, c:2, a:2, m:2, p:2} và {c:1, b:1, p:1}"
+        }
+      ],
+      "correctAnswerId": "dm-q-110-a",
+      "image": "img-data-mining/cau_110_1.jpg"
+    },
+    {
+      "id": "dm-q-111",
+      "stt": 111,
+      "nhan": "Câu 111",
+      "question": "Cho FP-Tree như hình vẽ, cơ sở điều kiện của nút M là:",
+      "answers": [
+        {
+          "id": "dm-q-111-a",
+          "text": "{f:2, c:2, a:2}, {f:1, c:1, a:1, b:1}"
+        },
+        {
+          "id": "dm-q-111-b",
+          "text": "{f:4, c:4, a:3}, {f:4, c:3, a:3, b:1}"
+        },
+        {
+          "id": "dm-q-111-c",
+          "text": "{f:2, c:2, a:2, m:2}, {f:1, c:1, a:1, b:1, m:1}"
+        },
+        {
+          "id": "dm-q-111-d",
+          "text": "{f:2, c:2, a:2, m:2, p:2} , {c:1, b:1, p:1}"
+        }
+      ],
+      "correctAnswerId": "dm-q-111-a",
+      "image": "img-data-mining/cau_111_1.jpg"
+    },
+    {
+      "id": "dm-q-112",
+      "stt": 112,
+      "nhan": "Câu 112",
+      "question": "Cho FP-Tree như hình vẽ, cơ sở điều kiện của nút a là:",
+      "answers": [
+        {
+          "id": "dm-q-112-a",
+          "text": "{f:3, c:3}"
+        },
+        {
+          "id": "dm-q-112-b",
+          "text": "{f:4, c:3}"
+        },
+        {
+          "id": "dm-q-112-c",
+          "text": "{f:4, c:3, a:3}"
+        },
+        {
+          "id": "dm-q-112-d",
+          "text": "{f:3, c:3, a:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-112-a",
+      "image": "img-data-mining/cau_112_1.jpg"
+    },
+    {
+      "id": "dm-q-113",
+      "stt": 113,
+      "nhan": "Câu 113",
+      "question": "Khẳng định nào sau đây là sai:",
+      "answers": [
+        {
+          "id": "dm-q-113-a",
+          "text": "FP-Tree là cây nhị phân"
+        },
+        {
+          "id": "dm-q-113-b",
+          "text": "FP-Tree là cây tổng quát"
+        },
+        {
+          "id": "dm-q-113-c",
+          "text": "Khi thêm 1 giao dịch vào FP-Tree đều phải thêm bắt đầu từ gốc."
+        },
+        {
+          "id": "dm-q-113-d",
+          "text": "Bảng đầu mục – Header Table dùng để lưu 3 thông tin: Tên item, Số lượng item đó xuất hiện trong CSDL giao dịch và Con trỏ dùng để trỏ đến nút cùng tên được sinh ra đầu tiên"
+        }
+      ],
+      "correctAnswerId": "dm-q-113-a"
+    },
+    {
+      "id": "dm-q-114",
+      "stt": 114,
+      "nhan": "Câu 114",
+      "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund=ʼNoʼ, MarSt = ‘Marriedʼ, TaxInc=ʼ80Kʼ thì kết luận có giá trị gì?",
+      "answers": [
+        {
+          "id": "dm-q-114-a",
+          "text": "No"
+        },
+        {
+          "id": "dm-q-114-b",
+          "text": "Yes"
+        },
+        {
+          "id": "dm-q-114-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-114-d",
+          "text": "Thiếu thông tin để kết luận"
+        }
+      ],
+      "correctAnswerId": "dm-q-114-a",
+      "image": "img-data-mining/cau_114_1.jpg"
+    },
+    {
+      "id": "dm-q-115",
+      "stt": 115,
+      "nhan": "Câu 115",
+      "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund=ʼYesʼ, MarSt = ‘Marriedʼ, TaxInc=ʼ40Kʼ thì kết luận có giá trị gì?",
+      "answers": [
+        {
+          "id": "dm-q-115-a",
+          "text": "No"
+        },
+        {
+          "id": "dm-q-115-b",
+          "text": "Yes"
+        },
+        {
+          "id": "dm-q-115-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-115-d",
+          "text": "Thiếu thông tin để kết luận"
+        }
+      ],
+      "correctAnswerId": "dm-q-115-a",
+      "image": "img-data-mining/cau_115_1.jpg"
+    },
+    {
+      "id": "dm-q-116",
+      "stt": 116,
+      "nhan": "Câu 116",
+      "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund=ʼNoʼ, MarSt = ‘Singleʼ, TaxInc=ʼ140Kʼ thì kết luận có giá trị gì?",
+      "answers": [
+        {
+          "id": "dm-q-116-a",
+          "text": "Yes"
+        },
+        {
+          "id": "dm-q-116-b",
+          "text": "No"
+        },
+        {
+          "id": "dm-q-116-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-116-d",
+          "text": "Thiếu thông tin để kết luận"
+        }
+      ],
+      "correctAnswerId": "dm-q-116-a",
+      "image": "img-data-mining/cau_116_1.jpg"
+    },
+    {
+      "id": "dm-q-117",
+      "stt": 117,
+      "nhan": "Câu 117",
+      "question": "Cho cây quyết định như hình vẽ. Hãy cho biết Refund=ʼNoʼ, MarSt = ‘Singleʼ, TaxInc=ʼ80Kʼ thì kết luận có giá trị gì?",
+      "answers": [
+        {
+          "id": "dm-q-117-a",
+          "text": "Yes"
+        },
+        {
+          "id": "dm-q-117-b",
+          "text": "No"
+        },
+        {
+          "id": "dm-q-117-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-117-d",
+          "text": "Married"
+        }
+      ],
+      "correctAnswerId": "dm-q-117-a",
+      "image": "img-data-mining/cau_117_1.jpg"
+    },
+    {
+      "id": "dm-q-118",
+      "stt": 118,
+      "nhan": "Câu 118",
+      "question": "Cho cây quyết định như hình vẽ. Có bao nhiêu luật sinh ra từ cây quyết định trên:",
+      "answers": [
+        {
+          "id": "dm-q-118-a",
+          "text": "4 luật"
+        },
+        {
+          "id": "dm-q-118-b",
+          "text": "2 luật"
+        },
+        {
+          "id": "dm-q-118-c",
+          "text": "1 luật"
+        },
+        {
+          "id": "dm-q-118-d",
+          "text": "Nhiều luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-118-a",
+      "image": "img-data-mining/cau_118_1.jpg"
+    },
+    {
+      "id": "dm-q-119",
+      "stt": 119,
+      "nhan": "Câu 119",
+      "question": "Có thể sử dụng phân lớp dựa trên mạng Nơron nhân tạo. Vậy mạng Nơron nhân tạo là gì?",
+      "answers": [
+        {
+          "id": "dm-q-119-a",
+          "text": "Là mô hình toán học mô phỏng theo mạng Nơron sinh học để giải quyết các bài toán"
+        },
+        {
+          "id": "dm-q-119-b",
+          "text": "Là mạng máy tính có tốc độ truyền thông cao"
+        },
+        {
+          "id": "dm-q-119-c",
+          "text": "Là mạng Nơron do con người tạo ra"
+        },
+        {
+          "id": "dm-q-119-d",
+          "text": "Là một phương pháp để phân loại Gen của các loài sinh vật"
+        }
+      ],
+      "correctAnswerId": "dm-q-119-a"
+    },
+    {
+      "id": "dm-q-120",
+      "stt": 120,
+      "nhan": "Câu 120",
+      "question": "Cho tập ví dụ học như bảng. Entropy của kết luận C= Play Ball là:",
+      "answers": [
+        {
+          "id": "dm-q-120-a",
+          "text": "Entropy(C)=1"
+        },
+        {
+          "id": "dm-q-120-b",
+          "text": "Entropy(C)=3"
+        },
+        {
+          "id": "dm-q-120-c",
+          "text": "Entropy(C)=0.5"
+        },
+        {
+          "id": "dm-q-120-d",
+          "text": "Entropy(C)=6"
+        }
+      ],
+      "correctAnswerId": "dm-q-120-a",
+      "image": "img-data-mining/cau_120_1.jpg"
+    },
+    {
+      "id": "dm-q-121",
+      "stt": 121,
+      "nhan": "Câu 121",
+      "question": "Cho tập ví dụ học như bảng. Entropy của thuộc tính Outlook = ‘Sunnyʼ là:",
+      "answers": [
+        {
+          "id": "dm-q-121-a",
+          "text": "Giá trị khác"
+        },
+        {
+          "id": "dm-q-121-b",
+          "text": "Entropy(Outlook = ‘Sunnyʼ)=1"
+        },
+        {
+          "id": "dm-q-121-c",
+          "text": "Entropy(Outlook = ‘Sunnyʼ)=0.5"
+        },
+        {
+          "id": "dm-q-121-d",
+          "text": "Entropy(Outlook = ‘Sunnyʼ)=0"
+        }
+      ],
+      "correctAnswerId": "dm-q-121-a",
+      "image": "img-data-mining/cau_121_1.jpg"
+    },
+    {
+      "id": "dm-q-122",
+      "stt": 122,
+      "nhan": "Câu 122",
+      "question": "Cho tập ví dụ học như bảng. Entropy của thuộc tính Outlook là:",
+      "answers": [
+        {
+          "id": "dm-q-122-a",
+          "text": "Giá trị khác"
+        },
+        {
+          "id": "dm-q-122-b",
+          "text": "Entropy(Outlook)=1"
+        },
+        {
+          "id": "dm-q-122-c",
+          "text": "Entropy(Outlook)=0.5"
+        },
+        {
+          "id": "dm-q-122-d",
+          "text": "Entropy(Outlook)=0"
+        }
+      ],
+      "correctAnswerId": "dm-q-122-a",
+      "image": "img-data-mining/cau_122_1.jpg"
+    },
+    {
+      "id": "dm-q-123",
+      "stt": 123,
+      "nhan": "Câu 123",
+      "question": "Cho tập ví dụ học như bảng. P(Play Ball= ‘Yesʼ | Outlook=ʼOvercastʼ) là:",
+      "answers": [
+        {
+          "id": "dm-q-123-a",
+          "text": "2/3"
+        },
+        {
+          "id": "dm-q-123-b",
+          "text": "1/3"
+        },
+        {
+          "id": "dm-q-123-c",
+          "text": "0/3"
+        },
+        {
+          "id": "dm-q-123-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-123-a",
+      "image": "img-data-mining/cau_123_1.jpg"
+    },
+    {
+      "id": "dm-q-124",
+      "stt": 124,
+      "nhan": "Câu 124",
+      "question": "Cho tập ví dụ học như bảng. P(Play Ball= ‘Noʼ | Outlook=ʼOvercastʼ) là:",
+      "answers": [
+        {
+          "id": "dm-q-124-a",
+          "text": "0/3"
+        },
+        {
+          "id": "dm-q-124-b",
+          "text": "1/3"
+        },
+        {
+          "id": "dm-q-124-c",
+          "text": "2/3"
+        },
+        {
+          "id": "dm-q-124-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-124-a",
+      "image": "img-data-mining/cau_124_1.jpg"
+    },
+    {
+      "id": "dm-q-125",
+      "stt": 125,
+      "nhan": "Câu 125",
+      "question": "Cho tập ví dụ học như bảng. P(Play Ball= ‘Noʼ | Wind =ʼWeakʼ) là:",
+      "answers": [
+        {
+          "id": "dm-q-125-a",
+          "text": "2/3"
+        },
+        {
+          "id": "dm-q-125-b",
+          "text": "1/3"
+        },
+        {
+          "id": "dm-q-125-c",
+          "text": "0/3"
+        },
+        {
+          "id": "dm-q-125-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-125-a",
+      "image": "img-data-mining/cau_125_1.jpg"
+    },
+    {
+      "id": "dm-q-126",
+      "stt": 126,
+      "nhan": "Câu 126",
+      "question": "Cho tập ví dụ học như bảng. P(Play Ball= ‘Noʼ) là:",
+      "answers": [
+        {
+          "id": "dm-q-126-a",
+          "text": "1/2"
+        },
+        {
+          "id": "dm-q-126-b",
+          "text": "1/3"
+        },
+        {
+          "id": "dm-q-126-c",
+          "text": "0/3"
+        },
+        {
+          "id": "dm-q-126-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-126-a",
+      "image": "img-data-mining/cau_126_1.jpg"
+    },
+    {
+      "id": "dm-q-127",
+      "stt": 127,
+      "nhan": "Câu 127",
+      "question": "Cho tập ví dụ học như bảng. P(Wind= ‘Weakʼ) là:",
+      "answers": [
+        {
+          "id": "dm-q-127-a",
+          "text": "4/6"
+        },
+        {
+          "id": "dm-q-127-b",
+          "text": "3/6"
+        },
+        {
+          "id": "dm-q-127-c",
+          "text": "2/6"
+        },
+        {
+          "id": "dm-q-127-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-127-a",
+      "image": "img-data-mining/cau_127_1.jpg"
+    },
+    {
+      "id": "dm-q-128",
+      "stt": 128,
+      "nhan": "Câu 128",
+      "question": "Độ phân biệt (độ lộn xộn) của kết luận C với thuộc tính A được tính theo công thức:",
+      "answers": [
+        {
+          "id": "dm-q-128-a",
+          "text": "Gain(C,A)=Entropy(C)-Entropy(A)"
+        },
+        {
+          "id": "dm-q-128-b",
+          "text": "Gain(C,A)=Entropy(C)+Entropy(A)"
+        },
+        {
+          "id": "dm-q-128-c",
+          "text": "Gain(C,A)=Entropy(A)-Entropy(C)"
+        },
+        {
+          "id": "dm-q-128-d",
+          "text": "Gain(C,A)=Entropy(C)*Entropy(A)"
+        }
+      ],
+      "correctAnswerId": "dm-q-128-a"
+    },
+    {
+      "id": "dm-q-129",
+      "stt": 129,
+      "nhan": "Câu 129",
+      "question": "Kết luận nào trong các kết luận sau là sai:",
+      "answers": [
+        {
+          "id": "dm-q-129-a",
+          "text": "Thuật toán Quilan chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định"
+        },
+        {
+          "id": "dm-q-129-b",
+          "text": "Độ phân biệt (độ lộn xộn) của một thuộc tính với kết luận C cao nhất thì Entropy của nó thấp nhất"
+        },
+        {
+          "id": "dm-q-129-c",
+          "text": "Thuật toán học khái niệm CLS chọn ngẫu nhiên"
+        },
+        {
+          "id": "dm-q-129-d",
+          "text": "1 thuộc tính để làm gốc cây quyết định Entropy là một số biến thiên trong đoạn [0,1]."
+        }
+      ],
+      "correctAnswerId": "dm-q-129-a"
+    },
+    {
+      "id": "dm-q-130",
+      "stt": 130,
+      "nhan": "Câu 130",
+      "question": "Kết luận C gồm 2 giá trị Yes và No. Entropy(C: 1 nói nên điều gì:",
+      "answers": [
+        {
+          "id": "dm-q-130-a",
+          "text": "Số kết luận ‘Yesʼ=Số kết luận ‘Noʼ"
+        },
+        {
+          "id": "dm-q-130-b",
+          "text": "Số kết luận ‘Yesʼ =0"
+        },
+        {
+          "id": "dm-q-130-c",
+          "text": "Số kết luận ‘Noʼ =0"
+        },
+        {
+          "id": "dm-q-130-d",
+          "text": "Không kết luận được điều gì"
+        }
+      ],
+      "correctAnswerId": "dm-q-130-a"
+    },
+    {
+      "id": "dm-q-131",
+      "stt": 131,
+      "nhan": "Câu 131",
+      "question": "Kết luận C gồm 2 giá trị Yes và No. Entropy(C: 0 nói nên điều gì:",
+      "answers": [
+        {
+          "id": "dm-q-131-a",
+          "text": "Số kết luận ‘Yesʼ=0 hoặc Số kết luận ‘Noʼ"
+        },
+        {
+          "id": "dm-q-131-b",
+          "text": "Số kết luận ‘Yesʼ = Số kết luận ‘Noʼ"
+        },
+        {
+          "id": "dm-q-131-c",
+          "text": "Số kết luận ‘Noʼ =1 và Số kết luận ‘Yesʼ = 1"
+        },
+        {
+          "id": "dm-q-131-d",
+          "text": "Không kết luận được điều gì"
+        }
+      ],
+      "correctAnswerId": "dm-q-131-a"
+    },
+    {
+      "id": "dm-q-132",
+      "stt": 132,
+      "nhan": "Câu 132",
+      "question": "Khi sử dụng thuật toán Quilan để xây dựng cây quyết định. Tại mỗi bước của thuật toán ta chọn thuộc tính nào trong số các thuộc tính còn lại để làm gốc phân nhánh?",
+      "answers": [
+        {
+          "id": "dm-q-132-a",
+          "text": "Thuộc tính có độ phân biệt cao nhất"
+        },
+        {
+          "id": "dm-q-132-b",
+          "text": "Thuộc tính có độ phân biệt thấp nhất"
+        },
+        {
+          "id": "dm-q-132-c",
+          "text": "Thuộc tính có Entropy cao nhất"
+        },
+        {
+          "id": "dm-q-132-d",
+          "text": "Chọn ngẫu nhiên"
+        }
+      ],
+      "correctAnswerId": "dm-q-132-a"
+    },
+    {
+      "id": "dm-q-133",
+      "stt": 133,
+      "nhan": "Câu 133",
+      "question": "Khi sử dụng thuật toán CLS (Concept Learning System) để xây dựng cây quyết định. Tại mỗi bước của thuật toán ta chọn thuộc tính nào trong số các thuộc tính còn lại để làm gốc phân nhánh?",
+      "answers": [
+        {
+          "id": "dm-q-133-a",
+          "text": "Chọn ngẫu nhiên"
+        },
+        {
+          "id": "dm-q-133-b",
+          "text": "Thuộc tính có độ phân biệt thấp nhất"
+        },
+        {
+          "id": "dm-q-133-c",
+          "text": "Thuộc tính có Entropy cao nhất"
+        },
+        {
+          "id": "dm-q-133-d",
+          "text": "Thuộc tính có độ phân biệt cao nhất"
+        }
+      ],
+      "correctAnswerId": "dm-q-133-a"
+    },
+    {
+      "id": "dm-q-134",
+      "stt": 134,
+      "nhan": "Câu 134",
+      "question": "Entropy là một đại lượng có miền giá trị là:",
+      "answers": [
+        {
+          "id": "dm-q-134-a",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "dm-q-134-b",
+          "text": "(0 ; 1)"
+        },
+        {
+          "id": "dm-q-134-c",
+          "text": "Miền giá trị là tập số nguyên dương"
+        },
+        {
+          "id": "dm-q-134-d",
+          "text": "Miền giá trị là tập số thực dương"
+        }
+      ],
+      "correctAnswerId": "dm-q-134-a"
+    },
+    {
+      "id": "dm-q-135",
+      "stt": 135,
+      "nhan": "Câu 135",
+      "question": "Thuật toán Quilan là thuật toán dùng để:",
+      "answers": [
+        {
+          "id": "dm-q-135-a",
+          "text": "Xây dựng cây quyết định"
+        },
+        {
+          "id": "dm-q-135-b",
+          "text": "Tìm các luật"
+        },
+        {
+          "id": "dm-q-135-c",
+          "text": "Tìm độ phân biệt của các thuộc tính"
+        },
+        {
+          "id": "dm-q-135-d",
+          "text": "Giúp ta tìm ra 1 thuộc tính làm gốc cây quyết định"
+        }
+      ],
+      "correctAnswerId": "dm-q-135-a"
+    },
+    {
+      "id": "dm-q-136",
+      "stt": 136,
+      "nhan": "Câu 136",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 1 thuộc tính:",
+      "answers": [
+        {
+          "id": "dm-q-136-a",
+          "text": "4 tổ hợp"
+        },
+        {
+          "id": "dm-q-136-b",
+          "text": "5 tổ hợp"
+        },
+        {
+          "id": "dm-q-136-c",
+          "text": "6 tổ hợp"
+        },
+        {
+          "id": "dm-q-136-d",
+          "text": "2 tổ hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-136-a",
+      "image": "img-data-mining/cau_136_1.jpg"
+    },
+    {
+      "id": "dm-q-137",
+      "stt": 137,
+      "nhan": "Câu 137",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 2 thuộc tính phân biệt:",
+      "answers": [
+        {
+          "id": "dm-q-137-a",
+          "text": "6 tổ hợp"
+        },
+        {
+          "id": "dm-q-137-b",
+          "text": "5 tổ hợp"
+        },
+        {
+          "id": "dm-q-137-c",
+          "text": "4 tổ hợp"
+        },
+        {
+          "id": "dm-q-137-d",
+          "text": "2 tổ hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-137-a",
+      "image": "img-data-mining/cau_137_1.jpg"
+    },
+    {
+      "id": "dm-q-138",
+      "stt": 138,
+      "nhan": "Câu 138",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 3 thuộc tính phân biệt:",
+      "answers": [
+        {
+          "id": "dm-q-138-a",
+          "text": "4 tổ hợp"
+        },
+        {
+          "id": "dm-q-138-b",
+          "text": "1 tổ hợp"
+        },
+        {
+          "id": "dm-q-138-c",
+          "text": "6 tổ hợp"
+        },
+        {
+          "id": "dm-q-138-d",
+          "text": "2 tổ hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-138-a",
+      "image": "img-data-mining/cau_138_1.jpg"
+    },
+    {
+      "id": "dm-q-139",
+      "stt": 139,
+      "nhan": "Câu 139",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Có bao nhiêu tổ hợp gồm có 4 thuộc tính phân biệt:",
+      "answers": [
+        {
+          "id": "dm-q-139-a",
+          "text": "1 tổ hợp"
+        },
+        {
+          "id": "dm-q-139-b",
+          "text": "4 tổ hợp"
+        },
+        {
+          "id": "dm-q-139-c",
+          "text": "6 tổ hợp"
+        },
+        {
+          "id": "dm-q-139-d",
+          "text": "2 tổ hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-139-a",
+      "image": "img-data-mining/cau_139_1.jpg"
+    },
+    {
+      "id": "dm-q-140",
+      "stt": 140,
+      "nhan": "Câu 140",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼNoʼ, xét tổ hợp 1 thuộc tính. Tổ hợp thuộc tính nào là tổ hợp lớn nhất:",
+      "answers": [
+        {
+          "id": "dm-q-140-a",
+          "text": "Humidity=ʼHighʼ"
+        },
+        {
+          "id": "dm-q-140-b",
+          "text": "Wind=ʼWeakʼ"
+        },
+        {
+          "id": "dm-q-140-c",
+          "text": "Outlook=ʼSunnyʼ"
+        },
+        {
+          "id": "dm-q-140-d",
+          "text": "Humidity=ʼNormal"
+        }
+      ],
+      "correctAnswerId": "dm-q-140-a",
+      "image": "img-data-mining/cau_140_1.jpg"
+    },
+    {
+      "id": "dm-q-141",
+      "stt": 141,
+      "nhan": "Câu 141",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼNoʼ ta tìm được bao nhiêu luật:",
+      "answers": [
+        {
+          "id": "dm-q-141-a",
+          "text": "2 luật"
+        },
+        {
+          "id": "dm-q-141-b",
+          "text": "3 luật"
+        },
+        {
+          "id": "dm-q-141-c",
+          "text": "1 luật"
+        },
+        {
+          "id": "dm-q-141-d",
+          "text": "4 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-141-a",
+      "image": "img-data-mining/cau_141_1.jpg"
+    },
+    {
+      "id": "dm-q-142",
+      "stt": 142,
+      "nhan": "Câu 142",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼNoʼ ta tìm được các luật sau:",
+      "answers": [
+        {
+          "id": "dm-q-142-a",
+          "text": "If Humidity=ʼHighʼ Then Play Ball = ‘Noʼ và If Outlook = ‘Rainʼ Then Play Ball = ‘Noʼ If Humidity=ʼHighʼ Then Play Ball = ‘Noʼ"
+        },
+        {
+          "id": "dm-q-142-b",
+          "text": "If Humidity=ʼNormalʼ Then Play Ball = ‘Noʼvà"
+        },
+        {
+          "id": "dm-q-142-c",
+          "text": "If Outlook = ‘Rainʼ Then Play Ball = ‘Noʼ"
+        },
+        {
+          "id": "dm-q-142-d",
+          "text": "If Outlook=ʼSunnyʼ Then Play Ball = ‘Noʼvà If Wind = ‘Strongʼ Then Play Ball = ‘Noʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-142-a",
+      "image": "img-data-mining/cau_142_1.jpg"
+    },
+    {
+      "id": "dm-q-143",
+      "stt": 143,
+      "nhan": "Câu 143",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼYesʼ ta tìm được các luật sau:",
+      "answers": [
+        {
+          "id": "dm-q-143-a",
+          "text": "If Outlook=ʼOvercastʼ Then Play Ball = ‘Noʼ và If Outlook = ‘Sunnyʼ and Temperature =ʼColdʼ Then Play Ball = ‘Yesʼ"
+        },
+        {
+          "id": "dm-q-143-b",
+          "text": "If Humidity=ʼNormalʼ Then Play Ball = ‘Yesʼ"
+        },
+        {
+          "id": "dm-q-143-c",
+          "text": "If Humidity=ʼWeakʼ Then Play Ball = ‘Yesʼvà If Outlook = ‘Overcastʼ Then Play Ball = ‘Yesʼ"
+        },
+        {
+          "id": "dm-q-143-d",
+          "text": "If Outlook=ʼSunnyʼ Then Play Ball = ‘Yesʼvà If Wind = ‘Strongʼ Then Play Ball = ‘Yesʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-143-a",
+      "image": "img-data-mining/cau_143_1.jpg"
+    },
+    {
+      "id": "dm-q-144",
+      "stt": 144,
+      "nhan": "Câu 144",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼYesʼ ta tìm được mấy luật:",
+      "answers": [
+        {
+          "id": "dm-q-144-a",
+          "text": "2 luật"
+        },
+        {
+          "id": "dm-q-144-b",
+          "text": "3 luật"
+        },
+        {
+          "id": "dm-q-144-c",
+          "text": "1 luật"
+        },
+        {
+          "id": "dm-q-144-d",
+          "text": "0 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-144-a",
+      "image": "img-data-mining/cau_144_1.jpg"
+    },
+    {
+      "id": "dm-q-145",
+      "stt": 145,
+      "nhan": "Câu 145",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Tập ví dụ học trên sinh ra ít nhất mấy luật",
+      "answers": [
+        {
+          "id": "dm-q-145-a",
+          "text": "4 luật"
+        },
+        {
+          "id": "dm-q-145-b",
+          "text": "3 luật"
+        },
+        {
+          "id": "dm-q-145-c",
+          "text": "2 luật"
+        },
+        {
+          "id": "dm-q-145-d",
+          "text": "6 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-145-a",
+      "image": "img-data-mining/cau_145_1.jpg"
+    },
+    {
+      "id": "dm-q-146",
+      "stt": 146,
+      "nhan": "Câu 146",
+      "question": "Cho tập ví dụ học như bảng. Sử dụng thuật toán ILA. Với bảng Play Ball=ʼYesʼ, xét tổ hợp 1 thuộc tính. Tổ hợp thuộc tính nào là tổ hợp lớn nhất:",
+      "answers": [
+        {
+          "id": "dm-q-146-a",
+          "text": "Outlook=ʼOvercastʼ"
+        },
+        {
+          "id": "dm-q-146-b",
+          "text": "Wind=ʼWeakʼ"
+        },
+        {
+          "id": "dm-q-146-c",
+          "text": "Outlook=ʼSunnyʼ"
+        },
+        {
+          "id": "dm-q-146-d",
+          "text": "Humidity=ʼNormal"
+        }
+      ],
+      "correctAnswerId": "dm-q-146-a",
+      "image": "img-data-mining/cau_146_1.jpg"
+    },
+    {
+      "id": "dm-q-147",
+      "stt": 147,
+      "nhan": "Câu 147",
+      "question": "Độ đo ‘gần gũiʼ là gì ?",
+      "answers": [
+        {
+          "id": "dm-q-147-a",
+          "text": "Đây là một độ đo chỉ ra mức độ tương tự hay không tương tự giữa hai vector đặc trưng"
+        },
+        {
+          "id": "dm-q-147-b",
+          "text": "Độ đo giữa 2 phần tử bất kỳ"
+        },
+        {
+          "id": "dm-q-147-c",
+          "text": "Khoảng cách giữa 2 phần tử trong không gian"
+        },
+        {
+          "id": "dm-q-147-d",
+          "text": "Độ đo sử dụng trong Data Mining để phân cụm dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-147-a"
+    },
+    {
+      "id": "dm-q-148",
+      "stt": 148,
+      "nhan": "Câu 148",
+      "question": "Độ đo ‘gần gũiʼ gồm có:",
+      "answers": [
+        {
+          "id": "dm-q-148-a",
+          "text": "Độ đo tương tự và độ đo không tương tự"
+        },
+        {
+          "id": "dm-q-148-b",
+          "text": "Độ đo khoảng cách và độ đo tình cảm"
+        },
+        {
+          "id": "dm-q-148-c",
+          "text": "Độ đo Ơclit và độ đo phi Ơclit"
+        },
+        {
+          "id": "dm-q-148-d",
+          "text": "Độ đo tương tự và độ đo khoảng cách trong không gian 2 chiều"
+        }
+      ],
+      "correctAnswerId": "dm-q-148-a"
+    },
+    {
+      "id": "dm-q-149",
+      "stt": 149,
+      "nhan": "Câu 149",
+      "question": "Độ đo khoảng cách trong không gian Ơclit là độ đo:",
+      "answers": [
+        {
+          "id": "dm-q-149-a",
+          "text": "Độ đo không tương tự"
+        },
+        {
+          "id": "dm-q-149-b",
+          "text": "Độ đo tương tự"
+        },
+        {
+          "id": "dm-q-149-c",
+          "text": "Độ đo giữa 2 đối tượng cùng loại"
+        },
+        {
+          "id": "dm-q-149-d",
+          "text": "Độ đo giữa 2 đối tượng khác loại"
+        }
+      ],
+      "correctAnswerId": "dm-q-149-a"
+    },
+    {
+      "id": "dm-q-150",
+      "stt": 150,
+      "nhan": "Câu 150",
+      "question": "Cho 2 điểm trong mặt phẳng toạ độ Oxy, cho 2 điểm A(x1, y1), B(x2, y2). Khoảng cách Ơclit giữa 2 điểm này là:",
+      "answers": [
+        {
+          "id": "dm-q-150-a",
+          "text": "d=sqr(sqrt(x1-x2)+sqrt(y1-y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn."
+        },
+        {
+          "id": "dm-q-150-b",
+          "text": "d=sqr(sqrt(x1+x2)+sqrt(y1+y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn."
+        },
+        {
+          "id": "dm-q-150-c",
+          "text": "d=x1x2+y1y2"
+        },
+        {
+          "id": "dm-q-150-d",
+          "text": "Công thức khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-150-a"
+    },
+    {
+      "id": "dm-q-151",
+      "stt": 151,
+      "nhan": "Câu 151",
+      "question": "Cho hai điểm A(0,1), B(4, 4). Sử dụng độ đo khoảng cách Ơclit thì khoảng cách giữa 2 điểm là",
+      "answers": [
+        {
+          "id": "dm-q-151-a",
+          "text": "d(A,B)=5"
+        },
+        {
+          "id": "dm-q-151-b",
+          "text": "d(A,B)=3"
+        },
+        {
+          "id": "dm-q-151-c",
+          "text": "d(A,B)=4"
+        },
+        {
+          "id": "dm-q-151-d",
+          "text": "d(A,B)=1"
+        }
+      ],
+      "correctAnswerId": "dm-q-151-a"
+    },
+    {
+      "id": "dm-q-152",
+      "stt": 152,
+      "nhan": "Câu 152",
+      "question": "Cho tập C={x1, x2,. ..xk} gồm k phần tử, mỗi phần tử là một vector trong không gian N chiều. Vector trung bình mC của tập C là một vector trong không gian N chiều được định nghĩa là:",
+      "answers": [
+        {
+          "id": "dm-q-152-a",
+          "text": "mC= (x1+x2+...+xk)/k"
+        },
+        {
+          "id": "dm-q-152-b",
+          "text": "mC= (x1+x2+...+xk)"
+        },
+        {
+          "id": "dm-q-152-c",
+          "text": "mC= (x1+x2+...+xk)/N"
+        },
+        {
+          "id": "dm-q-152-d",
+          "text": "mC= (x1+x2+...+xk)/k*N"
+        }
+      ],
+      "correctAnswerId": "dm-q-152-a"
+    },
+    {
+      "id": "dm-q-153",
+      "stt": 153,
+      "nhan": "Câu 153",
+      "question": "Trong thuật toán phân cụm k-mean, sau khi chọn được k điểm làm tâm, phần tử x sẽ được gán vào cụm C sao cho:",
+      "answers": [
+        {
+          "id": "dm-q-153-a",
+          "text": "Khoảng cách từ x đến tâm cụm C là nhỏ nhất"
+        },
+        {
+          "id": "dm-q-153-b",
+          "text": "Khoảng cách từ x đến tâm cụm C là lớn nhất"
+        },
+        {
+          "id": "dm-q-153-c",
+          "text": "Khoảng cách từ x đến tâm cụm C bằng 0"
+        },
+        {
+          "id": "dm-q-153-d",
+          "text": "Khoảng cách từ x đến tâm cụm C bằng k"
+        }
+      ],
+      "correctAnswerId": "dm-q-153-a"
+    },
+    {
+      "id": "dm-q-154",
+      "stt": 154,
+      "nhan": "Câu 154",
+      "question": "Trong thuật toán k-mean, sau khi gán các đối tượng vào k cụm cần phải:",
+      "answers": [
+        {
+          "id": "dm-q-154-a",
+          "text": "Tính lại tâm của các cụm"
+        },
+        {
+          "id": "dm-q-154-b",
+          "text": "Tính khoảng cách giữa các phần tử trong cụm"
+        },
+        {
+          "id": "dm-q-154-c",
+          "text": "Tìm một số phần tử đại diện của cụm"
+        },
+        {
+          "id": "dm-q-154-d",
+          "text": "Trộn các cụm lại với nhau để số cụm sinh ra là ít nhất"
+        }
+      ],
+      "correctAnswerId": "dm-q-154-a"
+    },
+    {
+      "id": "dm-q-155",
+      "stt": 155,
+      "nhan": "Câu 155",
+      "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4). Sử dụng thuật toán phân cụm k-mean để chia 4 điểm vào 2 cụm. Kết quả phân cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-155-a",
+          "text": "C1={A, B} ; C2={C, D}"
+        },
+        {
+          "id": "dm-q-155-b",
+          "text": "C1={A, C} ; C2={B, D}"
+        },
+        {
+          "id": "dm-q-155-c",
+          "text": "C1={A, B, C} ; C2={D}"
+        },
+        {
+          "id": "dm-q-155-d",
+          "text": "C1={A, B, D} ; C2={C}"
+        }
+      ],
+      "correctAnswerId": "dm-q-155-a"
+    },
+    {
+      "id": "dm-q-156",
+      "stt": 156,
+      "nhan": "Câu 156",
+      "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4), E( 1, 0). Sử dụng thuật toán phân cụm kmean để chia 5 điểm vào 2 cụm. Kết quả phân cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-156-a",
+          "text": "C1={A, B, E} ; C2={C, D}"
+        },
+        {
+          "id": "dm-q-156-b",
+          "text": "C1={A, C, E} ; C2={B, D}"
+        },
+        {
+          "id": "dm-q-156-c",
+          "text": "C1={A, B, C} ; C2={D, E}"
+        },
+        {
+          "id": "dm-q-156-d",
+          "text": "C1={A, B, D} ; C2={C, E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-156-a"
+    },
+    {
+      "id": "dm-q-157",
+      "stt": 157,
+      "nhan": "Câu 157",
+      "question": "Cho cụm C gồm các điểm A(1, 1), B(2, 1), C(3,1). Giả sử đại diện của cụm là một điểm (vector trung bình). Vetor trung bình của cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-157-a",
+          "text": "mC = (2 ; 1)"
+        },
+        {
+          "id": "dm-q-157-b",
+          "text": "mC = (2 ; 0)"
+        },
+        {
+          "id": "dm-q-157-c",
+          "text": "mC = (2.5 ; 1.5)"
+        },
+        {
+          "id": "dm-q-157-d",
+          "text": "mC = (0 ; 0)"
+        }
+      ],
+      "correctAnswerId": "dm-q-157-a"
+    },
+    {
+      "id": "dm-q-158",
+      "stt": 158,
+      "nhan": "Câu 158",
+      "question": "Cho cụm C gồm các điểm A(1, 1), B(2, 4), C(6,1). Giả sử tâm của cụm là vector trung bình. Tâm của cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-158-a",
+          "text": "mC = (3 ; 2)"
+        },
+        {
+          "id": "dm-q-158-b",
+          "text": "mC = (2 ; 3)"
+        },
+        {
+          "id": "dm-q-158-c",
+          "text": "mC = (2.5 ; 1.5)"
+        },
+        {
+          "id": "dm-q-158-d",
+          "text": "mC = (6 ; 1)"
+        }
+      ],
+      "correctAnswerId": "dm-q-158-a"
+    },
+    {
+      "id": "dm-q-159",
+      "stt": 159,
+      "nhan": "Câu 159",
+      "question": "k-Mean phù hợp với các cụm có hình dạng nào sau đây:",
+      "answers": [
+        {
+          "id": "dm-q-159-a",
+          "text": "Dạng hình cầu"
+        },
+        {
+          "id": "dm-q-159-b",
+          "text": "Cụm dài và mảnh"
+        },
+        {
+          "id": "dm-q-159-c",
+          "text": "Các cụm có các điểm phân bố ngẫu nhiên"
+        },
+        {
+          "id": "dm-q-159-d",
+          "text": "Hình dạng bất kỳ"
+        }
+      ],
+      "correctAnswerId": "dm-q-159-a"
+    },
+    {
+      "id": "dm-q-160",
+      "stt": 160,
+      "nhan": "Câu 160",
+      "question": "Phát biểu nào sau đây không là nhược điểm của thuật toán K-mean",
+      "answers": [
+        {
+          "id": "dm-q-160-a",
+          "text": "Thuật toán khó cài đặt"
+        },
+        {
+          "id": "dm-q-160-b",
+          "text": "Không đảm bảo đạt được tối ưu toàn cục"
+        },
+        {
+          "id": "dm-q-160-c",
+          "text": "Khó phát hiện các loại cụm có hình dạng phức tạp và nhất là các dạng cụm không lồi"
+        },
+        {
+          "id": "dm-q-160-d",
+          "text": "Cần phải xác định trước số cụm k"
+        }
+      ],
+      "correctAnswerId": "dm-q-160-a"
+    },
+    {
+      "id": "dm-q-161",
+      "stt": 161,
+      "nhan": "Câu 161",
+      "question": "Thuật toán phân cụm k-mean dừng khi:",
+      "answers": [
+        {
+          "id": "dm-q-161-a",
+          "text": "Không thể gán (hoặc gán lại) từng điểm vào cụm khác"
+        },
+        {
+          "id": "dm-q-161-b",
+          "text": "Số cụm sinh ra là k"
+        },
+        {
+          "id": "dm-q-161-c",
+          "text": "Tùy theo yêu cầu của người dùng"
+        },
+        {
+          "id": "dm-q-161-d",
+          "text": "Khi tất cả các phần tử đã được gán vào k cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-161-a"
+    },
+    {
+      "id": "dm-q-162",
+      "stt": 162,
+      "nhan": "Câu 162",
+      "question": "Hãy chọn phát biểu sai trong các phát biểu sau đây về thuật toán phân cụm k-mean:",
+      "answers": [
+        {
+          "id": "dm-q-162-a",
+          "text": "Phụ thuộc vào thứ tự các phần tử đưa vào phân cụm"
+        },
+        {
+          "id": "dm-q-162-b",
+          "text": "Cần phải xác định trước số cụm cần sinh ra k-mean phù hợp với các cụm có dạng hình cầu"
+        },
+        {
+          "id": "dm-q-162-c",
+          "text": "Vector được chọn làm tâm của mỗi cụm là vector trung bình của cụm đó"
+        }
+      ],
+      "correctAnswerId": "dm-q-162-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-163",
+      "stt": 163,
+      "nhan": "Câu 163",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa cụm C và x3 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-163-a",
+          "text": "bằng 2"
+        },
+        {
+          "id": "dm-q-163-b",
+          "text": "bằng 3"
+        },
+        {
+          "id": "dm-q-163-c",
+          "text": "bằng 0"
+        },
+        {
+          "id": "dm-q-163-d",
+          "text": "bằng 9"
+        }
+      ],
+      "correctAnswerId": "dm-q-163-a",
+      "image": "img-data-mining/cau_163_1.jpg"
+    },
+    {
+      "id": "dm-q-164",
+      "stt": 164,
+      "nhan": "Câu 164",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa x3 và x4 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-164-a",
+          "text": "bằng 3"
+        },
+        {
+          "id": "dm-q-164-b",
+          "text": "bằng 2"
+        },
+        {
+          "id": "dm-q-164-c",
+          "text": "bằng 0"
+        },
+        {
+          "id": "dm-q-164-d",
+          "text": "bằng 9"
+        }
+      ],
+      "correctAnswerId": "dm-q-164-a",
+      "image": "img-data-mining/cau_164_1.jpg"
+    },
+    {
+      "id": "dm-q-165",
+      "stt": 165,
+      "nhan": "Câu 165",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa cụm C và x3 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-165-a",
+          "text": "bằng 9"
+        },
+        {
+          "id": "dm-q-165-b",
+          "text": "bằng 3"
+        },
+        {
+          "id": "dm-q-165-c",
+          "text": "bằng 1"
+        },
+        {
+          "id": "dm-q-165-d",
+          "text": "bằng 2"
+        }
+      ],
+      "correctAnswerId": "dm-q-165-a",
+      "image": "img-data-mining/cau_165_1.jpg"
+    },
+    {
+      "id": "dm-q-166",
+      "stt": 166,
+      "nhan": "Câu 166",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 3.5, các cụm sinh ra là:",
+      "answers": [
+        {
+          "id": "dm-q-166-a",
+          "text": "C1={x1, x2, x3, x4} ; C2={x5}"
+        },
+        {
+          "id": "dm-q-166-b",
+          "text": "C1={x1, x2, x3} ; C2={x4, x5}"
+        },
+        {
+          "id": "dm-q-166-c",
+          "text": "C1={x1, x2} ; C2={x3, x4, x5}"
+        },
+        {
+          "id": "dm-q-166-d",
+          "text": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}"
+        }
+      ],
+      "correctAnswerId": "dm-q-166-a",
+      "image": "img-data-mining/cau_166_1.jpg"
+    },
+    {
+      "id": "dm-q-167",
+      "stt": 167,
+      "nhan": "Câu 167",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 2.5, các cụm sinh ra là",
+      "answers": [
+        {
+          "id": "dm-q-167-a",
+          "text": "C1={x1, x2, x3} ; C2={x4} ; C3={x5}"
+        },
+        {
+          "id": "dm-q-167-b",
+          "text": "C1={x1, x2, x3} ; C2={x4, x5}"
+        },
+        {
+          "id": "dm-q-167-c",
+          "text": "C1={x1, x2} ; C2={x3, x4, x5}"
+        },
+        {
+          "id": "dm-q-167-d",
+          "text": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}"
+        }
+      ],
+      "correctAnswerId": "dm-q-167-a",
+      "image": "img-data-mining/cau_167_1.jpg"
+    },
+    {
+      "id": "dm-q-168",
+      "stt": 168,
+      "nhan": "Câu 168",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 1.5, các cụm sinh ra là",
+      "answers": [
+        {
+          "id": "dm-q-168-a",
+          "text": "C1={x1, x2} C2={x3} ; C3={x4} ; C4={x5}"
+        },
+        {
+          "id": "dm-q-168-b",
+          "text": "C1={x1, x2} ; C2={x4, x5} ; C3={x3}"
+        },
+        {
+          "id": "dm-q-168-c",
+          "text": "C1={x1, x2} ; C2={x3, x4} ; C4={ x5}"
+        },
+        {
+          "id": "dm-q-168-d",
+          "text": "C1={x1} ; C2={x2} ; C3={x4, x5} ; C4={x3}"
+        }
+      ],
+      "correctAnswerId": "dm-q-168-a",
+      "image": "img-data-mining/cau_168_1.jpg"
+    },
+    {
+      "id": "dm-q-169",
+      "stt": 169,
+      "nhan": "Câu 169",
+      "question": "Cho sơ đồ ngưỡng không tương tự như hình vẽ. Cắt sơ đồ tại ngưỡng bằng 5, các cụm sinh ra là",
+      "answers": [
+        {
+          "id": "dm-q-169-a",
+          "text": "C1={x1, x2, x3, x4, x5}"
+        },
+        {
+          "id": "dm-q-169-b",
+          "text": "C1={x1, x2} ; C2={x3, x4, x5}"
+        },
+        {
+          "id": "dm-q-169-c",
+          "text": "C1={x1, x2} ; C2={x3, x4} ; C4={ x5}"
+        },
+        {
+          "id": "dm-q-169-d",
+          "text": "C1={x1} ; C2={x2} ; C3={x4}; C4={x4} ; C5={x5}"
+        }
+      ],
+      "correctAnswerId": "dm-q-169-a",
+      "image": "img-data-mining/cau_169_1.jpg"
+    },
+    {
+      "id": "dm-q-170",
+      "stt": 170,
+      "nhan": "Câu 170",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đầy đủ (Complete Linkage), sau khi gom x1 và x2 thành cụm C={x1, x2} thì khoảng cách giữa x3 và x4 bằng bao nhiêu:",
+      "answers": [
+        {
+          "id": "dm-q-170-a",
+          "text": "bằng 3"
+        },
+        {
+          "id": "dm-q-170-b",
+          "text": "bằng 2"
+        },
+        {
+          "id": "dm-q-170-c",
+          "text": "bằng 1"
+        },
+        {
+          "id": "dm-q-170-d",
+          "text": "bằng 9"
+        }
+      ],
+      "correctAnswerId": "dm-q-170-a",
+      "image": "img-data-mining/cau_170_1.jpg"
+    },
+    {
+      "id": "dm-q-171",
+      "stt": 171,
+      "nhan": "Câu 171",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình. Sử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2, vào cụm C1, ma trận không tương tự P1 sinh ra là ma trận cấp mấy:",
+      "answers": [
+        {
+          "id": "dm-q-171-a",
+          "text": "cấp 4"
+        },
+        {
+          "id": "dm-q-171-b",
+          "text": "cấp 5"
+        },
+        {
+          "id": "dm-q-171-c",
+          "text": "cấp 1"
+        },
+        {
+          "id": "dm-q-171-d",
+          "text": "cấp 3"
+        }
+      ],
+      "correctAnswerId": "dm-q-171-a",
+      "image": "img-data-mining/cau_171_1.jpg"
+    },
+    {
+      "id": "dm-q-172",
+      "stt": 172,
+      "nhan": "Câu 172",
+      "question": "Kết quả của quá trình phân cụm phân cấp là:",
+      "answers": [
+        {
+          "id": "dm-q-172-a",
+          "text": "Một sơ đồ ngưỡng tương tự (hoặc không tương tự)."
+        },
+        {
+          "id": "dm-q-172-b",
+          "text": "Một danh sách các cụm"
+        },
+        {
+          "id": "dm-q-172-c",
+          "text": "Một cây nhị phân biểu diễn quá trình gom cụm k cụm được sinh ra, với k cho trước"
+        }
+      ],
+      "correctAnswerId": "dm-q-172-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-173",
+      "stt": 173,
+      "nhan": "Câu 173",
+      "question": "Chọn phát biểu sai trong các phát biểu sau:",
+      "answers": [
+        {
+          "id": "dm-q-173-a",
+          "text": "Thuật toán phân cụm phân cấp phụ thuộc vào trình tự đưa các phần tử vào phân cụm"
+        },
+        {
+          "id": "dm-q-173-b",
+          "text": "Cắt sơ đồ ngưỡng tương tự hoặc không tương tự tại một ngưỡng nào đó, ta sẽ được danh sách các cụm"
+        },
+        {
+          "id": "dm-q-173-c",
+          "text": "Single Linkage, Complete Linkage là 2 trường hợp đặc biệt của thuật toán phân cấp"
+        },
+        {
+          "id": "dm-q-173-d",
+          "text": "Kết quả phân cụm phụ thuộc vào việc chọn đặc trưng, chọn độ đo gần gũi, chọn đại diện của cụm và chọn thuật toán phân cụm"
+        }
+      ],
+      "correctAnswerId": "dm-q-173-a"
+    },
+    {
+      "id": "dm-q-174",
+      "stt": 174,
+      "nhan": "Câu 174",
+      "question": "Thuật toán Apriori : Ghép 2 tập mục có 3-tems với nhau để được tập mục có 4-item. Các tập mục nào có thể ghép được với nhau :",
+      "answers": [
+        {
+          "id": "dm-q-174-a",
+          "text": "L1={abc}, L2={abd}"
+        },
+        {
+          "id": "dm-q-174-b",
+          "text": "L1={abc}, L2={aed}"
+        },
+        {
+          "id": "dm-q-174-c",
+          "text": "L1={abc}, L2={ebd}"
+        },
+        {
+          "id": "dm-q-174-d",
+          "text": "L1={gbc}, L2={abd}"
+        }
+      ],
+      "correctAnswerId": "dm-q-174-a"
+    },
+    {
+      "id": "dm-q-175",
+      "stt": 175,
+      "nhan": "Câu 175",
+      "question": "Thuật toán Apriori : Ghép 2 tập mục có 4-tems với nhau, ta sẽ được tập mục có bao nhiêu item :",
+      "answers": [
+        {
+          "id": "dm-q-175-a",
+          "text": "5-items"
+        },
+        {
+          "id": "dm-q-175-b",
+          "text": "6-items"
+        },
+        {
+          "id": "dm-q-175-c",
+          "text": "7-items"
+        },
+        {
+          "id": "dm-q-175-d",
+          "text": "8-items"
+        }
+      ],
+      "correctAnswerId": "dm-q-175-a"
+    },
+    {
+      "id": "dm-q-176",
+      "stt": 176,
+      "nhan": "Câu 176",
+      "question": "Thuật toán Apriori : Cho 2 tập mục L1={abcd}, L2={abck}. Ghép L1 và L2 với nhau thành tập mục L, ta được tập mục nào sau đây?",
+      "answers": [
+        {
+          "id": "dm-q-176-a",
+          "text": "L={abcdk}"
+        },
+        {
+          "id": "dm-q-176-b",
+          "text": "L={abc}"
+        },
+        {
+          "id": "dm-q-176-c",
+          "text": "L={dk}"
+        },
+        {
+          "id": "dm-q-176-d",
+          "text": "L={abck}"
+        }
+      ],
+      "correctAnswerId": "dm-q-176-a"
+    },
+    {
+      "id": "dm-q-177",
+      "stt": 177,
+      "nhan": "Câu 177",
+      "question": "Cho tập mục thường xuyên L={ABCDE}, giả sử tất cả các luật kết hợp sinh ra đều thỏa mãn điều kiện, hỏi có bao nhiêu luật kế hợp được sinh ra?",
+      "answers": [
+        {
+          "id": "dm-q-177-a",
+          "text": "Có 30 luật"
+        },
+        {
+          "id": "dm-q-177-b",
+          "text": "Có 20 luật"
+        },
+        {
+          "id": "dm-q-177-c",
+          "text": "Có 5 luật"
+        },
+        {
+          "id": "dm-q-177-d",
+          "text": "Có 32 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-177-a"
+    },
+    {
+      "id": "dm-q-178",
+      "stt": 178,
+      "nhan": "Câu 178",
+      "question": "FP-Tree: Có 2 đường đi từ gốc tới nút p là: abcd:2 và abce:2. Cây điều kiện FP của nút p là:",
+      "answers": [
+        {
+          "id": "dm-q-178-a",
+          "text": "{abc:4}|p"
+        },
+        {
+          "id": "dm-q-178-b",
+          "text": "{abc:2}|p"
+        },
+        {
+          "id": "dm-q-178-c",
+          "text": "{abcde:4}|p"
+        },
+        {
+          "id": "dm-q-178-d",
+          "text": "{de:4}|p"
+        }
+      ],
+      "correctAnswerId": "dm-q-178-a"
+    },
+    {
+      "id": "dm-q-179",
+      "stt": 179,
+      "nhan": "Câu 179",
+      "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4), E(0,0). Sử dụng thuật toán phân cụm kmean để chia 5 điểm vào 2 cụm. Kết quả phân cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-179-a",
+          "text": "C1={A, B, E} ; C2={C, D}"
+        },
+        {
+          "id": "dm-q-179-b",
+          "text": "C1={A, B} ; C2={C, D}"
+        },
+        {
+          "id": "dm-q-179-c",
+          "text": "C1={A, B, E} ; C2={C, D, E}"
+        },
+        {
+          "id": "dm-q-179-d",
+          "text": "C1={A, E} ; C2={B, C, D}"
+        }
+      ],
+      "correctAnswerId": "dm-q-179-a"
+    },
+    {
+      "id": "dm-q-180",
+      "stt": 180,
+      "nhan": "Câu 180",
+      "question": "Cho các điểm A(1, 1), B(2, 1), C(4, 3), D(5, 4), E(0,0). Sử dụng thuật toán phân cụm kmean để chia 5 điểm vào 2 cụm. Cụm C1 được hình thành gồm 3 phần tử A, B, E. Vector trung bình (trọng tâm) của cụm là:",
+      "answers": [
+        {
+          "id": "dm-q-180-a",
+          "text": "mC1=(1, 2/3)"
+        },
+        {
+          "id": "dm-q-180-b",
+          "text": "mC1=(0, 2/3)"
+        },
+        {
+          "id": "dm-q-180-c",
+          "text": "mC1=(1, 3)"
+        },
+        {
+          "id": "dm-q-180-d",
+          "text": "mC1=(1, 2)"
+        }
+      ],
+      "correctAnswerId": "dm-q-180-a"
+    },
+    {
+      "id": "dm-q-181",
+      "stt": 181,
+      "nhan": "Câu 181",
+      "question": "Đường kính của cụm được định nghĩa là khoảng cách giữa 2 phần tử xa nhau nhất trong cùng 1 cụm. Cho 1 cụm gồm các phần tử C={x1, x2, x3, x4} với x1(10, 0), x2(1, 0), x3(6, 0), x4(4, 0)",
+      "answers": [
+        {
+          "id": "dm-q-181-a",
+          "text": "d=9"
+        },
+        {
+          "id": "dm-q-181-b",
+          "text": "d=8"
+        },
+        {
+          "id": "dm-q-181-c",
+          "text": "d=10"
+        },
+        {
+          "id": "dm-q-181-d",
+          "text": "d=2"
+        }
+      ],
+      "correctAnswerId": "dm-q-181-a"
+    },
+    {
+      "id": "dm-q-182",
+      "stt": 182,
+      "nhan": "Câu 182",
+      "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2 sao khoảng cách giữa x và y là lớn nhất. Cho 2 cụm C1={x1, x2}, C2= {x3, x4, x5}, với x1(0, 0), x2(1, 0), x3(6, 0), x4(4, 0), x5(3,0), khoảng cách giữa 2 cụm này là:",
+      "answers": [
+        {
+          "id": "dm-q-182-a",
+          "text": "d=6"
+        },
+        {
+          "id": "dm-q-182-b",
+          "text": "d=4"
+        },
+        {
+          "id": "dm-q-182-c",
+          "text": "d=2"
+        },
+        {
+          "id": "dm-q-182-d",
+          "text": "d=1"
+        }
+      ],
+      "correctAnswerId": "dm-q-182-a"
+    },
+    {
+      "id": "dm-q-183",
+      "stt": 183,
+      "nhan": "Câu 183",
+      "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2 sao khoảng cách giữa x và y là bé nhất. Cho 2 cụm C1={x1, x2}, C2= {x3, x4, x5}, với x1(0, 0), x2(1, 0), x3(6, 0), x4(4, 0), x5(3,0), khoảng cách giữa 2 cụm này là:",
+      "answers": [
+        {
+          "id": "dm-q-183-a",
+          "text": "d=2"
+        },
+        {
+          "id": "dm-q-183-b",
+          "text": "d=4"
+        },
+        {
+          "id": "dm-q-183-c",
+          "text": "d=6"
+        },
+        {
+          "id": "dm-q-183-d",
+          "text": "d=1"
+        }
+      ],
+      "correctAnswerId": "dm-q-183-a"
+    },
+    {
+      "id": "dm-q-184",
+      "stt": 184,
+      "nhan": "Câu 184",
+      "question": "Khoảng cách giữa 2 cụm C1, C2 được định nghĩa là giá trị trung bình của mọi khoảng cách giữa 2 phần tử x thuộc C1 và y thuộc C2. Cho 2 cụm C1={x1, x2}, C2={x3, x4}, với x1(0, 0), x2(1, 0), x3(6, 0), x4(4, 0), khoảng cách giữa 2 cụm này là:",
+      "answers": [
+        {
+          "id": "dm-q-184-a",
+          "text": "d=4.5"
+        },
+        {
+          "id": "dm-q-184-b",
+          "text": "d=4.0"
+        },
+        {
+          "id": "dm-q-184-c",
+          "text": "d=6.0"
+        },
+        {
+          "id": "dm-q-184-d",
+          "text": "d=1.5"
+        }
+      ],
+      "correctAnswerId": "dm-q-184-a"
+    },
+    {
+      "id": "dm-q-185",
+      "stt": 185,
+      "nhan": "Câu 185",
+      "question": "Cho tập dữ liệu gồm m phần tử, mỗi phần tử là một vector trong không gian n chiều, cần phân tập này thành k cụm theo thuật toán k-mean. Điều kiện nào sau đây phải thỏa mãn trong mối quan hệ giữa m, n và k",
+      "answers": [
+        {
+          "id": "dm-q-185-a",
+          "text": "m>=k"
+        },
+        {
+          "id": "dm-q-185-b",
+          "text": "m<k"
+        },
+        {
+          "id": "dm-q-185-c",
+          "text": "m=k+n"
+        },
+        {
+          "id": "dm-q-185-d",
+          "text": "k>m+n"
+        }
+      ],
+      "correctAnswerId": "dm-q-185-a"
+    },
+    {
+      "id": "dm-q-186",
+      "stt": 186,
+      "nhan": "Câu 186",
+      "question": "Trong thuật toán liên kết đơn sử dụng ma trận, cho ma trận không tương tự P0 cấp 5 x 5. Khi 2 cụm được trộn với nhau thành 1 cụm thì ma trận P1 có cấp là bao nhiêu?",
+      "answers": [
+        {
+          "id": "dm-q-186-a",
+          "text": "Cấp 4 x 4"
+        },
+        {
+          "id": "dm-q-186-b",
+          "text": "Cấp 3 x 3"
+        },
+        {
+          "id": "dm-q-186-c",
+          "text": "Cấp 5 x 5"
+        },
+        {
+          "id": "dm-q-186-d",
+          "text": "Cấp 2 x 2"
+        }
+      ],
+      "correctAnswerId": "dm-q-186-a"
+    },
+    {
+      "id": "dm-q-187",
+      "stt": 187,
+      "nhan": "Câu 187",
+      "question": "Trong thuật toán liên kết đơn sử dụng ma trận, ở một bước nào đó tập dữ liệu đang phân thành 4 cụm, vậy cần xây dựng ma trận không tương tự cấp mấy?",
+      "answers": [
+        {
+          "id": "dm-q-187-a",
+          "text": "Cấp 4 x 4"
+        },
+        {
+          "id": "dm-q-187-b",
+          "text": "Cấp 3 x 3"
+        },
+        {
+          "id": "dm-q-187-c",
+          "text": "Cấp 5 x 5"
+        },
+        {
+          "id": "dm-q-187-d",
+          "text": "Cấp 2 x 2"
+        }
+      ],
+      "correctAnswerId": "dm-q-187-a"
+    },
+    {
+      "id": "dm-q-188",
+      "stt": 188,
+      "nhan": "Câu 188",
+      "question": "Hoveland và Hind giới thiệu thuật toán CLS lần đầu tiên vào năm bao nhiêu?",
+      "answers": [
+        {
+          "id": "dm-q-188-a",
+          "text": "Năm 50 của thế kỷ XX"
+        },
+        {
+          "id": "dm-q-188-b",
+          "text": "Năm 40 của thế kỷ XX"
+        },
+        {
+          "id": "dm-q-188-c",
+          "text": "Năm 60 của thế kỷ XX"
+        },
+        {
+          "id": "dm-q-188-d",
+          "text": "Năm 70 của thế kỷ XX"
+        }
+      ],
+      "correctAnswerId": "dm-q-188-a"
+    },
+    {
+      "id": "dm-q-189",
+      "stt": 189,
+      "nhan": "Câu 189",
+      "question": "Kết quả của thuật toán CLS là đưa ra cây quyết định dựa trên:",
+      "answers": [
+        {
+          "id": "dm-q-189-a",
+          "text": "Các mẫu mô tả quyết định"
+        },
+        {
+          "id": "dm-q-189-b",
+          "text": "Các ngày để quan tâm"
+        },
+        {
+          "id": "dm-q-189-c",
+          "text": "Các con số tính toán"
+        },
+        {
+          "id": "dm-q-189-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "dm-q-189-a"
+    },
+    {
+      "id": "dm-q-190",
+      "stt": 190,
+      "nhan": "Câu 190",
+      "question": "Thuật toán ID3 được cung cấp vào thời gian nào của thế kỷ XX ?",
+      "answers": [
+        {
+          "id": "dm-q-190-a",
+          "text": "Thập niên 70"
+        },
+        {
+          "id": "dm-q-190-b",
+          "text": "Thập niên 50"
+        },
+        {
+          "id": "dm-q-190-c",
+          "text": "Thập niên 60"
+        },
+        {
+          "id": "dm-q-190-d",
+          "text": "Thập niên 90"
+        }
+      ],
+      "correctAnswerId": "dm-q-190-a"
+    },
+    {
+      "id": "dm-q-191",
+      "stt": 191,
+      "nhan": "Câu 191",
+      "question": "Công thức để tính Information Gain của tập dữ liệu S và thuộc tính A là :",
+      "answers": [
+        {
+          "id": "dm-q-191-a",
+          "text": "Gain(S, A)=Entropy(S)-Entropy(A)"
+        },
+        {
+          "id": "dm-q-191-b",
+          "text": "Gain(S, A)=Info(A)+Entropy(A)"
+        },
+        {
+          "id": "dm-q-191-c",
+          "text": "Gain(S, A)=Entropy(A)-Info(A)"
+        },
+        {
+          "id": "dm-q-191-d",
+          "text": "Gain(S, A)=Entropy(A)-Entropy(S)"
+        }
+      ],
+      "correctAnswerId": "dm-q-191-a"
+    },
+    {
+      "id": "dm-q-192",
+      "stt": 192,
+      "nhan": "Câu 192",
+      "question": "Missing Data là gì ?",
+      "answers": [
+        {
+          "id": "dm-q-192-a",
+          "text": "Là tập dữ liệu bị thiếu"
+        },
+        {
+          "id": "dm-q-192-b",
+          "text": "Là tập các dữ liệu sử dụng để phân cụm"
+        },
+        {
+          "id": "dm-q-192-c",
+          "text": "Là tập dữ liệu bị nhiễu"
+        },
+        {
+          "id": "dm-q-192-d",
+          "text": "Là tập các dữ liệu chứa các thông tin hữu ích"
+        }
+      ],
+      "correctAnswerId": "dm-q-192-a"
+    },
+    {
+      "id": "dm-q-193",
+      "stt": 193,
+      "nhan": "Câu 193",
+      "question": "Noisy Data là gì",
+      "answers": [
+        {
+          "id": "dm-q-193-a",
+          "text": "Là tập dữ liệu bị nhiễu"
+        },
+        {
+          "id": "dm-q-193-b",
+          "text": "Là tập dữ liệu bị thiếu"
+        },
+        {
+          "id": "dm-q-193-c",
+          "text": "Là tập các dữ liệu chứa các thông tin dư thừa"
+        },
+        {
+          "id": "dm-q-193-d",
+          "text": "Là tập các dữ liệu không bị nhiễu"
+        }
+      ],
+      "correctAnswerId": "dm-q-193-a"
+    },
+    {
+      "id": "dm-q-194",
+      "stt": 194,
+      "nhan": "Câu 194",
+      "question": "Với công thức tính Gain thông thường không phù hợp với tình huống nào ?",
+      "answers": [
+        {
+          "id": "dm-q-194-a",
+          "text": "Với các thuộc tính có rất nhiều giá trị"
+        },
+        {
+          "id": "dm-q-194-b",
+          "text": "Không phụ hợp với ba thuộc tính"
+        },
+        {
+          "id": "dm-q-194-c",
+          "text": "Không phù hợp với tập chỉ có duy nhất một mẫu"
+        },
+        {
+          "id": "dm-q-194-d",
+          "text": "Mọi trường hợp đều phù hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-194-a"
+    },
+    {
+      "id": "dm-q-195",
+      "stt": 195,
+      "nhan": "Câu 195",
+      "question": "Tập dữ liệu S gồm các thuộc tính A, B, C, D. Gain(S, A)=0.3, Gain(S,B)=0.6, Gain(S,C)=0.14, Gain(S,D)=0.99. Thuộc tính nào được chọn để phân nhánh?",
+      "answers": [
+        {
+          "id": "dm-q-195-a",
+          "text": "Thuộc tính D"
+        },
+        {
+          "id": "dm-q-195-b",
+          "text": "Thuộc tính A"
+        },
+        {
+          "id": "dm-q-195-c",
+          "text": "Thuộc tính B"
+        },
+        {
+          "id": "dm-q-195-d",
+          "text": "Thuộc tính C"
+        }
+      ],
+      "correctAnswerId": "dm-q-195-a"
+    },
+    {
+      "id": "dm-q-196",
+      "stt": 196,
+      "nhan": "Câu 196",
+      "question": "Tập dữ liệu S gồm các thuộc tính A, B, C, D. Entropy(A)=0.3, Entropy(B)=0.6, Entropy(C)=0.14, Entropy(D)=0.99. Thuộc tính nào được chọn để phân nhánh?",
+      "answers": [
+        {
+          "id": "dm-q-196-a",
+          "text": "Thuộc tính C"
+        },
+        {
+          "id": "dm-q-196-b",
+          "text": "Thuộc tính A"
+        },
+        {
+          "id": "dm-q-196-c",
+          "text": "Thuộc tính B"
+        },
+        {
+          "id": "dm-q-196-d",
+          "text": "Thuộc tính D"
+        }
+      ],
+      "correctAnswerId": "dm-q-196-a"
+    },
+    {
+      "id": "dm-q-197",
+      "stt": 197,
+      "nhan": "Câu 197",
+      "question": "Tiến trình Khai phá tri thức – KDD gồm các bước như sau:",
+      "answers": [
+        {
+          "id": "dm-q-197-a",
+          "text": "Lựa chọn dữ liệu, tiền xử lí dữ liệu, chuyển dạng, khai phá dữ liệu, trình diễn dữ liệu"
+        },
+        {
+          "id": "dm-q-197-b",
+          "text": "Lựa chọn dữ liệu, chuyển dạng, khai phá dữ liệu, tiền xử lí dữ liệu, trình diễn dữ liệu"
+        },
+        {
+          "id": "dm-q-197-c",
+          "text": "Lựa chọn dữ liệu, khai phá dữ liệu, trình diễn dữ liệu tiền, xử lí dữ liệu"
+        },
+        {
+          "id": "dm-q-197-d",
+          "text": "Lựa chọn dữ liệu, khai phá dữ liệu, trình diễn dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-197-a"
+    },
+    {
+      "id": "dm-q-198",
+      "stt": 198,
+      "nhan": "Câu 198",
+      "question": "Sự bùng nổ của dữ liệu trong những năm gần đây có nhiều nguyên nhân, trong đó có những nguyên nhân sau (chọn đáp án đúng nhất):",
+      "answers": [
+        {
+          "id": "dm-q-198-a",
+          "text": "Công nghệ phần cứng phát triển mạnh, năng lực số hóa của con người ngày càng cao, bùng nổ công nghệ mạng, tác nhân tạo mới dữ liệu ngày càng nhiều..."
+        },
+        {
+          "id": "dm-q-198-b",
+          "text": "Khoa khọc kỹ thuật ngày càng tiến bộ, nguồn nhân lực ngành Công nghệ thông tin ngày càng đông, nhu cầu khai thác thông tin ngày càng nhiều..."
+        },
+        {
+          "id": "dm-q-198-c",
+          "text": "Thông tin thu thập từ việc nghiên cứu các hành tinh, thông tin chống khủng bố, thông tin quảng cáo ngày càng nhiều..."
+        },
+        {
+          "id": "dm-q-198-d",
+          "text": "Dữ liệu quảng cáo ngày càng nhiều, bùng nổ các mạng xã hội,..."
+        }
+      ],
+      "correctAnswerId": "dm-q-198-a"
+    },
+    {
+      "id": "dm-q-199",
+      "stt": 199,
+      "nhan": "Câu 199",
+      "question": "Data Integeation là:",
+      "answers": [
+        {
+          "id": "dm-q-199-a",
+          "text": "Cách kết hợp dữ liệu tìm được từ các nguồn dữ liệu khác nhau"
+        },
+        {
+          "id": "dm-q-199-b",
+          "text": "Tích hợp thông tin khách hàng phục vụ quá trình Data Mining"
+        },
+        {
+          "id": "dm-q-199-c",
+          "text": "Phân chia dữ liệu phục vụ quá trình Data Mining"
+        },
+        {
+          "id": "dm-q-199-d",
+          "text": "Là bước thực hiện sau khi đã tìm kiếm tri thức mới từ dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-199-a"
+    },
+    {
+      "id": "dm-q-200",
+      "stt": 200,
+      "nhan": "Câu 200",
+      "question": "Phát biểu nào sai về ‘Tiền xử lí dữ liệuʼ:",
+      "answers": [
+        {
+          "id": "dm-q-200-a",
+          "text": "Dữ liệu sau khi Tiền xử lí sẽ thành tri thức mới"
+        },
+        {
+          "id": "dm-q-200-b",
+          "text": "Không có dữ liệu tốt, không thể có kết quả khai phá tốt"
+        },
+        {
+          "id": "dm-q-200-c",
+          "text": "Phân lớn công việc xây dựng một kho dữ liệu là trích chọn, làm sạch và chuyển đổi dữ liệu — Bill Inmon"
+        },
+        {
+          "id": "dm-q-200-d",
+          "text": "Dữ liệu có chất lượng cao nếu như phù hợp với mục đích sử dụng trong điều hành, ra quyết định, và lập kế hoạch."
+        }
+      ],
+      "correctAnswerId": "dm-q-200-a"
+    },
+    {
+      "id": "dm-q-201",
+      "stt": 201,
+      "nhan": "Câu 201",
+      "question": "Các bài toán chính trong ‘Tiền xử lí dữ liệuʼ là:",
+      "answers": [
+        {
+          "id": "dm-q-201-a",
+          "text": "Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rút gọn dữ liệu, Rời rạc dữ liệu"
+        },
+        {
+          "id": "dm-q-201-b",
+          "text": "Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rời rạc dữ liệu"
+        },
+        {
+          "id": "dm-q-201-c",
+          "text": "Phân lớp, Tìm luật kết hợp, Gom cụm"
+        },
+        {
+          "id": "dm-q-201-d",
+          "text": "Lựa chọn đặc trưng, Tìm thuật toán để Khai phá dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-201-a"
+    },
+    {
+      "id": "dm-q-202",
+      "stt": 202,
+      "nhan": "Câu 202",
+      "question": "Xếp thùng - Binning - là phương pháp rời rạc hóa đơn giản nhất. Phương pháp này gồm có:",
+      "answers": [
+        {
+          "id": "dm-q-202-a",
+          "text": "Phân hoạch cân bằng bề rộng Equal-width và Phân hoạch cân bằng theo chiều sâu Equaldepth"
+        },
+        {
+          "id": "dm-q-202-b",
+          "text": "Xếp thùng theo chiều sâu và Xếp thùng làm trơn theo giá trị nhỏ nhất"
+        },
+        {
+          "id": "dm-q-202-c",
+          "text": "Làm trơn theo giá trị lớn nhất và làm trơn theo giá trị nhỏ nhất"
+        },
+        {
+          "id": "dm-q-202-d",
+          "text": "Làm trơn theo biên phải và làm trơn theo biên trái"
+        }
+      ],
+      "correctAnswerId": "dm-q-202-a"
+    },
+    {
+      "id": "dm-q-203",
+      "stt": 203,
+      "nhan": "Câu 203",
+      "question": "Phương pháp Xếp thùng - Binning là phương pháp:",
+      "answers": [
+        {
+          "id": "dm-q-203-a",
+          "text": "Sắp xếp dữ liệu tăng dần và chia đều vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến."
+        },
+        {
+          "id": "dm-q-203-b",
+          "text": "Chia đều dữ liệu vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến."
+        },
+        {
+          "id": "dm-q-203-c",
+          "text": "Sắp xếp dữ liệu tăng dần và chia vào các thùng, mỗi thùng có số phần tử tùy ý, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến."
+        },
+        {
+          "id": "dm-q-203-d",
+          "text": "Sắp xếp dữ liệu giảm dần và chia đều vào N thùng, loại bỏ các thùng không cần thiết"
+        }
+      ],
+      "correctAnswerId": "dm-q-203-a"
+    },
+    {
+      "id": "dm-q-204",
+      "stt": 204,
+      "nhan": "Câu 204",
+      "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 21, 24, 25, 26, 28, 29, 34. Chia tập dữ liệu trên thành 3 thùng. Kết quả chia thùng theo chiều sâu là:",
+      "answers": [
+        {
+          "id": "dm-q-204-a",
+          "text": "Bin 1: 4, 8, 9, 15; Bin 2: 21, 21, 24, 25; Bin 3: 26, 28, 29, 34"
+        },
+        {
+          "id": "dm-q-204-b",
+          "text": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26"
+        },
+        {
+          "id": "dm-q-204-c",
+          "text": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34"
+        },
+        {
+          "id": "dm-q-204-d",
+          "text": "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+        }
+      ],
+      "correctAnswerId": "dm-q-204-a"
+    },
+    {
+      "id": "dm-q-205",
+      "stt": 205,
+      "nhan": "Câu 205",
+      "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 21, 24, 25, 26, 28, 29, 34. Chia tập dữ liệu trên thành 3 thùng theo chiều sâu. Kết quả chia thùng làm trơn theo trung bình là:",
+      "answers": [
+        {
+          "id": "dm-q-205-a",
+          "text": "Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+        },
+        {
+          "id": "dm-q-205-b",
+          "text": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26"
+        },
+        {
+          "id": "dm-q-205-c",
+          "text": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34"
+        },
+        {
+          "id": "dm-q-205-d",
+          "text": "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+        }
+      ],
+      "correctAnswerId": "dm-q-205-a"
+    },
+    {
+      "id": "dm-q-206",
+      "stt": 206,
+      "nhan": "Câu 206",
+      "question": "Cho tập dữ liệu được xếp theo giá: 4, 8, 9, 15, 21, 21, 24, 25, 26, 28, 29, 34. Chia thành 3 thùng theo chiều sâu. Kết quả phương pháp chia thùng làm trơn theo biên là:",
+      "answers": [
+        {
+          "id": "dm-q-206-a",
+          "text": "Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34"
+        },
+        {
+          "id": "dm-q-206-b",
+          "text": "Bin 1: 4, 4, 4, 4; Bin 2: 21, 21, 21, 21; Bin 3: 26, 26, 26, 26"
+        },
+        {
+          "id": "dm-q-206-c",
+          "text": "Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+        },
+        {
+          "id": "dm-q-206-d",
+          "text": "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+        }
+      ],
+      "correctAnswerId": "dm-q-206-a"
+    },
+    {
+      "id": "dm-q-207",
+      "stt": 207,
+      "nhan": "Câu 207",
+      "question": "Phương pháp xếp thùng phân hoạch cân bằng theo bề rộng là:",
+      "answers": [
+        {
+          "id": "dm-q-207-a",
+          "text": "Chi miền giá trị thành N đoạn có độ dài như nhau sẽ được xếp vào cùng 1 thùng"
+        },
+        {
+          "id": "dm-q-207-b",
+          "text": "Chia miền xác định thành N đoạn ‘ʼđều nhau về số lượngʼʼ các đoạn có xấp xỉ số ví dụ mẫu."
+        },
+        {
+          "id": "dm-q-207-c",
+          "text": "Lựa chọn số phần tử ngẫu nhiên và xếp và N thùng"
+        },
+        {
+          "id": "dm-q-207-d",
+          "text": "Các phần tử có giá trị như nhau sẽ được xếp vào cùng 1 thùng"
+        }
+      ],
+      "correctAnswerId": "dm-q-207-a"
+    },
+    {
+      "id": "dm-q-208",
+      "stt": 208,
+      "nhan": "Câu 208",
+      "question": "Trong quá trình Tiền xử lí dữ liệu người ta thường dùng một số phương pháp chuẩn hóa dữ liệu sau:",
+      "answers": [
+        {
+          "id": "dm-q-208-a",
+          "text": "Min-Max, z-Score, Tỷ lệ thập phân – decimal scale"
+        },
+        {
+          "id": "dm-q-208-b",
+          "text": "2NF, 3NF, BCNF"
+        },
+        {
+          "id": "dm-q-208-c",
+          "text": "Đưa về hệ đếm thập phân, Hệ nhị phân, hệ Hecxa"
+        },
+        {
+          "id": "dm-q-208-d",
+          "text": "Chuẩn hóa về dữ liệu văn bản, hình ảnh, âm thanh"
+        }
+      ],
+      "correctAnswerId": "dm-q-208-a"
+    },
+    {
+      "id": "dm-q-209",
+      "stt": 209,
+      "nhan": "Câu 209",
+      "question": "Một số chiến lược rút gọn dữ liệu là:",
+      "answers": [
+        {
+          "id": "dm-q-209-a",
+          "text": "Tập hợp khối dữ liệu, Giảm đa chiều – loại bỏ thuộc tính không quan trọng, Nén dữ liệu, Giảm tính số hóa – dữ liệu thành mô hình, Rời rạc hóa và sinh cây khái niệm"
+        },
+        {
+          "id": "dm-q-209-b",
+          "text": "Tìm kiếm thêm thông tin có ích, xây dựng cây quyết định, phân nhóm dữ liệu"
+        },
+        {
+          "id": "dm-q-209-c",
+          "text": "Phân lớp dữ liệu, tìm đặc trưng của dữ liệu, loại bỏ nhiễu"
+        },
+        {
+          "id": "dm-q-209-d",
+          "text": "Loại bỏ phần tử ngoại lai, tìm các dữ liệu quan trọng, đưa về mô hình toán học"
+        }
+      ],
+      "correctAnswerId": "dm-q-209-a"
+    },
+    {
+      "id": "dm-q-210",
+      "stt": 210,
+      "nhan": "Câu 210",
+      "question": "Thuật toán k-mean được sử dụng để:",
+      "answers": [
+        {
+          "id": "dm-q-210-a",
+          "text": "Phân cụm tập dữ liệu thành k cụm"
+        },
+        {
+          "id": "dm-q-210-b",
+          "text": "Phân cụm tập dữ liệu thành k tâm"
+        },
+        {
+          "id": "dm-q-210-c",
+          "text": "Phân tập dữ liệu thành các cụm sao cho mỗi cụm có k phần tử"
+        },
+        {
+          "id": "dm-q-210-d",
+          "text": "Phân cụm tập dữ liệu thành các cụm."
+        }
+      ],
+      "correctAnswerId": "dm-q-210-a"
+    },
+    {
+      "id": "dm-q-211",
+      "stt": 211,
+      "nhan": "Câu 211",
+      "question": "Công thức chuẩn hóa theo phương pháp Min-Max nào đúng:",
+      "answers": [
+        {
+          "id": "dm-q-211-a",
+          "text": "Đáp án A"
+        },
+        {
+          "id": "dm-q-211-b",
+          "text": "Đáp án B"
+        },
+        {
+          "id": "dm-q-211-c",
+          "text": "Đáp án C"
+        },
+        {
+          "id": "dm-q-211-d",
+          "text": "Đáp án D"
+        }
+      ],
+      "correctAnswerId": "dm-q-211-a",
+      "image": "img-data-mining/cau_211_1.jpg"
+    },
+    {
+      "id": "dm-q-212",
+      "stt": 212,
+      "nhan": "Câu 212",
+      "question": "Công thức chuẩn hóa theo Tỷ lệ thập phân nào đúng:",
+      "answers": [
+        {
+          "id": "dm-q-212-a",
+          "text": "Đáp án A"
+        },
+        {
+          "id": "dm-q-212-b",
+          "text": "Đáp án B"
+        },
+        {
+          "id": "dm-q-212-c",
+          "text": "Đáp án C"
+        },
+        {
+          "id": "dm-q-212-d",
+          "text": "Đáp án D"
+        }
+      ],
+      "correctAnswerId": "dm-q-212-a",
+      "image": "img-data-mining/cau_212_1.jpg"
+    },
+    {
+      "id": "dm-q-213",
+      "stt": 213,
+      "nhan": "Câu 213",
+      "question": "Cho miền giá trị từ 12000 đến 98000, Sử dụng phương pháp Min-Max để chuẩn hóa về đoạn [0.0 ; 1.0]. Giá trị 73000 được chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-213-a",
+          "text": "0.716"
+        },
+        {
+          "id": "dm-q-213-b",
+          "text": "0.800"
+        },
+        {
+          "id": "dm-q-213-c",
+          "text": "0.500"
+        },
+        {
+          "id": "dm-q-213-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-213-a"
+    },
+    {
+      "id": "dm-q-214",
+      "stt": 214,
+      "nhan": "Câu 214",
+      "question": "Cho miền giá trị từ 120 đến 980, Sử dụng phương pháp Min-Max để chuẩn hóa về đoạn [0.0 ; 10]. Giá trị 550 được chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-214-a",
+          "text": "5.0"
+        },
+        {
+          "id": "dm-q-214-b",
+          "text": "8.0"
+        },
+        {
+          "id": "dm-q-214-c",
+          "text": "9.0"
+        },
+        {
+          "id": "dm-q-214-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-214-a"
+    },
+    {
+      "id": "dm-q-215",
+      "stt": 215,
+      "nhan": "Câu 215",
+      "question": "Cho miền giá trị của A từ -986 đến 917, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, miền giá trị của A sau khi chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-215-a",
+          "text": "- 0.986 đến 0.917"
+        },
+        {
+          "id": "dm-q-215-b",
+          "text": "0.0 đến 1.0"
+        },
+        {
+          "id": "dm-q-215-c",
+          "text": "0.0 đến 9.17"
+        },
+        {
+          "id": "dm-q-215-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-215-a"
+    },
+    {
+      "id": "dm-q-216",
+      "stt": 216,
+      "nhan": "Câu 216",
+      "question": "Cho giá trị của A là 1500, Sử dụng phương pháp chuẩn hóa Tỷ lệ Thập phân– decimal scale, giá trị của A sau khi chuẩn hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-216-a",
+          "text": "0.15"
+        },
+        {
+          "id": "dm-q-216-b",
+          "text": "1.5"
+        },
+        {
+          "id": "dm-q-216-c",
+          "text": "0.015"
+        },
+        {
+          "id": "dm-q-216-d",
+          "text": "Giá trị khác"
+        }
+      ],
+      "correctAnswerId": "dm-q-216-a"
+    },
+    {
+      "id": "dm-q-217",
+      "stt": 217,
+      "nhan": "Câu 217",
+      "question": "Phát biểu nào đúng về Phương pháp phân tích thành phần chính (Principal Component Analysis-PCA):",
+      "answers": [
+        {
+          "id": "dm-q-217-a",
+          "text": "Chỉ áp dụng cho dữ liệu số và dùng khi số chiều vector lớn"
+        },
+        {
+          "id": "dm-q-217-b",
+          "text": "Chỉ áp dụng cho dữ liệu văn bản và dùng khi số chiều vector lớn"
+        },
+        {
+          "id": "dm-q-217-c",
+          "text": "Áp dụng cho mọi loại dữ liệu"
+        },
+        {
+          "id": "dm-q-217-d",
+          "text": "Tìm đặc trưng quan trọng của tập dữ liệu"
+        }
+      ],
+      "correctAnswerId": "dm-q-217-a"
+    },
+    {
+      "id": "dm-q-218",
+      "stt": 218,
+      "nhan": "Câu 218",
+      "question": "Phát biểu nào đúng về Phương pháp phân tích thành phần chính (Principal Component Analysis-PCA:",
+      "answers": [
+        {
+          "id": "dm-q-218-a",
+          "text": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính."
+        },
+        {
+          "id": "dm-q-218-b",
+          "text": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector đại diện để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính."
+        },
+        {
+          "id": "dm-q-218-c",
+          "text": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu k chiều: k thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính."
+        },
+        {
+          "id": "dm-q-218-d",
+          "text": "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành 1 vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính."
+        }
+      ],
+      "correctAnswerId": "dm-q-218-a"
+    },
+    {
+      "id": "dm-q-219",
+      "stt": 219,
+      "nhan": "Câu 219",
+      "question": "Rời rạc hóa là:",
+      "answers": [
+        {
+          "id": "dm-q-219-a",
+          "text": "Rút gọn số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của thuộc tính thành các đoạn. Nhãn đoạn sau đó được dùng để thay thế giá trị thực."
+        },
+        {
+          "id": "dm-q-219-b",
+          "text": "Đưa dữ liệu về dạng số nhị phân"
+        },
+        {
+          "id": "dm-q-219-c",
+          "text": "Biểu diễn dữ liệu thành dạng dữ liệu không liên tục"
+        },
+        {
+          "id": "dm-q-219-d",
+          "text": "Chuyển đổi dữ liệu sang dạng sóng điện từ"
+        }
+      ],
+      "correctAnswerId": "dm-q-219-a"
+    },
+    {
+      "id": "dm-q-220",
+      "stt": 220,
+      "nhan": "Câu 220",
+      "question": "Cho L là tập mục thường xuyên, S là tập con của L thì với mọi tập con Sʼ của S ta có:",
+      "answers": [
+        {
+          "id": "dm-q-220-a",
+          "text": "Conference(Sʼ-->L-S) <= Conference(S-->L-S)"
+        },
+        {
+          "id": "dm-q-220-b",
+          "text": "Conference(Sʼ-->L-S: Conference(S-->L-S)"
+        },
+        {
+          "id": "dm-q-220-c",
+          "text": "Conference(Sʼ-->L-S) > Conference(S-->L-S)"
+        },
+        {
+          "id": "dm-q-220-d",
+          "text": "Không so sánh được Conference(Sʼ-->L-S) và Conference(S-->L-S)"
+        }
+      ],
+      "correctAnswerId": "dm-q-220-a"
+    },
+    {
+      "id": "dm-q-221",
+      "stt": 221,
+      "nhan": "Câu 221",
+      "question": "Cho X, Y là các tập mục, X là tập con của Y thì ta có:",
+      "answers": [
+        {
+          "id": "dm-q-221-a",
+          "text": "Support(X)>=Support(Y)"
+        },
+        {
+          "id": "dm-q-221-b",
+          "text": "Support(X)<=Support(Y)"
+        },
+        {
+          "id": "dm-q-221-c",
+          "text": "Support(X) =Support(Y)"
+        },
+        {
+          "id": "dm-q-221-d",
+          "text": "Không so sánh được Support(X) và Support(Y)"
+        }
+      ],
+      "correctAnswerId": "dm-q-221-a"
+    },
+    {
+      "id": "dm-q-222",
+      "stt": 222,
+      "nhan": "Câu 222",
+      "question": "Cho X={A,B}, Y={A, B, C} là các tập mục, ta có:",
+      "answers": [
+        {
+          "id": "dm-q-222-a",
+          "text": "Support(X)>=Support(Y)"
+        },
+        {
+          "id": "dm-q-222-b",
+          "text": "Support(X)<=Support(Y)"
+        },
+        {
+          "id": "dm-q-222-c",
+          "text": "Support(X) =Support(Y)"
+        },
+        {
+          "id": "dm-q-222-d",
+          "text": "Không so sánh được Support(X) và Support(Y)"
+        }
+      ],
+      "correctAnswerId": "dm-q-222-a"
+    },
+    {
+      "id": "dm-q-223",
+      "stt": 223,
+      "nhan": "Câu 223",
+      "question": "Cho X không là tập mục thường xuyên thì với mọi tập Y chứa X ta có kết luận:",
+      "answers": [
+        {
+          "id": "dm-q-223-a",
+          "text": "Y không là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-223-b",
+          "text": "Y là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-223-c",
+          "text": "X là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-223-d",
+          "text": "Không thể kết luận được điều gì"
+        }
+      ],
+      "correctAnswerId": "dm-q-223-a"
+    },
+    {
+      "id": "dm-q-224",
+      "stt": 224,
+      "nhan": "Câu 224",
+      "question": "Cho X ={A,B,C} là tập mục thường xuyên, Y={A, B} ta có kết luận:",
+      "answers": [
+        {
+          "id": "dm-q-224-a",
+          "text": "Y là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-224-b",
+          "text": "Y không là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-224-c",
+          "text": "C là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-224-d",
+          "text": "X không là tập mục thường xuyên"
+        }
+      ],
+      "correctAnswerId": "dm-q-224-a"
+    },
+    {
+      "id": "dm-q-225",
+      "stt": 225,
+      "nhan": "Câu 225",
+      "question": "Kết luận nào sau đây là sai:",
+      "answers": [
+        {
+          "id": "dm-q-225-a",
+          "text": "Tập con của một tập mục thường xuyên KHÔNG là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-225-b",
+          "text": "Tập con của một tập mục thường xuyên là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-225-c",
+          "text": "Nếu luật kết hợp A-->BC thỏa mãn điều kiện của bài toán thì AB-->C cũng là luật kết hợp thỏa mãn điều kiện của bài toán"
+        },
+        {
+          "id": "dm-q-225-d",
+          "text": "Cho tập mục X={X1, X2, …, Xn}. Nếu tất cả các mục Xi trong X đều không là tập mục thường xuyên thì mọi tập con Y của X cũng không là tập mục thường xuyên."
+        }
+      ],
+      "correctAnswerId": "dm-q-225-a"
+    },
+    {
+      "id": "dm-q-226",
+      "stt": 226,
+      "nhan": "Câu 226",
+      "question": "Cho X ={A, B} không là tập mục thường xuyên, Y = {A, B, C} ta có kết luận:",
+      "answers": [
+        {
+          "id": "dm-q-226-a",
+          "text": "Y không là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-226-b",
+          "text": "Y là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-226-c",
+          "text": "X là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-226-d",
+          "text": "C không là tập mục thường xuyên"
+        }
+      ],
+      "correctAnswerId": "dm-q-226-a"
+    },
+    {
+      "id": "dm-q-227",
+      "stt": 227,
+      "nhan": "Câu 227",
+      "question": "Cho X ={X1, X2, …, Xn } là tập các mục. Y là tập con của X. Nếu tất cả các mục Xi đều không là tập mục không thường xuyên thì ta có kết luận:",
+      "answers": [
+        {
+          "id": "dm-q-227-a",
+          "text": "Y không là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-227-b",
+          "text": "Y là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-227-c",
+          "text": "X là tập mục thường xuyên"
+        },
+        {
+          "id": "dm-q-227-d",
+          "text": "Tập X – Y là tập mục thường xuyên"
+        }
+      ],
+      "correctAnswerId": "dm-q-227-a"
+    },
+    {
+      "id": "dm-q-228",
+      "stt": 228,
+      "nhan": "Câu 228",
+      "question": "Ý tưởng chính của thuật toán Apriori là:",
+      "answers": [
+        {
+          "id": "dm-q-228-a",
+          "text": "Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Mỗi tập item được tạo ra phải được tính toán độ hỗ trợ và độ tin cậy. Tập k-item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách. Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Tập k item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách. Loại bỏ các tập item không thỏa độ hỗ trợ và độ tin cậy"
+        },
+        {
+          "id": "dm-q-228-b",
+          "text": "Tạo bảng chứa các item phổ biến, loại bỏ các item không phổ biến. Giả sử có k item là ứng viên. Tính các tập mục mà mỗi mục có số lượng phần tử là tổ hợp chập 1, 2, 3, … k của k item. Loại bỏ các item không thỏa mãn độ hỗ trợ và độ tin cậy."
+        },
+        {
+          "id": "dm-q-228-c",
+          "text": "Lần lượt tạo ra danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách. Loại bỏ các tập item không thỏa độ hỗ trợ và độ tin cậy."
+        }
+      ],
+      "correctAnswerId": "dm-q-228-a",
+      "needsReview": "chỉ có 3 đáp án trong file gốc"
+    },
+    {
+      "id": "dm-q-229",
+      "stt": 229,
+      "nhan": "Câu 229",
+      "question": "Cho tập mục thường xuyên X có độ dài k (k mục), từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+      "answers": [
+        {
+          "id": "dm-q-229-a",
+          "text": "2^k-2, không tính luật X→∅ và ∅→X"
+        },
+        {
+          "id": "dm-q-229-b",
+          "text": "2^k, không tính luật X→∅ và ∅→X"
+        },
+        {
+          "id": "dm-q-229-c",
+          "text": "k luật"
+        },
+        {
+          "id": "dm-q-229-d",
+          "text": "Vô số luật kết hợp"
+        }
+      ],
+      "correctAnswerId": "dm-q-229-a",
+      "needsReview": "ký hiệu ∅/→ trong file gốc bị mất, đã dựng lại"
+    },
+    {
+      "id": "dm-q-230",
+      "stt": 230,
+      "nhan": "Câu 230",
+      "question": "Cho tập mục thường xuyên X={A, B, C}, từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+      "answers": [
+        {
+          "id": "dm-q-230-a",
+          "text": "6 luật, không tính luật X   và   X"
+        },
+        {
+          "id": "dm-q-230-b",
+          "text": "8 luật, không tính luật X   và   X"
+        },
+        {
+          "id": "dm-q-230-c",
+          "text": "3 luật"
+        },
+        {
+          "id": "dm-q-230-d",
+          "text": "1 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-230-a"
+    },
+    {
+      "id": "dm-q-231",
+      "stt": 231,
+      "nhan": "Câu 231",
+      "question": "Cho tập mục thường xuyên X={A, B, C, D}, từ tập X có thể sinh ra bao nhiêu luật kết hợp:",
+      "answers": [
+        {
+          "id": "dm-q-231-a",
+          "text": "14 luật, không tính luật X   và   X"
+        },
+        {
+          "id": "dm-q-231-b",
+          "text": "16 luật, không tính luật   X"
+        },
+        {
+          "id": "dm-q-231-c",
+          "text": "3 luật"
+        },
+        {
+          "id": "dm-q-231-d",
+          "text": "1 luật"
+        }
+      ],
+      "correctAnswerId": "dm-q-231-a"
+    },
+    {
+      "id": "dm-q-232",
+      "stt": 232,
+      "nhan": "Câu 232",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori, sau lần duyệt thứ hai, danh sách L2 chứa các tập mục thường xuyên có 2-item được tạo ra là:",
+      "answers": [
+        {
+          "id": "dm-q-232-a",
+          "text": "L2={{A,C}, {B,C}, {B,E}, {C,E}}"
+        },
+        {
+          "id": "dm-q-232-b",
+          "text": "L2={{ A,D}, {B,D}, {B,E}, {C,E}}"
+        },
+        {
+          "id": "dm-q-232-c",
+          "text": "L2= {{B,C}, {B,E}, {C,E}}"
+        },
+        {
+          "id": "dm-q-232-d",
+          "text": "L2= {{A,C}, {C,E}}"
+        }
+      ],
+      "correctAnswerId": "dm-q-232-a",
+      "image": "img-data-mining/cau_232_1.jpg"
+    },
+    {
+      "id": "dm-q-233",
+      "stt": 233,
+      "nhan": "Câu 233",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori, sau lần duyệt thứ hai, các tập mục có 2-item được không thỏa mãn độ hỗ trợ tối thiểu là:",
+      "answers": [
+        {
+          "id": "dm-q-233-a",
+          "text": "{A,B} và {A,E}"
+        },
+        {
+          "id": "dm-q-233-b",
+          "text": "{A,B} và {A,D}"
+        },
+        {
+          "id": "dm-q-233-c",
+          "text": "{A,C} và {B,C }"
+        },
+        {
+          "id": "dm-q-233-d",
+          "text": "{A,C}, {B,E}"
+        }
+      ],
+      "correctAnswerId": "dm-q-233-a",
+      "image": "img-data-mining/cau_233_1.jpg"
+    },
+    {
+      "id": "dm-q-234",
+      "stt": 234,
+      "nhan": "Câu 234",
+      "question": "Cho CSDL giao dịch như hình vẽ với Min_Support = 2 (50%).\nSử dụng thuật toán Apriori, cho L2={{A,C}, {B,C}, {B,E}, {C,E}} là danh sách các tập mục thường xuyên có 2-item. Giả sử tập mục {A,B} và {A,E} không là tập mục thường xuyên. Sau khi ghép các tập mục thường xuyên 2-item với nhau để được danh sách L3 chứa các tập mục thường xuyên có 3-item, L3 là:",
+      "answers": [
+        {
+          "id": "dm-q-234-a",
+          "text": "L3={{B, C, E}}"
+        },
+        {
+          "id": "dm-q-234-b",
+          "text": "L3={{A,B, C} và {A,C,E}}"
+        },
+        {
+          "id": "dm-q-234-c",
+          "text": "L3={{A,C,E} và {B,C,E }}"
+        },
+        {
+          "id": "dm-q-234-d",
+          "text": "L3={{A,B,C,}}"
+        }
+      ],
+      "correctAnswerId": "dm-q-234-a",
+      "image": "img-data-mining/cau_234_1.jpg"
+    },
+    {
+      "id": "dm-q-235",
+      "stt": 235,
+      "nhan": "Câu 235",
+      "question": "Cho tập ví dụ học như bảng.\nTheo phân lớp Bayes thì bộ X={Outlook=ʼOvercastʼ, Temperature=ʼColdʼ, Humidity=ʼNormalʼ, Wind=ʼStrongʼ} thuộc lớp nào:",
+      "answers": [
+        {
+          "id": "dm-q-235-a",
+          "text": "Lớp Play Ball = ‘Yesʼ"
+        },
+        {
+          "id": "dm-q-235-b",
+          "text": "Lớp Play Ball=ʼNoʼ"
+        },
+        {
+          "id": "dm-q-235-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-235-d",
+          "text": "Lớp Outlook=ʼOvercastʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-235-a",
+      "image": "img-data-mining/cau_235_1.jpg"
+    },
+    {
+      "id": "dm-q-236",
+      "stt": 236,
+      "nhan": "Câu 236",
+      "question": "Cho tập ví dụ học như bảng.\nTheo phân lớp Bayes thì bộ X={Outlook=ʼRainʼ, Temperature=ʼColdʼ, Humidity=ʼHighʼ, Wind=ʼWeakʼ} thuộc lớp nào:",
+      "answers": [
+        {
+          "id": "dm-q-236-a",
+          "text": "Lớp Play Ball = ‘Noʼ"
+        },
+        {
+          "id": "dm-q-236-b",
+          "text": "Lớp Play Ball=ʼYesʼ"
+        },
+        {
+          "id": "dm-q-236-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-236-d",
+          "text": "Lớp Outlook=ʼRainʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-236-a",
+      "image": "img-data-mining/cau_236_1.jpg"
+    },
+    {
+      "id": "dm-q-237",
+      "stt": 237,
+      "nhan": "Câu 237",
+      "question": "Cho tập ví dụ học như bảng.\nTheo phân lớp Bayes thì bộ X={Outlook=ʼRainʼ, Temperature=ʼColdʼ, Humidity=ʼNormalʼ, Wind=ʼWeakʼ} thuộc lớp nào:",
+      "answers": [
+        {
+          "id": "dm-q-237-a",
+          "text": "Lớp Play Ball = ‘Noʼ"
+        },
+        {
+          "id": "dm-q-237-b",
+          "text": "Lớp Play Ball=ʼYesʼ"
+        },
+        {
+          "id": "dm-q-237-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-237-d",
+          "text": "Lớp Outlook=ʼRainʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-237-a",
+      "image": "img-data-mining/cau_237_1.jpg"
+    },
+    {
+      "id": "dm-q-238",
+      "stt": 238,
+      "nhan": "Câu 238",
+      "question": "Cho tập ví dụ học như bảng.\nTheo phân lớp Bayes thì bộ X={Outlook=ʼSunnyʼ, Temperature=ʼColdʼ, Humidity=ʼNormalʼ, Wind=ʼStrongʼ} thuộc lớp nào:",
+      "answers": [
+        {
+          "id": "dm-q-238-a",
+          "text": "Lớp Play Ball = ‘Yesʼ"
+        },
+        {
+          "id": "dm-q-238-b",
+          "text": "Lớp Play Ball=ʼNoʼ"
+        },
+        {
+          "id": "dm-q-238-c",
+          "text": "Không phân lớp được"
+        },
+        {
+          "id": "dm-q-238-d",
+          "text": "Lớp Outlook=ʼRainʼ"
+        }
+      ],
+      "correctAnswerId": "dm-q-238-a",
+      "image": "img-data-mining/cau_238_1.jpg"
+    },
+    {
+      "id": "dm-q-239",
+      "stt": 239,
+      "nhan": "Câu 239",
+      "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút f là:",
+      "answers": [
+        {
+          "id": "dm-q-239-a",
+          "text": "Cây rỗng"
+        },
+        {
+          "id": "dm-q-239-b",
+          "text": "{f:4}"
+        },
+        {
+          "id": "dm-q-239-c",
+          "text": "{f:4, c:1}"
+        },
+        {
+          "id": "dm-q-239-d",
+          "text": "{f:3, c:3, a:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-239-a",
+      "image": "img-data-mining/cau_239_1.jpg"
+    },
+    {
+      "id": "dm-q-240",
+      "stt": 240,
+      "nhan": "Câu 240",
+      "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút C là:",
+      "answers": [
+        {
+          "id": "dm-q-240-a",
+          "text": "Cây rỗng"
+        },
+        {
+          "id": "dm-q-240-b",
+          "text": "{f:4}"
+        },
+        {
+          "id": "dm-q-240-c",
+          "text": "{f:4, c:1}"
+        },
+        {
+          "id": "dm-q-240-d",
+          "text": "{f:1, c:1}"
+        }
+      ],
+      "correctAnswerId": "dm-q-240-a",
+      "image": "img-data-mining/cau_240_1.jpg"
+    },
+    {
+      "id": "dm-q-241",
+      "stt": 241,
+      "nhan": "Câu 241",
+      "question": "Cho FP-Tree như hình vẽ, cây điều kiện FP của nút a là:",
+      "answers": [
+        {
+          "id": "dm-q-241-a",
+          "text": "{f:4, c:3}"
+        },
+        {
+          "id": "dm-q-241-b",
+          "text": "{f:3, c:3}"
+        },
+        {
+          "id": "dm-q-241-c",
+          "text": "{f:4, c:3, a:3}"
+        },
+        {
+          "id": "dm-q-241-d",
+          "text": "{f:3, c:3, a:3"
+        }
+      ],
+      "correctAnswerId": "dm-q-241-b",
+      "image": "img-data-mining/cau_241_1.jpg"
+    },
+    {
+      "id": "dm-q-242",
+      "stt": 242,
+      "nhan": "Câu 242",
+      "question": "Cho đồ thị như hình vẽ, đồ thị trên biểu diễn gì ?",
+      "answers": [
+        {
+          "id": "dm-q-242-a",
+          "text": "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo số lượng giao dịch (nghìn giao dịch)"
+        },
+        {
+          "id": "dm-q-242-b",
+          "text": "So sánh 2 thuật toán FP-Growth và Apriori"
+        },
+        {
+          "id": "dm-q-242-c",
+          "text": "Mối quan hệ giữa 2 thuật toán FP-Growth và Apriori"
+        },
+        {
+          "id": "dm-q-242-d",
+          "text": "So sánh Thời gian thực thi với số lượng giao dịch"
+        }
+      ],
+      "correctAnswerId": "dm-q-242-a",
+      "image": "img-data-mining/cau_242_1.jpg"
+    },
+    {
+      "id": "dm-q-243",
+      "stt": 243,
+      "nhan": "Câu 243",
+      "question": "Cho đồ thị như hình vẽ. Từ đồ thị ta thấy:",
+      "answers": [
+        {
+          "id": "dm-q-243-a",
+          "text": "Với cùng số lượng giao dịch như nhau, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi của thuật toán Apriori"
+        },
+        {
+          "id": "dm-q-243-b",
+          "text": "Với cùng số lượng giao dịch như nhau, thời gian thức thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori"
+        },
+        {
+          "id": "dm-q-243-c",
+          "text": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+        },
+        {
+          "id": "dm-q-243-d",
+          "text": "Hai thuật toán FP-Growth và Apriori đều thức thi với thời gian rất nhỏ."
+        }
+      ],
+      "correctAnswerId": "dm-q-243-a",
+      "image": "img-data-mining/cau_243_1.jpg"
+    },
+    {
+      "id": "dm-q-244",
+      "stt": 244,
+      "nhan": "Câu 244",
+      "question": "Cho đồ thị như hình vẽ. Nhận xét nào sau đây là sai:\nVới cùng số lượng giao dịch như nhau, thời gian thức thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+      "answers": [
+        {
+          "id": "dm-q-244-a",
+          "text": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+        },
+        {
+          "id": "dm-q-244-b",
+          "text": "Khi số lượng giao tác rất nhỏ, thời gian thực thi của 2 thuật toán FP-Growth và"
+        },
+        {
+          "id": "dm-q-244-c",
+          "text": "Apriori là tương đương"
+        },
+        {
+          "id": "dm-q-244-d",
+          "text": "Thuật toán FP-Growth thực hiện nhanh hơn thuật toán Apriori"
+        }
+      ],
+      "correctAnswerId": "dm-q-244-a",
+      "image": "img-data-mining/cau_244_1.jpg"
+    },
+    {
+      "id": "dm-q-245",
+      "stt": 245,
+      "nhan": "Câu 245",
+      "question": "Cho đồ thị như hình vẽ, đồ thị trên biểu diễn gì ?\nSo sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori trên 2 Database D1 và Database D2",
+      "answers": [
+        {
+          "id": "dm-q-245-a",
+          "text": "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo ngưỡng của độ hỗ trợ trên 2 Database D1 và Database D2"
+        },
+        {
+          "id": "dm-q-245-b",
+          "text": "So sánh"
+        },
+        {
+          "id": "dm-q-245-c",
+          "text": "2 thuật toán FP-Growth và Apriori theo ngưỡng độ tin cậy"
+        },
+        {
+          "id": "dm-q-245-d",
+          "text": "Mối quan hệ giữa 2 thuật toán FP-Growth và Apriori"
+        }
+      ],
+      "correctAnswerId": "dm-q-245-a",
+      "image": "img-data-mining/cau_245_1.jpg"
+    },
+    {
+      "id": "dm-q-246",
+      "stt": 246,
+      "nhan": "Câu 246",
+      "question": "Cho đồ thị như hình vẽ. Từ đồ thị ta thấy:",
+      "answers": [
+        {
+          "id": "dm-q-246-a",
+          "text": "Với cùng ngưỡng của độ hỗ trợ, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi của thuật toán Apriori"
+        },
+        {
+          "id": "dm-q-246-b",
+          "text": "Với cùng ngưỡng của độ hỗ trợ, thời gian thức thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori"
+        },
+        {
+          "id": "dm-q-246-c",
+          "text": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+        },
+        {
+          "id": "dm-q-246-d",
+          "text": "Hai thuật toán FP-Growth và Apriori đều thức thi với thời gian rất nhỏ."
+        }
+      ],
+      "correctAnswerId": "dm-q-246-b",
+      "image": "img-data-mining/cau_246_1.jpg"
+    },
+    {
+      "id": "dm-q-247",
+      "stt": 247,
+      "nhan": "Câu 247",
+      "question": "Cho đồ thị như hình vẽ. Nhận xét nào sau đây là sai:\nVới cùng ngưỡng độ hỗ trợ, thời gian thức thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori",
+      "answers": [
+        {
+          "id": "dm-q-247-a",
+          "text": "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+        },
+        {
+          "id": "dm-q-247-b",
+          "text": "Khi số ngưỡng của độ hỗ trợ rất lớn, thời gian thực thi của"
+        },
+        {
+          "id": "dm-q-247-c",
+          "text": "2 thuật toán FP-Growth và"
+        },
+        {
+          "id": "dm-q-247-d",
+          "text": "Apriori là tương đương"
+        }
+      ],
+      "correctAnswerId": "dm-q-247-a",
+      "image": "img-data-mining/cau_247_1.jpg"
+    },
+    {
+      "id": "dm-q-248",
+      "stt": 248,
+      "nhan": "Câu 248",
+      "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng:",
+      "answers": [
+        {
+          "id": "dm-q-248-a",
+          "text": "Đáp án B"
+        },
+        {
+          "id": "dm-q-248-b",
+          "text": "Đáp án A"
+        },
+        {
+          "id": "dm-q-248-c",
+          "text": "Đáp án C"
+        },
+        {
+          "id": "dm-q-248-d",
+          "text": "Đáp án D"
+        }
+      ],
+      "correctAnswerId": "dm-q-248-b",
+      "image": "img-data-mining/cau_248_1.jpg"
+    },
+    {
+      "id": "dm-q-249",
+      "stt": 249,
+      "nhan": "Câu 249",
+      "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng:",
+      "answers": [
+        {
+          "id": "dm-q-249-a",
+          "text": "Đáp án B"
+        },
+        {
+          "id": "dm-q-249-b",
+          "text": "Đáp án A"
+        },
+        {
+          "id": "dm-q-249-c",
+          "text": "Đáp án C"
+        },
+        {
+          "id": "dm-q-249-d",
+          "text": "Đáp án D"
+        }
+      ],
+      "correctAnswerId": "dm-q-249-b",
+      "image": "img-data-mining/cau_249_1.jpg"
+    },
+    {
+      "id": "dm-q-250",
+      "stt": 250,
+      "nhan": "Câu 250",
+      "question": "Hãy cho biết đáp án nào trong các đáp án trên là đúng:",
+      "answers": [
+        {
+          "id": "dm-q-250-a",
+          "text": "Đáp án B"
+        },
+        {
+          "id": "dm-q-250-b",
+          "text": "Đáp án A"
+        },
+        {
+          "id": "dm-q-250-c",
+          "text": "Đáp án C"
+        },
+        {
+          "id": "dm-q-250-d",
+          "text": "Đáp án D"
+        }
+      ],
+      "correctAnswerId": "dm-q-250-b",
+      "image": "img-data-mining/cau_250_1.png"
+    },
+    {
+      "id": "dm-q-251",
+      "stt": 251,
+      "nhan": "Câu 251",
+      "question": "Cho tập ví dụ học như bảng.\nX={Outlook=ʼSunnyʼ, Temperature=ʼColdʼ, Humidity=ʼNormalʼ, Wind=ʼStrongʼ} là một mẫu. Thuộc Wind có các giá trị ‘Weakʼ và ‘Strongʼ, với:",
+      "answers": [
+        {
+          "id": "dm-q-251-a",
+          "text": "P(Weak | Yes)=2/3; P(Weak | No) = 1/3; P(Strong | Yes) = 2/3; P(Strong | No) = 2/3"
+        },
+        {
+          "id": "dm-q-251-b",
+          "text": "P(Weak | Yes)=2/3; P(Weak | No) = 2/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3"
+        },
+        {
+          "id": "dm-q-251-c",
+          "text": "P(Weak | Yes)=1/3; P(Weak | No) = 2/3; P(Strong | Yes) = 3/3; P(Strong | No) = 1/3"
+        },
+        {
+          "id": "dm-q-251-d",
+          "text": "P(Weak | Yes)=2/3; P(Weak | No) = 0/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3"
+        }
+      ],
+      "correctAnswerId": "dm-q-251-b",
+      "image": "img-data-mining/cau_251_1.jpg"
+    },
+    {
+      "id": "dm-q-252",
+      "stt": 252,
+      "nhan": "Câu 252",
+      "question": "Cho tập ví dụ học như bảng.\nX={Outlook=ʼSunnyʼ, Temperature=ʼColdʼ, Humidity=ʼNormalʼ, Wind=ʼStrongʼ}là một mẫu. Thuộc Humidity có các giá trị ‘Normalʼ và ‘Highʼ, với:",
+      "answers": [
+        {
+          "id": "dm-q-252-a",
+          "text": "P(Normal | Yes)=2/3; P(Normal | No) = 1/3; P(High | Yes) = 1/3; P(High | No)= 2/3"
+        },
+        {
+          "id": "dm-q-252-b",
+          "text": "P(Normal | Yes)=1/3; P(Normal | No) = 3/3; P(High | Yes) = 0/3; P(High | No)= 2/3"
+        },
+        {
+          "id": "dm-q-252-c",
+          "text": "P(Normal | Yes)=3/3; P(Normal | No) = 1/3; P(High | Yes) = 0/3; P(High | No)= 2/3"
+        },
+        {
+          "id": "dm-q-252-d",
+          "text": "P(Normal | Yes)=0/3; P(Normal | No) = 2/3; P(High | Yes) = 3/3; P(High | No)= 2/3"
+        }
+      ],
+      "correctAnswerId": "dm-q-252-c",
+      "image": "img-data-mining/cau_252_1.jpg"
+    },
+    {
+      "id": "dm-q-253",
+      "stt": 253,
+      "nhan": "Câu 253",
+      "question": "Cho 3 điểm x, y, z. Độ đo khoảng cách d phải thỏa mãn các điều kiện nào:",
+      "answers": [
+        {
+          "id": "dm-q-253-a",
+          "text": "d(x,y)>0 ; d(x,y)=d(y,x) ; d(x,y) =0 ; d(x,y)<=d(x,z)+d(z,y)"
+        },
+        {
+          "id": "dm-q-253-b",
+          "text": "d(x,y)>=0 ; d(x,y)<=d(x,z)+d(z,y)"
+        },
+        {
+          "id": "dm-q-253-c",
+          "text": "d(x,y)>=0 ; d(x,y)=d(y,x) ; d(x,x) =0 ; d(x,y)<=d(x,z)+d(z,y)"
+        },
+        {
+          "id": "dm-q-253-d",
+          "text": "d(x,y)>=0 ; d(x,x) =0 ; d(x,y)<=d(x,z)+d(z,y)"
+        }
+      ],
+      "correctAnswerId": "dm-q-253-c"
+    },
+    {
+      "id": "dm-q-254",
+      "stt": 254,
+      "nhan": "Câu 254",
+      "question": "Khi chọn đại diện cho cụm, có thể chọn các đại diện sau:",
+      "answers": [
+        {
+          "id": "dm-q-254-a",
+          "text": "Đại diện điểm, đại diện siêu cầu"
+        },
+        {
+          "id": "dm-q-254-b",
+          "text": "Đại diện siêu phẳng, đại diện điểm"
+        },
+        {
+          "id": "dm-q-254-c",
+          "text": "Đại diện điểm, đại diện siêu phẳng và đại diện siêu cầu"
+        },
+        {
+          "id": "dm-q-254-d",
+          "text": "Đại diện siêu cầu, đại siêu phẳng"
+        }
+      ],
+      "correctAnswerId": "dm-q-254-c"
+    },
+    {
+      "id": "dm-q-255",
+      "stt": 255,
+      "nhan": "Câu 255",
+      "question": "Có N phần tử cần chia thành m cụm, mỗi cụm có ít nhất 1 phần tử. Gọi S(N,m) là số cách chia N phần tử vào m cụm. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-255-a",
+          "text": "S(N, m) = m.S(N, m) + S(N - 1, m - 1)"
+        },
+        {
+          "id": "dm-q-255-b",
+          "text": "S(N, m) = N.S(N - 1, m) + S(N - 1, m - 1)"
+        },
+        {
+          "id": "dm-q-255-c",
+          "text": "S(N, m) = m.S(N - 1, m) + S(N - 1, m - 1)"
+        },
+        {
+          "id": "dm-q-255-d",
+          "text": "S(N, m) = S(N - 1, m) + m.S(N - 1, m - 1)"
+        }
+      ],
+      "correctAnswerId": "dm-q-255-c"
+    },
+    {
+      "id": "dm-q-256",
+      "stt": 256,
+      "nhan": "Câu 256",
+      "question": "Có N phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-256-a",
+          "text": "S(N,2) = 2^N - 1"
+        },
+        {
+          "id": "dm-q-256-b",
+          "text": "S(N,2) = 2^(N-1)"
+        },
+        {
+          "id": "dm-q-256-c",
+          "text": "S(N,2) = 2^(N-1) - 1"
+        },
+        {
+          "id": "dm-q-256-d",
+          "text": "S(N,2) = 2^N"
+        }
+      ],
+      "correctAnswerId": "dm-q-256-c"
+    },
+    {
+      "id": "dm-q-257",
+      "stt": 257,
+      "nhan": "Câu 257",
+      "question": "Có N phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Công thức nào sau đây cho ta tổng số cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-257-a",
+          "text": "S(N,2) = 2^N - 1"
+        },
+        {
+          "id": "dm-q-257-b",
+          "text": "S(N,2) = 2^(N-1)"
+        },
+        {
+          "id": "dm-q-257-c",
+          "text": "S(N,2) = 2^(N-1) - 1 (2 câu hỏi giống nhau hên xui :v)"
+        },
+        {
+          "id": "dm-q-257-d",
+          "text": "S(N,2) = 2^N"
+        }
+      ],
+      "correctAnswerId": "dm-q-257-c"
+    },
+    {
+      "id": "dm-q-258",
+      "stt": 258,
+      "nhan": "Câu 258",
+      "question": "Có 4 phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Hỏi có bao nhiêu cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-258-a",
+          "text": "16 cách"
+        },
+        {
+          "id": "dm-q-258-b",
+          "text": "15 cách"
+        },
+        {
+          "id": "dm-q-258-c",
+          "text": "7 cách"
+        },
+        {
+          "id": "dm-q-258-d",
+          "text": "1 cách"
+        }
+      ],
+      "correctAnswerId": "dm-q-258-c"
+    },
+    {
+      "id": "dm-q-259",
+      "stt": 259,
+      "nhan": "Câu 259",
+      "question": "Có 5 phần tử cần chia thành 2 cụm, mỗi cụm có ít nhất 1 phần tử. Hỏi có bao nhiêu cách chia cụm:",
+      "answers": [
+        {
+          "id": "dm-q-259-a",
+          "text": "7 cách"
+        },
+        {
+          "id": "dm-q-259-b",
+          "text": "32 cách"
+        },
+        {
+          "id": "dm-q-259-c",
+          "text": "15 cách"
+        },
+        {
+          "id": "dm-q-259-d",
+          "text": "d. 1 cách"
+        }
+      ],
+      "correctAnswerId": "dm-q-259-c"
+    },
+    {
+      "id": "dm-q-260",
+      "stt": 260,
+      "nhan": "Câu 260",
+      "question": "Hãy chọn định nghĩa đúng về Ma trận không tương tự:",
+      "answers": [
+        {
+          "id": "dm-q-260-a",
+          "text": "Cho tập X gồm N phần tử {x1, x2, …, xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N  N mà phần tử nằm ở vị trí (i, j) có giá trị là i*j"
+        },
+        {
+          "id": "dm-q-260-b",
+          "text": "Cho tập X gồm N phần tử {x1, x2, …, xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N  N mà phần tử nằm ở vị trí (i, j) bằng 0"
+        },
+        {
+          "id": "dm-q-260-c",
+          "text": "Cho tập X gồm N phần tử {x1, x2, …, xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N  N mà phần tử nằm ở vị trí (i, j) bằng độ không tương tự d(xi,xj) giữa hai vector xi và xj."
+        },
+        {
+          "id": "dm-q-260-d",
+          "text": "Cho tập X gồm N phần tử {x1, x2, …, xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N  N mà phần tử nằm trên đường chéo chính bằng 0, các phần tử khác có giá trị bất kỳ"
+        }
+      ],
+      "correctAnswerId": "dm-q-260-c"
+    },
+    {
+      "id": "dm-q-261",
+      "stt": 261,
+      "nhan": "Câu 261",
+      "question": "Phát biểu nào sau đây không đúng về Ma trận không tương tự:",
+      "answers": [
+        {
+          "id": "dm-q-261-a",
+          "text": "Là ma trận đối xứng qua đường chéo chính"
+        },
+        {
+          "id": "dm-q-261-b",
+          "text": "Là ma trận cho biết độ không tương tự giữa 2 phần tử bất kỳ"
+        },
+        {
+          "id": "dm-q-261-c",
+          "text": "Các phần tử nằm trên đường chéo chính bằng có giá trị 0"
+        },
+        {
+          "id": "dm-q-261-d",
+          "text": "Là ma trận mà các phần tử trên đường chéo chính bằng 1"
+        }
+      ],
+      "correctAnswerId": "dm-q-261-d"
+    },
+    {
+      "id": "dm-q-262",
+      "stt": 262,
+      "nhan": "Câu 262",
+      "question": "Sơ đồ gần gũi là :",
+      "answers": [
+        {
+          "id": "dm-q-262-a",
+          "text": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau tạo thành sơ đồ hình cây"
+        },
+        {
+          "id": "dm-q-262-b",
+          "text": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi biểu diễn mối quan hệ giữa các phần tử trong quá trình phân cụm"
+        },
+        {
+          "id": "dm-q-262-c",
+          "text": "Sơ đồ gần gũi là sơ đồ không tương tự"
+        },
+        {
+          "id": "dm-q-262-d",
+          "text": "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau ở lần đầu tiên. Khi sử dụng độ đo không tương tự (tương tự), sơ đồ gần gũi được gọi là một sơ đồ không tương tự (tương tự)."
+        }
+      ],
+      "correctAnswerId": "dm-q-262-d"
+    },
+    {
+      "id": "dm-q-263",
+      "stt": 263,
+      "nhan": "Câu 263",
+      "question": "Độ phức tạp của thuật toán k-Mean là:",
+      "answers": [
+        {
+          "id": "dm-q-263-a",
+          "text": "O(n+k+t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp"
+        },
+        {
+          "id": "dm-q-263-b",
+          "text": "O(n^2) trong đó n là số phần tử cần phân cụm"
+        },
+        {
+          "id": "dm-q-263-c",
+          "text": "O(n) trong đó n là số phần tử cần phân cụm"
+        },
+        {
+          "id": "dm-q-263-d",
+          "text": "O(n*k*t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp"
+        }
+      ],
+      "correctAnswerId": "dm-q-263-d"
+    },
+    {
+      "id": "dm-q-264",
+      "stt": 264,
+      "nhan": "Câu 264",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như sau:\nSử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên ta gom x1, x2 hình vào cụm C1={x1, x2}, bước thứ 2 ta sẽ thực hiện thế nào:",
+      "answers": [
+        {
+          "id": "dm-q-264-a",
+          "text": "Gom x3 với C1"
+        },
+        {
+          "id": "dm-q-264-b",
+          "text": "Gom x4 với C1"
+        },
+        {
+          "id": "dm-q-264-c",
+          "text": "Gom x3 với x5"
+        },
+        {
+          "id": "dm-q-264-d",
+          "text": "Gom x3 với x4"
+        }
+      ],
+      "correctAnswerId": "dm-q-264-d",
+      "image": "img-data-mining/cau_264_1.jpg"
+    },
+    {
+      "id": "dm-q-265",
+      "stt": 265,
+      "nhan": "Câu 265",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2, vào cụm C1, bước thứ 2 ta sẽ gom hai cụm nào với nhau:",
+      "answers": [
+        {
+          "id": "dm-q-265-a",
+          "text": "Gom x3 với x4"
+        },
+        {
+          "id": "dm-q-265-b",
+          "text": "Gom x4 với C1"
+        },
+        {
+          "id": "dm-q-265-c",
+          "text": "Gom x3 với x5"
+        },
+        {
+          "id": "dm-q-265-d",
+          "text": "Gom x3 với C1"
+        }
+      ],
+      "correctAnswerId": "dm-q-265-d",
+      "image": "img-data-mining/cau_265_1.jpg"
+    },
+    {
+      "id": "dm-q-266",
+      "stt": 266,
+      "nhan": "Câu 266",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, ma trận không tương tự P1 được sinh ra có dòng thứ nhất liệt kê từ trái sang phải là:",
+      "answers": [
+        {
+          "id": "dm-q-266-a",
+          "text": "0 ; 9 ; 8 ; 7"
+        },
+        {
+          "id": "dm-q-266-b",
+          "text": "9 ; 6 ; 5 ; 2 ; 6 ; 6"
+        },
+        {
+          "id": "dm-q-266-c",
+          "text": "0 ; 2 ; 6 ; 5"
+        }
+      ],
+      "correctAnswerId": "dm-q-266-c",
+      "image": "img-data-mining/cau_266_1.jpg",
+      "needsReview": "đáp án gốc bị lỗi/thiếu, cần xem lại"
+    },
+    {
+      "id": "dm-q-267",
+      "stt": 267,
+      "nhan": "Câu 267",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên ta gom x1, x2 vào cụm C1, ma trận không tương tự P1 được sinh ra có dòng thứ nhất liệt kê từ trái sang phải là:",
+      "answers": [
+        {
+          "id": "dm-q-267-a",
+          "text": "0 ; 2 ; 6 ; 5"
+        },
+        {
+          "id": "dm-q-267-b",
+          "text": "9 ; 6 ; 5 ; 2 ; 6 ; 5"
+        },
+        {
+          "id": "dm-q-267-c",
+          "text": "0 ; 9 ; 8 ; 7"
+        }
+      ],
+      "correctAnswerId": "dm-q-267-c",
+      "image": "img-data-mining/cau_267_1.jpg",
+      "needsReview": "đáp án gốc bị lỗi/thiếu, cần xem lại"
+    },
+    {
+      "id": "dm-q-268",
+      "stt": 268,
+      "nhan": "Câu 268",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đơn (Single Linkage). Bước đầu tiên gom x1 và x2 hình thành cụm C1={x1, x2}; bước 2 ta gom C1 và x3 hình thành cụm C2={x1, x2, x3}. Hỏi bước thứ 3, ta sẽ gom thế nào:",
+      "answers": [
+        {
+          "id": "dm-q-268-a",
+          "text": "Gom x4 với C1"
+        },
+        {
+          "id": "dm-q-268-b",
+          "text": "Gom x4 với x5"
+        },
+        {
+          "id": "dm-q-268-c",
+          "text": "Gom x5 với C1"
+        },
+        {
+          "id": "dm-q-268-d",
+          "text": "Gom x4 với C2"
+        }
+      ],
+      "correctAnswerId": "dm-q-268-d",
+      "image": "img-data-mining/cau_268_1.jpg"
+    },
+    {
+      "id": "dm-q-269",
+      "stt": 269,
+      "nhan": "Câu 269",
+      "question": "Cho tập dữ liệu X={x1, x2, x3, x4, x5} và ma trận không tương tự như hình.\nSử dụng thuật toán liên kết đầy đủ (Complete Linkage). Bước đầu tiên gom x1 và x2 hình thành cụm C1={x1, x2}; bước 2 ta gom x3 và x4 hình thành cụm C2={x3, x4}. Hỏi bước thứ 3, ta sẽ gom thế nào:",
+      "answers": [
+        {
+          "id": "dm-q-269-a",
+          "text": "Gom x3 với C2"
+        },
+        {
+          "id": "dm-q-269-b",
+          "text": "Gom x3 với x5"
+        },
+        {
+          "id": "dm-q-269-c",
+          "text": "Gom x5 với C2"
+        },
+        {
+          "id": "dm-q-269-d",
+          "text": "Gom C1 với x5"
+        }
+      ],
+      "correctAnswerId": "dm-q-269-d",
+      "image": "img-data-mining/cau_269_1.jpg"
+    },
+    {
+      "id": "dm-q-270",
+      "stt": 270,
+      "nhan": "Câu 270",
+      "question": "Phát biểu nào đúng về thuật toán liên kết đơn:",
+      "answers": [
+        {
+          "id": "dm-q-270-a",
+          "text": "Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp,Cq)=Max{d(Ci,Cq); d(Cj,Cq)}"
+        },
+        {
+          "id": "dm-q-270-b",
+          "text": "Chọn 2 cụm xa nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp,Cq)=Min{d(Ci,Cq); d(Cj,Cq)}"
+        },
+        {
+          "id": "dm-q-270-c",
+          "text": "Chọn 2 cụm xa nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp,Cq)=Max{d(Ci,Cq); d(Cj,Cq)}"
+        },
+        {
+          "id": "dm-q-270-d",
+          "text": "Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp,Cq)=Min{d(Ci,Cq); d(Cj,Cq)}"
+        }
+      ],
+      "correctAnswerId": "dm-q-270-a",
+      "image": "img-data-mining/cau_270_1.png"
+    }
+  ]
+}

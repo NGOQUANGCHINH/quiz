@@ -603,30 +603,63 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                   </div>
                 </div>
               )}
+              {currentQuestion.needsReview && (
+                <div
+                  style={{
+                    marginBottom: '1rem',
+                    padding: '0.65rem 0.9rem',
+                    borderRadius: '0.5rem',
+                    backgroundColor: 'var(--ed-exc-bg)',
+                    border: '1px solid var(--ed-exc-border)',
+                    color: 'var(--ed-exc)',
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    gap: '0.5rem',
+                    fontSize: '0.9rem',
+                    lineHeight: 1.45
+                  }}
+                >
+                  <AlertTriangle size={16} style={{ flexShrink: 0, marginTop: '2px' }} />
+                  <span>
+                    <strong>Lưu ý kiểm tra lại:</strong> {currentQuestion.needsReview}
+                  </span>
+                </div>
+              )}
               <div
                 className="standard-question-text"
                 style={{ fontSize: '1.2rem', marginBottom: '2rem', whiteSpace: 'pre-wrap', flexShrink: 0 }}
                 dangerouslySetInnerHTML={{ __html: formatQuestionText(currentQuestion.question) }}
               />
-              {currentQuestion.image && (
-                <div style={{ marginBottom: '2rem', display: 'flex', justifyContent: 'center' }}>
-                  <div style={{
-                    backgroundColor: '#ffffff',
-                    padding: '0.65rem',
-                    borderRadius: '0.75rem',
-                    border: '1px solid var(--border-color)',
-                    display: 'inline-flex',
-                    justifyContent: 'center',
-                    maxWidth: '100%'
-                  }}>
-                    <img
-                      src={`${import.meta.env.BASE_URL}${currentQuestion.image.startsWith('/') ? currentQuestion.image.slice(1) : currentQuestion.image}`}
-                      alt="Hình minh họa câu hỏi"
-                      style={{ maxWidth: '100%', maxHeight: '400px', objectFit: 'contain', display: 'block' }}
-                    />
+              {(() => {
+                const imgs = currentQuestion.images && currentQuestion.images.length > 0
+                  ? currentQuestion.images
+                  : (currentQuestion.image ? [currentQuestion.image] : []);
+                if (imgs.length === 0) return null;
+                return (
+                  <div style={{ marginBottom: '2rem', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
+                    {imgs.map((imgSrc, imgIdx) => (
+                      <div
+                        key={imgIdx}
+                        style={{
+                          backgroundColor: '#ffffff',
+                          padding: '0.65rem',
+                          borderRadius: '0.75rem',
+                          border: '1px solid var(--border-color)',
+                          display: 'inline-flex',
+                          justifyContent: 'center',
+                          maxWidth: '100%'
+                        }}
+                      >
+                        <img
+                          src={`${import.meta.env.BASE_URL}${imgSrc.startsWith('/') ? imgSrc.slice(1) : imgSrc}`}
+                          alt={`Hình minh họa câu hỏi ${imgIdx + 1}`}
+                          style={{ maxWidth: '100%', maxHeight: '400px', objectFit: 'contain', display: 'block' }}
+                        />
+                      </div>
+                    ))}
                   </div>
-                </div>
-              )}
+                );
+              })()}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0 }}>
                 {(() => {
                   const diffHighlighted = highlightDiffs(currentQuestion.answers);
@@ -807,6 +840,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                   key={q.id} 
                   onClick={() => changeQuestion(idx)}
                   className="quiz-palette-item"
+                  title={q.needsReview ? `Lưu ý kiểm tra lại: ${q.needsReview}` : undefined}
                   style={{
                     border: `2px solid ${border}`,
                     backgroundColor: bg,
@@ -815,6 +849,21 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                   }}
                 >
                   {idx + 1}
+                  {q.needsReview && (
+                    <div
+                      title={`Lưu ý kiểm tra lại: ${q.needsReview}`}
+                      style={{
+                        position: 'absolute',
+                        top: '3px',
+                        left: '3px',
+                        width: '6px',
+                        height: '6px',
+                        borderRadius: '50%',
+                        backgroundColor: 'var(--warning-color)',
+                        pointerEvents: 'none'
+                      }}
+                    />
+                  )}
                   {isMarked && (
                     <div className="quiz-palette-bookmark" title="Đã đánh dấu">
                       <Bookmark size={10} fill="currentColor" stroke="rgba(0, 0, 0, 0.35)" strokeWidth={1} />

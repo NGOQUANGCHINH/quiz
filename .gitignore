@@ -3,3 +3,4 @@ node_modules/
 *.log
 frontend/dist/
 bo_cho_AI_tao_web/
+data_mining_cho_anti/

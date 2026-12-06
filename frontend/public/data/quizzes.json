@@ -1,5 +1,13 @@
 [
   {
+    "id": "data-mining",
+    "title": "Khai phá dữ liệu (Data Mining)",
+    "description": "270 câu trắc nghiệm Khai phá dữ liệu (158 câu lý thuyết + 112 câu có hình vẽ)",
+    "questionCount": 270,
+    "category": "materials",
+    "fileUrl": "data-mining.json"
+  },
+  {
     "id": "lap-trinh-song-song",
     "title": "Lập trình & Xử lý song song",
     "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (có hình vẽ và đoạn code)",

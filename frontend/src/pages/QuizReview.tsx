@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import type { ProgressData } from '../types';
 import { api } from '../utils/api';
-import { ArrowLeft, Check, X } from 'lucide-react';
+import { ArrowLeft, Check, X, AlertTriangle } from 'lucide-react';
 import { formatQuestionText } from './QuizTaking';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -87,6 +87,29 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                 )}
               </div>
 
+              {q.needsReview && (
+                <div
+                  style={{
+                    marginBottom: '1rem',
+                    padding: '0.6rem 0.85rem',
+                    borderRadius: '0.5rem',
+                    backgroundColor: 'var(--ed-exc-bg)',
+                    border: '1px solid var(--ed-exc-border)',
+                    color: 'var(--ed-exc)',
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    gap: '0.5rem',
+                    fontSize: '0.88rem',
+                    lineHeight: 1.45
+                  }}
+                >
+                  <AlertTriangle size={15} style={{ flexShrink: 0, marginTop: '2px' }} />
+                  <span>
+                    <strong>Lưu ý kiểm tra lại:</strong> {q.needsReview}
+                  </span>
+                </div>
+              )}
+
               <div 
                 style={{ fontSize: '1.1rem', marginBottom: '1.5rem', whiteSpace: 'pre-wrap' }}
               >
@@ -109,24 +132,35 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                 )}
               </div>
 
-              {q.image && (
-                <div style={{ marginBottom: '1.5rem', display: 'flex', justifyContent: 'center' }}>
-                  <div style={{
-                    backgroundColor: '#ffffff',
-                    padding: '0.5rem',
-                    borderRadius: '0.65rem',
-                    border: '1px solid var(--border-color)',
-                    display: 'inline-flex',
-                    maxWidth: '100%'
-                  }}>
-                    <img
-                      src={`${import.meta.env.BASE_URL}${q.image.startsWith('/') ? q.image.slice(1) : q.image}`}
-                      alt="Hình minh họa câu hỏi"
-                      style={{ maxWidth: '100%', maxHeight: '360px', objectFit: 'contain', display: 'block' }}
-                    />
+              {(() => {
+                const imgs = q.images && q.images.length > 0
+                  ? q.images
+                  : (q.image ? [q.image] : []);
+                if (imgs.length === 0) return null;
+                return (
+                  <div style={{ marginBottom: '1.5rem', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.85rem' }}>
+                    {imgs.map((imgSrc, imgIdx) => (
+                      <div
+                        key={imgIdx}
+                        style={{
+                          backgroundColor: '#ffffff',
+                          padding: '0.5rem',
+                          borderRadius: '0.65rem',
+                          border: '1px solid var(--border-color)',
+                          display: 'inline-flex',
+                          maxWidth: '100%'
+                        }}
+                      >
+                        <img
+                          src={`${import.meta.env.BASE_URL}${imgSrc.startsWith('/') ? imgSrc.slice(1) : imgSrc}`}
+                          alt={`Hình minh họa câu hỏi ${imgIdx + 1}`}
+                          style={{ maxWidth: '100%', maxHeight: '360px', objectFit: 'contain', display: 'block' }}
+                        />
+                      </div>
+                    ))}
                   </div>
-                </div>
-              )}
+                );
+              })()}
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                 {activeAnswers.map((ans, aIdx) => {
