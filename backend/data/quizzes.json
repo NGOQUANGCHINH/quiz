@@ -1,5 +1,29 @@
 [
   {
+    "id": "lap-trinh-mang",
+    "title": "Lập trình mạng",
+    "description": "200 câu trắc nghiệm Lập trình mạng (có 25 câu đoạn code và 2 câu có hình vẽ)",
+    "questionCount": 200,
+    "category": "materials",
+    "fileUrl": "lap-trinh-mang.json"
+  },
+  {
+    "id": "java-di-dong-1",
+    "title": "Công nghệ Java cho di động 1",
+    "description": "240 câu trắc nghiệm Công nghệ Java cho di động 1 (Android)",
+    "questionCount": 240,
+    "category": "materials",
+    "fileUrl": "java-di-dong-1.json"
+  },
+  {
+    "id": "java-di-dong-2",
+    "title": "Công nghệ Java cho di động 2",
+    "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2 (Android)",
+    "questionCount": 295,
+    "category": "materials",
+    "fileUrl": "java-di-dong-2.json"
+  },
+  {
     "id": "data-mining",
     "title": "Khai phá dữ liệu (Data Mining)",
     "description": "270 câu trắc nghiệm Khai phá dữ liệu (158 câu lý thuyết + 112 câu có hình vẽ)",

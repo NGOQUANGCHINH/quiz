@@ -1142,6 +1142,9 @@ h1, h2, h3, h4 {
   margin: 1rem 0;
   font-family: 'Courier New', Courier, monospace;
   overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.55;
   font-size: 0.95em;
   color: var(--text-primary);
 }

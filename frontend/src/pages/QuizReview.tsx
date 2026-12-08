@@ -5,7 +5,7 @@ import { api } from '../utils/api';
 import { ArrowLeft, Check, X, AlertTriangle } from 'lucide-react';
 import { formatQuestionText } from './QuizTaking';
 
-const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
+const LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 
 export default function QuizReview() {
   const { progressId } = useParams<{ progressId: string }>();
@@ -27,10 +27,10 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
     const ansId = progress.answers[q.id];
     const isEnMode = progress.vocabDirection === 'vi-en' || (q.enAnswers && q.enAnswers.some(a => a.id === ansId));
     const activeCorrectId = isEnMode ? (q.correctEnAnswerId || q.correctAnswerId) : q.correctAnswerId;
-    const isCorrect = ansId === activeCorrectId;
+    const isCorrect = !!activeCorrectId && ansId === activeCorrectId;
     if (filter === 'all') return true;
     if (filter === 'correct') return ansId && isCorrect;
-    if (filter === 'wrong') return ansId && !isCorrect;
+    if (filter === 'wrong') return ansId && !!activeCorrectId && !isCorrect;
     if (filter === 'unanswered') return !ansId;
     return true;
   });
@@ -79,6 +79,8 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                 <h3 style={{ fontSize: '1.2rem' }}>Câu {originalIdx + 1}</h3>
                 {selectedId ? (
+                  !activeCorrectId ?
+                    <span style={{ color: 'var(--text-secondary)', fontWeight: 'bold' }}>Chưa có đáp án gốc</span> :
                   isCorrect ? 
                     <span style={{ color: 'var(--correct-color)', display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 'bold' }}><Check /> Đúng</span> : 
                     <span style={{ color: 'var(--wrong-color)', display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 'bold' }}><X /> Sai</span>
@@ -163,9 +165,21 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
               })()}
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                {activeAnswers.map((ans, aIdx) => {
+                {activeAnswers.length === 0 ? (
+                  <div
+                    style={{
+                      padding: '1rem 1.25rem',
+                      borderRadius: '0.5rem',
+                      border: '1px dashed var(--border-color)',
+                      color: 'var(--text-secondary)',
+                      fontSize: '0.95rem'
+                    }}
+                  >
+                    Câu hỏi này không có phương án trả lời trong dữ liệu gốc.
+                  </div>
+                ) : activeAnswers.map((ans, aIdx) => {
                   const isSelected = selectedId === ans.id;
-                  const isActuallyCorrect = activeCorrectId === ans.id;
+                  const isActuallyCorrect = !!activeCorrectId && activeCorrectId === ans.id;
 
                   let bgColor = 'var(--surface-color)';
                   let borderColor = 'var(--border-color)';
@@ -175,10 +189,13 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                     bgColor = 'var(--correct-bg)';
                     borderColor = 'var(--correct-color)';
                     icon = <Check style={{ color: 'var(--correct-color)' }} />;
-                  } else if (isSelected) {
+                  } else if (isSelected && activeCorrectId) {
                     bgColor = 'var(--wrong-bg)';
                     borderColor = 'var(--wrong-color)';
                     icon = <X style={{ color: 'var(--wrong-color)' }} />;
+                  } else if (isSelected) {
+                    bgColor = 'var(--primary-light)';
+                    borderColor = 'var(--primary-color)';
                   }
 
                   return (
@@ -199,10 +216,10 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                         flexShrink: 0,
                         fontWeight: 'bold',
                         fontSize: '0.9rem',
-                        backgroundColor: isActuallyCorrect ? 'var(--correct-color)' : (isSelected ? 'var(--wrong-color)' : 'transparent'),
+                        backgroundColor: isActuallyCorrect ? 'var(--correct-color)' : (isSelected ? (activeCorrectId ? 'var(--wrong-color)' : 'var(--primary-color)') : 'transparent'),
                         color: (isActuallyCorrect || isSelected) ? 'white' : 'inherit'
                       }}>
-                        {LABELS[aIdx]}
+                        {LABELS[aIdx] ?? String.fromCharCode(65 + aIdx)}
                       </div>
                       <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '1px' }}>
                         {ans.text}

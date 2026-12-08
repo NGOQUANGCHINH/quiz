@@ -34,6 +34,7 @@ export default function QuizSetup() {
     timeLimitMinutes: null,
     mode: 'practice',
     autoNextQuestion: true,
+    hideNeedsReview: false,
     vocabDirection: (localStorage.getItem('quiz_vocab_direction') as any) || 'en-vi'
   });
 
@@ -56,7 +57,12 @@ export default function QuizSetup() {
   const handleStart = async () => {
     if (!quiz) return;
 
-    let selectedQuestions = [...quiz.questions];
+    let selectedQuestions = config.hideNeedsReview
+      ? quiz.questions.filter(q => !q.needsReview)
+      : [...quiz.questions];
+    if (selectedQuestions.length === 0) {
+      selectedQuestions = [...quiz.questions];
+    }
 
     if (config.questionCount !== 'all') {
       if (config.randomizeQuestions) {
@@ -111,7 +117,11 @@ export default function QuizSetup() {
     </div>
   );
 
-  const totalQuestions = quiz.questions.length;
+  const needsReviewCount = quiz.questions.filter(q => !!q.needsReview).length;
+  const canFilterNeedsReview = needsReviewCount > 0 && needsReviewCount < quiz.questions.length;
+  const totalQuestions = (canFilterNeedsReview && config.hideNeedsReview)
+    ? quiz.questions.length - needsReviewCount
+    : quiz.questions.length;
   const isEnglishQuiz = !!(quiz.category === 'english' || quiz.id.startsWith('english-') || quiz.questions.some(q => !!(q.term && q.definition)));
 
   // Generate sensible question preset options
@@ -437,6 +447,34 @@ export default function QuizSetup() {
                       <span>Tự chuyển câu (1s)</span>
                     </div>
                   </div>
+
+                  {/* Ẩn câu cần kiểm tra lại (khi bộ đề có câu lỗi định dạng từ file gốc) */}
+                  {canFilterNeedsReview && (
+                    <div 
+                      className={`setup-col-option-item ${config.hideNeedsReview ? 'active' : ''}`}
+                      onClick={() => {
+                        const nextHide = !config.hideNeedsReview;
+                        const nextTotal = nextHide ? quiz.questions.length - needsReviewCount : quiz.questions.length;
+                        const nextQuestionCount =
+                          typeof config.questionCount === 'number' && config.questionCount > nextTotal
+                            ? 'all'
+                            : config.questionCount;
+                        if (nextQuestionCount === 'all') {
+                          setIsCustomQuestions(false);
+                        }
+                        setConfig({ ...config, hideNeedsReview: nextHide, questionCount: nextQuestionCount });
+                      }}
+                      title="Ẩn các câu bị lỗi định dạng trong file gốc (được gắn nhãn cần kiểm tra lại)"
+                    >
+                      <div className="setup-option-checkbox">
+                        {config.hideNeedsReview && <Check size={14} color="#ffffff" strokeWidth={3} />}
+                      </div>
+                      <div className="setup-col-option-label">
+                        <AlertTriangle size={17} color={config.hideNeedsReview ? 'var(--primary-color)' : 'var(--text-secondary)'} />
+                        <span>Ẩn câu cần kiểm tra ({needsReviewCount})</span>
+                      </div>
+                    </div>
+                  )}
 
                   {/* Đảo chiều câu hỏi từ vựng (cho đề tiếng Anh) */}
                   {isEnglishQuiz && (

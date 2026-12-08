@@ -62,6 +62,7 @@ export interface QuizConfig {
   timeLimitMinutes: number | null; // null means no limit
   mode: 'exam' | 'practice';
   autoNextQuestion?: boolean;
+  hideNeedsReview?: boolean;
   vocabDirection?: 'en-vi' | 'vi-en' | 'mixed';
 }
 

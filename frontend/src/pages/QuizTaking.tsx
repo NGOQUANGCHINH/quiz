@@ -7,7 +7,7 @@ import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
 
-const LABELS = ['A', 'B', 'C', 'D', 'E', 'F'];
+const LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 
 // Trả về text đáp án nguyên bản, không bôi màu đỏ
 const highlightDiffs = (answers: { id: string; text: string }[]) => {
@@ -346,10 +346,18 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
         case 'Enter': changeQuestion(currentQIndex + 1); break;
         case 'b':
         case 'B': toggleMark(); break;
-        case '1': if(activeAnswers[0]) handleSelectAnswer(activeAnswers[0].id); break;
-        case '2': if(activeAnswers[1]) handleSelectAnswer(activeAnswers[1].id); break;
-        case '3': if(activeAnswers[2]) handleSelectAnswer(activeAnswers[2].id); break;
-        case '4': if(activeAnswers[3]) handleSelectAnswer(activeAnswers[3].id); break;
+        case '1':
+        case '2':
+        case '3':
+        case '4':
+        case '5':
+        case '6':
+        case '7':
+        case '8': {
+          const optIdx = parseInt(e.key, 10) - 1;
+          if (activeAnswers[optIdx]) handleSelectAnswer(activeAnswers[optIdx].id);
+          break;
+        }
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -676,12 +684,25 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                 );
               })()}
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0 }}>
-                {(() => {
+                {currentQuestion.answers.length === 0 ? (
+                  <div
+                    style={{
+                      padding: '1rem 1.25rem',
+                      borderRadius: '0.5rem',
+                      border: '1px dashed var(--border-color)',
+                      color: 'var(--text-secondary)',
+                      fontSize: '0.95rem'
+                    }}
+                  >
+                    Câu hỏi này không có phương án trả lời trong dữ liệu gốc.
+                  </div>
+                ) : (() => {
                   const diffHighlighted = highlightDiffs(currentQuestion.answers);
+                  const hasKnownCorrect = !!currentQuestion.correctAnswerId;
                   return currentQuestion.answers.map((ans, idx) => {
                     const hasAnswered = !!progress.answers[currentQuestion.id];
                     const isSelected = progress.answers[currentQuestion.id] === ans.id;
-                    const isActuallyCorrect = ans.id === currentQuestion.correctAnswerId;
+                    const isActuallyCorrect = hasKnownCorrect && ans.id === currentQuestion.correctAnswerId;
 
                     let bgColor = 'var(--surface-color)';
                     let borderColor = 'var(--border-color)';
@@ -698,7 +719,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                       circleBorder = 'transparent';
                     }
 
-                    if (progress.config.mode === 'practice' && hasAnswered) {
+                    if (progress.config.mode === 'practice' && hasAnswered && hasKnownCorrect) {
                       if (isActuallyCorrect) {
                         bgColor = 'var(--correct-bg)';
                         borderColor = 'var(--correct-color)';
@@ -744,19 +765,24 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                           flexShrink: 0,
                           fontWeight: 'bold'
                         }}>
-                          {LABELS[idx]}
+                          {LABELS[idx] ?? String.fromCharCode(65 + idx)}
                         </div>
                         <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '3px' }}>
                           {diffHighlighted[idx]}
                         </div>
                         {progress.config.mode === 'practice' && hasAnswered && (
                           <>
-                            {isActuallyCorrect && (
+                            {!hasKnownCorrect && isSelected && (
+                              <div style={{ fontWeight: 600, color: 'var(--text-secondary)', fontSize: '0.85rem', flexShrink: 0 }}>
+                                Chưa có đáp án gốc
+                              </div>
+                            )}
+                            {hasKnownCorrect && isActuallyCorrect && (
                               <div style={{ fontWeight: 'bold', color: 'var(--correct-color)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem', flexShrink: 0 }}>
                                 <Check size={16} strokeWidth={2.5} /> Đúng
                               </div>
                             )}
-                            {isSelected && !isActuallyCorrect && (
+                            {hasKnownCorrect && isSelected && !isActuallyCorrect && (
                               <div style={{ fontWeight: 'bold', color: 'var(--wrong-color)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem', flexShrink: 0 }}>
                                 <X size={16} strokeWidth={2.5} /> Sai
                               </div>
@@ -821,15 +847,18 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
               const isMarked = progress.markedQuestions.includes(q.id);
               const isCurrent = idx === currentQIndex;
 
-              const isCorrect = progress.answers[q.id] === q.correctAnswerId ||
-                (!!q.correctEnAnswerId && progress.answers[q.id] === q.correctEnAnswerId);
+              const hasKnownCorrect = !!(q.correctAnswerId || q.correctEnAnswerId);
+              const isCorrect = hasKnownCorrect && (
+                progress.answers[q.id] === q.correctAnswerId ||
+                (!!q.correctEnAnswerId && progress.answers[q.id] === q.correctEnAnswerId)
+              );
 
               let bg = 'var(--surface-color)';
               let border = 'var(--border-color)';
               let color = 'var(--text-primary)';
 
               if (isAnswered) {
-                if (progress.config.mode === 'practice') {
+                if (progress.config.mode === 'practice' && hasKnownCorrect) {
                   bg = isCorrect ? 'var(--correct-bg)' : 'var(--wrong-bg)';
                   border = isCorrect ? 'var(--correct-color)' : 'var(--wrong-color)';
                 } else {
@@ -839,7 +868,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
               }
               
               if (isCurrent) {
-                if (progress.config.mode === 'practice' && isAnswered) {
+                if (progress.config.mode === 'practice' && isAnswered && hasKnownCorrect) {
                   bg = isCorrect ? 'var(--correct-color)' : 'var(--wrong-color)';
                   border = bg;
                   color = 'white';

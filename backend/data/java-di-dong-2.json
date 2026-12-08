@@ -1,0 +1,7262 @@
+{
+  "id": "java-di-dong-2",
+  "title": "Công nghệ Java cho di động 2",
+  "category": "materials",
+  "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2 (Android)",
+  "questions": [
+    {
+      "id": "jdd2-q-001",
+      "stt": 1,
+      "nhan": "Câu 1",
+      "question": "Lớp cơ sở nào cho tất cả các lớp Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-001-a",
+          "text": "Object"
+        },
+        {
+          "id": "jdd2-q-001-b",
+          "text": "Class"
+        },
+        {
+          "id": "jdd2-q-001-c",
+          "text": "Android"
+        },
+        {
+          "id": "jdd2-q-001-d",
+          "text": "None of these"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-001-a"
+    },
+    {
+      "id": "jdd2-q-002",
+      "stt": 2,
+      "nhan": "Câu 2",
+      "question": "Bạn có thể sử dụng trực tiếp nguồn tài nguyên nào sau đây từ những tài nguyên sẵn có?",
+      "answers": [
+        {
+          "id": "jdd2-q-002-a",
+          "text": "style"
+        },
+        {
+          "id": "jdd2-q-002-b",
+          "text": "styleable"
+        },
+        {
+          "id": "jdd2-q-002-c",
+          "text": "string"
+        },
+        {
+          "id": "jdd2-q-002-d",
+          "text": "raw"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-002-a"
+    },
+    {
+      "id": "jdd2-q-003",
+      "stt": 3,
+      "nhan": "Câu 3",
+      "question": "Tệp nào sau đây mô tả ứng dụng đang được xây dựng và những thành phần nào – hoạt động, dịch vụ, v.v. – đang được ứng dụng đó cung cấp?",
+      "answers": [
+        {
+          "id": "jdd2-q-003-a",
+          "text": "build.xml"
+        },
+        {
+          "id": "jdd2-q-003-b",
+          "text": "AndroidManifest.xml"
+        },
+        {
+          "id": "jdd2-q-003-c",
+          "text": "Manifest.xml"
+        },
+        {
+          "id": "jdd2-q-003-d",
+          "text": "Android.xml"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-003-b"
+    },
+    {
+      "id": "jdd2-q-004",
+      "stt": 4,
+      "nhan": "Câu 4",
+      "question": "Tập lệnh nào sau đây được sử dụng để xây dựng ứng dụng và cài đặt nó trên thiết bị?",
+      "answers": [
+        {
+          "id": "jdd2-q-004-a",
+          "text": "build.xml"
+        },
+        {
+          "id": "jdd2-q-004-b",
+          "text": "AndroidManifest.xml"
+        },
+        {
+          "id": "jdd2-q-004-c",
+          "text": "Manifest.xml"
+        },
+        {
+          "id": "jdd2-q-004-d",
+          "text": "Android.xml"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-004-a"
+    },
+    {
+      "id": "jdd2-q-005",
+      "stt": 5,
+      "nhan": "Câu 5",
+      "question": "Điều nào sau đây chứa ứng dụng sau khi nó được biên dịch?",
+      "answers": [
+        {
+          "id": "jdd2-q-005-a",
+          "text": "asses/"
+        },
+        {
+          "id": "jdd2-q-005-b",
+          "text": "src/"
+        },
+        {
+          "id": "jdd2-q-005-c",
+          "text": "bin/"
+        },
+        {
+          "id": "jdd2-q-005-d",
+          "text": "res/"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-005-c"
+    },
+    {
+      "id": "jdd2-q-006",
+      "stt": 6,
+      "nhan": "Câu 6",
+      "question": "Câu nào sau đây chứa mã nguồn Java của ứng dụng?",
+      "answers": [
+        {
+          "id": "jdd2-q-006-a",
+          "text": "res/"
+        },
+        {
+          "id": "jdd2-q-006-b",
+          "text": "asses/"
+        },
+        {
+          "id": "jdd2-q-006-c",
+          "text": "src/"
+        },
+        {
+          "id": "jdd2-q-006-d",
+          "text": "bin/"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-006-c"
+    },
+    {
+      "id": "jdd2-q-007",
+      "stt": 7,
+      "nhan": "Câu 7",
+      "question": "res/ holds là thành phần nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-007-a",
+          "text": "resources"
+        },
+        {
+          "id": "jdd2-q-007-b",
+          "text": "Java source code"
+        },
+        {
+          "id": "jdd2-q-007-c",
+          "text": "application"
+        },
+        {
+          "id": "jdd2-q-007-d",
+          "text": "static files"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-007-a"
+    },
+    {
+      "id": "jdd2-q-008",
+      "stt": 8,
+      "nhan": "Câu 8",
+      "question": "assets/ holds là thành phần nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-008-a",
+          "text": "resources"
+        },
+        {
+          "id": "jdd2-q-008-b",
+          "text": "Java source code"
+        },
+        {
+          "id": "jdd2-q-008-c",
+          "text": "application"
+        },
+        {
+          "id": "jdd2-q-008-d",
+          "text": "static files"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-008-d"
+    },
+    {
+      "id": "jdd2-q-009",
+      "stt": 9,
+      "nhan": "Câu 9",
+      "question": "Tiện ích đơn giản nhất là label, trong Android được gọi là _____",
+      "answers": [
+        {
+          "id": "jdd2-q-009-a",
+          "text": "TextView"
+        },
+        {
+          "id": "jdd2-q-009-b",
+          "text": "grid view"
+        },
+        {
+          "id": "jdd2-q-009-c",
+          "text": "tableview"
+        },
+        {
+          "id": "jdd2-q-009-d",
+          "text": "none of these"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-009-a"
+    },
+    {
+      "id": "jdd2-q-010",
+      "stt": 10,
+      "nhan": "Câu 10",
+      "question": "Tiện ích nào sau đây giúp bạn nhúng hình ảnh vào hoạt động của mình?",
+      "answers": [
+        {
+          "id": "jdd2-q-010-a",
+          "text": "ImageView"
+        },
+        {
+          "id": "jdd2-q-010-b",
+          "text": "ImageButton"
+        },
+        {
+          "id": "jdd2-q-010-c",
+          "text": "Cả A và B"
+        },
+        {
+          "id": "jdd2-q-010-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-010-c"
+    },
+    {
+      "id": "jdd2-q-011",
+      "stt": 11,
+      "nhan": "Câu 11",
+      "question": "Trường _____ cung cấp hỗ trợ chính tả tự động.",
+      "answers": [
+        {
+          "id": "jdd2-q-011-a",
+          "text": "Android:autoText"
+        },
+        {
+          "id": "jdd2-q-011-b",
+          "text": "Android:capitalize"
+        },
+        {
+          "id": "jdd2-q-011-c",
+          "text": "Android:digits"
+        },
+        {
+          "id": "jdd2-q-011-d",
+          "text": "Android:singleLine"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-011-a"
+    },
+    {
+      "id": "jdd2-q-012",
+      "stt": 12,
+      "nhan": "Câu 12",
+      "question": "Trường _____ chỉ chấp nhận một số chữ số nhất định.",
+      "answers": [
+        {
+          "id": "jdd2-q-012-a",
+          "text": "Android:autoText"
+        },
+        {
+          "id": "jdd2-q-012-b",
+          "text": "Android:capitalize"
+        },
+        {
+          "id": "jdd2-q-012-c",
+          "text": "Android:digits"
+        },
+        {
+          "id": "jdd2-q-012-d",
+          "text": "Android:singleLine"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-012-c"
+    },
+    {
+      "id": "jdd2-q-013",
+      "stt": 13,
+      "nhan": "Câu 13",
+      "question": "Trường _____ được sử dụng cho đầu vào một dòng hoặc đầu vào nhiều dòng.",
+      "answers": [
+        {
+          "id": "jdd2-q-013-a",
+          "text": "Android:autoText"
+        },
+        {
+          "id": "jdd2-q-013-b",
+          "text": "Android:capitalize"
+        },
+        {
+          "id": "jdd2-q-013-c",
+          "text": "Android:digits"
+        },
+        {
+          "id": "jdd2-q-013-d",
+          "text": "Android:singleLine"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-013-d"
+    },
+    {
+      "id": "jdd2-q-014",
+      "stt": 14,
+      "nhan": "Câu 14",
+      "question": "Chúng ta sử dụng phương pháp nào sau đây để lấy gốc của cây?",
+      "answers": [
+        {
+          "id": "jdd2-q-014-a",
+          "text": "findViewById()"
+        },
+        {
+          "id": "jdd2-q-014-b",
+          "text": "getParentOfType()"
+        },
+        {
+          "id": "jdd2-q-014-c",
+          "text": "getRootView()"
+        },
+        {
+          "id": "jdd2-q-014-d",
+          "text": "getParent()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-014-c"
+    },
+    {
+      "id": "jdd2-q-015",
+      "stt": 15,
+      "nhan": "Câu 15",
+      "question": "Nếu bạn muốn tăng khoảng trắng giữa các widget, bạn sẽ cần sử dụng thuộc tính ______:",
+      "answers": [
+        {
+          "id": "jdd2-q-015-a",
+          "text": "Android:padding"
+        },
+        {
+          "id": "jdd2-q-015-b",
+          "text": "Android:digits"
+        },
+        {
+          "id": "jdd2-q-015-c",
+          "text": "Android:capitalize"
+        },
+        {
+          "id": "jdd2-q-015-d",
+          "text": "Android:autoText"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-015-a"
+    },
+    {
+      "id": "jdd2-q-016",
+      "stt": 16,
+      "nhan": "Câu 16",
+      "question": "Thuộc tính Android:layout_alignParentTop nhận một giá trị:",
+      "answers": [
+        {
+          "id": "jdd2-q-016-a",
+          "text": "integer"
+        },
+        {
+          "id": "jdd2-q-016-b",
+          "text": "character"
+        },
+        {
+          "id": "jdd2-q-016-c",
+          "text": "float"
+        },
+        {
+          "id": "jdd2-q-016-d",
+          "text": "Boolean"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-016-d"
+    },
+    {
+      "id": "jdd2-q-017",
+      "stt": 17,
+      "nhan": "Câu 17",
+      "question": "Hệ điều hành di động của Android dựa trên phiên bản sửa đổi của:",
+      "answers": [
+        {
+          "id": "jdd2-q-017-a",
+          "text": "Linux kernel"
+        },
+        {
+          "id": "jdd2-q-017-b",
+          "text": "Unix kernel"
+        },
+        {
+          "id": "jdd2-q-017-c",
+          "text": "windows"
+        },
+        {
+          "id": "jdd2-q-017-d",
+          "text": "Mac"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-017-a"
+    },
+    {
+      "id": "jdd2-q-018",
+      "stt": 18,
+      "nhan": "Câu 18",
+      "question": "Có những lớp gói nào giúp truy cập mạng trong Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-018-a",
+          "text": "java.net"
+        },
+        {
+          "id": "jdd2-q-018-b",
+          "text": "android.net"
+        },
+        {
+          "id": "jdd2-q-018-c",
+          "text": "android.nfc"
+        },
+        {
+          "id": "jdd2-q-018-d",
+          "text": "android.mtp"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-018-b"
+    },
+    {
+      "id": "jdd2-q-019",
+      "stt": 19,
+      "nhan": "Câu 19",
+      "question": "Ứng dụng Android được viết bằng ngôn ngữ lập trình nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-019-a",
+          "text": "java"
+        },
+        {
+          "id": "jdd2-q-019-b",
+          "text": ".Net"
+        },
+        {
+          "id": "jdd2-q-019-c",
+          "text": "linux"
+        },
+        {
+          "id": "jdd2-q-019-d",
+          "text": "c++"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-019-a"
+    },
+    {
+      "id": "jdd2-q-020",
+      "stt": 20,
+      "nhan": "Câu 20",
+      "question": "Để thao tác với Ngày/Giờ, gói nào được sử dụng trong android?",
+      "answers": [
+        {
+          "id": "jdd2-q-020-a",
+          "text": "view"
+        },
+        {
+          "id": "jdd2-q-020-b",
+          "text": "test"
+        },
+        {
+          "id": "jdd2-q-020-c",
+          "text": "util"
+        },
+        {
+          "id": "jdd2-q-020-d",
+          "text": "text"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-020-c"
+    },
+    {
+      "id": "jdd2-q-021",
+      "stt": 21,
+      "nhan": "Câu 21",
+      "question": "Để tạo giao diện người dùng trên Android, bạn phải sử dụng:",
+      "answers": [
+        {
+          "id": "jdd2-q-021-a",
+          "text": "Eclipse"
+        },
+        {
+          "id": "jdd2-q-021-b",
+          "text": "java and XML"
+        },
+        {
+          "id": "jdd2-q-021-c",
+          "text": "java and SQL"
+        },
+        {
+          "id": "jdd2-q-021-d",
+          "text": "Java và Pusql"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-021-b"
+    },
+    {
+      "id": "jdd2-q-022",
+      "stt": 22,
+      "nhan": "Câu 22",
+      "question": "Dịch vụ nào sau đây được cung cấp bởi hệ điều hành Android?\nLocation\nsensor reading\nWiFi\ncloud computing",
+      "answers": [
+        {
+          "id": "jdd2-q-022-a",
+          "text": "1,2,3 và hơn thế nữa"
+        },
+        {
+          "id": "jdd2-q-022-b",
+          "text": "2,3,4 và hơn thế nữa"
+        },
+        {
+          "id": "jdd2-q-022-c",
+          "text": "Tất cả"
+        },
+        {
+          "id": "jdd2-q-022-d",
+          "text": "Không có"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-022-a"
+    },
+    {
+      "id": "jdd2-q-023",
+      "stt": 23,
+      "nhan": "Câu 23",
+      "question": "Tại thời điểm thực hiện cuộc gọi mạng, giao diện người dùng bị chậm hoặc bị treo do:",
+      "answers": [
+        {
+          "id": "jdd2-q-023-a",
+          "text": "hardware problem (vấn đề phần cứng)"
+        },
+        {
+          "id": "jdd2-q-023-b",
+          "text": "virus"
+        },
+        {
+          "id": "jdd2-q-023-c",
+          "text": "Network latency (độ trễ mạng)"
+        },
+        {
+          "id": "jdd2-q-023-d",
+          "text": "too much load (quá tải)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-023-c"
+    },
+    {
+      "id": "jdd2-q-024",
+      "stt": 24,
+      "nhan": "Câu 24",
+      "question": "Sự thật buồn cười về sự khởi đầu của Android là…",
+      "answers": [
+        {
+          "id": "jdd2-q-024-a",
+          "text": "it is call as Eureka (nó được gọi là Eureka)"
+        },
+        {
+          "id": "jdd2-q-024-b",
+          "text": "Phiên bản Android đầu tiên được phát hành mà không có điện thoại thực tế trên thị trường"
+        },
+        {
+          "id": "jdd2-q-024-c",
+          "text": "it is close source (nó là nguồn đóng)"
+        },
+        {
+          "id": "jdd2-q-024-d",
+          "text": "it is for desktop (nó dành cho máy tính để bàn)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-024-b"
+    },
+    {
+      "id": "jdd2-q-025",
+      "stt": 25,
+      "nhan": "Câu 25",
+      "question": "_____ lập danh sách dữ liệu ứng dụng phù hợp cho các ứng dụng khác.",
+      "answers": [
+        {
+          "id": "jdd2-q-025-a",
+          "text": "service provider (nhà cung cấp dịch vụ)"
+        },
+        {
+          "id": "jdd2-q-025-b",
+          "text": "content provider (nhà cung cấp nội dung)"
+        },
+        {
+          "id": "jdd2-q-025-c",
+          "text": "application provider (nhà cung cấp ứng dụng)"
+        },
+        {
+          "id": "jdd2-q-025-d",
+          "text": "Resource (Nguồn)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-025-b"
+    },
+    {
+      "id": "jdd2-q-026",
+      "stt": 26,
+      "nhan": "Câu 26",
+      "question": "Loại thông báo nào sau đây có sẵn trên Android?\nTest notification (Thông báo lớn nhất)\nStatus bar notification (Thông báo trên thanh trạng thái)\nDialog notification (Thông báo hộp thoại)\nalert notification (Thông báo cảnh báo)",
+      "answers": [
+        {
+          "id": "jdd2-q-026-a",
+          "text": "1,2,3"
+        },
+        {
+          "id": "jdd2-q-026-b",
+          "text": "2,3,4"
+        },
+        {
+          "id": "jdd2-q-026-c",
+          "text": "1,3,4"
+        },
+        {
+          "id": "jdd2-q-026-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-026-a"
+    },
+    {
+      "id": "jdd2-q-027",
+      "stt": 27,
+      "nhan": "Câu 27",
+      "question": "Android cung cấp một số chủ đề tiêu chuẩn, được liệt kê trong:",
+      "answers": [
+        {
+          "id": "jdd2-q-027-a",
+          "text": "R.style"
+        },
+        {
+          "id": "jdd2-q-027-b",
+          "text": "X.style"
+        },
+        {
+          "id": "jdd2-q-027-c",
+          "text": "manifest.xml"
+        },
+        {
+          "id": "jdd2-q-027-d",
+          "text": "application"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-027-a"
+    },
+    {
+      "id": "jdd2-q-028",
+      "stt": 28,
+      "nhan": "Câu 28",
+      "question": "Có thể viết mã Android bằng c/c++ không?",
+      "answers": [
+        {
+          "id": "jdd2-q-028-a",
+          "text": "Có"
+        },
+        {
+          "id": "jdd2-q-028-b",
+          "text": "Không"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-028-a"
+    },
+    {
+      "id": "jdd2-q-029",
+      "stt": 29,
+      "nhan": "Câu 29",
+      "question": "Để viết mã Android bằng c/c++, bạn cần sử dụng:",
+      "answers": [
+        {
+          "id": "jdd2-q-029-a",
+          "text": "SDK"
+        },
+        {
+          "id": "jdd2-q-029-b",
+          "text": "JDK"
+        },
+        {
+          "id": "jdd2-q-029-c",
+          "text": "NDK"
+        },
+        {
+          "id": "jdd2-q-029-d",
+          "text": "MDK"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-029-c"
+    },
+    {
+      "id": "jdd2-q-030",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "question": "Sử dụng nhà cung cấp nội dung, thao tác nào sau đây có thể thực hiện được?\ncreate\nread\nupdate\ndelete",
+      "answers": [
+        {
+          "id": "jdd2-q-030-a",
+          "text": "1,2,3"
+        },
+        {
+          "id": "jdd2-q-030-b",
+          "text": "2,3,4"
+        },
+        {
+          "id": "jdd2-q-030-c",
+          "text": "Tất cả 1,2,3,4"
+        },
+        {
+          "id": "jdd2-q-030-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-030-c"
+    },
+    {
+      "id": "jdd2-q-031",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "question": "Để cập nhật nội dung của nhà cung cấp nội dung bằng cách sử dụng con trỏ và cam kết, bạn cần gọi:",
+      "answers": [
+        {
+          "id": "jdd2-q-031-a",
+          "text": "commitUpdates()"
+        },
+        {
+          "id": "jdd2-q-031-b",
+          "text": "updates()"
+        },
+        {
+          "id": "jdd2-q-031-c",
+          "text": "commit()"
+        },
+        {
+          "id": "jdd2-q-031-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-031-a"
+    },
+    {
+      "id": "jdd2-q-032",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "question": "Để chèn dữ liệu vào nhà cung cấp nội dung, bạn cần sử dụng:\nInsert()\nBulkInsert()\ngetContentProvider()\nupdate()",
+      "answers": [
+        {
+          "id": "jdd2-q-032-a",
+          "text": "1 and 2"
+        },
+        {
+          "id": "jdd2-q-032-b",
+          "text": "3 and 4"
+        },
+        {
+          "id": "jdd2-q-032-c",
+          "text": "Tất cả 1,2,3,4"
+        },
+        {
+          "id": "jdd2-q-032-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-032-a"
+    },
+    {
+      "id": "jdd2-q-033",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "question": "BLOB nghĩa là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-033-a",
+          "text": "Bytes less object (Đối tượng ít byte hơn)"
+        },
+        {
+          "id": "jdd2-q-033-b",
+          "text": "Binary large objects (Đối tượng lớn nhị phân)"
+        },
+        {
+          "id": "jdd2-q-033-c",
+          "text": "Binary low object (Đối tượng thấp nhị phân)"
+        },
+        {
+          "id": "jdd2-q-033-d",
+          "text": "bit low object (Đối tượng hỏi thấp)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-033-b"
+    },
+    {
+      "id": "jdd2-q-034",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "question": "Android sử dụng cả nội dung ______ và loại ______ làm cách để xác định nội dung trên thiết bị.",
+      "answers": [
+        {
+          "id": "jdd2-q-034-a",
+          "text": "Uri, MIME"
+        },
+        {
+          "id": "jdd2-q-034-b",
+          "text": "MIME, HTTP"
+        },
+        {
+          "id": "jdd2-q-034-c",
+          "text": "Uri, HTTP"
+        },
+        {
+          "id": "jdd2-q-034-d",
+          "text": "uri, FTP"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-034-a"
+    },
+    {
+      "id": "jdd2-q-035",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "question": "Yêu cầu sử dụng dữ liệu hoặc dịch vụ của ứng dụng khác yêu cầu phải thêm thành phần quyền của người dùng vào tệp ______ của bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-035-a",
+          "text": "Manifest.xml"
+        },
+        {
+          "id": "jdd2-q-035-b",
+          "text": "Android.xml"
+        },
+        {
+          "id": "jdd2-q-035-c",
+          "text": "AndroidManifest.xml"
+        },
+        {
+          "id": "jdd2-q-035-d",
+          "text": "Không có đáp đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-035-c"
+    },
+    {
+      "id": "jdd2-q-036",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "question": "Ứng dụng ______ là một ứng dụng giám sát email.",
+      "answers": [
+        {
+          "id": "jdd2-q-036-a",
+          "text": "Mail"
+        },
+        {
+          "id": "jdd2-q-036-b",
+          "text": "Buzz"
+        },
+        {
+          "id": "jdd2-q-036-c",
+          "text": "MailBuzz"
+        },
+        {
+          "id": "jdd2-q-036-d",
+          "text": "MailBox"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-036-c"
+    },
+    {
+      "id": "jdd2-q-037",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "question": "IPC là viết tắt của",
+      "answers": [
+        {
+          "id": "jdd2-q-037-a",
+          "text": "Inter process communication"
+        },
+        {
+          "id": "jdd2-q-037-b",
+          "text": "Intra process communication"
+        },
+        {
+          "id": "jdd2-q-037-c",
+          "text": "Inter process control"
+        },
+        {
+          "id": "jdd2-q-037-d",
+          "text": "Intra process control"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-037-a"
+    },
+    {
+      "id": "jdd2-q-038",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "question": "Intent là phương tiện tương tác với các hoạt động hoặc các thành phần Android khác.",
+      "answers": [
+        {
+          "id": "jdd2-q-038-a",
+          "text": "IPB"
+        },
+        {
+          "id": "jdd2-q-038-b",
+          "text": "IPC"
+        },
+        {
+          "id": "jdd2-q-038-c",
+          "text": "PCB"
+        },
+        {
+          "id": "jdd2-q-038-d",
+          "text": "PCI"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-038-b"
+    },
+    {
+      "id": "jdd2-q-039",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "question": "Trong Android, bạn có thể đưa ra thông báo qua",
+      "answers": [
+        {
+          "id": "jdd2-q-039-a",
+          "text": "Notification"
+        },
+        {
+          "id": "jdd2-q-039-b",
+          "text": "NotificationManager"
+        },
+        {
+          "id": "jdd2-q-039-c",
+          "text": "note"
+        },
+        {
+          "id": "jdd2-q-039-d",
+          "text": "Manager"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-039-b"
+    },
+    {
+      "id": "jdd2-q-040",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "question": "Trình quản lý thông báo (NotificationManager) là gì:",
+      "answers": [
+        {
+          "id": "jdd2-q-040-a",
+          "text": "system service (dịch vụ hệ thống)"
+        },
+        {
+          "id": "jdd2-q-040-b",
+          "text": "user service (dịch vụ người dùng)"
+        },
+        {
+          "id": "jdd2-q-040-c",
+          "text": "Interactive service"
+        },
+        {
+          "id": "jdd2-q-040-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-040-a"
+    },
+    {
+      "id": "jdd2-q-041",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "question": "Sau khi được cài đặt trên thiết bị, mỗi ứng dụng Android sẽ tồn tại trong?:",
+      "answers": [
+        {
+          "id": "jdd2-q-041-a",
+          "text": "device memory (Bộ nhớ thiết bị)"
+        },
+        {
+          "id": "jdd2-q-041-b",
+          "text": "external memory (Bộ nhớ ngoài)"
+        },
+        {
+          "id": "jdd2-q-041-c",
+          "text": "security sandbox (Hộp cát bảo mật)"
+        },
+        {
+          "id": "jdd2-q-041-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-041-c"
+    },
+    {
+      "id": "jdd2-q-042",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "question": "Lớp hoạt động gốc?",
+      "answers": [
+        {
+          "id": "jdd2-q-042-a",
+          "text": "Object"
+        },
+        {
+          "id": "jdd2-q-042-b",
+          "text": "Context"
+        },
+        {
+          "id": "jdd2-q-042-c",
+          "text": "ActivityGroup"
+        },
+        {
+          "id": "jdd2-q-042-d",
+          "text": "ContextThemeWrapper"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-042-d"
+    },
+    {
+      "id": "jdd2-q-043",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "question": "Các lớp con Trực tiếp, gián tiếp của Dịch vụ là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-043-a",
+          "text": "RecognitionService"
+        },
+        {
+          "id": "jdd2-q-043-b",
+          "text": "RemoteViewsService"
+        },
+        {
+          "id": "jdd2-q-043-c",
+          "text": "SpellCheckerService"
+        },
+        {
+          "id": "jdd2-q-043-d",
+          "text": "InputMethodService"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-043-d"
+    },
+    {
+      "id": "jdd2-q-044",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "question": "Các lớp con Trực tiếp của Hoạt động là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-044-a",
+          "text": "AccountAuthenticatorActivity"
+        },
+        {
+          "id": "jdd2-q-044-b",
+          "text": "ActivityGroup"
+        },
+        {
+          "id": "jdd2-q-044-c",
+          "text": "ExpandableListActivity"
+        },
+        {
+          "id": "jdd2-q-044-d",
+          "text": "FragmentActivity"
+        },
+        {
+          "id": "jdd2-q-044-e",
+          "text": "ListActivity"
+        },
+        {
+          "id": "jdd2-q-044-f",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-044-f"
+    },
+    {
+      "id": "jdd2-q-045",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "question": "Các lớp con Trực tiếp, gián tiếp của Hoạt động là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-045-a",
+          "text": "LauncherActivity"
+        },
+        {
+          "id": "jdd2-q-045-b",
+          "text": "PreferenceActivity"
+        },
+        {
+          "id": "jdd2-q-045-c",
+          "text": "TabActivity"
+        },
+        {
+          "id": "jdd2-q-045-d",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-045-d"
+    },
+    {
+      "id": "jdd2-q-046",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "question": "Loại dịch vụ gốc?",
+      "answers": [
+        {
+          "id": "jdd2-q-046-a",
+          "text": "Object"
+        },
+        {
+          "id": "jdd2-q-046-b",
+          "text": "Context"
+        },
+        {
+          "id": "jdd2-q-046-c",
+          "text": "ContextWrapper"
+        },
+        {
+          "id": "jdd2-q-046-d",
+          "text": "ContextThemeWrapper"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-046-c"
+    },
+    {
+      "id": "jdd2-q-047",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "question": "Thành phần nào không được kích hoạt bởi Intent?",
+      "answers": [
+        {
+          "id": "jdd2-q-047-a",
+          "text": "Activity"
+        },
+        {
+          "id": "jdd2-q-047-b",
+          "text": "Services"
+        },
+        {
+          "id": "jdd2-q-047-c",
+          "text": "ContentProvider"
+        },
+        {
+          "id": "jdd2-q-047-d",
+          "text": "BroadcastReceiver"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-047-c"
+    },
+    {
+      "id": "jdd2-q-048",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "question": "Khi nào nhà cung cấp nội dung sẽ được kích hoạt?",
+      "answers": [
+        {
+          "id": "jdd2-q-048-a",
+          "text": "Using Intent"
+        },
+        {
+          "id": "jdd2-q-048-b",
+          "text": "Using SQLite"
+        },
+        {
+          "id": "jdd2-q-048-c",
+          "text": "Using ContentResolver"
+        },
+        {
+          "id": "jdd2-q-048-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-048-c"
+    },
+    {
+      "id": "jdd2-q-049",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "question": "Đặc điểm quan trọng nào của thiết bị mà bạn nên xem xét khi thiết kế và phát triển ứng dụng của mình?",
+      "answers": [
+        {
+          "id": "jdd2-q-049-a",
+          "text": "Screen size and density"
+        },
+        {
+          "id": "jdd2-q-049-b",
+          "text": "Input configurations"
+        },
+        {
+          "id": "jdd2-q-049-c",
+          "text": "Device features"
+        },
+        {
+          "id": "jdd2-q-049-d",
+          "text": "Platform Version"
+        },
+        {
+          "id": "jdd2-q-049-e",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-049-e"
+    },
+    {
+      "id": "jdd2-q-050",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "question": "Kích thước màn hình trong Android là bao nhiêu?",
+      "answers": [
+        {
+          "id": "jdd2-q-050-a",
+          "text": "Small"
+        },
+        {
+          "id": "jdd2-q-050-b",
+          "text": "Normal"
+        },
+        {
+          "id": "jdd2-q-050-c",
+          "text": "Large"
+        },
+        {
+          "id": "jdd2-q-050-d",
+          "text": "extra large"
+        },
+        {
+          "id": "jdd2-q-050-e",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-050-e"
+    },
+    {
+      "id": "jdd2-q-051",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "question": "Mật độ màn hình trong Android là bao nhiêu?",
+      "answers": [
+        {
+          "id": "jdd2-q-051-a",
+          "text": "low density"
+        },
+        {
+          "id": "jdd2-q-051-b",
+          "text": "medium density"
+        },
+        {
+          "id": "jdd2-q-051-c",
+          "text": "high density"
+        },
+        {
+          "id": "jdd2-q-051-d",
+          "text": "extra high density"
+        },
+        {
+          "id": "jdd2-q-051-e",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-051-e"
+    },
+    {
+      "id": "jdd2-q-052",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "question": "Bạn có thể tắt một hoạt động bằng cách gọi phương thức ______ của nó:",
+      "answers": [
+        {
+          "id": "jdd2-q-052-a",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "jdd2-q-052-b",
+          "text": "finishActivity()"
+        },
+        {
+          "id": "jdd2-q-052-c",
+          "text": "finish()"
+        },
+        {
+          "id": "jdd2-q-052-d",
+          "text": "Không có đáp đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-052-c"
+    },
+    {
+      "id": "jdd2-q-053",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "question": "Sự khác biệt giữa bối cảnh hoạt động và bối cảnh ứng dụng là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-053-a",
+          "text": "Phiên bản Hoạt động được gắn với vòng đời của Hoạt động, trong khi phiên bản ứng dụng được gắn với vòng đời của ứng dụng."
+        },
+        {
+          "id": "jdd2-q-053-b",
+          "text": "Phiên bản Hoạt động được gắn với vòng đời của ứng dụng, trong khi phiên bản ứng dụng được gắn với vòng đời của Hoạt động."
+        },
+        {
+          "id": "jdd2-q-053-c",
+          "text": "Phiên bản Hoạt động được gắn với vòng đời của Hoạt động, trong khi phiên bản ứng dụng được gắn với vòng đời của ứng dụng"
+        },
+        {
+          "id": "jdd2-q-053-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-053-a"
+    },
+    {
+      "id": "jdd2-q-054",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "question": "Cái nào KHÔNG liên quan đến lớp mảnh?",
+      "answers": [
+        {
+          "id": "jdd2-q-054-a",
+          "text": "DialogFragment"
+        },
+        {
+          "id": "jdd2-q-054-b",
+          "text": "ListFragment"
+        },
+        {
+          "id": "jdd2-q-054-c",
+          "text": "PreferenceFragment"
+        },
+        {
+          "id": "jdd2-q-054-d",
+          "text": "CursorFragment"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-054-d"
+    },
+    {
+      "id": "jdd2-q-055",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "question": "Định nghĩa của Loader (Trình tải)?",
+      "answers": [
+        {
+          "id": "jdd2-q-055-a",
+          "text": "trình tải giúp dễ dàng tải dữ liệu không đồng bộ trong một hoạt động hoặc đoạn."
+        },
+        {
+          "id": "jdd2-q-055-b",
+          "text": "trình tải giúp dễ dàng tải dữ liệu đồng bộ trong một hoạt động hoặc đoạn"
+        },
+        {
+          "id": "jdd2-q-055-c",
+          "text": "Trình tải không giúp dễ dàng tải dữ liệu không đồng bộ trong một hoạt động hoặc đoạn."
+        },
+        {
+          "id": "jdd2-q-055-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-055-a"
+    },
+    {
+      "id": "jdd2-q-056",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "question": "Đặc điểm của Loaders?",
+      "answers": [
+        {
+          "id": "jdd2-q-056-a",
+          "text": "Chúng có sẵn cho mọi Hoạt động và Phần đoạn."
+        },
+        {
+          "id": "jdd2-q-056-b",
+          "text": "Chúng cung cấp khả năng tải dữ liệu không đồng bộ."
+        },
+        {
+          "id": "jdd2-q-056-c",
+          "text": "Họ giám sát nguồn dữ liệu của mình và đưa ra kết quả mới khi nội dung thay đổi."
+        },
+        {
+          "id": "jdd2-q-056-d",
+          "text": "Chúng tự động kết nối lại với con trỏ của trình tải cuối cùng khi được tạo lại sau khi thay đổi cấu hình."
+        },
+        {
+          "id": "jdd2-q-056-e",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-056-e"
+    },
+    {
+      "id": "jdd2-q-057",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "question": "Có bao nhiêu cách để bắt đầu dịch vụ?",
+      "answers": [
+        {
+          "id": "jdd2-q-057-a",
+          "text": "Started"
+        },
+        {
+          "id": "jdd2-q-057-b",
+          "text": "Bound"
+        },
+        {
+          "id": "jdd2-q-057-c",
+          "text": "a & b"
+        },
+        {
+          "id": "jdd2-q-057-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-057-c"
+    },
+    {
+      "id": "jdd2-q-058",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "question": "Nếu dịch vụ của bạn là riêng tư đối với ứng dụng của riêng bạn và chạy trong cùng quy trình với ứng dụng khách, bạn nên tạo giao diện của mình bằng cách mở rộng lớp ______?",
+      "answers": [
+        {
+          "id": "jdd2-q-058-a",
+          "text": "Messenger"
+        },
+        {
+          "id": "jdd2-q-058-b",
+          "text": "Binder"
+        },
+        {
+          "id": "jdd2-q-058-c",
+          "text": "AIDL"
+        },
+        {
+          "id": "jdd2-q-058-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-058-b"
+    },
+    {
+      "id": "jdd2-q-059",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "question": "Nếu bạn cần giao diện của mình hoạt động trên nhiều quy trình khác nhau, bạn có thể tạo giao diện cho dịch vụ bằng ______?",
+      "answers": [
+        {
+          "id": "jdd2-q-059-a",
+          "text": "Binder"
+        },
+        {
+          "id": "jdd2-q-059-b",
+          "text": "Messenger"
+        },
+        {
+          "id": "jdd2-q-059-c",
+          "text": "AIDL"
+        },
+        {
+          "id": "jdd2-q-059-d",
+          "text": "b or c"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-059-d"
+    },
+    {
+      "id": "jdd2-q-060",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "question": "Async Task cho phép bạn thực hiện công việc không đồng bộ trên giao diện người dùng của mình. Nó thực hiện các hoạt động chặn trong một luồng công việc và sau đó xuất bản kết quả trên luồng UI.",
+      "answers": [
+        {
+          "id": "jdd2-q-060-a",
+          "text": "true"
+        },
+        {
+          "id": "jdd2-q-060-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-060-a"
+    },
+    {
+      "id": "jdd2-q-061",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "question": "Chúng ta cần sử dụng gói nào để viết các trường hợp kiểm thử Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-061-a",
+          "text": "view"
+        },
+        {
+          "id": "jdd2-q-061-b",
+          "text": "test"
+        },
+        {
+          "id": "jdd2-q-061-c",
+          "text": "util"
+        },
+        {
+          "id": "jdd2-q-061-d",
+          "text": "text"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-061-b"
+    },
+    {
+      "id": "jdd2-q-062",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "question": "Bạn nhận được phiên bản TabSpec từ máy chủ thông qua:",
+      "answers": [
+        {
+          "id": "jdd2-q-062-a",
+          "text": "newTabSpec()"
+        },
+        {
+          "id": "jdd2-q-062-b",
+          "text": "setContent()"
+        },
+        {
+          "id": "jdd2-q-062-c",
+          "text": "setIndicator()"
+        },
+        {
+          "id": "jdd2-q-062-d",
+          "text": "setup()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-062-a"
+    },
+    {
+      "id": "jdd2-q-063",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "question": "ExpandableListView được sử dụng cho",
+      "answers": [
+        {
+          "id": "jdd2-q-063-a",
+          "text": "simplified tree representation"
+        },
+        {
+          "id": "jdd2-q-063-b",
+          "text": "Tree generation"
+        },
+        {
+          "id": "jdd2-q-063-c",
+          "text": "Tree creation"
+        },
+        {
+          "id": "jdd2-q-063-d",
+          "text": "Tree deletion"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-063-c"
+    },
+    {
+      "id": "jdd2-q-064",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "question": "Để nhận một instance của Menu, chúng ta phải sử dụng",
+      "answers": [
+        {
+          "id": "jdd2-q-064-a",
+          "text": "setup()"
+        },
+        {
+          "id": "jdd2-q-064-b",
+          "text": "setIndicator()"
+        },
+        {
+          "id": "jdd2-q-064-c",
+          "text": "onCreate()"
+        },
+        {
+          "id": "jdd2-q-064-d",
+          "text": "onCreateOptionsMenu()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-064-d"
+    },
+    {
+      "id": "jdd2-q-065",
+      "stt": 65,
+      "nhan": "Câu 65",
+      "question": "Nếu bạn cung cấp _____, mã định danh lựa chọn của bạn (tham số thứ hai) có thể là 0.",
+      "answers": [
+        {
+          "id": "jdd2-q-065-a",
+          "text": "Runnable"
+        },
+        {
+          "id": "jdd2-q-065-b",
+          "text": "Tapas"
+        },
+        {
+          "id": "jdd2-q-065-c",
+          "text": "Includes"
+        },
+        {
+          "id": "jdd2-q-065-d",
+          "text": "Droide"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-065-a"
+    },
+    {
+      "id": "jdd2-q-066",
+      "stt": 66,
+      "nhan": "Câu 66",
+      "question": "Menu có thể được đặt ở chế độ phím tắt theo bảng chữ cái bằng cách gọi:",
+      "answers": [
+        {
+          "id": "jdd2-q-066-a",
+          "text": "setup()"
+        },
+        {
+          "id": "jdd2-q-066-b",
+          "text": "setQwertyMode()"
+        },
+        {
+          "id": "jdd2-q-066-c",
+          "text": "setContent()"
+        },
+        {
+          "id": "jdd2-q-066-d",
+          "text": "setIndicator()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-066-b"
+    },
+    {
+      "id": "jdd2-q-067",
+      "stt": 67,
+      "nhan": "Câu 67",
+      "question": "Thông thường loại MIME sẽ là",
+      "answers": [
+        {
+          "id": "jdd2-q-067-a",
+          "text": "html"
+        },
+        {
+          "id": "jdd2-q-067-b",
+          "text": "text"
+        },
+        {
+          "id": "jdd2-q-067-c",
+          "text": "Text/HTML"
+        },
+        {
+          "id": "jdd2-q-067-d",
+          "text": "Doc"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-067-c"
+    },
+    {
+      "id": "jdd2-q-068",
+      "stt": 68,
+      "nhan": "Câu 68",
+      "question": "Đối với tài liệu MIME Text/Html, mã hóa sẽ ở _____",
+      "answers": [
+        {
+          "id": "jdd2-q-068-a",
+          "text": "UTF-8"
+        },
+        {
+          "id": "jdd2-q-068-b",
+          "text": "ASCIEE"
+        },
+        {
+          "id": "jdd2-q-068-c",
+          "text": "EBCDIC"
+        },
+        {
+          "id": "jdd2-q-068-d",
+          "text": "BCD"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-068-a"
+    },
+    {
+      "id": "jdd2-q-069",
+      "stt": 69,
+      "nhan": "Câu 69",
+      "question": "Cấu hình cổng nối tiếp Bluetooth có được Android hỗ trợ không?",
+      "answers": [
+        {
+          "id": "jdd2-q-069-a",
+          "text": "yes"
+        },
+        {
+          "id": "jdd2-q-069-b",
+          "text": "No"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-069-a"
+    },
+    {
+      "id": "jdd2-q-070",
+      "stt": 70,
+      "nhan": "Câu 70",
+      "question": "Android là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-070-a",
+          "text": "mobile operating system"
+        },
+        {
+          "id": "jdd2-q-070-b",
+          "text": "windows operating system"
+        },
+        {
+          "id": "jdd2-q-070-c",
+          "text": "programming language"
+        },
+        {
+          "id": "jdd2-q-070-d",
+          "text": "application software"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-070-a"
+    },
+    {
+      "id": "jdd2-q-071",
+      "stt": 71,
+      "nhan": "Câu 71",
+      "question": "Định dạng nào sau đây không được Android hỗ trợ?",
+      "answers": [
+        {
+          "id": "jdd2-q-071-a",
+          "text": "mp4"
+        },
+        {
+          "id": "jdd2-q-071-b",
+          "text": "3gp"
+        },
+        {
+          "id": "jdd2-q-071-c",
+          "text": "AVI"
+        },
+        {
+          "id": "jdd2-q-071-d",
+          "text": "FLV"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-071-c"
+    },
+    {
+      "id": "jdd2-q-072",
+      "stt": 72,
+      "nhan": "Câu 72",
+      "question": "Các trình duyệt có sẵn cho Android đều dựa trên:",
+      "answers": [
+        {
+          "id": "jdd2-q-072-a",
+          "text": "google chrome"
+        },
+        {
+          "id": "jdd2-q-072-b",
+          "text": "firefox"
+        },
+        {
+          "id": "jdd2-q-072-c",
+          "text": "open source webkit"
+        },
+        {
+          "id": "jdd2-q-072-d",
+          "text": "IE"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-072-c"
+    },
+    {
+      "id": "jdd2-q-073",
+      "stt": 73,
+      "nhan": "Câu 73",
+      "question": "Tập đoàn nào sau đây đã mua Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-073-a",
+          "text": "microsoft"
+        },
+        {
+          "id": "jdd2-q-073-b",
+          "text": "apple"
+        },
+        {
+          "id": "jdd2-q-073-c",
+          "text": "google"
+        },
+        {
+          "id": "jdd2-q-073-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-073-c"
+    },
+    {
+      "id": "jdd2-q-074",
+      "stt": 74,
+      "nhan": "Câu 74",
+      "question": "Tính năng nào sau đây được Android hỗ trợ?",
+      "answers": [
+        {
+          "id": "jdd2-q-074-a",
+          "text": "Multitasking"
+        },
+        {
+          "id": "jdd2-q-074-b",
+          "text": "Bluetooth"
+        },
+        {
+          "id": "jdd2-q-074-c",
+          "text": "video chatting"
+        },
+        {
+          "id": "jdd2-q-074-d",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-074-d"
+    },
+    {
+      "id": "jdd2-q-075",
+      "stt": 75,
+      "nhan": "Câu 75",
+      "question": "Ý nghĩa của localization là?",
+      "answers": [
+        {
+          "id": "jdd2-q-075-a",
+          "text": "đại diện cho các sản phẩm bằng các ngôn ngữ khác nhau"
+        },
+        {
+          "id": "jdd2-q-075-b",
+          "text": "đại diện cho các sản phẩm ở khu vực khác nhau"
+        },
+        {
+          "id": "jdd2-q-075-c",
+          "text": "đại diện cho người dân bằng các ngôn ngữ khác nhau"
+        },
+        {
+          "id": "jdd2-q-075-d",
+          "text": "đại diện cho các sản phẩm bằng các ngôn ngữ khác nhau với thuộc tính khác nhau"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-075-c"
+    },
+    {
+      "id": "jdd2-q-076",
+      "stt": 76,
+      "nhan": "Câu 76",
+      "question": "APK là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-076-a",
+          "text": "application package kit"
+        },
+        {
+          "id": "jdd2-q-076-b",
+          "text": "Application package file"
+        },
+        {
+          "id": "jdd2-q-076-c",
+          "text": "Android package kit"
+        },
+        {
+          "id": "jdd2-q-076-d",
+          "text": "Android package file"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-076-c"
+    },
+    {
+      "id": "jdd2-q-077",
+      "stt": 77,
+      "nhan": "Câu 77",
+      "question": "ADB là viết tắt của",
+      "answers": [
+        {
+          "id": "jdd2-q-077-a",
+          "text": "Android Debug Bridge"
+        },
+        {
+          "id": "jdd2-q-077-b",
+          "text": "Application Debug Bridge"
+        },
+        {
+          "id": "jdd2-q-077-c",
+          "text": "Android data bridge"
+        },
+        {
+          "id": "jdd2-q-077-d",
+          "text": "Application data bridge"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-077-a"
+    },
+    {
+      "id": "jdd2-q-078",
+      "stt": 78,
+      "nhan": "Câu 78",
+      "question": "Android có đưa ra giả định về kích thước màn hình, độ phân giải hoặc chipset của thiết bị không?",
+      "answers": [
+        {
+          "id": "jdd2-q-078-a",
+          "text": "Yes"
+        },
+        {
+          "id": "jdd2-q-078-b",
+          "text": "no"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-078-b"
+    },
+    {
+      "id": "jdd2-q-079",
+      "stt": 79,
+      "nhan": "Câu 79",
+      "question": "Đối với _____, mã được Android sử dụng không phải là mã nguồn mở.",
+      "answers": [
+        {
+          "id": "jdd2-q-079-a",
+          "text": "Device driver"
+        },
+        {
+          "id": "jdd2-q-079-b",
+          "text": "video driver"
+        },
+        {
+          "id": "jdd2-q-079-c",
+          "text": "WiFi driver"
+        },
+        {
+          "id": "jdd2-q-079-d",
+          "text": "Bluetooth driver"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-079-c"
+    },
+    {
+      "id": "jdd2-q-080",
+      "stt": 80,
+      "nhan": "Câu 80",
+      "question": "Trình biên dịch nào được sử dụng để biên dịch mã Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-080-a",
+          "text": "Mobile Interpretive Compiler"
+        },
+        {
+          "id": "jdd2-q-080-b",
+          "text": "Dex compiler"
+        },
+        {
+          "id": "jdd2-q-080-c",
+          "text": "AIC"
+        },
+        {
+          "id": "jdd2-q-080-d",
+          "text": "DIC"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-080-c",
+      "needsReview": "đáp án ghi chú và phần tô sáng không khớp"
+    },
+    {
+      "id": "jdd2-q-081",
+      "stt": 81,
+      "nhan": "Câu 81",
+      "question": "Android có hỗ trợ AWT và Swing không?",
+      "answers": [
+        {
+          "id": "jdd2-q-081-a",
+          "text": "YES"
+        },
+        {
+          "id": "jdd2-q-081-b",
+          "text": "No"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-081-b"
+    },
+    {
+      "id": "jdd2-q-082",
+      "stt": 82,
+      "nhan": "Câu 82",
+      "question": "Có thể chạy mã nguồn java trực tiếp trên Android không?",
+      "answers": [
+        {
+          "id": "jdd2-q-082-a",
+          "text": "YES"
+        },
+        {
+          "id": "jdd2-q-082-b",
+          "text": "No"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-082-b"
+    },
+    {
+      "id": "jdd2-q-083",
+      "stt": 83,
+      "nhan": "Câu 83",
+      "question": "AVD là viết tắt của",
+      "answers": [
+        {
+          "id": "jdd2-q-083-a",
+          "text": "Android Virtual Device"
+        },
+        {
+          "id": "jdd2-q-083-b",
+          "text": "application virtual device"
+        },
+        {
+          "id": "jdd2-q-083-c",
+          "text": "Android video device"
+        },
+        {
+          "id": "jdd2-q-083-d",
+          "text": "None"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-083-a"
+    },
+    {
+      "id": "jdd2-q-084",
+      "stt": 84,
+      "nhan": "Câu 84",
+      "question": "Tệp nào sau đây được sử dụng để cung cấp bố cục cho màn hình của bạn?\nStrings XML\nR file\nManifest\nLayout file",
+      "answers": [
+        {
+          "id": "jdd2-q-084-a",
+          "text": "4"
+        },
+        {
+          "id": "jdd2-q-084-b",
+          "text": "1"
+        },
+        {
+          "id": "jdd2-q-084-c",
+          "text": "Tất cả 1,2,3,4"
+        },
+        {
+          "id": "jdd2-q-084-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-084-a"
+    },
+    {
+      "id": "jdd2-q-085",
+      "stt": 85,
+      "nhan": "Câu 85",
+      "question": "Tệp nào sau đây giải thích ứng dụng bao gồm những gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-085-a",
+          "text": "Strings XML"
+        },
+        {
+          "id": "jdd2-q-085-b",
+          "text": "R file"
+        },
+        {
+          "id": "jdd2-q-085-c",
+          "text": "Manifest"
+        },
+        {
+          "id": "jdd2-q-085-d",
+          "text": "Layout file"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-085-c"
+    },
+    {
+      "id": "jdd2-q-086",
+      "stt": 86,
+      "nhan": "Câu 86",
+      "question": "Ứng dụng Android sử dụng mã nguồn nào sau đây và chuyển đổi nó thành tệp thực thi Delvik?",
+      "answers": [
+        {
+          "id": "jdd2-q-086-a",
+          "text": "the SDK"
+        },
+        {
+          "id": "jdd2-q-086-b",
+          "text": "the JDK"
+        },
+        {
+          "id": "jdd2-q-086-c",
+          "text": "java source code"
+        },
+        {
+          "id": "jdd2-q-086-d",
+          "text": ".NET source code"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-086-c"
+    },
+    {
+      "id": "jdd2-q-087",
+      "stt": 87,
+      "nhan": "Câu 87",
+      "question": "Nhà phát triển sử dụng công cụ nào sau đây để kiểm thử ứng dụng?\nđiện thoại Android vật lý\nSDK\nTrình mô phỏng bên thứ ba\nJDK\nwinrunner",
+      "answers": [
+        {
+          "id": "jdd2-q-087-a",
+          "text": "1,2,3"
+        },
+        {
+          "id": "jdd2-q-087-b",
+          "text": "3,4,5"
+        },
+        {
+          "id": "jdd2-q-087-c",
+          "text": "Tất cả 1,2,3,4,5"
+        },
+        {
+          "id": "jdd2-q-087-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-087-a"
+    },
+    {
+      "id": "jdd2-q-088",
+      "stt": 88,
+      "nhan": "Câu 88",
+      "question": "Eclipse là:",
+      "answers": [
+        {
+          "id": "jdd2-q-088-a",
+          "text": "Android tool"
+        },
+        {
+          "id": "jdd2-q-088-b",
+          "text": "IDE"
+        },
+        {
+          "id": "jdd2-q-088-c",
+          "text": "Android interface"
+        },
+        {
+          "id": "jdd2-q-088-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-088-b"
+    },
+    {
+      "id": "jdd2-q-089",
+      "stt": 89,
+      "nhan": "Câu 89",
+      "question": "Thư mục con 'values' có ______ xác định giá trị không đổi.",
+      "answers": [
+        {
+          "id": "jdd2-q-089-a",
+          "text": "XML file"
+        },
+        {
+          "id": "jdd2-q-089-b",
+          "text": "Image file"
+        },
+        {
+          "id": "jdd2-q-089-c",
+          "text": "doc file"
+        },
+        {
+          "id": "jdd2-q-089-d",
+          "text": "none of these"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-089-a"
+    },
+    {
+      "id": "jdd2-q-090",
+      "stt": 90,
+      "nhan": "Câu 90",
+      "question": "Tệp R tạo………..",
+      "answers": [
+        {
+          "id": "jdd2-q-090-a",
+          "text": "Automatically"
+        },
+        {
+          "id": "jdd2-q-090-b",
+          "text": "Manually"
+        },
+        {
+          "id": "jdd2-q-090-c",
+          "text": "Emulated"
+        },
+        {
+          "id": "jdd2-q-090-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-090-a"
+    },
+    {
+      "id": "jdd2-q-091",
+      "stt": 91,
+      "nhan": "Câu 91",
+      "question": "Cần có SDK Android để phát triển ứng dụng cho Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-091-a",
+          "text": "Yes"
+        },
+        {
+          "id": "jdd2-q-091-b",
+          "text": "No"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-091-a"
+    },
+    {
+      "id": "jdd2-q-092",
+      "stt": 92,
+      "nhan": "Câu 92",
+      "question": "Tệp _____ nào sau đây chứa văn bản mà ứng dụng của bạn đã sử dụng?",
+      "answers": [
+        {
+          "id": "jdd2-q-092-a",
+          "text": "web.xml"
+        },
+        {
+          "id": "jdd2-q-092-b",
+          "text": "manifest.xml"
+        },
+        {
+          "id": "jdd2-q-092-c",
+          "text": "string.xml"
+        },
+        {
+          "id": "jdd2-q-092-d",
+          "text": "text.xml"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-092-c"
+    },
+    {
+      "id": "jdd2-q-093",
+      "stt": 93,
+      "nhan": "Câu 93",
+      "question": "Cái nào sau đây không có bất kỳ thành phần UI nào và chạy dưới dạng tiến trình nền?",
+      "answers": [
+        {
+          "id": "jdd2-q-093-a",
+          "text": "services"
+        },
+        {
+          "id": "jdd2-q-093-b",
+          "text": "Simulator"
+        },
+        {
+          "id": "jdd2-q-093-c",
+          "text": "Emulator"
+        },
+        {
+          "id": "jdd2-q-093-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-093-a"
+    },
+    {
+      "id": "jdd2-q-094",
+      "stt": 94,
+      "nhan": "Câu 94",
+      "question": "Một màn hình duy nhất mà người dùng nhìn thấy trên thiết bị cùng một lúc, được gọi là ______",
+      "answers": [
+        {
+          "id": "jdd2-q-094-a",
+          "text": "Service"
+        },
+        {
+          "id": "jdd2-q-094-b",
+          "text": "GUI"
+        },
+        {
+          "id": "jdd2-q-094-c",
+          "text": "activity"
+        },
+        {
+          "id": "jdd2-q-094-d",
+          "text": "Application"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-094-c"
+    },
+    {
+      "id": "jdd2-q-095",
+      "stt": 95,
+      "nhan": "Câu 95",
+      "question": "Nếu Đoạn và hoạt động đang chạy và hoạt động bị hủy thì ảnh hưởng đến đoạn đó là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-095-a",
+          "text": "Fragment is destroyed"
+        },
+        {
+          "id": "jdd2-q-095-b",
+          "text": "Fragment runs as it is"
+        },
+        {
+          "id": "jdd2-q-095-c",
+          "text": "Fragment goes in idle state"
+        },
+        {
+          "id": "jdd2-q-095-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-095-a"
+    },
+    {
+      "id": "jdd2-q-096",
+      "stt": 96,
+      "nhan": "Câu 96",
+      "question": "Các trạng thái trong vòng đời sử dụng là gì?\nbắt đầu - starting\ntạm dừng - paused\nđang chạy - running\nbị hủy - destroyed\nchờ - wait\nkết thúc - yield",
+      "answers": [
+        {
+          "id": "jdd2-q-096-a",
+          "text": "1,3,4"
+        },
+        {
+          "id": "jdd2-q-096-b",
+          "text": "1,2,3,5"
+        },
+        {
+          "id": "jdd2-q-096-c",
+          "text": "2,5,6"
+        },
+        {
+          "id": "jdd2-q-096-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-096-a"
+    },
+    {
+      "id": "jdd2-q-097",
+      "stt": 97,
+      "nhan": "Câu 97",
+      "question": "Trong ______, người gửi chỉ định loại người nhận.",
+      "answers": [
+        {
+          "id": "jdd2-q-097-a",
+          "text": "Implicit intent"
+        },
+        {
+          "id": "jdd2-q-097-b",
+          "text": "Explicit intent"
+        },
+        {
+          "id": "jdd2-q-097-c",
+          "text": "a and b"
+        },
+        {
+          "id": "jdd2-q-097-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-097-a"
+    },
+    {
+      "id": "jdd2-q-098",
+      "stt": 98,
+      "nhan": "Câu 98",
+      "question": "Ở trạng thái tạm dừng - pause",
+      "answers": [
+        {
+          "id": "jdd2-q-098-a",
+          "text": "hoạt động không được chú ý nhưng hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-098-b",
+          "text": "hoạt động không được chú ý, không hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-098-c",
+          "text": "hoạt động không được tập trung, không hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-098-d",
+          "text": "hoạt động tập trung, cũng hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-098-e",
+          "text": "hoạt động được tập trung, không hiển thị trên màn hình"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-098-a"
+    },
+    {
+      "id": "jdd2-q-099",
+      "stt": 99,
+      "nhan": "Câu 99",
+      "question": "______ có số dữ liệu được Android tự động cung cấp cho bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-099-a",
+          "text": "Apache"
+        },
+        {
+          "id": "jdd2-q-099-b",
+          "text": "Oracle"
+        },
+        {
+          "id": "jdd2-q-099-c",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-099-d",
+          "text": "MySQL"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-099-c"
+    },
+    {
+      "id": "jdd2-q-100",
+      "stt": 100,
+      "nhan": "Câu 100",
+      "question": "Bố cục trong android?",
+      "answers": [
+        {
+          "id": "jdd2-q-100-a",
+          "text": "Frame Layout"
+        },
+        {
+          "id": "jdd2-q-100-b",
+          "text": "Linear Layout"
+        },
+        {
+          "id": "jdd2-q-100-c",
+          "text": "Relative Layout"
+        },
+        {
+          "id": "jdd2-q-100-d",
+          "text": "Table Layout"
+        },
+        {
+          "id": "jdd2-q-100-e",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-100-e"
+    },
+    {
+      "id": "jdd2-q-101",
+      "stt": 101,
+      "nhan": "Câu 101",
+      "question": "Các lớp hộp thoại trong Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-101-a",
+          "text": "AlertDialog"
+        },
+        {
+          "id": "jdd2-q-101-b",
+          "text": "ProgressDialog"
+        },
+        {
+          "id": "jdd2-q-101-c",
+          "text": "DatePickerDialog"
+        },
+        {
+          "id": "jdd2-q-101-d",
+          "text": "TimePickerDialog"
+        },
+        {
+          "id": "jdd2-q-101-e",
+          "text": "Tất cả đáp án"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-101-e"
+    },
+    {
+      "id": "jdd2-q-102",
+      "stt": 102,
+      "nhan": "Câu 102",
+      "question": "Nếu bạn muốn chia sẻ dữ liệu trên tất cả các ứng dụng, bạn nên chọn?",
+      "answers": [
+        {
+          "id": "jdd2-q-102-a",
+          "text": "Shared Preferences"
+        },
+        {
+          "id": "jdd2-q-102-b",
+          "text": "Internal Storage"
+        },
+        {
+          "id": "jdd2-q-102-c",
+          "text": "SQLite Databases"
+        },
+        {
+          "id": "jdd2-q-102-d",
+          "text": "content provider"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-102-d"
+    },
+    {
+      "id": "jdd2-q-103",
+      "stt": 103,
+      "nhan": "Câu 103",
+      "question": "Sự khác biệt giữa api android và api google?",
+      "answers": [
+        {
+          "id": "jdd2-q-103-a",
+          "text": "API google bao gồm Google Maps và các thư viện dành riêng cho Google khác. Android chỉ bao gồm các thư viện Android cốt lõi."
+        },
+        {
+          "id": "jdd2-q-103-b",
+          "text": "API google chỉ bao gồm các thư viện Android cốt lõi. Android bao gồm Google Maps và các thư viện dành riêng cho Google khác."
+        },
+        {
+          "id": "jdd2-q-103-c",
+          "text": "Không có đáp án"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-103-a"
+    },
+    {
+      "id": "jdd2-q-104",
+      "stt": 104,
+      "nhan": "Câu 104",
+      "question": "adb được sử dụng để làm gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-104-a",
+          "text": "sao lưu các ứng dụng"
+        },
+        {
+          "id": "jdd2-q-104-b",
+          "text": "khôi phục hoạt động"
+        },
+        {
+          "id": "jdd2-q-104-c",
+          "text": "xóa dữ liệu đã lưu trữ cho một ứng dụng cụ thể"
+        },
+        {
+          "id": "jdd2-q-104-d",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-104-d"
+    },
+    {
+      "id": "jdd2-q-105",
+      "stt": 105,
+      "nhan": "Câu 105",
+      "question": "Dịch vụ tiền cảnh?\nbắt đầu khi bạn gọi start foreground()\ncó thể hoặc không thể cung cấp thông báo cho thanh trạng thái\nthông báo không thể bị loại bỏ trừ khi dịch vụ bị dừng hoặc bị xóa khỏi nền trước",
+      "answers": [
+        {
+          "id": "jdd2-q-105-a",
+          "text": "Cả 1 và 3"
+        },
+        {
+          "id": "jdd2-q-105-b",
+          "text": "Cả 2 và 3"
+        },
+        {
+          "id": "jdd2-q-105-c",
+          "text": "Cả 1 và 2"
+        },
+        {
+          "id": "jdd2-q-105-d",
+          "text": "Tất cả"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-105-a"
+    },
+    {
+      "id": "jdd2-q-106",
+      "stt": 106,
+      "nhan": "Câu 106",
+      "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó, A1-A4-A2--A3. A4 gọi A2 với cờ ý định FLAG_ACTIVITY_NO_HISTORY. Khi phương thức kết thúc được gọi trên A3, dòng điện đang chạy sẽ như thế nào hoạt động?",
+      "answers": [
+        {
+          "id": "jdd2-q-106-a",
+          "text": "A4"
+        },
+        {
+          "id": "jdd2-q-106-b",
+          "text": "A1"
+        },
+        {
+          "id": "jdd2-q-106-c",
+          "text": "A3"
+        },
+        {
+          "id": "jdd2-q-106-d",
+          "text": "A2"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-106-a"
+    },
+    {
+      "id": "jdd2-q-107",
+      "stt": 107,
+      "nhan": "Câu 107",
+      "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó, A1-A2-A4--A3. A2 gọi A4 với cờ ý định FLAG_ACTIVITY_CLEAR_TOP. Khi phương thức finish() được gọi trên A3, kết quả sẽ là gì hoạt động đang chạy hiện tại?",
+      "answers": [
+        {
+          "id": "jdd2-q-107-a",
+          "text": "A4"
+        },
+        {
+          "id": "jdd2-q-107-b",
+          "text": "A3"
+        },
+        {
+          "id": "jdd2-q-107-c",
+          "text": "A2"
+        },
+        {
+          "id": "jdd2-q-107-d",
+          "text": "A1"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-107-a"
+    },
+    {
+      "id": "jdd2-q-108",
+      "stt": 108,
+      "nhan": "Câu 108",
+      "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó là A1-A2-A3-A4. A3 gọi A4 không có cờ ý định, khi phương thức finish() được gọi trên A4. Hoạt động đang chạy hiện tại sẽ là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-108-a",
+          "text": "A2"
+        },
+        {
+          "id": "jdd2-q-108-b",
+          "text": "A3"
+        },
+        {
+          "id": "jdd2-q-108-c",
+          "text": "A4"
+        },
+        {
+          "id": "jdd2-q-108-d",
+          "text": "A1"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-108-b"
+    },
+    {
+      "id": "jdd2-q-109",
+      "stt": 109,
+      "nhan": "Câu 109",
+      "question": "Dấu cộng (+) có nghĩa là trong câu lệnh android:id=@+id/my_id?",
+      "answers": [
+        {
+          "id": "jdd2-q-109-a",
+          "text": "Xác định nó là tài nguyên id"
+        },
+        {
+          "id": "jdd2-q-109-b",
+          "text": "Tạo id mới và thêm vào tài nguyên"
+        },
+        {
+          "id": "jdd2-q-109-c",
+          "text": "Trình phân tích cú pháp XML sẽ phân tích cú pháp và trích xuất chuỗi id"
+        },
+        {
+          "id": "jdd2-q-109-d",
+          "text": "Cả A và B"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-109-b"
+    },
+    {
+      "id": "jdd2-q-110",
+      "stt": 110,
+      "nhan": "Câu 110",
+      "question": "Khi bạn muốn hệ thống chạy dịch vụ vô thời hạn, bằng cách khởi động lại dịch vụ khi bị dừng, hãy sử dụng",
+      "answers": [
+        {
+          "id": "jdd2-q-110-a",
+          "text": "START_NOT_STICKY"
+        },
+        {
+          "id": "jdd2-q-110-b",
+          "text": "START_REDELIVER_INTENT"
+        },
+        {
+          "id": "jdd2-q-110-c",
+          "text": "START_STICKY"
+        },
+        {
+          "id": "jdd2-q-110-d",
+          "text": "START_SERVICE_INDEFINITELY"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-110-c"
+    },
+    {
+      "id": "jdd2-q-111",
+      "stt": 111,
+      "nhan": "Câu 111",
+      "question": "Hệ thống Android sử dụng ý định để",
+      "answers": [
+        {
+          "id": "jdd2-q-111-a",
+          "text": "ý định của hệ thống phát sóng"
+        },
+        {
+          "id": "jdd2-q-111-b",
+          "text": "phát sóng ý định tùy chỉnh"
+        },
+        {
+          "id": "jdd2-q-111-c",
+          "text": "Để gọi các ứng dụng khác từ ứng dụng của bạn."
+        },
+        {
+          "id": "jdd2-q-111-d",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-111-d"
+    },
+    {
+      "id": "jdd2-q-112",
+      "stt": 112,
+      "nhan": "Câu 112",
+      "question": "\"Màn hình đã tắt\" là một ví dụ",
+      "answers": [
+        {
+          "id": "jdd2-q-112-a",
+          "text": "Normal broadcast – Phát sóng bình thường"
+        },
+        {
+          "id": "jdd2-q-112-b",
+          "text": "Ordered broadcast – Phát sóng theo yêu cầu"
+        },
+        {
+          "id": "jdd2-q-112-c",
+          "text": "background operation – hoạt động nền"
+        },
+        {
+          "id": "jdd2-q-112-d",
+          "text": "Không có"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-112-a"
+    },
+    {
+      "id": "jdd2-q-113",
+      "stt": 113,
+      "nhan": "Câu 113",
+      "question": "Nếu bạn cố gắng truy cập vào column nhưng không tồn tại, hệ thống sẽ ném:",
+      "answers": [
+        {
+          "id": "jdd2-q-113-a",
+          "text": "NullPointerException"
+        },
+        {
+          "id": "jdd2-q-113-b",
+          "text": "illegalArgumentException"
+        },
+        {
+          "id": "jdd2-q-113-c",
+          "text": "ArrayListOutOfBoundsException"
+        },
+        {
+          "id": "jdd2-q-113-d",
+          "text": "SQLException"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-113-b"
+    },
+    {
+      "id": "jdd2-q-114",
+      "stt": 114,
+      "nhan": "Câu 114",
+      "question": "Kết quả tối đa được trả về bởi phương thức getFromLocationName() có thể là",
+      "answers": [
+        {
+          "id": "jdd2-q-114-a",
+          "text": "2"
+        },
+        {
+          "id": "jdd2-q-114-b",
+          "text": "3"
+        },
+        {
+          "id": "jdd2-q-114-c",
+          "text": "4"
+        },
+        {
+          "id": "jdd2-q-114-d",
+          "text": "5"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-114-d"
+    },
+    {
+      "id": "jdd2-q-115",
+      "stt": 115,
+      "nhan": "Câu 115",
+      "question": "Các phương thức startForeground() và stopForeground() được giới thiệu ở cấp độ API nào.",
+      "answers": [
+        {
+          "id": "jdd2-q-115-a",
+          "text": "2.0"
+        },
+        {
+          "id": "jdd2-q-115-b",
+          "text": "3.0"
+        },
+        {
+          "id": "jdd2-q-115-c",
+          "text": "1.5"
+        },
+        {
+          "id": "jdd2-q-115-d",
+          "text": "4.0"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-115-a"
+    },
+    {
+      "id": "jdd2-q-116",
+      "stt": 116,
+      "nhan": "Câu 116",
+      "question": "Trước tiên, hãy luôn kiểm tra tính khả dụng của hiệu ứng âm thanh bằng cách gọi phương thức sau trên lớp hiệu ứng âm thanh tương ứng.",
+      "answers": [
+        {
+          "id": "jdd2-q-116-a",
+          "text": "ischeckable()"
+        },
+        {
+          "id": "jdd2-q-116-b",
+          "text": "isavailable()"
+        },
+        {
+          "id": "jdd2-q-116-c",
+          "text": "invaluable"
+        },
+        {
+          "id": "jdd2-q-116-d",
+          "text": "iscaview()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-116-a"
+    },
+    {
+      "id": "jdd2-q-117",
+      "stt": 117,
+      "nhan": "Câu 117",
+      "question": "Các ứng dụng yêu cầu lọc dựa trên kích thước màn hình có thể sử dụng các thuộc tính.",
+      "answers": [
+        {
+          "id": "jdd2-q-117-a",
+          "text": "<supports-screens>"
+        },
+        {
+          "id": "jdd2-q-117-b",
+          "text": "<supportmultiple-screens>"
+        },
+        {
+          "id": "jdd2-q-117-c",
+          "text": "<supportall-screens>"
+        },
+        {
+          "id": "jdd2-q-117-d",
+          "text": "supportevery-screen"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-117-a"
+    },
+    {
+      "id": "jdd2-q-118",
+      "stt": 118,
+      "nhan": "Câu 118",
+      "question": "Điều gì sai đối với onBind()?",
+      "answers": [
+        {
+          "id": "jdd2-q-118-a",
+          "text": "được gọi khi thành phần khác muốn liên kết với một dịch vụ"
+        },
+        {
+          "id": "jdd2-q-118-b",
+          "text": "gọi startService() dẫn đến gọi tới onBind()"
+        },
+        {
+          "id": "jdd2-q-118-c",
+          "text": "nếu bạn không muốn cho phép ràng buộc thì trả về null"
+        },
+        {
+          "id": "jdd2-q-118-d",
+          "text": "nếu bạn muốn cho phép liên kết thì trả về đối tượng Ibinder"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-118-b"
+    },
+    {
+      "id": "jdd2-q-119",
+      "stt": 119,
+      "nhan": "Câu 119",
+      "question": "Android được cấp phép theo giấy phép cấp phép nguồn mở nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-119-a",
+          "text": "Gnu's GPL"
+        },
+        {
+          "id": "jdd2-q-119-b",
+          "text": "Apache/MIT"
+        },
+        {
+          "id": "jdd2-q-119-c",
+          "text": "OSS"
+        },
+        {
+          "id": "jdd2-q-119-d",
+          "text": "Sourceforge"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-119-b"
+    },
+    {
+      "id": "jdd2-q-120",
+      "stt": 120,
+      "nhan": "Câu 120",
+      "question": "Mặc dù hầu hết mọi người nghĩ đến Android đầu tiên là Google, nhưng thực tế Android không thuộc quyền sở hữu của Google. Ai sở hữu nền tảng Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-120-a",
+          "text": "Oracle Technology"
+        },
+        {
+          "id": "jdd2-q-120-b",
+          "text": "Dalvik"
+        },
+        {
+          "id": "jdd2-q-120-c",
+          "text": "Open Handset Alliance"
+        },
+        {
+          "id": "jdd2-q-120-d",
+          "text": "Tuyên bố trên là sai và Android thuộc sở hữu của Google"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-120-c"
+    },
+    {
+      "id": "jdd2-q-121",
+      "stt": 121,
+      "nhan": "Câu 121",
+      "question": "Là một lập trình viên Android, bạn nên sử dụng phiên bản Android nào làm mục tiêu phát triển tối thiểu của mình?",
+      "answers": [
+        {
+          "id": "jdd2-q-121-a",
+          "text": "Versions 1.6 or 2.0"
+        },
+        {
+          "id": "jdd2-q-121-b",
+          "text": "Versions 1.0 or 1.1"
+        },
+        {
+          "id": "jdd2-q-121-c",
+          "text": "Versions 1.2 or 1.3"
+        },
+        {
+          "id": "jdd2-q-121-d",
+          "text": "Versions 2.3 or 3.0"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-121-a"
+    },
+    {
+      "id": "jdd2-q-122",
+      "stt": 122,
+      "nhan": "Câu 122",
+      "question": "Động lực kinh doanh chính của Google khi hỗ trợ Android là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-122-a",
+          "text": "Tạo sân chơi bình đẳng cho thiết bị di động"
+        },
+        {
+          "id": "jdd2-q-122-b",
+          "text": "Để cạnh tranh trực tiếp với iPhone"
+        },
+        {
+          "id": "jdd2-q-122-c",
+          "text": "Để độc quyền thị trường ứng dụng thiết bị di động cho mục đích cấp phép"
+        },
+        {
+          "id": "jdd2-q-122-d",
+          "text": "Để cho phép họ quảng cáo nhiều hơn"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-122-d"
+    },
+    {
+      "id": "jdd2-q-123",
+      "stt": 123,
+      "nhan": "Câu 123",
+      "question": "Chiếc điện thoại đầu tiên chạy hệ điều hành Android là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-123-a",
+          "text": "Google gPhone"
+        },
+        {
+          "id": "jdd2-q-123-b",
+          "text": "T-Mobile G1"
+        },
+        {
+          "id": "jdd2-q-123-c",
+          "text": "Motorola Droid"
+        },
+        {
+          "id": "jdd2-q-123-d",
+          "text": "HTC Hero"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-123-b"
+    },
+    {
+      "id": "jdd2-q-124",
+      "stt": 124,
+      "nhan": "Câu 124",
+      "question": "Từ quan điểm của một nhà sản xuất điện thoại, điều gì khiến Android trở nên tuyệt vời đến vậy?",
+      "answers": [
+        {
+          "id": "jdd2-q-124-a",
+          "text": "Ngoài một số trình điều khiển cụ thể, nó còn cung cấp mọi thứ để giúp điện thoại hoạt động"
+        },
+        {
+          "id": "jdd2-q-124-b",
+          "text": "Nó làm cho phần cứng hoạt động tốt hơn"
+        },
+        {
+          "id": "jdd2-q-124-c",
+          "text": "Nó cho phép họ cạnh tranh với iPhone của Apple"
+        },
+        {
+          "id": "jdd2-q-124-d",
+          "text": "Nó cho phép người dùng tạo ứng dụng, tạo doanh thu cho các công ty"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-124-a"
+    },
+    {
+      "id": "jdd2-q-125",
+      "stt": 125,
+      "nhan": "Câu 125",
+      "question": "Sự thật thú vị về sự khởi đầu của Android là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-125-a",
+          "text": "Ban đầu nó được gọi là UFO"
+        },
+        {
+          "id": "jdd2-q-125-b",
+          "text": "Phiên bản Android đầu tiên được phát hành mà không có điện thoại thực tế trên thị trường"
+        },
+        {
+          "id": "jdd2-q-125-c",
+          "text": "Mục đích chính của Android là mở khóa ô tô của bạn khi bạn để chìa khóa bên trong"
+        },
+        {
+          "id": "jdd2-q-125-d",
+          "text": "Sẽ là một ứng dụng nguồn đóng để kiếm nhiều tiền hơn cho công ty của mình."
+        }
+      ],
+      "correctAnswerId": "jdd2-q-125-b"
+    },
+    {
+      "id": "jdd2-q-126",
+      "stt": 126,
+      "nhan": "Câu 126",
+      "question": "Liên minh thiết bị cầm tay mở được công bố vào năm nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-126-a",
+          "text": "2005"
+        },
+        {
+          "id": "jdd2-q-126-b",
+          "text": "2006"
+        },
+        {
+          "id": "jdd2-q-126-c",
+          "text": "2007"
+        },
+        {
+          "id": "jdd2-q-126-d",
+          "text": "2008"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-126-c"
+    },
+    {
+      "id": "jdd2-q-127",
+      "stt": 127,
+      "nhan": "Câu 127",
+      "question": "Cần có thiết bị cài đặt Android để phát triển ứng dụng cho Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-127-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-127-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-127-b"
+    },
+    {
+      "id": "jdd2-q-128",
+      "stt": 128,
+      "nhan": "Câu 128",
+      "question": "Android cố gắng hết sức để _____ các thành phần cấp thấp, chẳng hạn như ngăn xếp phần mềm, với các giao diện sao cho mã dành riêng cho nhà cung cấp có thể được quản lý dễ dàng.",
+      "answers": [
+        {
+          "id": "jdd2-q-128-a",
+          "text": "làm bối rối"
+        },
+        {
+          "id": "jdd2-q-128-b",
+          "text": "trừu tượng"
+        },
+        {
+          "id": "jdd2-q-128-c",
+          "text": "mô-đun hóa"
+        },
+        {
+          "id": "jdd2-q-128-d",
+          "text": "hợp chất"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-128-b"
+    },
+    {
+      "id": "jdd2-q-129",
+      "stt": 129,
+      "nhan": "Câu 129",
+      "question": "Google đã cấp phép cho một số ứng dụng độc quyền.",
+      "answers": [
+        {
+          "id": "jdd2-q-129-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-129-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-129-a"
+    },
+    {
+      "id": "jdd2-q-130",
+      "stt": 130,
+      "nhan": "Câu 130",
+      "question": "Phần nào của nền tảng Android là nguồn mở?",
+      "answers": [
+        {
+          "id": "jdd2-q-130-a",
+          "text": "mô-đun Linux cấp thấp"
+        },
+        {
+          "id": "jdd2-q-130-b",
+          "text": "Tất cả"
+        },
+        {
+          "id": "jdd2-q-130-c",
+          "text": "native libraries"
+        },
+        {
+          "id": "jdd2-q-130-d",
+          "text": "application framework"
+        },
+        {
+          "id": "jdd2-q-130-e",
+          "text": "complete applications"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-130-b"
+    },
+    {
+      "id": "jdd2-q-131",
+      "stt": 131,
+      "nhan": "Câu 131",
+      "question": "Google mua Android khi nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-131-a",
+          "text": "2007"
+        },
+        {
+          "id": "jdd2-q-131-b",
+          "text": "2005"
+        },
+        {
+          "id": "jdd2-q-131-c",
+          "text": "2008"
+        },
+        {
+          "id": "jdd2-q-131-d",
+          "text": "2010"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-131-b"
+    },
+    {
+      "id": "jdd2-q-132",
+      "stt": 132,
+      "nhan": "Câu 132",
+      "question": "Các bản phát hành Android kể từ phiên bản 1.5 đã được đặt biệt danh bắt nguồn như thế nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-132-a",
+          "text": "Tính từ và động vật lạ"
+        },
+        {
+          "id": "jdd2-q-132-b",
+          "text": "Food"
+        },
+        {
+          "id": "jdd2-q-132-c",
+          "text": "Cái gì đó bắt đầu bằng w/ 'A' -> Cái gì đó bắt đầu bằng w/ 'B'..."
+        },
+        {
+          "id": "jdd2-q-132-d",
+          "text": "tiểu bang của Mỹ"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-132-b"
+    },
+    {
+      "id": "jdd2-q-133",
+      "stt": 133,
+      "nhan": "Câu 133",
+      "question": "Cái nào không phải là biệt danh của một phiên bản Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-133-a",
+          "text": "cupcake"
+        },
+        {
+          "id": "jdd2-q-133-b",
+          "text": "Gingerbread"
+        },
+        {
+          "id": "jdd2-q-133-c",
+          "text": "Honeycomb"
+        },
+        {
+          "id": "jdd2-q-133-d",
+          "text": "Muffin"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-133-d"
+    },
+    {
+      "id": "jdd2-q-134",
+      "stt": 134,
+      "nhan": "Câu 134",
+      "question": "Android không đưa ra bất kỳ giả định nào về kích thước màn hình, độ phân giải hoặc chipset của thiết bị.",
+      "answers": [
+        {
+          "id": "jdd2-q-134-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-134-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-134-a"
+    },
+    {
+      "id": "jdd2-q-135",
+      "stt": 135,
+      "nhan": "Câu 135",
+      "question": "Phiên bản Android nào có thị phần lớn nhất tính đến tháng 1 năm 2011?",
+      "answers": [
+        {
+          "id": "jdd2-q-135-a",
+          "text": "1.1"
+        },
+        {
+          "id": "jdd2-q-135-b",
+          "text": "1.5"
+        },
+        {
+          "id": "jdd2-q-135-c",
+          "text": "2.3"
+        },
+        {
+          "id": "jdd2-q-135-d",
+          "text": "3.4"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-135-b"
+    },
+    {
+      "id": "jdd2-q-136",
+      "stt": 136,
+      "nhan": "Câu 136",
+      "question": "Đoạn mã nào được sử dụng trong Android không phải là mã nguồn mở?",
+      "answers": [
+        {
+          "id": "jdd2-q-136-a",
+          "text": "Keypad driver"
+        },
+        {
+          "id": "jdd2-q-136-b",
+          "text": "WiFi driver"
+        },
+        {
+          "id": "jdd2-q-136-c",
+          "text": "Audio driver"
+        },
+        {
+          "id": "jdd2-q-136-d",
+          "text": "Power management"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-136-b"
+    },
+    {
+      "id": "jdd2-q-137",
+      "stt": 137,
+      "nhan": "Câu 137",
+      "question": "Android được xây dựng dựa trên phiên bản Java Micro Edition (J2ME) của Java.",
+      "answers": [
+        {
+          "id": "jdd2-q-137-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-137-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-137-b"
+    },
+    {
+      "id": "jdd2-q-138",
+      "stt": 138,
+      "nhan": "Câu 138",
+      "question": "Android dựa trên Linux vì lý do sau.",
+      "answers": [
+        {
+          "id": "jdd2-q-138-a",
+          "text": "Security"
+        },
+        {
+          "id": "jdd2-q-138-b",
+          "text": "Portability"
+        },
+        {
+          "id": "jdd2-q-138-c",
+          "text": "Networking"
+        },
+        {
+          "id": "jdd2-q-138-d",
+          "text": "Tất cả"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-138-d"
+    },
+    {
+      "id": "jdd2-q-139",
+      "stt": 139,
+      "nhan": "Câu 139",
+      "question": "Trình biên dịch Dex biên dịch và chuyển đổi mã nguồn thành mã byte có tên:",
+      "answers": [
+        {
+          "id": "jdd2-q-139-a",
+          "text": "Delvik byte code"
+        },
+        {
+          "id": "jdd2-q-139-b",
+          "text": "java byte code"
+        },
+        {
+          "id": "jdd2-q-139-c",
+          "text": "Android byte code"
+        },
+        {
+          "id": "jdd2-q-139-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-139-a"
+    },
+    {
+      "id": "jdd2-q-140",
+      "stt": 140,
+      "nhan": "Câu 140",
+      "question": "Tại sao JVM được thay thế bằng DVM khi bắt đầu phát triển Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-140-a",
+          "text": "JVM is slow"
+        },
+        {
+          "id": "jdd2-q-140-b",
+          "text": "JVM is complicated to configure"
+        },
+        {
+          "id": "jdd2-q-140-c",
+          "text": "JVM was not free"
+        },
+        {
+          "id": "jdd2-q-140-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-140-c"
+    },
+    {
+      "id": "jdd2-q-141",
+      "stt": 141,
+      "nhan": "Câu 141",
+      "question": "Thành phần nào sau đây là thành phần của tệp APK?",
+      "answers": [
+        {
+          "id": "jdd2-q-141-a",
+          "text": "Resources"
+        },
+        {
+          "id": "jdd2-q-141-b",
+          "text": "Delvik Executable"
+        },
+        {
+          "id": "jdd2-q-141-c",
+          "text": "1 và 2"
+        },
+        {
+          "id": "jdd2-q-141-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-141-c"
+    },
+    {
+      "id": "jdd2-q-142",
+      "stt": 142,
+      "nhan": "Câu 142",
+      "question": "Ở trạng thái tạm dừng",
+      "answers": [
+        {
+          "id": "jdd2-q-142-a",
+          "text": "hoạt động không được lấy nét nhưng hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-142-b",
+          "text": "hoạt động không được tập trung, không hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-142-c",
+          "text": "hoạt động là tiêu điểm cũng hiển thị trên màn hình"
+        },
+        {
+          "id": "jdd2-q-142-d",
+          "text": "hoạt động được tập trung, không hiển thị trên màn hình"
+        }
+      ],
+      "correctAnswerId": null,
+      "needsReview": "không xác định được đáp án đúng"
+    },
+    {
+      "id": "jdd2-q-143",
+      "stt": 143,
+      "nhan": "Câu 143",
+      "question": "Ứng dụng không được công nhận",
+      "answers": [
+        {
+          "id": "jdd2-q-143-a",
+          "text": "Android not recognized"
+        },
+        {
+          "id": "jdd2-q-143-b",
+          "text": "Application Not Responding"
+        },
+        {
+          "id": "jdd2-q-143-c",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-143-b"
+    },
+    {
+      "id": "jdd2-q-144",
+      "stt": 144,
+      "nhan": "Câu 144",
+      "question": "AIDL nghĩa là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-144-a",
+          "text": "Android interface Data language"
+        },
+        {
+          "id": "jdd2-q-144-b",
+          "text": "Android Interface Definition Language"
+        },
+        {
+          "id": "jdd2-q-144-c",
+          "text": "Application interface data language"
+        },
+        {
+          "id": "jdd2-q-144-d",
+          "text": "Application interface Definition Language"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-144-b"
+    },
+    {
+      "id": "jdd2-q-145",
+      "stt": 145,
+      "nhan": "Câu 145",
+      "question": "Loại dữ liệu nào sau đây được AIDL hỗ trợ?\nchuỗi – string\ndanh sách - list\nbản đồ - map\nTất cả kiểu dữ liệu java gốc - All native java datatype",
+      "answers": [
+        {
+          "id": "jdd2-q-145-a",
+          "text": "Tất cả"
+        },
+        {
+          "id": "jdd2-q-145-b",
+          "text": "1,2 and 3"
+        },
+        {
+          "id": "jdd2-q-145-c",
+          "text": "4"
+        },
+        {
+          "id": "jdd2-q-145-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-145-a"
+    },
+    {
+      "id": "jdd2-q-146",
+      "stt": 146,
+      "nhan": "Câu 146",
+      "question": "Ngoại lệ nào sau đây được Android hỗ trợ?\nInflateException\nSurface.OutOfResourceException\nSurfaceHolder.BadSurfaceTypeException\nWindowManager.BadTokenException",
+      "answers": [
+        {
+          "id": "jdd2-q-146-a",
+          "text": "1 and 2"
+        },
+        {
+          "id": "jdd2-q-146-b",
+          "text": "3 and 4"
+        },
+        {
+          "id": "jdd2-q-146-c",
+          "text": "Tất cả"
+        },
+        {
+          "id": "jdd2-q-146-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-146-c"
+    },
+    {
+      "id": "jdd2-q-147",
+      "stt": 147,
+      "nhan": "Câu 147",
+      "question": "Cái nào sau đây là biệt hiệu của (các) phiên bản Android?\ncupcake\nmuffin\nhoneycomb\ngingerbread",
+      "answers": [
+        {
+          "id": "jdd2-q-147-a",
+          "text": "1,2,3"
+        },
+        {
+          "id": "jdd2-q-147-b",
+          "text": "2,3,4"
+        },
+        {
+          "id": "jdd2-q-147-c",
+          "text": "1,3,4"
+        },
+        {
+          "id": "jdd2-q-147-d",
+          "text": "1,2,4"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-147-b",
+      "needsReview": "đáp án ghi chú và phần tô sáng không khớp"
+    },
+    {
+      "id": "jdd2-q-148",
+      "stt": 148,
+      "nhan": "Câu 148",
+      "question": "Điều nào sau đây là một phần của thư viện gốc Android?\nwebkit\nopenGL\nSQLite\nopenUX\nDalvik",
+      "answers": [
+        {
+          "id": "jdd2-q-148-a",
+          "text": "1,2,3"
+        },
+        {
+          "id": "jdd2-q-148-b",
+          "text": "3,4,5"
+        },
+        {
+          "id": "jdd2-q-148-c",
+          "text": "Tất cả 1,2,3,4,5"
+        },
+        {
+          "id": "jdd2-q-148-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-148-a"
+    },
+    {
+      "id": "jdd2-q-149",
+      "stt": 149,
+      "nhan": "Câu 149",
+      "question": "Hệ điều hành nào được sử dụng làm nền tảng cho hệ điều hành Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-149-a",
+          "text": "Linux"
+        },
+        {
+          "id": "jdd2-q-149-b",
+          "text": "Windows"
+        },
+        {
+          "id": "jdd2-q-149-c",
+          "text": "Java"
+        },
+        {
+          "id": "jdd2-q-149-d",
+          "text": "XML"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-149-a"
+    },
+    {
+      "id": "jdd2-q-150",
+      "stt": 150,
+      "nhan": "Câu 150",
+      "question": "Việc phát triển máy áo Dalvik bắt đầu vào năm nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-150-a",
+          "text": "2003"
+        },
+        {
+          "id": "jdd2-q-150-b",
+          "text": "2005"
+        },
+        {
+          "id": "jdd2-q-150-c",
+          "text": "2007"
+        },
+        {
+          "id": "jdd2-q-150-d",
+          "text": "2006 Câu hỏi 172: (1 đáp án)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-150-b"
+    },
+    {
+      "id": "jdd2-q-151",
+      "stt": 151,
+      "nhan": "Câu 151",
+      "question": "Sự khác biệt chính giữa việc phân phối ứng dụng cho thiết bị dựa trên Android so với các ứng dụng nền tảng thiết bị di động khác là gì?Android\nCác ứng dụng chỉ được phân phối bởi Android Market.\nCác ứng dụng chỉ được phân phối bởi Apple App Store\nCác ứng dụng được phân phối bởi nhiều nhà cung cấp với các chính sách giống hệt nhau về ứng dụng.\nỨng dụng được phân phối bởi nhiều nhà cung cấp với các chính sách khác nhau về ứng dụng.",
+      "answers": [],
+      "correctAnswerId": null,
+      "needsReview": "thiếu đáp án"
+    },
+    {
+      "id": "jdd2-q-152",
+      "stt": 152,
+      "nhan": "Câu 152",
+      "question": "Khi phát triển cho hệ điều hành Android, mã byte Java được biên dịch thành gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-152-a",
+          "text": "Java source code"
+        },
+        {
+          "id": "jdd2-q-152-b",
+          "text": "Dalvik application code"
+        },
+        {
+          "id": "jdd2-q-152-c",
+          "text": "Dalvik byte code"
+        },
+        {
+          "id": "jdd2-q-152-d",
+          "text": "C source code"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-152-c"
+    },
+    {
+      "id": "jdd2-q-153",
+      "stt": 153,
+      "nhan": "Câu 153",
+      "question": "Phần mở rộng .apk có nghĩa là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-153-a",
+          "text": "Application Package"
+        },
+        {
+          "id": "jdd2-q-153-b",
+          "text": "Application Program Kit"
+        },
+        {
+          "id": "jdd2-q-153-c",
+          "text": "Android Proprietary Kit"
+        },
+        {
+          "id": "jdd2-q-153-d",
+          "text": "Android Package"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-153-d"
+    },
+    {
+      "id": "jdd2-q-154",
+      "stt": 154,
+      "nhan": "Câu 154",
+      "question": "Tên chương trình chuyển đổi mã byte Java thành mã byte Dalvik là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-154-a",
+          "text": "Android Interpretive Compiler (AIC)"
+        },
+        {
+          "id": "jdd2-q-154-b",
+          "text": "Dalvik Converter"
+        },
+        {
+          "id": "jdd2-q-154-c",
+          "text": "Dex compiler"
+        },
+        {
+          "id": "jdd2-q-154-d",
+          "text": "Mobile Interpretive Compiler (MIC)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-154-c"
+    },
+    {
+      "id": "jdd2-q-155",
+      "stt": 155,
+      "nhan": "Câu 155",
+      "question": "Khi bạn phân phối ứng dụng của mình về mặt thương mại, bạn sẽ muốn ký nó bằng khóa riêng của mình.",
+      "answers": [
+        {
+          "id": "jdd2-q-155-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-155-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-155-a"
+    },
+    {
+      "id": "jdd2-q-156",
+      "stt": 156,
+      "nhan": "Câu 156",
+      "question": "Google kiểm tra phần mềm độc hại trên Android Market bằng cách nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-156-a",
+          "text": "Mọi ứng dụng mới đều được quét bằng máy quét vi-rút"
+        },
+        {
+          "id": "jdd2-q-156-b",
+          "text": "Nhân viên Google xác minh từng ứng dụng mới"
+        },
+        {
+          "id": "jdd2-q-156-c",
+          "text": "Một công ty riêng giám sát Android Market cho Google"
+        },
+        {
+          "id": "jdd2-q-156-d",
+          "text": "Người dùng báo cáo phần mềm độc hài cho Google"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-156-d"
+    },
+    {
+      "id": "jdd2-q-157",
+      "stt": 157,
+      "nhan": "Câu 157",
+      "question": "Thành phần nào trong số này không phải là một trong ba thành phần chính của APK?",
+      "answers": [
+        {
+          "id": "jdd2-q-157-a",
+          "text": "Dalvik Executable"
+        },
+        {
+          "id": "jdd2-q-157-b",
+          "text": "Resources"
+        },
+        {
+          "id": "jdd2-q-157-c",
+          "text": "Native Libraries"
+        },
+        {
+          "id": "jdd2-q-157-d",
+          "text": "Webkit"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-157-d"
+    },
+    {
+      "id": "jdd2-q-158",
+      "stt": 158,
+      "nhan": "Câu 158",
+      "question": "Ứng dụng Android phải được ký.",
+      "answers": [
+        {
+          "id": "jdd2-q-158-a",
+          "text": "Sau khi chứng được cài đặt"
+        },
+        {
+          "id": "jdd2-q-158-b",
+          "text": "Trước khi chứng được cài đặt"
+        },
+        {
+          "id": "jdd2-q-158-c",
+          "text": "Không kí"
+        },
+        {
+          "id": "jdd2-q-158-d",
+          "text": "Trong vòng hai tuần kể từ khi cài đặt"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-158-b"
+    },
+    {
+      "id": "jdd2-q-159",
+      "stt": 159,
+      "nhan": "Câu 159",
+      "question": "Thành phần nào sau đây không phải là thành phần của tệp APK?",
+      "answers": [
+        {
+          "id": "jdd2-q-159-a",
+          "text": "Resources"
+        },
+        {
+          "id": "jdd2-q-159-b",
+          "text": "All of these are components of the APK"
+        },
+        {
+          "id": "jdd2-q-159-c",
+          "text": "Native Libraries"
+        },
+        {
+          "id": "jdd2-q-159-d",
+          "text": "Dalvik executable"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-159-b"
+    },
+    {
+      "id": "jdd2-q-160",
+      "stt": 160,
+      "nhan": "Câu 160",
+      "question": "Thư viện AWT và Swing đã bị xóa khỏi bộ thư viện Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-160-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-160-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-160-a"
+    },
+    {
+      "id": "jdd2-q-161",
+      "stt": 161,
+      "nhan": "Câu 161",
+      "question": "Tệp R.java là nơi bạn chỉnh sửa tài nguyên cho dự án của mình.",
+      "answers": [
+        {
+          "id": "jdd2-q-161-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-161-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-161-b"
+    },
+    {
+      "id": "jdd2-q-162",
+      "stt": 162,
+      "nhan": "Câu 162",
+      "question": "Có gì trong tệp kê khai xml?",
+      "answers": [
+        {
+          "id": "jdd2-q-162-a",
+          "text": "Các quyền mà ứng dụng yêu cầu"
+        },
+        {
+          "id": "jdd2-q-162-b",
+          "text": "Danh sách các chuỗi được sử dụng trong ứng dụng"
+        },
+        {
+          "id": "jdd2-q-162-c",
+          "text": "Mã nguồn"
+        },
+        {
+          "id": "jdd2-q-162-d",
+          "text": "Tất cả các sự lựa chọn khác"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-162-a"
+    },
+    {
+      "id": "jdd2-q-163",
+      "stt": 163,
+      "nhan": "Câu 163",
+      "question": "Trong file XML Bố cục có những gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-163-a",
+          "text": "Các hướng và bố cục xác định màn hình trông như thế nào."
+        },
+        {
+          "id": "jdd2-q-163-b",
+          "text": "Các quyền mà ứng dụng yêu cầu."
+        },
+        {
+          "id": "jdd2-q-163-c",
+          "text": "Các chuỗi được sử dụng trong ứng dụng."
+        },
+        {
+          "id": "jdd2-q-163-d",
+          "text": "Mã được biên dịch để chạy ứng dụng."
+        }
+      ],
+      "correctAnswerId": "jdd2-q-163-a"
+    },
+    {
+      "id": "jdd2-q-164",
+      "stt": 164,
+      "nhan": "Câu 164",
+      "question": "Thiết bị giả lập cho android.",
+      "answers": [
+        {
+          "id": "jdd2-q-164-a",
+          "text": "Chạy cơ sở mã giống như thiết bị thực tế, cho đến tận lớp máy"
+        },
+        {
+          "id": "jdd2-q-164-b",
+          "text": "Giống như một trình mô phỏng hơn và hoạt động như một máy áo cho thiết bị Android."
+        },
+        {
+          "id": "jdd2-q-164-c",
+          "text": "Chạy cơ sở mã giống như thiết bị thực tế, tuy nhiên ở cấp độ cao hơn."
+        },
+        {
+          "id": "jdd2-q-164-d",
+          "text": "Một cỗ máy tưởng tượng được xây dựng dựa trên hy vọng và ước mơ của những chú voi con."
+        }
+      ],
+      "correctAnswerId": "jdd2-q-164-a"
+    },
+    {
+      "id": "jdd2-q-165",
+      "stt": 165,
+      "nhan": "Câu 165",
+      "question": "Mã nguồn Java của bạn là mã được chạy trực tiếp trên thiết bị Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-165-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-165-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-165-b"
+    },
+    {
+      "id": "jdd2-q-166",
+      "stt": 166,
+      "nhan": "Câu 166",
+      "question": "Trình giả lập giống hệt như chạy điện thoại thật NGOẠI TRỪ khi giả lập/mô phỏng cái gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-166-a",
+          "text": "Telephony"
+        },
+        {
+          "id": "jdd2-q-166-b",
+          "text": "Applications"
+        },
+        {
+          "id": "jdd2-q-166-c",
+          "text": "Sensors"
+        },
+        {
+          "id": "jdd2-q-166-d",
+          "text": "Trình mô phỏng có thể mô phỏng tất cả các khía cạnh của điện thoại thông minh."
+        }
+      ],
+      "correctAnswerId": "jdd2-q-166-c"
+    },
+    {
+      "id": "jdd2-q-167",
+      "stt": 167,
+      "nhan": "Câu 167",
+      "question": "Trình mô phỏng (simulator) khác với emulator?",
+      "answers": [
+        {
+          "id": "jdd2-q-167-a",
+          "text": "Emulators chỉ được sử dụng để chơi các trò chơi SNES cũ, trình mô phỏng được sử dụng để phát triển phần mềm"
+        },
+        {
+          "id": "jdd2-q-167-b",
+          "text": "Trình mô phỏng emulator được cung cấp cùng với SDK Android và trình mô phỏng của bên thứ ba thì không"
+        },
+        {
+          "id": "jdd2-q-167-c",
+          "text": "Trình mô phỏng có thể ảo hóa các cảm biến và các tính năng phần cứng khác, trong khi trình mô phỏng không thể"
+        },
+        {
+          "id": "jdd2-q-167-d",
+          "text": "The emulator – Trình mô phỏng bắt chước máy thực thi mã nhị phân, thay vì mô phỏng hành vi của mã ở cấp độ cao hơn"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-167-d"
+    },
+    {
+      "id": "jdd2-q-168",
+      "stt": 168,
+      "nhan": "Câu 168",
+      "question": "Một hoạt động có thể được coi là tương ứng với cái gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-168-a",
+          "text": "A Java project"
+        },
+        {
+          "id": "jdd2-q-168-b",
+          "text": "A Java class"
+        },
+        {
+          "id": "jdd2-q-168-c",
+          "text": "A method call"
+        },
+        {
+          "id": "jdd2-q-168-d",
+          "text": "An object field"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-168-b"
+    },
+    {
+      "id": "jdd2-q-169",
+      "stt": 169,
+      "nhan": "Câu 169",
+      "question": "Tệp R là một tệp được tạo",
+      "answers": [
+        {
+          "id": "jdd2-q-169-a",
+          "text": "Automatically"
+        },
+        {
+          "id": "jdd2-q-169-b",
+          "text": "Manually"
+        },
+        {
+          "id": "jdd2-q-169-c",
+          "text": "Emulated"
+        },
+        {
+          "id": "jdd2-q-169-d",
+          "text": "Không đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-169-a"
+    },
+    {
+      "id": "jdd2-q-170",
+      "stt": 170,
+      "nhan": "Câu 170",
+      "question": "Để tạo trình giả lập, bạn cần có AVD. nó đứng để làm gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-170-a",
+          "text": "Android Virtual Display – Màn hình ảo Android"
+        },
+        {
+          "id": "jdd2-q-170-b",
+          "text": "Android Virtual Device – Thiết bị ảo Android"
+        },
+        {
+          "id": "jdd2-q-170-c",
+          "text": "Active Virtual Device  - Thiết bị ảo đang hoạt động"
+        },
+        {
+          "id": "jdd2-q-170-d",
+          "text": "Application Virtual Display – Ứng dụng hiển thị ảo"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-170-b"
+    },
+    {
+      "id": "jdd2-q-171",
+      "stt": 171,
+      "nhan": "Câu 171",
+      "question": "SDK Android đi kèm với trình mô phỏng.",
+      "answers": [
+        {
+          "id": "jdd2-q-171-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-171-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-171-a"
+    },
+    {
+      "id": "jdd2-q-172",
+      "stt": 172,
+      "nhan": "Câu 172",
+      "question": "Tệp ______ chỉ định bố cục màn hình của bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-172-a",
+          "text": "Layout file"
+        },
+        {
+          "id": "jdd2-q-172-b",
+          "text": "Manifest file"
+        },
+        {
+          "id": "jdd2-q-172-c",
+          "text": "Strings XML"
+        },
+        {
+          "id": "jdd2-q-172-d",
+          "text": "R file"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-172-a"
+    },
+    {
+      "id": "jdd2-q-173",
+      "stt": 173,
+      "nhan": "Câu 173",
+      "question": "Bản kê khai giải thích ứng dụng bao gồm những gì và gắn kết mọi thứ lại với nhau.",
+      "answers": [
+        {
+          "id": "jdd2-q-173-a",
+          "text": "True"
+        },
+        {
+          "id": "jdd2-q-173-b",
+          "text": "False"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-173-a"
+    },
+    {
+      "id": "jdd2-q-174",
+      "stt": 174,
+      "nhan": "Câu 174",
+      "question": "Điều này phát ra một hành động bất cứ khi nào thiết bị được kết nối hoặc ngắt kết nối khỏi nguồn điện.",
+      "answers": [
+        {
+          "id": "jdd2-q-174-a",
+          "text": "BatteryManager – Trình quản lý pin"
+        },
+        {
+          "id": "jdd2-q-174-b",
+          "text": "GestureDetector – Máy dò cử chỉ"
+        },
+        {
+          "id": "jdd2-q-174-c",
+          "text": "HTTP"
+        },
+        {
+          "id": "jdd2-q-174-d",
+          "text": "View"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-174-a"
+    },
+    {
+      "id": "jdd2-q-175",
+      "stt": 175,
+      "nhan": "Câu 175",
+      "question": "Trong hầu hết các trường hợp, điều này sẽ cung cấp băng thông lớn hơn với chi phí pin thấp hơn đáng kể.",
+      "answers": [
+        {
+          "id": "jdd2-q-175-a",
+          "text": "Wi-Fi radio"
+        },
+        {
+          "id": "jdd2-q-175-b",
+          "text": "View"
+        },
+        {
+          "id": "jdd2-q-175-c",
+          "text": "Low power"
+        },
+        {
+          "id": "jdd2-q-175-d",
+          "text": "AndroidManifest.xml"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-175-a"
+    },
+    {
+      "id": "jdd2-q-176",
+      "stt": 176,
+      "nhan": "Câu 176",
+      "question": "Đánh giá thành phần đã đăng ký",
+      "answers": [
+        {
+          "id": "jdd2-q-176-a",
+          "text": "TD(1,1)= Implicit intent"
+        },
+        {
+          "id": "jdd2-q-176-b",
+          "text": "TD(1,2)= Serialize"
+        },
+        {
+          "id": "jdd2-q-176-c",
+          "text": "TD(1,3)= InputStream"
+        },
+        {
+          "id": "jdd2-q-176-d",
+          "text": "TD(1,4)= Account"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-176-d"
+    },
+    {
+      "id": "jdd2-q-177",
+      "stt": 177,
+      "nhan": "Câu 177",
+      "question": "Hành động này được sử dụng để giữ nội dung văn bản từ hoạt động này sang hoạt động khác.",
+      "answers": [
+        {
+          "id": "jdd2-q-177-a",
+          "text": "NetworkInfo"
+        },
+        {
+          "id": "jdd2-q-177-b",
+          "text": "BatteryManager"
+        },
+        {
+          "id": "jdd2-q-177-c",
+          "text": "onPause()"
+        },
+        {
+          "id": "jdd2-q-177-d",
+          "text": "ACTION_SEND"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-177-d"
+    },
+    {
+      "id": "jdd2-q-178",
+      "stt": 178,
+      "nhan": "Câu 178",
+      "question": "Android framework có một tập hợp lớn các lớp này để tương tác với người dùng và hiển thị nhiều loại dữ liệu khác nhau.",
+      "answers": [
+        {
+          "id": "jdd2-q-178-a",
+          "text": "View"
+        },
+        {
+          "id": "jdd2-q-178-b",
+          "text": "AsyncTask"
+        },
+        {
+          "id": "jdd2-q-178-c",
+          "text": "Scroller"
+        },
+        {
+          "id": "jdd2-q-178-d",
+          "text": "Fragments"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-178-a"
+    },
+    {
+      "id": "jdd2-q-179",
+      "stt": 179,
+      "nhan": "Câu 179",
+      "question": "Điều này bao gồm các công cụ giúp bạn xác định các vấn đề về hiệu suất bố cục của mình.",
+      "answers": [
+        {
+          "id": "jdd2-q-179-a",
+          "text": "onMeasure()"
+        },
+        {
+          "id": "jdd2-q-179-b",
+          "text": "Android SDK"
+        },
+        {
+          "id": "jdd2-q-179-c",
+          "text": "GestureDetector"
+        },
+        {
+          "id": "jdd2-q-179-d",
+          "text": "HttpURLConnection"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-179-b"
+    },
+    {
+      "id": "jdd2-q-180",
+      "stt": 180,
+      "nhan": "Câu 180",
+      "question": "Callback method: Hoạt động không còn hiển thị khi nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-180-a",
+          "text": "onStop()"
+        },
+        {
+          "id": "jdd2-q-180-b",
+          "text": "setVolumeControlStream()"
+        },
+        {
+          "id": "jdd2-q-180-c",
+          "text": "EXTRA_STREAM"
+        },
+        {
+          "id": "jdd2-q-180-d",
+          "text": "AsyncTask"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-180-a"
+    },
+    {
+      "id": "jdd2-q-181",
+      "stt": 181,
+      "nhan": "Câu 181",
+      "question": "Đây là lớp chính mà qua đó ứng dụng của bạn có thể truy cập các dịch vụ định vị trên Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-181-a",
+          "text": "LocationManager"
+        },
+        {
+          "id": "jdd2-q-181-b",
+          "text": "onCreate() - onDestroy()"
+        },
+        {
+          "id": "jdd2-q-181-c",
+          "text": "Implicit intent"
+        },
+        {
+          "id": "jdd2-q-181-d",
+          "text": "Back stack"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-181-a"
+    },
+    {
+      "id": "jdd2-q-182",
+      "stt": 182,
+      "nhan": "Câu 182",
+      "question": "Bạn có thể lấy lại các tài nguyên cần thiết và tiếp tục các hành động bị gián đoạn. Những chuyển đổi trạng thái này đều là một phần của:",
+      "answers": [
+        {
+          "id": "jdd2-q-182-a",
+          "text": "When the activity resumes"
+        },
+        {
+          "id": "jdd2-q-182-b",
+          "text": "onDraw()"
+        },
+        {
+          "id": "jdd2-q-182-c",
+          "text": "Open Handset Alliance"
+        },
+        {
+          "id": "jdd2-q-182-d",
+          "text": "onStop()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-182-a"
+    },
+    {
+      "id": "jdd2-q-183",
+      "stt": 183,
+      "nhan": "Câu 183",
+      "question": "Nó được sử dụng để chuyển đổi trạng thái kích hoạt trên bất kỳ thành phần nào được xác định trong bảng kê khai - bao gồm bất kỳ bộ thu phát sóng nào bạn muốn bật hoặc tắt.",
+      "answers": [
+        {
+          "id": "jdd2-q-183-a",
+          "text": "PackageManager"
+        },
+        {
+          "id": "jdd2-q-183-b",
+          "text": "dual-"
+        },
+        {
+          "id": "jdd2-q-183-c",
+          "text": "Activity"
+        },
+        {
+          "id": "jdd2-q-183-d",
+          "text": "SQLiteOpenHelper"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-183-a"
+    },
+    {
+      "id": "jdd2-q-184",
+      "stt": 184,
+      "nhan": "Câu 184",
+      "question": "Đây là bộ quy tắc để mã hóa tài liệu ở dạng máy có thể đọc được.",
+      "answers": [
+        {
+          "id": "jdd2-q-184-a",
+          "text": "Activity"
+        },
+        {
+          "id": "jdd2-q-184-b",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "jdd2-q-184-c",
+          "text": "Extensible Markup Language (XML)"
+        },
+        {
+          "id": "jdd2-q-184-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-184-c"
+    },
+    {
+      "id": "jdd2-q-185",
+      "stt": 185,
+      "nhan": "Câu 185",
+      "question": "Bạn có thể đặt bố cục làm giao diện người dùng cho hoạt động của mình bằng cách chuyển ID tài nguyên cho bố cục.\nBroadcastReceiver",
+      "answers": [
+        {
+          "id": "jdd2-q-185-a",
+          "text": "Widgets"
+        },
+        {
+          "id": "jdd2-q-185-b",
+          "text": "single-pane"
+        },
+        {
+          "id": "jdd2-q-185-c",
+          "text": "setContentView"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-185-a"
+    },
+    {
+      "id": "jdd2-q-186",
+      "stt": 186,
+      "nhan": "Câu 186",
+      "question": "Cái nào thường tiêu thụ nhiều năng lượng hơn 3G - do đó đất hơn 2G.",
+      "answers": [
+        {
+          "id": "jdd2-q-186-a",
+          "text": "searchable configuration"
+        },
+        {
+          "id": "jdd2-q-186-b",
+          "text": "OAuth2"
+        },
+        {
+          "id": "jdd2-q-186-c",
+          "text": "Standby"
+        },
+        {
+          "id": "jdd2-q-186-d",
+          "text": "LTE"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-186-d"
+    },
+    {
+      "id": "jdd2-q-187",
+      "stt": 187,
+      "nhan": "Câu 187",
+      "question": "Gọi Direct component trong Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-187-a",
+          "text": "Serialize"
+        },
+        {
+          "id": "jdd2-q-187-b",
+          "text": "Explicit intent"
+        },
+        {
+          "id": "jdd2-q-187-c",
+          "text": "GestureDetector"
+        },
+        {
+          "id": "jdd2-q-187-d",
+          "text": "Standby"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-187-b"
+    },
+    {
+      "id": "jdd2-q-188",
+      "stt": 188,
+      "nhan": "Câu 188",
+      "question": "Lớp này là cơ sở để xử lý các cử chỉ ném kiểu bánh đà.",
+      "answers": [
+        {
+          "id": "jdd2-q-188-a",
+          "text": "AbstractAccountAuthenticator"
+        },
+        {
+          "id": "jdd2-q-188-b",
+          "text": "XmlPullParser"
+        },
+        {
+          "id": "jdd2-q-188-c",
+          "text": "Scroller"
+        },
+        {
+          "id": "jdd2-q-188-d",
+          "text": "Android SDK"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-188-c"
+    },
+    {
+      "id": "jdd2-q-189",
+      "stt": 189,
+      "nhan": "Câu 189",
+      "question": "Lớp này định nghĩa các phương thức vẽ văn bản (drawing text) - dòng (lines) - bitmap - và nhiều đồ họa nguyên thủy khác.",
+      "answers": [
+        {
+          "id": "jdd2-q-189-a",
+          "text": "Canvas"
+        },
+        {
+          "id": "jdd2-q-189-b",
+          "text": "Android SDK"
+        },
+        {
+          "id": "jdd2-q-189-c",
+          "text": "authenticator class"
+        },
+        {
+          "id": "jdd2-q-189-d",
+          "text": "AndroidManifest.xml"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-189-a"
+    },
+    {
+      "id": "jdd2-q-190",
+      "stt": 190,
+      "nhan": "Câu 190",
+      "question": "Tạo đối tượng vẽ trong phương pháp này làm giảm đáng kể hiệu suất và có thể làm cho giao diện người dùng của bạn trông chậm chạp.",
+      "answers": [
+        {
+          "id": "jdd2-q-190-a",
+          "text": "Dalvik Debug Monitor Server"
+        },
+        {
+          "id": "jdd2-q-190-b",
+          "text": "security sandbox"
+        },
+        {
+          "id": "jdd2-q-190-c",
+          "text": "onDraw()"
+        },
+        {
+          "id": "jdd2-q-190-d",
+          "text": "InputStream"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-190-c"
+    },
+    {
+      "id": "jdd2-q-191",
+      "stt": 191,
+      "nhan": "Câu 191",
+      "question": "Lớp này hiển thị một số phương thức để ứng dụng nhận cập nhật vị trí.",
+      "answers": [
+        {
+          "id": "jdd2-q-191-a",
+          "text": "ConnectivityManager"
+        },
+        {
+          "id": "jdd2-q-191-b",
+          "text": "LocationManager"
+        },
+        {
+          "id": "jdd2-q-191-c",
+          "text": "Fragments"
+        },
+        {
+          "id": "jdd2-q-191-d",
+          "text": "Dalvik Virtual Machine"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-191-b"
+    },
+    {
+      "id": "jdd2-q-192",
+      "stt": 192,
+      "nhan": "Câu 192",
+      "question": "Chia sẻ dữ liệu trong Android được thực hiện thông qua_____",
+      "answers": [
+        {
+          "id": "jdd2-q-192-a",
+          "text": "onMeasure()"
+        },
+        {
+          "id": "jdd2-q-192-b",
+          "text": "HTTP"
+        },
+        {
+          "id": "jdd2-q-192-c",
+          "text": "android.hardware.touchscreen"
+        },
+        {
+          "id": "jdd2-q-192-d",
+          "text": "Service Content Provider"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-192-d"
+    },
+    {
+      "id": "jdd2-q-193",
+      "stt": 193,
+      "nhan": "Câu 193",
+      "question": "Phương thức gọi lại: Hoạt động sắp bị hủy.",
+      "answers": [
+        {
+          "id": "jdd2-q-193-a",
+          "text": "onDraw()"
+        },
+        {
+          "id": "jdd2-q-193-b",
+          "text": "drawText()"
+        },
+        {
+          "id": "jdd2-q-193-c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "jdd2-q-193-d",
+          "text": "Widgets"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-193-c"
+    },
+    {
+      "id": "jdd2-q-194",
+      "stt": 194,
+      "nhan": "Câu 194",
+      "question": "Điều này được sử dụng để đăng ký và hủy đăng ký bộ thu sự kiện nút phương tiện của bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-194-a",
+          "text": "Intent filters"
+        },
+        {
+          "id": "jdd2-q-194-b",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "jdd2-q-194-c",
+          "text": "AudioManager"
+        },
+        {
+          "id": "jdd2-q-194-d",
+          "text": "Layouts"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-194-c"
+    },
+    {
+      "id": "jdd2-q-195",
+      "stt": 195,
+      "nhan": "Câu 195",
+      "question": "Tính năng tìm kiếm này được giới thiệu trong Android 3.0 và có thể duy trì khả năng tương thích ngược với các phiên bản Android cũ hơn bằng cách sử dụng hộp thoại tìm kiếm mặc định do hệ thống cung cấp.",
+      "answers": [
+        {
+          "id": "jdd2-q-195-a",
+          "text": "getInputStream()"
+        },
+        {
+          "id": "jdd2-q-195-b",
+          "text": "Stack"
+        },
+        {
+          "id": "jdd2-q-195-c",
+          "text": "SearchView"
+        },
+        {
+          "id": "jdd2-q-195-d",
+          "text": "OnCurrentItemChanged"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-195-c"
+    },
+    {
+      "id": "jdd2-q-196",
+      "stt": 196,
+      "nhan": "Câu 196",
+      "question": "Công cụ cần thiết để phát triển ứng dụng Android.",
+      "answers": [
+        {
+          "id": "jdd2-q-196-a",
+          "text": "onCreate()"
+        },
+        {
+          "id": "jdd2-q-196-b",
+          "text": "Android SDK"
+        },
+        {
+          "id": "jdd2-q-196-c",
+          "text": "isConnected()"
+        },
+        {
+          "id": "jdd2-q-196-d",
+          "text": "onDestroy()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-196-b"
+    },
+    {
+      "id": "jdd2-q-197",
+      "stt": 197,
+      "nhan": "Câu 197",
+      "question": "Ngăn xếp lui tuân theo cơ chế ngăn xếp vào sau - ra trước cơ bản - vì vậy - khi người dùng hoàn thành hoạt động hiện tại và nhấn nút Quay Lại - nó sẽ được bật ra khỏi ngăn xếp (và ____) và hoạt động ____ Lại tiếp tục.",
+      "answers": [
+        {
+          "id": "jdd2-q-197-a",
+          "text": "Fragments"
+        },
+        {
+          "id": "jdd2-q-197-b",
+          "text": "Dalvik Debug Monitor Server"
+        },
+        {
+          "id": "jdd2-q-197-c",
+          "text": "Destroyed - previous"
+        },
+        {
+          "id": "jdd2-q-197-d",
+          "text": "Standby"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-197-c"
+    },
+    {
+      "id": "jdd2-q-198",
+      "stt": 198,
+      "nhan": "Câu 198",
+      "question": "Khi một hoạt động mới bắt đầu - nó được đẩy lên ___ và lấy sự tập trung của người dùng.",
+      "answers": [
+        {
+          "id": "jdd2-q-198-a",
+          "text": "AsyncTask"
+        },
+        {
+          "id": "jdd2-q-198-b",
+          "text": "Back stack"
+        },
+        {
+          "id": "jdd2-q-198-c",
+          "text": "ACTION_BATTERY_LOW and ACTION_BATTERY_OKAY"
+        },
+        {
+          "id": "jdd2-q-198-d",
+          "text": "Serialize"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-198-b"
+    },
+    {
+      "id": "jdd2-q-199",
+      "stt": 199,
+      "nhan": "Câu 199",
+      "question": "Một nhóm nguồn mở do Google dẫn đầu.",
+      "answers": [
+        {
+          "id": "jdd2-q-199-a",
+          "text": "BatteryManager"
+        },
+        {
+          "id": "jdd2-q-199-b",
+          "text": "AbstractAccountAuthenticator"
+        },
+        {
+          "id": "jdd2-q-199-c",
+          "text": "Application footprint"
+        },
+        {
+          "id": "jdd2-q-199-d",
+          "text": "Open Handset Alliance"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-199-d"
+    },
+    {
+      "id": "jdd2-q-200",
+      "stt": 200,
+      "nhan": "Câu 200",
+      "question": "Phương thức gọi lại này của trình nghe thay đổi tiêu điểm âm thanh mà bạn đã đăng ký khi yêu cầu tiêu điểm âm thanh sẽ nhận được một tham số mô tả sự kiện thay đổi tiêu điểm.",
+      "answers": [
+        {
+          "id": "jdd2-q-200-a",
+          "text": "onAudioFocusChange()"
+        },
+        {
+          "id": "jdd2-q-200-b",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "jdd2-q-200-c",
+          "text": "drawText()"
+        },
+        {
+          "id": "jdd2-q-200-d",
+          "text": "Không có đáp án đúng"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-200-a"
+    },
+    {
+      "id": "jdd2-q-201",
+      "stt": 201,
+      "nhan": "Câu 201",
+      "question": "Điều này có thể được sử dụng để xem bản xem trước về những gì cảm biến máy ảnh đang thu nhận.",
+      "answers": [
+        {
+          "id": "jdd2-q-201-a",
+          "text": "Destroyed - previous"
+        },
+        {
+          "id": "jdd2-q-201-b",
+          "text": "AsyncTask"
+        },
+        {
+          "id": "jdd2-q-201-c",
+          "text": "OAuth2 protocol"
+        },
+        {
+          "id": "jdd2-q-201-d",
+          "text": "SurfaceView"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-201-d"
+    },
+    {
+      "id": "jdd2-q-202",
+      "stt": 202,
+      "nhan": "Câu 202",
+      "question": "Điều này được sử dụng cho nhu cầu kiểm soát tốt hơn các thông số bố cục của chế độ xem của bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-202-a",
+          "text": "authenticator class"
+        },
+        {
+          "id": "jdd2-q-202-b",
+          "text": "Google Cloud Messaging for Android (GCM)"
+        },
+        {
+          "id": "jdd2-q-202-c",
+          "text": "onMeasure()"
+        },
+        {
+          "id": "jdd2-q-202-d",
+          "text": "AsyncTask"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-202-c"
+    },
+    {
+      "id": "jdd2-q-203",
+      "stt": 203,
+      "nhan": "Câu 203",
+      "question": "Mỗi lần một hoạt động mới bắt đầu - hoạt động trước đó bị dừng - nhưng hệ thống sẽ duy trì hoạt động đó trong:",
+      "answers": [
+        {
+          "id": "jdd2-q-203-a",
+          "text": "Dalvik Debug Monitor Server"
+        },
+        {
+          "id": "jdd2-q-203-b",
+          "text": "SearchView"
+        },
+        {
+          "id": "jdd2-q-203-c",
+          "text": "ConnectivityManager"
+        },
+        {
+          "id": "jdd2-q-203-d",
+          "text": "Stack - back stack"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-203-d"
+    },
+    {
+      "id": "jdd2-q-204",
+      "stt": 204,
+      "nhan": "Câu 204",
+      "question": "Điều này xác định cách SearchView hoạt động và được xác định trong tệp res/xml/searchable.xml.",
+      "answers": [
+        {
+          "id": "jdd2-q-204-a",
+          "text": "BatteryManager"
+        },
+        {
+          "id": "jdd2-q-204-b",
+          "text": "adb"
+        },
+        {
+          "id": "jdd2-q-204-c",
+          "text": "searchable configuration"
+        },
+        {
+          "id": "jdd2-q-204-d",
+          "text": "GET_ACCOUNTS"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-204-c"
+    },
+    {
+      "id": "jdd2-q-205",
+      "stt": 205,
+      "nhan": "Câu 205",
+      "question": "PieChart hiển thị một sự kiện tùy chỉnh để thông báo cho người nghe rằng người dùng đã xoay biểu đồ hình tròn để tập trung vào một lát bánh mới.",
+      "answers": [
+        {
+          "id": "jdd2-q-205-a",
+          "text": "GestureDetector"
+        },
+        {
+          "id": "jdd2-q-205-b",
+          "text": "OnCurrentItemChanged"
+        },
+        {
+          "id": "jdd2-q-205-c",
+          "text": "View"
+        },
+        {
+          "id": "jdd2-q-205-d",
+          "text": "AsyncTask"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-205-b"
+    },
+    {
+      "id": "jdd2-q-206",
+      "stt": 206,
+      "nhan": "Câu 206",
+      "question": "Tiện ích này dưới dạng một mục trong thanh hành động là cách ưa thích để cung cấp tìm kiếm trong ứng dụng của bạn.",
+      "answers": [
+        {
+          "id": "jdd2-q-206-a",
+          "text": "Open Handset Alliance"
+        },
+        {
+          "id": "jdd2-q-206-b",
+          "text": "Objects Activity lifecycle"
+        },
+        {
+          "id": "jdd2-q-206-c",
+          "text": "SearchView"
+        },
+        {
+          "id": "jdd2-q-206-d",
+          "text": "NetworkInfo"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-206-c"
+    },
+    {
+      "id": "jdd2-q-207",
+      "stt": 207,
+      "nhan": "Câu 207",
+      "question": "Nói chung, một trong các APK của bạn hỗ trợ định dạng kết cấu này là một ý tưởng hay vì nó được hỗ trợ bởi tất cả các thiết bị chạy Android hỗ trợ thông số OpenGL ES 2.0.",
+      "answers": [
+        {
+          "id": "jdd2-q-207-a",
+          "text": "ETC1"
+        },
+        {
+          "id": "jdd2-q-207-b",
+          "text": "onMeasure()"
+        },
+        {
+          "id": "jdd2-q-207-c",
+          "text": "AttributeSet"
+        },
+        {
+          "id": "jdd2-q-207-d",
+          "text": "ACTION_SEND"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-207-a"
+    },
+    {
+      "id": "jdd2-q-208",
+      "stt": 208,
+      "nhan": "Câu 208",
+      "question": "Cách tiêu chuẩn công nghiệp để xử lý việc xác thực đối với các dịch vụ của bên thứ ba.",
+      "answers": [
+        {
+          "id": "jdd2-q-208-a",
+          "text": "OAuth2 protocol"
+        },
+        {
+          "id": "jdd2-q-208-b",
+          "text": "AsyncTask"
+        },
+        {
+          "id": "jdd2-q-208-c",
+          "text": "ValueAnimator"
+        },
+        {
+          "id": "jdd2-q-208-d",
+          "text": "Deserialize"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-208-a"
+    },
+    {
+      "id": "jdd2-q-209",
+      "stt": 209,
+      "nhan": "Câu 209",
+      "question": "Mô tả trạng thái của giao diện mạng thuộc loại nhất định (hiện tại là Di động hoặc Wi-Fi).",
+      "answers": [
+        {
+          "id": "jdd2-q-209-a",
+          "text": "AttributeSet"
+        },
+        {
+          "id": "jdd2-q-209-b",
+          "text": "Scroller"
+        },
+        {
+          "id": "jdd2-q-209-c",
+          "text": "onResume()"
+        },
+        {
+          "id": "jdd2-q-209-d",
+          "text": "NetworkInfo"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-209-d"
+    },
+    {
+      "id": "jdd2-q-210",
+      "stt": 210,
+      "nhan": "Câu 210",
+      "question": "Đây là chế độ xem nhẹ, không có kích thước và không vẽ bất cứ thứ gì hoặc tham gia vào bố cục.",
+      "answers": [
+        {
+          "id": "jdd2-q-210-a",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-210-b",
+          "text": "ViewStub"
+        },
+        {
+          "id": "jdd2-q-210-c",
+          "text": "BroadcastReceiver"
+        },
+        {
+          "id": "jdd2-q-210-d",
+          "text": "onStop()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-210-b"
+    },
+    {
+      "id": "jdd2-q-211",
+      "stt": 211,
+      "nhan": "Câu 211",
+      "question": "Nơi Android hiện đang được phát triển chủ yếu.",
+      "answers": [
+        {
+          "id": "jdd2-q-211-a",
+          "text": "Google"
+        },
+        {
+          "id": "jdd2-q-211-b",
+          "text": "Layouts"
+        },
+        {
+          "id": "jdd2-q-211-c",
+          "text": "Emulator"
+        },
+        {
+          "id": "jdd2-q-211-d",
+          "text": "onCreate()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-211-a"
+    },
+    {
+      "id": "jdd2-q-212",
+      "stt": 212,
+      "nhan": "Câu 212",
+      "question": "Nó cung cấp một giá trị duy nhất - được gọi là mã thông báo xác thực đại diện cho cả danh tính của người dùng và ủy quyền của ứng dụng để hành động thay mặt người dùng.",
+      "answers": [
+        {
+          "id": "jdd2-q-212-a",
+          "text": "onCreate() - onDestroy()"
+        },
+        {
+          "id": "jdd2-q-212-b",
+          "text": "ACTION_DOCK_EVENT"
+        },
+        {
+          "id": "jdd2-q-212-c",
+          "text": "OAuth2"
+        },
+        {
+          "id": "jdd2-q-212-d",
+          "text": "ETC1"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-212-c"
+    },
+    {
+      "id": "jdd2-q-213",
+      "stt": 213,
+      "nhan": "Câu 213",
+      "question": "Nó thông báo cho hệ thống biết ý định mà thành phần ứng dụng sẵn sàng chấp nhận.",
+      "answers": [
+        {
+          "id": "jdd2-q-213-a",
+          "text": "Intent filters"
+        },
+        {
+          "id": "jdd2-q-213-b",
+          "text": "AttributeSet"
+        },
+        {
+          "id": "jdd2-q-213-c",
+          "text": "Open Handset Alliance"
+        },
+        {
+          "id": "jdd2-q-213-d",
+          "text": "Fragments"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-213-a"
+    },
+    {
+      "id": "jdd2-q-214",
+      "stt": 214,
+      "nhan": "Câu 214",
+      "question": "Các lớp này đơn giản hóa các bước cần thiết để nâng cao ứng dụng của bạn bằng các tính năng nền tảng mạnh mẽ hoặc tối ưu hóa hiệu suất ứng dụng của bạn một cách hiệu quả.",
+      "answers": [
+        {
+          "id": "jdd2-q-214-a",
+          "text": "auth scope"
+        },
+        {
+          "id": "jdd2-q-214-b",
+          "text": "resolveSizeAndState()"
+        },
+        {
+          "id": "jdd2-q-214-c",
+          "text": "AsyncTask"
+        },
+        {
+          "id": "jdd2-q-214-d",
+          "text": "Advanced Training"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-214-d"
+    },
+    {
+      "id": "jdd2-q-215",
+      "stt": 215,
+      "nhan": "Câu 215",
+      "question": "Trạng thái trung gian sử dụng khoảng 50% năng lượng pin ở trạng thái đầy.",
+      "answers": [
+        {
+          "id": "jdd2-q-215-a",
+          "text": "getInputStream()"
+        },
+        {
+          "id": "jdd2-q-215-b",
+          "text": "Service Content Provider"
+        },
+        {
+          "id": "jdd2-q-215-c",
+          "text": "authenticator class"
+        },
+        {
+          "id": "jdd2-q-215-d",
+          "text": "Low power"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-215-d"
+    },
+    {
+      "id": "jdd2-q-216",
+      "stt": 216,
+      "nhan": "Câu 216",
+      "question": "Điều này được sử dụng để kiểm tra xem bạn có thực sự kết nối với Internet hay không và loại kết nối nào đang được áp dụng.",
+      "answers": [
+        {
+          "id": "jdd2-q-216-a",
+          "text": "View"
+        },
+        {
+          "id": "jdd2-q-216-b",
+          "text": "LocationManager"
+        },
+        {
+          "id": "jdd2-q-216-c",
+          "text": "Extensible Markup Language (XML)"
+        },
+        {
+          "id": "jdd2-q-216-d",
+          "text": "ConnectivityManager"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-216-d"
+    },
+    {
+      "id": "jdd2-q-217",
+      "stt": 217,
+      "nhan": "Câu 217",
+      "question": "Nếu bạn muốn APK của mình hiển thị trên TV là thiết bị không có màn hình cảm ứng, bạn nên thêm APK này vào bảng kê khai của mình.",
+      "answers": [
+        {
+          "id": "jdd2-q-217-a",
+          "text": "AndroidManifest.xml"
+        },
+        {
+          "id": "jdd2-q-217-b",
+          "text": "android.hardware.touchscreen"
+        },
+        {
+          "id": "jdd2-q-217-c",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-217-d",
+          "text": "resolveSizeAndState()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-217-b"
+    },
+    {
+      "id": "jdd2-q-218",
+      "stt": 218,
+      "nhan": "Câu 218",
+      "question": "Converts XML Document to XML DOM (1 trong 2 cái :XD)",
+      "answers": [
+        {
+          "id": "jdd2-q-218-a",
+          "text": "TD(1,1)= Parser"
+        },
+        {
+          "id": "jdd2-q-218-b",
+          "text": "TD(1,2)= HttpURLConnection"
+        },
+        {
+          "id": "jdd2-q-218-c",
+          "text": "TD(1,3)= AsyncTask"
+        },
+        {
+          "id": "jdd2-q-218-d",
+          "text": "TD(1,4)= When the activity resumes"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-218-b"
+    },
+    {
+      "id": "jdd2-q-219",
+      "stt": 219,
+      "nhan": "Câu 219",
+      "question": "Sử dụng công cụ này để vẽ văn bản.",
+      "answers": [
+        {
+          "id": "jdd2-q-219-a",
+          "text": "ACTION_DOCK_EVENT"
+        },
+        {
+          "id": "jdd2-q-219-b",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-219-c",
+          "text": "drawText()"
+        },
+        {
+          "id": "jdd2-q-219-d",
+          "text": "Advanced Training"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-219-c"
+    },
+    {
+      "id": "jdd2-q-220",
+      "stt": 220,
+      "nhan": "Câu 220",
+      "question": "Khi một hoạt động bị dừng do một hoạt động mới bắt đầu - nó được thông báo về sự thay đổi trạng thái này thông qua ______ của hoạt động.",
+      "answers": [
+        {
+          "id": "jdd2-q-220-a",
+          "text": "View"
+        },
+        {
+          "id": "jdd2-q-220-b",
+          "text": "Lifecycle callback methods"
+        },
+        {
+          "id": "jdd2-q-220-c",
+          "text": "Implicit intent"
+        },
+        {
+          "id": "jdd2-q-220-d",
+          "text": "ConnectivityManager Câu hỏi thêm"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-220-b"
+    },
+    {
+      "id": "jdd2-q-221",
+      "stt": 221,
+      "nhan": "Câu 221",
+      "question": "Nếu ListView không hiển thị dữ liệu, nguyên nhân thường gặp nhất là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-221-a",
+          "text": "Sai layout"
+        },
+        {
+          "id": "jdd2-q-221-b",
+          "text": "Thiếu file XML"
+        },
+        {
+          "id": "jdd2-q-221-c",
+          "text": "Lỗi SDK"
+        },
+        {
+          "id": "jdd2-q-221-d",
+          "text": "Chưa gán Adapter cho ListView"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-221-d"
+    },
+    {
+      "id": "jdd2-q-222",
+      "stt": 222,
+      "nhan": "Câu 222",
+      "question": "Muốn hiển thị hình ảnh từ URL trong ImageView, cần:",
+      "answers": [
+        {
+          "id": "jdd2-q-222-a",
+          "text": "Dùng BitmapFactory.decode()"
+        },
+        {
+          "id": "jdd2-q-222-b",
+          "text": "Dùng AsyncTask"
+        },
+        {
+          "id": "jdd2-q-222-c",
+          "text": "Dùng thư viện như Glide hoặc Picasso"
+        },
+        {
+          "id": "jdd2-q-222-d",
+          "text": "Copy ảnh vào drawable"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-222-c"
+    },
+    {
+      "id": "jdd2-q-223",
+      "stt": 223,
+      "nhan": "Câu 223",
+      "question": "Khi Menu không hiển thị trên thanh công cụ, cách khắc phục là:",
+      "answers": [
+        {
+          "id": "jdd2-q-223-a",
+          "text": "Gọi setSupportActionBar(toolbar)"
+        },
+        {
+          "id": "jdd2-q-223-b",
+          "text": "Tất cả các đáp án"
+        },
+        {
+          "id": "jdd2-q-223-c",
+          "text": "Thêm onCreateOptionsMenu()"
+        },
+        {
+          "id": "jdd2-q-223-d",
+          "text": "Dùng AppCompatActivity"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-223-b"
+    },
+    {
+      "id": "jdd2-q-224",
+      "stt": 224,
+      "nhan": "Câu 224",
+      "question": "Khi sử dụng RadioGroup, lỗi thường gặp nếu không đặt android:id cho từng RadioButton là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-224-a",
+          "text": "Không hiển thị"
+        },
+        {
+          "id": "jdd2-q-224-b",
+          "text": "Trùng id với Radio Group"
+        },
+        {
+          "id": "jdd2-q-224-c",
+          "text": "Không nạp layout"
+        },
+        {
+          "id": "jdd2-q-224-d",
+          "text": "Không thể xác định nút nào được chọn trong code"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-224-d"
+    },
+    {
+      "id": "jdd2-q-225",
+      "stt": 225,
+      "nhan": "Câu 225",
+      "question": "Trong ImageButton, thuộc tính contentDescription dùng để?",
+      "answers": [
+        {
+          "id": "jdd2-q-225-a",
+          "text": "Hiển thị caption dưới ảnh"
+        },
+        {
+          "id": "jdd2-q-225-b",
+          "text": "Đặt tên file ảnh"
+        },
+        {
+          "id": "jdd2-q-225-c",
+          "text": "Mô tả chức năng cho người khiếm thị (Accessibility)"
+        },
+        {
+          "id": "jdd2-q-225-d",
+          "text": "Hiển thị tooltip"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-225-c"
+    },
+    {
+      "id": "jdd2-q-226",
+      "stt": 226,
+      "nhan": "Câu 226",
+      "question": "Thuộc tính nào của EditText cho phép hiển thị gợi ý khi người dùng nhập?",
+      "answers": [
+        {
+          "id": "jdd2-q-226-a",
+          "text": "textHint"
+        },
+        {
+          "id": "jdd2-q-226-b",
+          "text": "Input Type"
+        },
+        {
+          "id": "jdd2-q-226-c",
+          "text": "hint"
+        },
+        {
+          "id": "jdd2-q-226-d",
+          "text": "label"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-226-c"
+    },
+    {
+      "id": "jdd2-q-227",
+      "stt": 227,
+      "nhan": "Câu 227",
+      "question": "Khi DatePickerDialog không hiển thị ngày tháng, cần kiểm tra gì đầu tiên?",
+      "answers": [
+        {
+          "id": "jdd2-q-227-a",
+          "text": "Bộ nhớ máy ảo"
+        },
+        {
+          "id": "jdd2-q-227-b",
+          "text": "Thư viện import"
+        },
+        {
+          "id": "jdd2-q-227-c",
+          "text": "Context truyền vào không hợp lệ"
+        },
+        {
+          "id": "jdd2-q-227-d",
+          "text": "Layout bị lỗi"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-227-c"
+    },
+    {
+      "id": "jdd2-q-228",
+      "stt": 228,
+      "nhan": "Câu 228",
+      "question": "Nếu GridView hiển thị sai kích thước item, thuộc tính cần chỉnh là:",
+      "answers": [
+        {
+          "id": "jdd2-q-228-a",
+          "text": "android:numColumns"
+        },
+        {
+          "id": "jdd2-q-228-b",
+          "text": "android:wrapContent"
+        },
+        {
+          "id": "jdd2-q-228-c",
+          "text": "android:layout_margin"
+        },
+        {
+          "id": "jdd2-q-228-d",
+          "text": "android:weight"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-228-a"
+    },
+    {
+      "id": "jdd2-q-229",
+      "stt": 229,
+      "nhan": "Câu 229",
+      "question": "Khi muốn tạo menu phụ trong ứng dụng, bạn nên dùng:",
+      "answers": [
+        {
+          "id": "jdd2-q-229-a",
+          "text": "ContextMenu"
+        },
+        {
+          "id": "jdd2-q-229-b",
+          "text": "FragmentMenu"
+        },
+        {
+          "id": "jdd2-q-229-c",
+          "text": "SubMenu"
+        },
+        {
+          "id": "jdd2-q-229-d",
+          "text": "OptionsMenu"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-229-c"
+    },
+    {
+      "id": "jdd2-q-230",
+      "stt": 230,
+      "nhan": "Câu 230",
+      "question": "Khi CheckBox không phản hồi sự kiện, khả năng cao bạn quên:",
+      "answers": [
+        {
+          "id": "jdd2-q-230-a",
+          "text": "Thêm permission"
+        },
+        {
+          "id": "jdd2-q-230-b",
+          "text": "setOnCheckedChangeListener()"
+        },
+        {
+          "id": "jdd2-q-230-c",
+          "text": "Gán id"
+        },
+        {
+          "id": "jdd2-q-230-d",
+          "text": "Thuộc tính clickable"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-230-b"
+    },
+    {
+      "id": "jdd2-q-231",
+      "stt": 231,
+      "nhan": "Câu 231",
+      "question": "Trong file menu XML, phần tử gốc luôn là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-231-a",
+          "text": "<item>"
+        },
+        {
+          "id": "jdd2-q-231-b",
+          "text": "<view>"
+        },
+        {
+          "id": "jdd2-q-231-c",
+          "text": "<layout>"
+        },
+        {
+          "id": "jdd2-q-231-d",
+          "text": "<menu>"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-231-d"
+    },
+    {
+      "id": "jdd2-q-232",
+      "stt": 232,
+      "nhan": "Câu 232",
+      "question": "Khi code giao diện bằng XML, lỗi \"Binary XML file line XX: Error inflating class ...\" thường do:",
+      "answers": [
+        {
+          "id": "jdd2-q-232-a",
+          "text": "Lỗi build.gradle"
+        },
+        {
+          "id": "jdd2-q-232-b",
+          "text": "Sai tên class hoặc layout không tương thích với View trong code"
+        },
+        {
+          "id": "jdd2-q-232-c",
+          "text": "Không khai báo permission"
+        },
+        {
+          "id": "jdd2-q-232-d",
+          "text": "Thiếu SDK 33"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-232-b"
+    },
+    {
+      "id": "jdd2-q-233",
+      "stt": 233,
+      "nhan": "Câu 233",
+      "question": "View nào cho phép chọn nhiều lựa chọn cùng lúc?",
+      "answers": [
+        {
+          "id": "jdd2-q-233-a",
+          "text": "CheckBox"
+        },
+        {
+          "id": "jdd2-q-233-b",
+          "text": "Spinner"
+        },
+        {
+          "id": "jdd2-q-233-c",
+          "text": "ToggleButton"
+        },
+        {
+          "id": "jdd2-q-233-d",
+          "text": "RadioGroup"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-233-a"
+    },
+    {
+      "id": "jdd2-q-234",
+      "stt": 234,
+      "nhan": "Câu 234",
+      "question": "Nếu bạn muốn kết hợp ListView và ImageView trong cùng item, giải pháp tốt nhất là:",
+      "answers": [
+        {
+          "id": "jdd2-q-234-a",
+          "text": "LinearLayout"
+        },
+        {
+          "id": "jdd2-q-234-b",
+          "text": "TableLayout"
+        },
+        {
+          "id": "jdd2-q-234-c",
+          "text": "Custom Adapter với layout riêng (CustomListView)"
+        },
+        {
+          "id": "jdd2-q-234-d",
+          "text": "MergeAdapter"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-234-c"
+    },
+    {
+      "id": "jdd2-q-235",
+      "stt": 235,
+      "nhan": "Câu 235",
+      "question": "Thành phần nào dùng để hiển thị danh sách theo dạng lưới?",
+      "answers": [
+        {
+          "id": "jdd2-q-235-a",
+          "text": "TableLayout"
+        },
+        {
+          "id": "jdd2-q-235-b",
+          "text": "ListView"
+        },
+        {
+          "id": "jdd2-q-235-c",
+          "text": "GridView"
+        },
+        {
+          "id": "jdd2-q-235-d",
+          "text": "RecyclerView"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-235-c"
+    },
+    {
+      "id": "jdd2-q-236",
+      "stt": 236,
+      "nhan": "Câu 236",
+      "question": "Khi ứng dụng hiển thị ảnh quá lớn, bạn nên tối ưu bằng cách nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-236-a",
+          "text": "Chia nhỏ ảnh thành nhiều phần"
+        },
+        {
+          "id": "jdd2-q-236-b",
+          "text": "Giảm DPI máy ảo"
+        },
+        {
+          "id": "jdd2-q-236-c",
+          "text": "Dùng inSampleSize khi decode ảnh để giảm kích thước bộ nhớ"
+        },
+        {
+          "id": "jdd2-q-236-d",
+          "text": "Tăng RAM"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-236-c"
+    },
+    {
+      "id": "jdd2-q-237",
+      "stt": 237,
+      "nhan": "Câu 237",
+      "question": "Một sinh viên muốn tạo form đăng ký có nhập tên, chọn giới tính, chọn ngày sinh. View nào nên dùng?",
+      "answers": [
+        {
+          "id": "jdd2-q-237-a",
+          "text": "TextView, Button"
+        },
+        {
+          "id": "jdd2-q-237-b",
+          "text": "Spinner, CheckBox"
+        },
+        {
+          "id": "jdd2-q-237-c",
+          "text": "ListView"
+        },
+        {
+          "id": "jdd2-q-237-d",
+          "text": "EditText, RadioButton, DatePicker"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-237-d"
+    },
+    {
+      "id": "jdd2-q-238",
+      "stt": 238,
+      "nhan": "Câu 238",
+      "question": "AutoCompleteTextView cần đối tượng nào để gợi ý dữ liệu?",
+      "answers": [
+        {
+          "id": "jdd2-q-238-a",
+          "text": "HashMap"
+        },
+        {
+          "id": "jdd2-q-238-b",
+          "text": "Adapter"
+        },
+        {
+          "id": "jdd2-q-238-c",
+          "text": "JSON"
+        },
+        {
+          "id": "jdd2-q-238-d",
+          "text": "ArrayList"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-238-b"
+    },
+    {
+      "id": "jdd2-q-239",
+      "stt": 239,
+      "nhan": "Câu 239",
+      "question": "Thành phần nào trong Android dùng để hiển thị hình ảnh?",
+      "answers": [
+        {
+          "id": "jdd2-q-239-a",
+          "text": "ImageButton"
+        },
+        {
+          "id": "jdd2-q-239-b",
+          "text": "ImageView"
+        },
+        {
+          "id": "jdd2-q-239-c",
+          "text": "TextView"
+        },
+        {
+          "id": "jdd2-q-239-d",
+          "text": "Gallery"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-239-b"
+    },
+    {
+      "id": "jdd2-q-240",
+      "stt": 240,
+      "nhan": "Câu 240",
+      "question": "Khi muốn giới hạn người dùng chỉ nhập số, nên dùng thuộc tính nào trong EditText?",
+      "answers": [
+        {
+          "id": "jdd2-q-240-a",
+          "text": "android:inputType=\"number\""
+        },
+        {
+          "id": "jdd2-q-240-b",
+          "text": "android:digits"
+        },
+        {
+          "id": "jdd2-q-240-c",
+          "text": "android:filter"
+        },
+        {
+          "id": "jdd2-q-240-d",
+          "text": "android:onlyNumbers"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-240-a"
+    },
+    {
+      "id": "jdd2-q-241",
+      "stt": 241,
+      "nhan": "Câu 241",
+      "question": "Tại sao BroadcastReceiver static có thể nhận sự kiện khi app đang tắt?",
+      "answers": [
+        {
+          "id": "jdd2-q-241-a",
+          "text": "Do Cache"
+        },
+        {
+          "id": "jdd2-q-241-b",
+          "text": "Do sử dụng SQLite"
+        },
+        {
+          "id": "jdd2-q-241-c",
+          "text": "Do Manifest định nghĩa receiver để hệ thống quản lý"
+        },
+        {
+          "id": "jdd2-q-241-d",
+          "text": "Do RAM trống"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-241-c"
+    },
+    {
+      "id": "jdd2-q-242",
+      "stt": 242,
+      "nhan": "Câu 242",
+      "question": "Bạn thiết kế ứng dụng phát nhạc nền + điều khiển Play/Pause trong Activity. Cấu trúc tối ưu?",
+      "answers": [
+        {
+          "id": "jdd2-q-242-a",
+          "text": "Service + Started Service kết hợp"
+        },
+        {
+          "id": "jdd2-q-242-b",
+          "text": "BroadcastReceiver + SQLite"
+        },
+        {
+          "id": "jdd2-q-242-c",
+          "text": "Chỉ dùng Activity"
+        },
+        {
+          "id": "jdd2-q-242-d",
+          "text": "Implicit Intent"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-242-a"
+    },
+    {
+      "id": "jdd2-q-243",
+      "stt": 243,
+      "nhan": "Câu 243",
+      "question": "Bạn muốn mở trình duyệt tới link \"google.com\". Dùng Intent nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-243-a",
+          "text": "Intent(Intent.ACTION_VIEW, Uri.parse(\"https://google.com\"))"
+        },
+        {
+          "id": "jdd2-q-243-b",
+          "text": "Intent(Intent.ACTION_EDIT)"
+        },
+        {
+          "id": "jdd2-q-243-c",
+          "text": "Intent(Intent.ACTION_CALL)"
+        },
+        {
+          "id": "jdd2-q-243-d",
+          "text": "Intent(Intent.ACTION_SEND)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-243-a"
+    },
+    {
+      "id": "jdd2-q-244",
+      "stt": 244,
+      "nhan": "Câu 244",
+      "question": "Bound Service dùng khi nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-244-a",
+          "text": "Khi cần chơi nhạc offline"
+        },
+        {
+          "id": "jdd2-q-244-b",
+          "text": "Khi Activity cần giao tiếp hai chiều với Service"
+        },
+        {
+          "id": "jdd2-q-244-c",
+          "text": "Khi cần chạy nền không thời hạn"
+        },
+        {
+          "id": "jdd2-q-244-d",
+          "text": "Khi cần chạy nền không thời hạn (lặp đáp án)"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-244-b"
+    },
+    {
+      "id": "jdd2-q-245",
+      "stt": 245,
+      "nhan": "Câu 245",
+      "question": "Mở ứng dụng SMS với nội dung ban đầu dùng:",
+      "answers": [
+        {
+          "id": "jdd2-q-245-a",
+          "text": "ACTION_VIEW + tel:"
+        },
+        {
+          "id": "jdd2-q-245-b",
+          "text": "ACTION_SEND"
+        },
+        {
+          "id": "jdd2-q-245-c",
+          "text": "ACTION_SENDTO + smsto:"
+        },
+        {
+          "id": "jdd2-q-245-d",
+          "text": "ACTION_CALL"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-245-c"
+    },
+    {
+      "id": "jdd2-q-246",
+      "stt": 246,
+      "nhan": "Câu 246",
+      "question": "Intent trong Android dùng để làm gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-246-a",
+          "text": "Xây dựng UI"
+        },
+        {
+          "id": "jdd2-q-246-b",
+          "text": "Quản lý thread"
+        },
+        {
+          "id": "jdd2-q-246-c",
+          "text": "Giao tiếp giữa các component"
+        },
+        {
+          "id": "jdd2-q-246-d",
+          "text": "Lưu trữ dữ liệu"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-246-c"
+    },
+    {
+      "id": "jdd2-q-247",
+      "stt": 247,
+      "nhan": "Câu 247",
+      "question": "Started Service được khởi động bằng:",
+      "answers": [
+        {
+          "id": "jdd2-q-247-a",
+          "text": "startService()"
+        },
+        {
+          "id": "jdd2-q-247-b",
+          "text": "bindService()"
+        },
+        {
+          "id": "jdd2-q-247-c",
+          "text": "onRestart()"
+        },
+        {
+          "id": "jdd2-q-247-d",
+          "text": "stopService()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-247-a"
+    },
+    {
+      "id": "jdd2-q-248",
+      "stt": 248,
+      "nhan": "Câu 248",
+      "question": "Vòng đời Service bắt đầu từ hàm:",
+      "answers": [
+        {
+          "id": "jdd2-q-248-a",
+          "text": "onCreate()"
+        },
+        {
+          "id": "jdd2-q-248-b",
+          "text": "onCreateActivity()"
+        },
+        {
+          "id": "jdd2-q-248-c",
+          "text": "onLaunch()"
+        },
+        {
+          "id": "jdd2-q-248-d",
+          "text": "onStart()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-248-a"
+    },
+    {
+      "id": "jdd2-q-249",
+      "stt": 249,
+      "nhan": "Câu 249",
+      "question": "App bị crash khi dùng ACTION_CALL. Nguyên nhân?",
+      "answers": [
+        {
+          "id": "jdd2-q-249-a",
+          "text": "Thiếu Browser"
+        },
+        {
+          "id": "jdd2-q-249-b",
+          "text": "LỖI XML"
+        },
+        {
+          "id": "jdd2-q-249-c",
+          "text": "RAM yếu"
+        },
+        {
+          "id": "jdd2-q-249-d",
+          "text": "Chưa xin quyền CALL_PHONE"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-249-d"
+    },
+    {
+      "id": "jdd2-q-250",
+      "stt": 250,
+      "nhan": "Câu 250",
+      "question": "BroadcastReceiver hoạt động thế nào khi app bị đóng?",
+      "answers": [
+        {
+          "id": "jdd2-q-250-a",
+          "text": "Luôn nhận"
+        },
+        {
+          "id": "jdd2-q-250-b",
+          "text": "Luôn bị xóa"
+        },
+        {
+          "id": "jdd2-q-250-c",
+          "text": "Không bao giờ nhận"
+        },
+        {
+          "id": "jdd2-q-250-d",
+          "text": "Tùy loại: Static vẫn nhận, Dynamic thì không"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-250-d"
+    },
+    {
+      "id": "jdd2-q-251",
+      "stt": 251,
+      "nhan": "Câu 251",
+      "question": "Nếu Service thực hiện tải dữ liệu thời gian dài, bạn nên:",
+      "answers": [
+        {
+          "id": "jdd2-q-251-a",
+          "text": "Chuyển sang Foreground Service"
+        },
+        {
+          "id": "jdd2-q-251-b",
+          "text": "Dùng IntentFilter"
+        },
+        {
+          "id": "jdd2-q-251-c",
+          "text": "Đặt vào BroadcastReceiver"
+        },
+        {
+          "id": "jdd2-q-251-d",
+          "text": "Dùng Thread.sleep()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-251-a"
+    },
+    {
+      "id": "jdd2-q-252",
+      "stt": 252,
+      "nhan": "Câu 252",
+      "question": "Bạn muốn Service luôn hoạt động ngay cả khi Activity bị hủy. Bạn dùng:",
+      "answers": [
+        {
+          "id": "jdd2-q-252-a",
+          "text": "Started Service (startService)"
+        },
+        {
+          "id": "jdd2-q-252-b",
+          "text": "Static Receiver"
+        },
+        {
+          "id": "jdd2-q-252-c",
+          "text": "Bound Service"
+        },
+        {
+          "id": "jdd2-q-252-d",
+          "text": "IntentService"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-252-a"
+    },
+    {
+      "id": "jdd2-q-253",
+      "stt": 253,
+      "nhan": "Câu 253",
+      "question": "BroadcastReceiver dùng để:",
+      "answers": [
+        {
+          "id": "jdd2-q-253-a",
+          "text": "Kết nối Internet"
+        },
+        {
+          "id": "jdd2-q-253-b",
+          "text": "Xử lý giao diện"
+        },
+        {
+          "id": "jdd2-q-253-c",
+          "text": "Nhận thông điệp broadcast từ hệ thống/app"
+        },
+        {
+          "id": "jdd2-q-253-d",
+          "text": "Lưu file"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-253-c"
+    },
+    {
+      "id": "jdd2-q-254",
+      "stt": 254,
+      "nhan": "Câu 254",
+      "question": "Tại sao nên dùng ACTION_DIAL thay ACTION_CALL để gọi điện?",
+      "answers": [
+        {
+          "id": "jdd2-q-254-a",
+          "text": "ACTION_DIAL nhanh hơn"
+        },
+        {
+          "id": "jdd2-q-254-b",
+          "text": "ACTION_CALL không dùng cho Android 11+"
+        },
+        {
+          "id": "jdd2-q-254-c",
+          "text": "ACTION_CALL cần quyền nguy hiểm (dangerous permission)"
+        },
+        {
+          "id": "jdd2-q-254-d",
+          "text": "ACTION_DIAL hiển thị quảng cáo"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-254-c"
+    },
+    {
+      "id": "jdd2-q-255",
+      "stt": 255,
+      "nhan": "Câu 255",
+      "question": "Tại sao không nên thực hiện tác vụ nặng trong BroadcastReceiver?",
+      "answers": [
+        {
+          "id": "jdd2-q-255-a",
+          "text": "Gây lỗi layout"
+        },
+        {
+          "id": "jdd2-q-255-b",
+          "text": "Do Receiver chỉ chạy vài giây, dễ bị hệ thống kill"
+        },
+        {
+          "id": "jdd2-q-255-c",
+          "text": "Do không có permission"
+        },
+        {
+          "id": "jdd2-q-255-d",
+          "text": "Gây xung đột với UI thread"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-255-b"
+    },
+    {
+      "id": "jdd2-q-256",
+      "stt": 256,
+      "nhan": "Câu 256",
+      "question": "Nếu bạn cần hệ thống gửi thông báo \"LOW BATTERY\", bạn dùng gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-256-a",
+          "text": "Activity"
+        },
+        {
+          "id": "jdd2-q-256-b",
+          "text": "BroadcastReceiver"
+        },
+        {
+          "id": "jdd2-q-256-c",
+          "text": "IntentService"
+        },
+        {
+          "id": "jdd2-q-256-d",
+          "text": "Foreground Service"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-256-b"
+    },
+    {
+      "id": "jdd2-q-257",
+      "stt": 257,
+      "nhan": "Câu 257",
+      "question": "Khi dùng startActivityForResult(), bạn cần xử lý kết quả ở đâu?",
+      "answers": [
+        {
+          "id": "jdd2-q-257-a",
+          "text": "onActivityResult()"
+        },
+        {
+          "id": "jdd2-q-257-b",
+          "text": "onStart()"
+        },
+        {
+          "id": "jdd2-q-257-c",
+          "text": "onPause()"
+        },
+        {
+          "id": "jdd2-q-257-d",
+          "text": "onCreate()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-257-a"
+    },
+    {
+      "id": "jdd2-q-258",
+      "stt": 258,
+      "nhan": "Câu 258",
+      "question": "Implicit Intent là gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-258-a",
+          "text": "Intent dùng cho camera"
+        },
+        {
+          "id": "jdd2-q-258-b",
+          "text": "Intent mở file SQL"
+        },
+        {
+          "id": "jdd2-q-258-c",
+          "text": "Intent không chỉ rõ component, hệ thống tự tìm"
+        },
+        {
+          "id": "jdd2-q-258-d",
+          "text": "Intent chỉ rõ Activity đích"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-258-c"
+    },
+    {
+      "id": "jdd2-q-259",
+      "stt": 259,
+      "nhan": "Câu 259",
+      "question": "Bound Service bị mất kết nối khi Activity xoay màn hình (rotate). Vì sao?",
+      "answers": [
+        {
+          "id": "jdd2-q-259-a",
+          "text": "Màn hình tối"
+        },
+        {
+          "id": "jdd2-q-259-b",
+          "text": "Thiếu internet"
+        },
+        {
+          "id": "jdd2-q-259-c",
+          "text": "Activity bị destroy → cần bind lại service"
+        },
+        {
+          "id": "jdd2-q-259-d",
+          "text": "Lỗi layout"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-259-c"
+    },
+    {
+      "id": "jdd2-q-260",
+      "stt": 260,
+      "nhan": "Câu 260",
+      "question": "Bạn cần gửi dữ liệu (name, age) từ Activity A sang B. Dùng hàm nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-260-a",
+          "text": "putExtra()"
+        },
+        {
+          "id": "jdd2-q-260-b",
+          "text": "write()"
+        },
+        {
+          "id": "jdd2-q-260-c",
+          "text": "addParam()"
+        },
+        {
+          "id": "jdd2-q-260-d",
+          "text": "sendText()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-260-a"
+    },
+    {
+      "id": "jdd2-q-261",
+      "stt": 261,
+      "nhan": "Câu 261",
+      "question": "Bạn muốn lưu trạng thái đăng nhập (remember me) của người dùng. Nên dùng:",
+      "answers": [
+        {
+          "id": "jdd2-q-261-a",
+          "text": "Cache"
+        },
+        {
+          "id": "jdd2-q-261-b",
+          "text": "Internal Storage"
+        },
+        {
+          "id": "jdd2-q-261-c",
+          "text": "SharedPreferences"
+        },
+        {
+          "id": "jdd2-q-261-d",
+          "text": "External Storage"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-261-c"
+    },
+    {
+      "id": "jdd2-q-262",
+      "stt": 262,
+      "nhan": "Câu 262",
+      "question": "Dữ liệu Internal Storage được lưu ở đâu?",
+      "answers": [
+        {
+          "id": "jdd2-q-262-a",
+          "text": "/sdcard/Android/"
+        },
+        {
+          "id": "jdd2-q-262-b",
+          "text": "/Android/appdata/"
+        },
+        {
+          "id": "jdd2-q-262-c",
+          "text": "/system/Internal/"
+        },
+        {
+          "id": "jdd2-q-262-d",
+          "text": "/data/data/<package_name>/files/"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-262-d"
+    },
+    {
+      "id": "jdd2-q-263",
+      "stt": 263,
+      "nhan": "Câu 263",
+      "question": "Khi dùng MODE_APPEND trong openFileOutput(), điều gì xảy ra?",
+      "answers": [
+        {
+          "id": "jdd2-q-263-a",
+          "text": "Xóa file"
+        },
+        {
+          "id": "jdd2-q-263-b",
+          "text": "Báo lỗi nếu file tồn tại"
+        },
+        {
+          "id": "jdd2-q-263-c",
+          "text": "Ghi nối tiếp vào cuối file"
+        },
+        {
+          "id": "jdd2-q-263-d",
+          "text": "Ghi đè toàn bộ file"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-263-c"
+    },
+    {
+      "id": "jdd2-q-264",
+      "stt": 264,
+      "nhan": "Câu 264",
+      "question": "Hàm dùng để ghi file trong Internal Storage là:",
+      "answers": [
+        {
+          "id": "jdd2-q-264-a",
+          "text": "fileWrite()"
+        },
+        {
+          "id": "jdd2-q-264-b",
+          "text": "saveTointernal"
+        },
+        {
+          "id": "jdd2-q-264-c",
+          "text": "openFileOutput"
+        },
+        {
+          "id": "jdd2-q-264-d",
+          "text": "writeFile()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-264-c"
+    },
+    {
+      "id": "jdd2-q-265",
+      "stt": 265,
+      "nhan": "Câu 265",
+      "question": "Ứng dụng bị crash khi đọc file trong thẻ nhớ. Lý do khả năng cao nhất?",
+      "answers": [
+        {
+          "id": "jdd2-q-265-a",
+          "text": "Thiếu permission hoặc đường dẫn không tồn tại"
+        },
+        {
+          "id": "jdd2-q-265-b",
+          "text": "File quá nhỏ"
+        },
+        {
+          "id": "jdd2-q-265-c",
+          "text": "Không đủ RAM"
+        },
+        {
+          "id": "jdd2-q-265-d",
+          "text": "Bộ nhớ trong đầy"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-265-a"
+    },
+    {
+      "id": "jdd2-q-266",
+      "stt": 266,
+      "nhan": "Câu 266",
+      "question": "Cache files được lưu bằng phương thức:",
+      "answers": [
+        {
+          "id": "jdd2-q-266-a",
+          "text": "getInternalCache"
+        },
+        {
+          "id": "jdd2-q-266-b",
+          "text": "getCacheDir()"
+        },
+        {
+          "id": "jdd2-q-266-c",
+          "text": "getAppCache"
+        },
+        {
+          "id": "jdd2-q-266-d",
+          "text": "getTempFolder()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-266-b"
+    },
+    {
+      "id": "jdd2-q-267",
+      "stt": 267,
+      "nhan": "Câu 267",
+      "question": "Vì sao không nên phụ thuộc vào Android để tự dọn cache?",
+      "answers": [
+        {
+          "id": "jdd2-q-267-a",
+          "text": "Vì Android có thể không giải phóng đúng lúc gây đầy bộ nhớ"
+        },
+        {
+          "id": "jdd2-q-267-b",
+          "text": "Android dọn rất chậm"
+        },
+        {
+          "id": "jdd2-q-267-c",
+          "text": "Vì cache không quan trọng"
+        },
+        {
+          "id": "jdd2-q-267-d",
+          "text": "Vì cache bị khoá"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-267-a"
+    },
+    {
+      "id": "jdd2-q-268",
+      "stt": 268,
+      "nhan": "Câu 268",
+      "question": "Phương thức nào dùng để ghi dữ liệu vào SharedPreferences?",
+      "answers": [
+        {
+          "id": "jdd2-q-268-a",
+          "text": "putString(), putBoolean()…"
+        },
+        {
+          "id": "jdd2-q-268-b",
+          "text": "write"
+        },
+        {
+          "id": "jdd2-q-268-c",
+          "text": "Insert"
+        },
+        {
+          "id": "jdd2-q-268-d",
+          "text": "save()"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-268-a"
+    },
+    {
+      "id": "jdd2-q-269",
+      "stt": 269,
+      "nhan": "Câu 269",
+      "question": "File trong Internal Storage bị mất sau khi gỡ cài đặt app. Nguyên nhân?",
+      "answers": [
+        {
+          "id": "jdd2-q-269-a",
+          "text": "Vì Internal Storage gắn với vòng đời ứng dụng — gỡ app = xoá dữ liệu"
+        },
+        {
+          "id": "jdd2-q-269-b",
+          "text": "Không đủ permission"
+        },
+        {
+          "id": "jdd2-q-269-c",
+          "text": "Do Android xoá nhầm"
+        },
+        {
+          "id": "jdd2-q-269-d",
+          "text": "Do lỗi code"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-269-a"
+    },
+    {
+      "id": "jdd2-q-270",
+      "stt": 270,
+      "nhan": "Câu 270",
+      "question": "Sinh viên cần xây dựng 1 ứng dụng ghi nhật ký (text), yêu cầu: Bảo mật cao, không ai ngoài app đọc được, không mất dữ liệu khi tắt app – Giải pháp tối ưu?",
+      "answers": [
+        {
+          "id": "jdd2-q-270-a",
+          "text": "External Storage"
+        },
+        {
+          "id": "jdd2-q-270-b",
+          "text": "Cache"
+        },
+        {
+          "id": "jdd2-q-270-c",
+          "text": "Internal Storage với MODE_PRIVATE"
+        },
+        {
+          "id": "jdd2-q-270-d",
+          "text": "SharedPreferences"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-270-c"
+    },
+    {
+      "id": "jdd2-q-271",
+      "stt": 271,
+      "nhan": "Câu 271",
+      "question": "Bạn cần lưu file tạm trong quá trình tải ảnh lớn từ internet. Nên lưu ở đâu?",
+      "answers": [
+        {
+          "id": "jdd2-q-271-a",
+          "text": "SharedPreferences"
+        },
+        {
+          "id": "jdd2-q-271-b",
+          "text": "getCacheDir()"
+        },
+        {
+          "id": "jdd2-q-271-c",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-271-d",
+          "text": "Thẻ nhớ"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-271-b"
+    },
+    {
+      "id": "jdd2-q-272",
+      "stt": 272,
+      "nhan": "Câu 272",
+      "question": "Tại sao Android có thể tự xoá cache file?",
+      "answers": [
+        {
+          "id": "jdd2-q-272-a",
+          "text": "Vì bộ nhớ trong đầy"
+        },
+        {
+          "id": "jdd2-q-272-b",
+          "text": "Vì file hỏng"
+        },
+        {
+          "id": "jdd2-q-272-c",
+          "text": "Vì cache chỉ là dữ liệu tạm, Android được phép xoá để giải phóng bộ nhớ"
+        },
+        {
+          "id": "jdd2-q-272-d",
+          "text": "Vì lỗi permission"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-272-c"
+    },
+    {
+      "id": "jdd2-q-273",
+      "stt": 273,
+      "nhan": "Câu 273",
+      "question": "SharedPreferences dùng để lưu trữ loại dữ liệu nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-273-a",
+          "text": "Key–value dạng nguyên thủy (boolean, int, string…)"
+        },
+        {
+          "id": "jdd2-q-273-b",
+          "text": "File nhị phân"
+        },
+        {
+          "id": "jdd2-q-273-c",
+          "text": "Ảnh JPEG"
+        },
+        {
+          "id": "jdd2-q-273-d",
+          "text": "Video"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-273-a"
+    },
+    {
+      "id": "jdd2-q-274",
+      "stt": 274,
+      "nhan": "Câu 274",
+      "question": "Tại sao Internal Storage có tính bảo mật cao hơn External Storage?",
+      "answers": [
+        {
+          "id": "jdd2-q-274-a",
+          "text": "Vì người dùng không đọc được"
+        },
+        {
+          "id": "jdd2-q-274-b",
+          "text": "Vì có một khẩu"
+        },
+        {
+          "id": "jdd2-q-274-c",
+          "text": "Vì có mã hóa mặc định"
+        },
+        {
+          "id": "jdd2-q-274-d",
+          "text": "Vì ứng dụng khác không thể truy cập nếu không root"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-274-d"
+    },
+    {
+      "id": "jdd2-q-275",
+      "stt": 275,
+      "nhan": "Câu 275",
+      "question": "Bạn cần ghi file vào thẻ nhớ (SD Card). Bạn phải làm gì trước tiên?",
+      "answers": [
+        {
+          "id": "jdd2-q-275-a",
+          "text": "Khởi tạo cache"
+        },
+        {
+          "id": "jdd2-q-275-b",
+          "text": "Gọi commit()"
+        },
+        {
+          "id": "jdd2-q-275-c",
+          "text": "Gọi openFileOutput"
+        },
+        {
+          "id": "jdd2-q-275-d",
+          "text": "Xin quyền READ/WRITE_EXTERNAL_STORAGE"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-275-d"
+    },
+    {
+      "id": "jdd2-q-276",
+      "stt": 276,
+      "nhan": "Câu 276",
+      "question": "Bạn gọi API nhưng server trả lỗi 404. Hành động phù hợp nhất:",
+      "answers": [
+        {
+          "id": "jdd2-q-276-a",
+          "text": "Khởi động lại thiết bị"
+        },
+        {
+          "id": "jdd2-q-276-b",
+          "text": "Tự động bật GPS"
+        },
+        {
+          "id": "jdd2-q-276-c",
+          "text": "Phát nhạc cảnh báo"
+        },
+        {
+          "id": "jdd2-q-276-d",
+          "text": "Hiện Toast + ghi log lỗi"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-276-d"
+    },
+    {
+      "id": "jdd2-q-277",
+      "stt": 277,
+      "nhan": "Câu 277",
+      "question": "Để hiển thị Google Maps cần sử dụng:",
+      "answers": [
+        {
+          "id": "jdd2-q-277-a",
+          "text": "ListFragment"
+        },
+        {
+          "id": "jdd2-q-277-b",
+          "text": "BroadcastReceiver"
+        },
+        {
+          "id": "jdd2-q-277-c",
+          "text": "RecyclerView"
+        },
+        {
+          "id": "jdd2-q-277-d",
+          "text": "SupportMapFragment"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-277-d"
+    },
+    {
+      "id": "jdd2-q-278",
+      "stt": 278,
+      "nhan": "Câu 278",
+      "question": "Bạn muốn hiển thị danh sách User từ API. Bạn cần:",
+      "answers": [
+        {
+          "id": "jdd2-q-278-a",
+          "text": "SQLite + Glide"
+        },
+        {
+          "id": "jdd2-q-278-b",
+          "text": "Retrofit + RecyclerView"
+        },
+        {
+          "id": "jdd2-q-278-c",
+          "text": "MapFragment + Marker"
+        },
+        {
+          "id": "jdd2-q-278-d",
+          "text": "MediaPlayer + AudioRecord"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-278-b"
+    },
+    {
+      "id": "jdd2-q-279",
+      "stt": 279,
+      "nhan": "Câu 279",
+      "question": "Thư viện Glide dùng để:",
+      "answers": [
+        {
+          "id": "jdd2-q-279-a",
+          "text": "Lấy vị trí GPS"
+        },
+        {
+          "id": "jdd2-q-279-b",
+          "text": "Gọi API"
+        },
+        {
+          "id": "jdd2-q-279-c",
+          "text": "Phát nhạc"
+        },
+        {
+          "id": "jdd2-q-279-d",
+          "text": "Tải và hiển thị hình ảnh"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-279-d"
+    },
+    {
+      "id": "jdd2-q-280",
+      "stt": 280,
+      "nhan": "Câu 280",
+      "question": "Lấy vị trí người dùng rồi hiển thị lên Map:",
+      "answers": [
+        {
+          "id": "jdd2-q-280-a",
+          "text": "MediaRecorder → Maps"
+        },
+        {
+          "id": "jdd2-q-280-b",
+          "text": "Glide ImageView"
+        },
+        {
+          "id": "jdd2-q-280-c",
+          "text": "Retrofit JSON"
+        },
+        {
+          "id": "jdd2-q-280-d",
+          "text": "FusedLocationProvider + Google Maps"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-280-d"
+    },
+    {
+      "id": "jdd2-q-281",
+      "stt": 281,
+      "nhan": "Câu 281",
+      "question": "Khi người dùng từ chối quyền GPS, app cần:",
+      "answers": [
+        {
+          "id": "jdd2-q-281-a",
+          "text": "Tắt máy ngay"
+        },
+        {
+          "id": "jdd2-q-281-b",
+          "text": "Không làm gì"
+        },
+        {
+          "id": "jdd2-q-281-c",
+          "text": "Hiện thông báo yêu cầu cho phép lại"
+        },
+        {
+          "id": "jdd2-q-281-d",
+          "text": "Tự động cấp quyền"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-281-c"
+    },
+    {
+      "id": "jdd2-q-282",
+      "stt": 282,
+      "nhan": "Câu 282",
+      "question": "Permission cần thiết để lấy GPS:",
+      "answers": [
+        {
+          "id": "jdd2-q-282-a",
+          "text": "VIBRATE"
+        },
+        {
+          "id": "jdd2-q-282-b",
+          "text": "ACCESS_FINE_LOCATION"
+        },
+        {
+          "id": "jdd2-q-282-c",
+          "text": "INTERNET"
+        },
+        {
+          "id": "jdd2-q-282-d",
+          "text": "SET WALLPAPER"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-282-b"
+    },
+    {
+      "id": "jdd2-q-283",
+      "stt": 283,
+      "nhan": "Câu 283",
+      "question": "Khi người dùng bật chế độ tiết kiệm pin, app định vị chậm. Bạn xử lý bằng:",
+      "answers": [
+        {
+          "id": "jdd2-q-283-a",
+          "text": "Chuyển từ getLastLocation() sang requestLocationUpdates()"
+        },
+        {
+          "id": "jdd2-q-283-b",
+          "text": "Tự động gửi SMS"
+        },
+        {
+          "id": "jdd2-q-283-c",
+          "text": "Tắt app"
+        },
+        {
+          "id": "jdd2-q-283-d",
+          "text": "Ép bật wifi"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-283-a"
+    },
+    {
+      "id": "jdd2-q-284",
+      "stt": 284,
+      "nhan": "Câu 284",
+      "question": "API nào dùng để lấy vị trí GPS chính xác:",
+      "answers": [
+        {
+          "id": "jdd2-q-284-a",
+          "text": "MediaPlayer"
+        },
+        {
+          "id": "jdd2-q-284-b",
+          "text": "FusedLocationProvider"
+        },
+        {
+          "id": "jdd2-q-284-c",
+          "text": "CameraX"
+        },
+        {
+          "id": "jdd2-q-284-d",
+          "text": "HttpURLConnection"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-284-b"
+    },
+    {
+      "id": "jdd2-q-285",
+      "stt": 285,
+      "nhan": "Câu 285",
+      "question": "FusedLocationProvider tốt hơn LocationManager vì:",
+      "answers": [
+        {
+          "id": "jdd2-q-285-a",
+          "text": "Tự tính toán thuế VAT"
+        },
+        {
+          "id": "jdd2-q-285-b",
+          "text": "Chính xác hơn – tiết kiệm pin hơn"
+        },
+        {
+          "id": "jdd2-q-285-c",
+          "text": "Không cần permission"
+        },
+        {
+          "id": "jdd2-q-285-d",
+          "text": "Chạy trên internet"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-285-b"
+    },
+    {
+      "id": "jdd2-q-286",
+      "stt": 286,
+      "nhan": "Câu 286",
+      "question": "Retrofit cần ConverterFactory để làm gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-286-a",
+          "text": "Ghi dữ liệu file"
+        },
+        {
+          "id": "jdd2-q-286-b",
+          "text": "Gửi SMS"
+        },
+        {
+          "id": "jdd2-q-286-c",
+          "text": "Gọi camera"
+        },
+        {
+          "id": "jdd2-q-286-d",
+          "text": "Chuyển JSON thành Object"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-286-d"
+    },
+    {
+      "id": "jdd2-q-287",
+      "stt": 287,
+      "nhan": "Câu 287",
+      "question": "Thư viện nào thường dùng nhất để gọi Webservice trong Android?",
+      "answers": [
+        {
+          "id": "jdd2-q-287-a",
+          "text": "Retrofit"
+        },
+        {
+          "id": "jdd2-q-287-b",
+          "text": "MediaPlayer"
+        },
+        {
+          "id": "jdd2-q-287-c",
+          "text": "Canvas"
+        },
+        {
+          "id": "jdd2-q-287-d",
+          "text": "SQLite"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-287-a"
+    },
+    {
+      "id": "jdd2-q-288",
+      "stt": 288,
+      "nhan": "Câu 288",
+      "question": "MediaPlayer dùng để làm gì?",
+      "answers": [
+        {
+          "id": "jdd2-q-288-a",
+          "text": "Chụp ảnh"
+        },
+        {
+          "id": "jdd2-q-288-b",
+          "text": "Phát nhạc/video"
+        },
+        {
+          "id": "jdd2-q-288-c",
+          "text": "Lưu file"
+        },
+        {
+          "id": "jdd2-q-288-d",
+          "text": "Vẽ đồ họa"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-288-b"
+    },
+    {
+      "id": "jdd2-q-289",
+      "stt": 289,
+      "nhan": "Câu 289",
+      "question": "Phát nhạc nền liên tục dù đổi Activity, bạn cần:",
+      "answers": [
+        {
+          "id": "jdd2-q-289-a",
+          "text": "Retrofit"
+        },
+        {
+          "id": "jdd2-q-289-b",
+          "text": "SharedPreferences"
+        },
+        {
+          "id": "jdd2-q-289-c",
+          "text": "Service + MediaPlayer"
+        },
+        {
+          "id": "jdd2-q-289-d",
+          "text": "BroadcastReceiver"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-289-c"
+    },
+    {
+      "id": "jdd2-q-290",
+      "stt": 290,
+      "nhan": "Câu 290",
+      "question": "Vì sao Google Maps cần API Key?",
+      "answers": [
+        {
+          "id": "jdd2-q-290-a",
+          "text": "Để đổi màu bản đồ"
+        },
+        {
+          "id": "jdd2-q-290-b",
+          "text": "Xác thực & giới hạn quyền truy cập"
+        },
+        {
+          "id": "jdd2-q-290-c",
+          "text": "Để bật wifi"
+        },
+        {
+          "id": "jdd2-q-290-d",
+          "text": "Để định dạng JSON"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-290-b"
+    },
+    {
+      "id": "jdd2-q-291",
+      "stt": 291,
+      "nhan": "Câu 291",
+      "question": "Dữ liệu API JSON cần được parse bằng thư viện nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-291-a",
+          "text": "ExoPlayer"
+        },
+        {
+          "id": "jdd2-q-291-b",
+          "text": "MediaCodec"
+        },
+        {
+          "id": "jdd2-q-291-c",
+          "text": "Gson"
+        },
+        {
+          "id": "jdd2-q-291-d",
+          "text": "Picasso"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-291-c"
+    },
+    {
+      "id": "jdd2-q-292",
+      "stt": 292,
+      "nhan": "Câu 292",
+      "question": "Để tải video từ Internet và phát, dùng API nào?",
+      "answers": [
+        {
+          "id": "jdd2-q-292-a",
+          "text": "Glide"
+        },
+        {
+          "id": "jdd2-q-292-b",
+          "text": "MediaPlayer"
+        },
+        {
+          "id": "jdd2-q-292-c",
+          "text": "Retrofit"
+        },
+        {
+          "id": "jdd2-q-292-d",
+          "text": "GraphView"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-292-b"
+    },
+    {
+      "id": "jdd2-q-293",
+      "stt": 293,
+      "nhan": "Câu 293",
+      "question": "Khi load ảnh lớn trực tiếp vào ImageView, điều gì có thể xảy ra?",
+      "answers": [
+        {
+          "id": "jdd2-q-293-a",
+          "text": "OOM (Out Of Memory)"
+        },
+        {
+          "id": "jdd2-q-293-b",
+          "text": "App tự tăng tốc"
+        },
+        {
+          "id": "jdd2-q-293-c",
+          "text": "Video chạy nhanh"
+        },
+        {
+          "id": "jdd2-q-293-d",
+          "text": "Màu sắc thay đổi"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-293-a"
+    },
+    {
+      "id": "jdd2-q-294",
+      "stt": 294,
+      "nhan": "Câu 294",
+      "question": "Tại sao không được gọi API trong Main Thread?",
+      "answers": [
+        {
+          "id": "jdd2-q-294-a",
+          "text": "Gây ra lỗi SQL"
+        },
+        {
+          "id": "jdd2-q-294-b",
+          "text": "Gây lỗi NetworkOnMainThreadException"
+        },
+        {
+          "id": "jdd2-q-294-c",
+          "text": "Gây lỗi MediaPlayer"
+        },
+        {
+          "id": "jdd2-q-294-d",
+          "text": "Gây xoay màn hình"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-294-b"
+    },
+    {
+      "id": "jdd2-q-295",
+      "stt": 295,
+      "nhan": "Câu 295",
+      "question": "Load ảnh đại diện từ URL trong ListView, bạn dùng:",
+      "answers": [
+        {
+          "id": "jdd2-q-295-a",
+          "text": "Intent"
+        },
+        {
+          "id": "jdd2-q-295-b",
+          "text": "SQLite"
+        },
+        {
+          "id": "jdd2-q-295-c",
+          "text": "Glide vào Adapter"
+        },
+        {
+          "id": "jdd2-q-295-d",
+          "text": "SeekBar"
+        }
+      ],
+      "correctAnswerId": "jdd2-q-295-c"
+    }
+  ]
+}
