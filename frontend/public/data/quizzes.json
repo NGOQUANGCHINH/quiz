@@ -48,9 +48,9 @@
   },
   {
     "id": "english-irregular-verbs",
-    "title": "100 Động từ bất quy tắc thông dụng",
-    "description": "Bảng 100 động từ bất quy tắc V1 - V2 - V3 thông dụng nhất kèm ý nghĩa và bài tập trắc nghiệm",
-    "questionCount": 100,
+    "title": "101 Động từ bất quy tắc thông dụng",
+    "description": "Bảng 101 động từ bất quy tắc V1 - V2 - V3 thông dụng nhất kèm ý nghĩa và bài tập trắc nghiệm",
+    "questionCount": 101,
     "category": "english",
     "fileUrl": "english-irregular-verbs.json"
   },

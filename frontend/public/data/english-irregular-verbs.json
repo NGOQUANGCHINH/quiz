@@ -1,8 +1,8 @@
 {
   "id": "english-irregular-verbs",
-  "title": "100 Động từ bất quy tắc thông dụng",
+  "title": "101 Động từ bất quy tắc thông dụng",
   "category": "english",
-  "description": "Bảng 100 động từ bất quy tắc V1 - V2 - V3 thông dụng nhất kèm ý nghĩa và bài tập trắc nghiệm.",
+  "description": "Bảng 101 động từ bất quy tắc V1 - V2 - V3 thông dụng nhất kèm ý nghĩa và bài tập trắc nghiệm.",
   "questions": [
     {
       "id": "5fc177cb-dac5-4c9a-8014-8c724baeb3fd",
@@ -5503,6 +5503,61 @@
       "ipa2": "/roʊt/",
       "ipa3": "/ˈrɪtn/",
       "pronunciationNote": "Cả 3 dạng khác nhau"
+    },
+    {
+      "id": "dd811c00-9096-45ee-bcd6-7e0a532922c5",
+      "stt": 101,
+      "nhan": "Câu 101",
+      "term": "open - opened - opened",
+      "v1": "open",
+      "v2": "opened",
+      "v3": "opened",
+      "ipa": "/ˈoʊpən/ – /ˈoʊpənd/ – /ˈoʊpənd/",
+      "definition": "mở, mở ra",
+      "question": "open - opened - opened",
+      "answers": [
+        {
+          "id": "b574c6e7-417e-45ff-9e8c-b07a45805bfa",
+          "text": "xây dựng"
+        },
+        {
+          "id": "67d31ab9-a697-481d-a176-16fb8f49e8d8",
+          "text": "nói chuyện"
+        },
+        {
+          "id": "56b5083c-f383-4f11-898a-e630a527f678",
+          "text": "mở, mở ra"
+        },
+        {
+          "id": "832e2ab5-2334-4769-9762-b86255898b26",
+          "text": "dẫn dắt"
+        }
+      ],
+      "correctAnswerId": "56b5083c-f383-4f11-898a-e630a527f678",
+      "enAnswers": [
+        {
+          "id": "93a376a8-5bfb-48f1-a9db-f0255240e354",
+          "text": "blow - blew - blown"
+        },
+        {
+          "id": "76523c5c-3717-46a3-886e-3c6af2f98f35",
+          "text": "make - made - made"
+        },
+        {
+          "id": "3a5f9108-f816-41f0-a1f5-5a6e2841719f",
+          "text": "open - opened - opened"
+        },
+        {
+          "id": "0d1bd2fb-9bb8-469b-b8e0-f24de1acc9db",
+          "text": "rise - rose - risen"
+        }
+      ],
+      "correctEnAnswerId": "3a5f9108-f816-41f0-a1f5-5a6e2841719f",
+      "hint": "V1: open /ˈoʊpən/ | V2: opened /ˈoʊpənd/ | V3: opened /ˈoʊpənd/ — Nghĩa: mở, mở ra",
+      "ipa1": "/ˈoʊpən/",
+      "ipa2": "/ˈoʊpənd/",
+      "ipa3": "/ˈoʊpənd/",
+      "pronunciationNote": "Động từ có quy tắc: V2 = V3 thêm -ed (đuôi -ed đọc /d/)"
     }
   ]
 }

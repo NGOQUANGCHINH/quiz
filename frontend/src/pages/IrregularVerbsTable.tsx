@@ -222,7 +222,7 @@ export default function IrregularVerbsTable() {
           }}
         >
           <Search size={15} />
-          <span>Tra cứu 100 từ</span>
+          <span>Tra cứu {verbs.length || 100} từ</span>
         </button>
 
         <button
