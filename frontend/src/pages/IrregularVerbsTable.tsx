@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { 
   Search, 
@@ -120,14 +120,14 @@ export default function IrregularVerbsTable() {
   }, []);
 
   // Phát âm toàn bộ chuỗi 3 dạng (V1 - V2 - V3) bằng Google Dịch chuẩn
-  const speakVerb = (item: VerbItem) => {
+  const speakVerb = useCallback((item: VerbItem) => {
     playGoogleVoice(
       item.term,
       speechRate,
       () => setActivePronouncing(`${item.stt}-all`),
       () => setActivePronouncing(null)
     );
-  };
+  }, [speechRate]);
 
   // Phát âm riêng lẻ một dạng V1, V2 hoặc V3
   const speakSingle = (e: React.MouseEvent, item: VerbItem, form: 'v1' | 'v2' | 'v3') => {
@@ -176,6 +176,26 @@ export default function IrregularVerbsTable() {
     if (filteredVerbs.length === 0) return;
     preloadGoogleVoices(filteredVerbs.slice(0, 6).map(v => ({ text: v.term })));
   }, [filteredVerbs]);
+
+  // Phím tắt Command + , (hoặc Ctrl + ,): chỉ hoạt động khi tra cứu hiển thị đúng 1 động từ
+  useEffect(() => {
+    if (activeMode !== 'table' || filteredVerbs.length !== 1) return;
+
+    const singleVerb = filteredVerbs[0];
+    const handleSpeakShortcut = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && (e.key === ',' || e.code === 'Comma')) {
+        e.preventDefault();
+        if (!e.repeat) {
+          speakVerb(singleVerb);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleSpeakShortcut);
+    return () => {
+      window.removeEventListener('keydown', handleSpeakShortcut);
+    };
+  }, [activeMode, filteredVerbs, speakVerb]);
 
   const counts = useMemo(() => {
     return {
@@ -502,10 +522,50 @@ export default function IrregularVerbsTable() {
       </div>
 
       {/* Results Header */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', padding: '0 0.25rem' }}>
-        <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-          Hiển thị <strong>{filteredVerbs.length}</strong> / {verbs.length} động từ
-        </span>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '0.75rem', padding: '0 0.25rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+          <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+            Hiển thị <strong>{filteredVerbs.length}</strong> / {verbs.length} động từ
+          </span>
+          {filteredVerbs.length === 1 && (
+            <button
+              type="button"
+              className="desktop-shortcut"
+              onClick={() => speakVerb(filteredVerbs[0])}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                background: 'transparent',
+                border: 'none',
+                padding: 0,
+                fontSize: '0.82rem',
+                color: 'var(--text-secondary)',
+                cursor: 'pointer'
+              }}
+              title="Phím tắt: Command + , để nghe cả 3 dạng"
+            >
+              <kbd
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.12rem',
+                  padding: '0.15rem 0.4rem',
+                  fontSize: '0.74rem',
+                  fontWeight: 600,
+                  color: 'var(--text-secondary)',
+                  backgroundColor: 'var(--neutral-bg)',
+                  border: '1px solid var(--border-color)',
+                  borderRadius: '0.35rem',
+                  boxShadow: '0 1px 2px rgba(0,0,0,0.06)'
+                }}
+              >
+                <Command size={11} />,
+              </kbd>
+              <span>Nghe cả 3 dạng</span>
+            </button>
+          )}
+        </div>
         {searchQuery && (
           <span style={{ fontSize: '0.85rem', color: 'var(--primary-color)' }}>
             Từ khóa: "<strong>{searchQuery}</strong>"
@@ -720,7 +780,11 @@ export default function IrregularVerbsTable() {
                             transform: isRowSpeaking ? 'scale(1.1)' : 'none',
                             transition: 'all 0.15s ease'
                           }}
-                          title={`Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3}`}
+                          title={
+                            filteredVerbs.length === 1
+                              ? `Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3} (Phím tắt: Command + ,)`
+                              : `Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3}`
+                          }
                         >
                           <Volume2 size={16} />
                         </button>
