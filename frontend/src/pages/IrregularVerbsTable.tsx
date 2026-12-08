@@ -177,13 +177,13 @@ export default function IrregularVerbsTable() {
     preloadGoogleVoices(filteredVerbs.slice(0, 6).map(v => ({ text: v.term })));
   }, [filteredVerbs]);
 
-  // Phím tắt Command + , (hoặc Ctrl + ,): chỉ hoạt động khi tra cứu hiển thị đúng 1 động từ
+  // Phím tắt Command + ' (hoặc Ctrl + '): chỉ hoạt động khi tra cứu hiển thị đúng 1 động từ
   useEffect(() => {
     if (activeMode !== 'table' || filteredVerbs.length !== 1) return;
 
     const singleVerb = filteredVerbs[0];
     const handleSpeakShortcut = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && (e.key === ',' || e.code === 'Comma')) {
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && (e.key === "'" || e.code === 'Quote')) {
         e.preventDefault();
         if (!e.repeat) {
           speakVerb(singleVerb);
@@ -543,7 +543,7 @@ export default function IrregularVerbsTable() {
                 color: 'var(--text-secondary)',
                 cursor: 'pointer'
               }}
-              title="Phím tắt: Command + , để nghe cả 3 dạng"
+              title="Phím tắt: Command + ' để nghe cả 3 dạng"
             >
               <kbd
                 style={{
@@ -560,7 +560,7 @@ export default function IrregularVerbsTable() {
                   boxShadow: '0 1px 2px rgba(0,0,0,0.06)'
                 }}
               >
-                <Command size={11} />,
+                <Command size={11} />'
               </kbd>
               <span>Nghe cả 3 dạng</span>
             </button>
@@ -782,7 +782,7 @@ export default function IrregularVerbsTable() {
                           }}
                           title={
                             filteredVerbs.length === 1
-                              ? `Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3} (Phím tắt: Command + ,)`
+                              ? `Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3} (Phím tắt: Command + ')`
                               : `Phát âm chuỗi ${item.v1} - ${item.v2} - ${item.v3}`
                           }
                         >
