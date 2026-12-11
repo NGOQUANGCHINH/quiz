@@ -1394,6 +1394,1686 @@
       ],
       "correctEnAnswerId": "3e6a35fd-53b8-405a-8ef1-be1af3c5382d",
       "hint": "Phiên âm: /ˈtʃɪl.drən/ - Nghĩa: Những đứa trẻ"
+    },
+    {
+      "id": "f663c23e-0944-4c3d-9601-9c8abce4621e",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "term": "agree (v)",
+      "ipa": "/əˈɡriː/",
+      "definition": "Đồng ý",
+      "question": "agree (v)",
+      "answers": [
+        {
+          "id": "67673c66-ff9f-4c35-98c9-b8521f91c07c",
+          "text": "Cháu gái (con của con)"
+        },
+        {
+          "id": "4d9ea0d3-c1b6-4abb-85a1-0a3786d13045",
+          "text": "Tin, tin tưởng"
+        },
+        {
+          "id": "62c164b3-e29d-41f5-b6aa-d92d90725184",
+          "text": "Cháu trai (con của con)"
+        },
+        {
+          "id": "712bf276-b8c0-4ae9-a0ba-63c130ec03d6",
+          "text": "Đồng ý"
+        }
+      ],
+      "correctAnswerId": "712bf276-b8c0-4ae9-a0ba-63c130ec03d6",
+      "enAnswers": [
+        {
+          "id": "c2374335-c982-4257-8db9-38dd518068d8",
+          "text": "agree (v)"
+        },
+        {
+          "id": "b94024f7-e5d8-4da4-bd18-4802f6332924",
+          "text": "physical (adj)"
+        },
+        {
+          "id": "0ffebdbe-4eb6-4b37-8538-c9c07dc63819",
+          "text": "breakfast (n)"
+        },
+        {
+          "id": "40916d33-5888-41ac-b159-b17f16a34ac7",
+          "text": "son (n)"
+        }
+      ],
+      "correctEnAnswerId": "c2374335-c982-4257-8db9-38dd518068d8",
+      "hint": "Phiên âm: /əˈɡriː/ - Nghĩa: Đồng ý"
+    },
+    {
+      "id": "b2a9a25f-7f4d-4f8a-a6b2-f12f2667571f",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "term": "because (conj)",
+      "ipa": "/bɪˈkɒz/",
+      "definition": "Bởi vì",
+      "question": "because (conj)",
+      "answers": [
+        {
+          "id": "b516c10e-b5f5-4cc7-8b04-59614ec01adc",
+          "text": "Vợ"
+        },
+        {
+          "id": "da96c9e1-4a63-4d24-9b0a-cee814103ad4",
+          "text": "Bà"
+        },
+        {
+          "id": "c8de5ec0-40cf-441a-932d-aed9fcefb09d",
+          "text": "Cháu gái (con của con)"
+        },
+        {
+          "id": "4c583584-8f07-47f8-8a74-5f2e4d71fb5d",
+          "text": "Bởi vì"
+        }
+      ],
+      "correctAnswerId": "4c583584-8f07-47f8-8a74-5f2e4d71fb5d",
+      "enAnswers": [
+        {
+          "id": "714e02c2-0bac-45c2-ad97-f5c41371072c",
+          "text": "grandfather (n)"
+        },
+        {
+          "id": "c820d5ad-dce2-4e0e-a46a-c5ef592008d5",
+          "text": "early (adj, adv)"
+        },
+        {
+          "id": "50c9e91a-d3b3-4820-b37a-8e152bfeac66",
+          "text": "father (n)"
+        },
+        {
+          "id": "90a988fc-c3c6-4979-88e2-7b3bd265a1cb",
+          "text": "because (conj)"
+        }
+      ],
+      "correctEnAnswerId": "90a988fc-c3c6-4979-88e2-7b3bd265a1cb",
+      "hint": "Phiên âm: /bɪˈkɒz/ - Nghĩa: Bởi vì"
+    },
+    {
+      "id": "f51de738-3bba-4249-b7ea-7914f206ab01",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "term": "believe (v)",
+      "ipa": "/bɪˈliːv/",
+      "definition": "Tin, tin tưởng",
+      "question": "believe (v)",
+      "answers": [
+        {
+          "id": "6e827c08-532e-4be4-980b-f833554c9a72",
+          "text": "Cuộc sống, đời sống"
+        },
+        {
+          "id": "ec8bd2b9-cf8f-4f61-84e0-60f3327c6f2f",
+          "text": "Tin, tin tưởng"
+        },
+        {
+          "id": "2f0dfc5a-a665-4825-9164-6e96a8eae64e",
+          "text": "Bà"
+        },
+        {
+          "id": "d559b9e9-31ff-4913-99db-16d0b390613e",
+          "text": "Chị/em gái"
+        }
+      ],
+      "correctAnswerId": "ec8bd2b9-cf8f-4f61-84e0-60f3327c6f2f",
+      "enAnswers": [
+        {
+          "id": "c177c018-e086-42bf-b512-91c73b04d8fb",
+          "text": "agree (v)"
+        },
+        {
+          "id": "d108ba26-7de7-4f44-a34d-923dff268fac",
+          "text": "only (adv, adj)"
+        },
+        {
+          "id": "7503c44e-f8fc-4bf9-bad4-4ceda021de92",
+          "text": "believe (v)"
+        },
+        {
+          "id": "1b5b3bd9-09ad-4d2f-af0b-7c5de439424a",
+          "text": "niece (n)"
+        }
+      ],
+      "correctEnAnswerId": "7503c44e-f8fc-4bf9-bad4-4ceda021de92",
+      "hint": "Phiên âm: /bɪˈliːv/ - Nghĩa: Tin, tin tưởng"
+    },
+    {
+      "id": "15a8ee68-a9df-4989-9426-66309cc544c9",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "term": "better (adj, adv)",
+      "ipa": "/ˈbet.ər/",
+      "definition": "Tốt hơn",
+      "question": "better (adj, adv)",
+      "answers": [
+        {
+          "id": "041292a7-f4e8-475b-ba31-3d808b84dc86",
+          "text": "Tốt hơn"
+        },
+        {
+          "id": "1882870b-c298-4095-8157-0092df5f22cd",
+          "text": "Vợ"
+        },
+        {
+          "id": "6ffc1763-2070-4238-a7d2-dcf0c057b183",
+          "text": "Con trai"
+        },
+        {
+          "id": "d02aa6ff-a619-420f-b66d-93fd2d4a4198",
+          "text": "Mẹ"
+        }
+      ],
+      "correctAnswerId": "041292a7-f4e8-475b-ba31-3d808b84dc86",
+      "enAnswers": [
+        {
+          "id": "cc9fee03-51c6-4246-a68a-aa1ddf321967",
+          "text": "plan (n, v)"
+        },
+        {
+          "id": "b78c6d20-6ffc-45ae-8e69-3db6aca3a38a",
+          "text": "better (adj, adv)"
+        },
+        {
+          "id": "614735f2-3ec4-4656-8d36-4f1c877a628c",
+          "text": "breakfast (n)"
+        },
+        {
+          "id": "48fc2415-b38d-46d4-a012-1ab6af6e0dbc",
+          "text": "mental (adj)"
+        }
+      ],
+      "correctEnAnswerId": "b78c6d20-6ffc-45ae-8e69-3db6aca3a38a",
+      "hint": "Phiên âm: /ˈbet.ər/ - Nghĩa: Tốt hơn"
+    },
+    {
+      "id": "ee07440a-9a55-4c68-b543-b08fab669b46",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "term": "breakfast (n)",
+      "ipa": "/ˈbrek.fəst/",
+      "definition": "Bữa sáng",
+      "question": "breakfast (n)",
+      "answers": [
+        {
+          "id": "7b098589-dd3b-4f2f-a6b1-f35cea9e3378",
+          "text": "Bữa sáng"
+        },
+        {
+          "id": "e8a79646-f21d-4e3d-b8d6-d4a6f03219fb",
+          "text": "Thuộc về thể chất"
+        },
+        {
+          "id": "b9d899af-d356-4bf8-9cbd-c89235086d3c",
+          "text": "Con trai"
+        },
+        {
+          "id": "3f2d85d8-9d40-48ae-a9f5-224445c4b296",
+          "text": "Chị/em gái"
+        }
+      ],
+      "correctAnswerId": "7b098589-dd3b-4f2f-a6b1-f35cea9e3378",
+      "enAnswers": [
+        {
+          "id": "2cf54137-e4b4-4569-91a3-8767dbca704b",
+          "text": "breakfast (n)"
+        },
+        {
+          "id": "1cea237c-9559-4d73-8a6b-a85d0a1c6f91",
+          "text": "good (adj)"
+        },
+        {
+          "id": "1ed1890f-b5d7-495c-8bc2-fc66593b5ee6",
+          "text": "brother-in-law (n)"
+        },
+        {
+          "id": "dec56b5a-20b2-4b32-833f-19e3e765e9b8",
+          "text": "believe (v)"
+        }
+      ],
+      "correctEnAnswerId": "2cf54137-e4b4-4569-91a3-8767dbca704b",
+      "hint": "Phiên âm: /ˈbrek.fəst/ - Nghĩa: Bữa sáng"
+    },
+    {
+      "id": "b3b8735d-4939-4989-a44d-6b6a924b689f",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "term": "early (adj, adv)",
+      "ipa": "/ˈɜː.li/",
+      "definition": "Sớm",
+      "question": "early (adj, adv)",
+      "answers": [
+        {
+          "id": "e0814b28-ca35-4e42-a9ee-d4995f1ebcc3",
+          "text": "Những đứa trẻ"
+        },
+        {
+          "id": "0ad46e7a-df72-405f-abf5-29d58615594d",
+          "text": "Chỉ, duy nhất"
+        },
+        {
+          "id": "e1016e4d-d04a-44fe-a6e5-71adce69b2a4",
+          "text": "Bởi vì"
+        },
+        {
+          "id": "1304c7a8-a772-4d3b-b5be-86fcb26fc5c5",
+          "text": "Sớm"
+        }
+      ],
+      "correctAnswerId": "1304c7a8-a772-4d3b-b5be-86fcb26fc5c5",
+      "enAnswers": [
+        {
+          "id": "5ea416de-bb07-4609-bf7b-0bfcbd10204f",
+          "text": "mental (adj)"
+        },
+        {
+          "id": "6ae5f764-aeb0-4eb9-b5f8-293751e75914",
+          "text": "early (adj, adv)"
+        },
+        {
+          "id": "467169e7-d01f-443b-982c-df72da563638",
+          "text": "brother (n)"
+        },
+        {
+          "id": "14c86517-c010-4a3a-9513-74da4a861749",
+          "text": "better (adj, adv)"
+        }
+      ],
+      "correctEnAnswerId": "6ae5f764-aeb0-4eb9-b5f8-293751e75914",
+      "hint": "Phiên âm: /ˈɜː.li/ - Nghĩa: Sớm"
+    },
+    {
+      "id": "c74fd3ef-8441-4f05-b64f-926631b3a6ef",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "term": "easier (adj)",
+      "ipa": "/ˈiː.zi.ər/",
+      "definition": "Dễ dàng hơn",
+      "question": "easier (adj)",
+      "answers": [
+        {
+          "id": "97795f41-3f9a-4c85-a74e-0a33a008d89e",
+          "text": "Con trai"
+        },
+        {
+          "id": "a176c493-452b-4a2c-ac87-1ad404980312",
+          "text": "Kế hoạch; lên kế hoạch"
+        },
+        {
+          "id": "d7aa94ca-7b14-4892-a8b0-831a6d0a3fec",
+          "text": "Dễ dàng hơn"
+        },
+        {
+          "id": "d9a761e6-2290-4c12-b9d0-9ceb9c1e1559",
+          "text": "Tập thể dục; bài tập"
+        }
+      ],
+      "correctAnswerId": "d7aa94ca-7b14-4892-a8b0-831a6d0a3fec",
+      "enAnswers": [
+        {
+          "id": "99397854-e023-4ea6-bd35-3e0a8dd35617",
+          "text": "because (conj)"
+        },
+        {
+          "id": "95898b9a-31e3-4a38-8f7a-80782f5835ab",
+          "text": "only (adv, adj)"
+        },
+        {
+          "id": "f704ae0a-e936-42cf-adec-103dbfc47911",
+          "text": "easier (adj)"
+        },
+        {
+          "id": "ff740f17-43d2-4195-893d-53a2920325e2",
+          "text": "exercise (n, v)"
+        }
+      ],
+      "correctEnAnswerId": "f704ae0a-e936-42cf-adec-103dbfc47911",
+      "hint": "Phiên âm: /ˈiː.zi.ər/ - Nghĩa: Dễ dàng hơn"
+    },
+    {
+      "id": "95fd91a5-2f26-493f-92ea-4f08abb8e83e",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "term": "exercise (n, v)",
+      "ipa": "/ˈek.sə.saɪz/",
+      "definition": "Tập thể dục; bài tập",
+      "question": "exercise (n, v)",
+      "answers": [
+        {
+          "id": "92ad4889-60d6-48c5-8252-c933a7602e46",
+          "text": "Tập thể dục; bài tập"
+        },
+        {
+          "id": "feaae2a3-0a31-4ca7-9d49-15df0144f666",
+          "text": "Thuộc về thể chất"
+        },
+        {
+          "id": "6232c00c-ac6b-438c-9f33-079e9bc0aa83",
+          "text": "Làm theo, tuân theo, theo dõi"
+        },
+        {
+          "id": "b3506626-4b05-40b5-b13b-580b72666803",
+          "text": "Thời gian"
+        }
+      ],
+      "correctAnswerId": "92ad4889-60d6-48c5-8252-c933a7602e46",
+      "enAnswers": [
+        {
+          "id": "819a006a-8416-426e-afc8-6b38a62331ed",
+          "text": "breakfast (n)"
+        },
+        {
+          "id": "3aa3e7e5-df8a-427c-aea5-741ee1e6a798",
+          "text": "exercise (n, v)"
+        },
+        {
+          "id": "8d39aa2a-91f1-4761-9116-f82b0c5b2924",
+          "text": "easier (adj)"
+        },
+        {
+          "id": "7dfa660f-128a-4921-8599-a2b6494518d5",
+          "text": "follow (v)"
+        }
+      ],
+      "correctEnAnswerId": "3aa3e7e5-df8a-427c-aea5-741ee1e6a798",
+      "hint": "Phiên âm: /ˈek.sə.saɪz/ - Nghĩa: Tập thể dục; bài tập"
+    },
+    {
+      "id": "225a7c27-ada8-4cf6-a149-7dc8f4637313",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "term": "exercising (n, v-ing)",
+      "ipa": "/ˈek.sə.saɪ.zɪŋ/",
+      "definition": "Việc tập thể dục",
+      "question": "exercising (n, v-ing)",
+      "answers": [
+        {
+          "id": "a93c86d2-4f7b-4534-b6db-0c365b472443",
+          "text": "Việc tập thể dục"
+        },
+        {
+          "id": "4b6acd97-6341-4ad1-a8f6-8fd62208d3f6",
+          "text": "Làm theo, tuân theo, theo dõi"
+        },
+        {
+          "id": "f062fe65-aecb-4fcb-a62e-2c3782937a20",
+          "text": "Thuộc về tinh thần, tâm trí"
+        },
+        {
+          "id": "1a975c24-c5c6-4fdb-b3a6-c42d1bd16090",
+          "text": "Tốt hơn"
+        }
+      ],
+      "correctAnswerId": "a93c86d2-4f7b-4534-b6db-0c365b472443",
+      "enAnswers": [
+        {
+          "id": "d97354cf-db7a-42a6-a285-b4f57930f612",
+          "text": "exercising (n, v-ing)"
+        },
+        {
+          "id": "7435206b-1d80-4210-a89d-3182c1ecd569",
+          "text": "brother-in-law (n)"
+        },
+        {
+          "id": "c2aea2d2-99b3-4b35-bd69-318f4b0a03c3",
+          "text": "nephew (n)"
+        },
+        {
+          "id": "9c97e352-bc50-4183-9634-c0b559142e5c",
+          "text": "good (adj)"
+        }
+      ],
+      "correctEnAnswerId": "d97354cf-db7a-42a6-a285-b4f57930f612",
+      "hint": "Phiên âm: /ˈek.sə.saɪ.zɪŋ/ - Nghĩa: Việc tập thể dục"
+    },
+    {
+      "id": "f25458ee-135c-422f-8f74-bd7b0360a135",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "term": "follow (v)",
+      "ipa": "/ˈfɒl.əʊ/",
+      "definition": "Làm theo, tuân theo, theo dõi",
+      "question": "follow (v)",
+      "answers": [
+        {
+          "id": "758364fd-9daf-4164-848c-4d808747123f",
+          "text": "Làm theo, tuân theo, theo dõi"
+        },
+        {
+          "id": "6bc9ddea-bc79-477f-ab69-81885c7891be",
+          "text": "Bà"
+        },
+        {
+          "id": "ac99033b-5460-4e9b-8838-bba652efe152",
+          "text": "Cuộc sống, đời sống"
+        },
+        {
+          "id": "c1c34848-8e76-4149-bc0e-67f84031809a",
+          "text": "Chị/em gái"
+        }
+      ],
+      "correctAnswerId": "758364fd-9daf-4164-848c-4d808747123f",
+      "enAnswers": [
+        {
+          "id": "182e1c8b-c897-4700-9b81-bcfd0faa79ff",
+          "text": "mental (adj)"
+        },
+        {
+          "id": "74232408-feef-4ca9-873b-61573358ab0b",
+          "text": "follow (v)"
+        },
+        {
+          "id": "9584a024-8d21-4c4b-b502-69d0c289ec5a",
+          "text": "children (n, số nhiều)"
+        },
+        {
+          "id": "9132e62c-2534-42ef-9f9d-2d53a3ab4b06",
+          "text": "husband (n)"
+        }
+      ],
+      "correctEnAnswerId": "74232408-feef-4ca9-873b-61573358ab0b",
+      "hint": "Phiên âm: /ˈfɒl.əʊ/ - Nghĩa: Làm theo, tuân theo, theo dõi"
+    },
+    {
+      "id": "43cf7d45-4362-4381-9da2-a60c7bc0ab5e",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "term": "good (adj)",
+      "ipa": "/ɡʊd/",
+      "definition": "Tốt, hay",
+      "question": "good (adj)",
+      "answers": [
+        {
+          "id": "f4ab9ec1-fba6-47c8-9959-52398c564241",
+          "text": "Tốt hơn"
+        },
+        {
+          "id": "fd806e51-c9ef-4134-8902-c59e4b7eff63",
+          "text": "Kế hoạch; lên kế hoạch"
+        },
+        {
+          "id": "13894647-3cef-466a-b8d2-2d15523f0be8",
+          "text": "Tốt, hay"
+        },
+        {
+          "id": "bd2d36e6-cd20-4026-abd3-d40535a8a2bb",
+          "text": "Cháu trai (con của anh/chị/em)"
+        }
+      ],
+      "correctAnswerId": "13894647-3cef-466a-b8d2-2d15523f0be8",
+      "enAnswers": [
+        {
+          "id": "ec9f0217-b53d-4a36-8ddf-a24bef42d0af",
+          "text": "good (adj)"
+        },
+        {
+          "id": "a2dc483f-55b3-49eb-a4fa-b73714eb3855",
+          "text": "better (adj, adv)"
+        },
+        {
+          "id": "fff30f99-8c49-4846-8230-f7687e8f74c8",
+          "text": "because (conj)"
+        },
+        {
+          "id": "f9b02b9d-a523-4cb8-8e64-43fb78118098",
+          "text": "easier (adj)"
+        }
+      ],
+      "correctEnAnswerId": "ec9f0217-b53d-4a36-8ddf-a24bef42d0af",
+      "hint": "Phiên âm: /ɡʊd/ - Nghĩa: Tốt, hay"
+    },
+    {
+      "id": "e3b7973c-801a-4ffa-a355-afde349362e5",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "term": "habits (n, số nhiều)",
+      "ipa": "/ˈhæb.ɪts/",
+      "definition": "Các thói quen",
+      "question": "habits (n, số nhiều)",
+      "answers": [
+        {
+          "id": "f6da2d6f-a64b-4e5b-9330-21d86c6bae14",
+          "text": "Các thói quen"
+        },
+        {
+          "id": "2bc228f6-c648-4a70-81df-86b329cd85ea",
+          "text": "Tin, tin tưởng"
+        },
+        {
+          "id": "f80dff41-3456-4054-a489-50d91f6a24ca",
+          "text": "Bữa sáng"
+        },
+        {
+          "id": "7a274434-9801-4295-94e6-d6f72d033777",
+          "text": "Anh/em rể"
+        }
+      ],
+      "correctAnswerId": "f6da2d6f-a64b-4e5b-9330-21d86c6bae14",
+      "enAnswers": [
+        {
+          "id": "c9d7b951-2b15-4230-90fa-d6edb31782d5",
+          "text": "life (n)"
+        },
+        {
+          "id": "04d1062d-ac8a-4730-9c3a-b71fb1fc196d",
+          "text": "habits (n, số nhiều)"
+        },
+        {
+          "id": "07ebf333-a6d2-45ac-9c07-30ba481fa018",
+          "text": "because (conj)"
+        },
+        {
+          "id": "000b627d-1269-4fcf-bf0f-e9bfc6266fb9",
+          "text": "father (n)"
+        }
+      ],
+      "correctEnAnswerId": "04d1062d-ac8a-4730-9c3a-b71fb1fc196d",
+      "hint": "Phiên âm: /ˈhæb.ɪts/ - Nghĩa: Các thói quen"
+    },
+    {
+      "id": "33a61636-5edd-4983-9950-5b6be72e5508",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "term": "life (n)",
+      "ipa": "/laɪf/",
+      "definition": "Cuộc sống, đời sống",
+      "question": "life (n)",
+      "answers": [
+        {
+          "id": "4337c7d5-01a0-429b-90ad-a9ce80ef5e02",
+          "text": "Các phát biểu, câu nhận định"
+        },
+        {
+          "id": "9cdde657-5f78-4f4b-b64d-21c625c948fd",
+          "text": "Vợ"
+        },
+        {
+          "id": "b41351c4-77d6-470b-80e9-0ab1f1495f39",
+          "text": "Thời gian"
+        },
+        {
+          "id": "e8d20d29-6be7-4bf2-bf83-ab3665e3ab45",
+          "text": "Cuộc sống, đời sống"
+        }
+      ],
+      "correctAnswerId": "e8d20d29-6be7-4bf2-bf83-ab3665e3ab45",
+      "enAnswers": [
+        {
+          "id": "1e2f9580-fc2c-44fa-b62c-54d1a2d84449",
+          "text": "mental (adj)"
+        },
+        {
+          "id": "68652106-b5a5-4142-9fff-5b90f8d7febd",
+          "text": "life (n)"
+        },
+        {
+          "id": "bf3c139f-6a5d-41b5-a3c7-e4de9f744957",
+          "text": "easier (adj)"
+        },
+        {
+          "id": "5117cac5-594c-4ff7-8ec8-52e634782949",
+          "text": "father (n)"
+        }
+      ],
+      "correctEnAnswerId": "68652106-b5a5-4142-9fff-5b90f8d7febd",
+      "hint": "Phiên âm: /laɪf/ - Nghĩa: Cuộc sống, đời sống"
+    },
+    {
+      "id": "e098e06f-5b6f-46eb-ac10-9c2aee854695",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "term": "make (v)",
+      "ipa": "/meɪk/",
+      "definition": "Làm, tạo ra, khiến cho",
+      "question": "make (v)",
+      "answers": [
+        {
+          "id": "591c176f-7017-421d-b575-12b249f4d065",
+          "text": "Làm, tạo ra, khiến cho"
+        },
+        {
+          "id": "d57de60d-0d12-44ca-9164-13e8246e850f",
+          "text": "Đồng ý"
+        },
+        {
+          "id": "812da91f-181d-4f92-ae77-b1ad53f4838a",
+          "text": "Cháu gái (con của con)"
+        },
+        {
+          "id": "57105d38-71d2-4bcb-850e-5032773127c5",
+          "text": "Chơi; trò chơi"
+        }
+      ],
+      "correctAnswerId": "591c176f-7017-421d-b575-12b249f4d065",
+      "enAnswers": [
+        {
+          "id": "d171a602-526e-4755-8366-c36c1ac8bba9",
+          "text": "breakfast (n)"
+        },
+        {
+          "id": "ae6702ab-2967-45fc-9c4f-0ed1babd0945",
+          "text": "make (v)"
+        },
+        {
+          "id": "4b4ddbf3-54f4-460b-9a13-0aad850baaf8",
+          "text": "grandson (n)"
+        },
+        {
+          "id": "e69f7478-9535-4519-981d-8b9fe0fb2f6e",
+          "text": "exercising (n, v-ing)"
+        }
+      ],
+      "correctEnAnswerId": "ae6702ab-2967-45fc-9c4f-0ed1babd0945",
+      "hint": "Phiên âm: /meɪk/ - Nghĩa: Làm, tạo ra, khiến cho"
+    },
+    {
+      "id": "1e2f857f-72c4-48d5-8e8a-045f9614dcda",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "term": "mental (adj)",
+      "ipa": "/ˈmen.təl/",
+      "definition": "Thuộc về tinh thần, tâm trí",
+      "question": "mental (adj)",
+      "answers": [
+        {
+          "id": "240cb229-6cf4-4523-96c2-0892ad1a5386",
+          "text": "Việc tập thể dục"
+        },
+        {
+          "id": "09c7c546-83c1-43f7-8981-daa52b2949f1",
+          "text": "Cháu gái (con của con)"
+        },
+        {
+          "id": "91ece960-4b07-48ff-95f5-d7bc214ca74d",
+          "text": "Các phát biểu, câu nhận định"
+        },
+        {
+          "id": "a0daffe2-8aff-4fa5-8e8e-5c4485563879",
+          "text": "Thuộc về tinh thần, tâm trí"
+        }
+      ],
+      "correctAnswerId": "a0daffe2-8aff-4fa5-8e8e-5c4485563879",
+      "enAnswers": [
+        {
+          "id": "cdde3b4a-16d2-4a7d-b79e-a8419cf51a6c",
+          "text": "niece (n)"
+        },
+        {
+          "id": "e4f2d376-0552-487f-b373-b34cfd660f18",
+          "text": "good (adj)"
+        },
+        {
+          "id": "c13c5d92-b784-4139-a438-f68adc567875",
+          "text": "cousin (n)"
+        },
+        {
+          "id": "0624bcf8-11a8-47e8-bca9-93dbcd588646",
+          "text": "mental (adj)"
+        }
+      ],
+      "correctEnAnswerId": "0624bcf8-11a8-47e8-bca9-93dbcd588646",
+      "hint": "Phiên âm: /ˈmen.təl/ - Nghĩa: Thuộc về tinh thần, tâm trí"
+    },
+    {
+      "id": "04a527d2-20a1-437a-8c0c-8aef7a4b0b9a",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "term": "only (adv, adj)",
+      "ipa": "/ˈəʊn.li/",
+      "definition": "Chỉ, duy nhất",
+      "question": "only (adv, adj)",
+      "answers": [
+        {
+          "id": "51cb485e-f27e-41f2-a4fd-85a4d949538e",
+          "text": "Bà"
+        },
+        {
+          "id": "417380ed-ae53-4e9c-92ee-a205a6f7c977",
+          "text": "Các phát biểu, câu nhận định"
+        },
+        {
+          "id": "d1aea12b-24c3-4b04-b0b3-108770b0f8a4",
+          "text": "Chị/em dâu"
+        },
+        {
+          "id": "21cca6a4-de51-410e-9696-345ffe80b547",
+          "text": "Chỉ, duy nhất"
+        }
+      ],
+      "correctAnswerId": "21cca6a4-de51-410e-9696-345ffe80b547",
+      "enAnswers": [
+        {
+          "id": "394f69d5-ac3c-4650-82f7-f15b5d92dbd3",
+          "text": "brother-in-law (n)"
+        },
+        {
+          "id": "7d4671c0-24f6-4a44-8599-f9e2f3d6dc75",
+          "text": "mother (n)"
+        },
+        {
+          "id": "a292bf90-ee8e-40db-9502-7f3a5453fc6f",
+          "text": "mental (adj)"
+        },
+        {
+          "id": "466d2501-4b20-47e0-804b-d7dcdfc377d2",
+          "text": "only (adv, adj)"
+        }
+      ],
+      "correctEnAnswerId": "466d2501-4b20-47e0-804b-d7dcdfc377d2",
+      "hint": "Phiên âm: /ˈəʊn.li/ - Nghĩa: Chỉ, duy nhất"
+    },
+    {
+      "id": "bef54c87-9995-48a7-8422-ceeebe51a38e",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "term": "physical (adj)",
+      "ipa": "/ˈfɪz.ɪ.kəl/",
+      "definition": "Thuộc về thể chất",
+      "question": "physical (adj)",
+      "answers": [
+        {
+          "id": "e273b015-61b3-46f7-9d7f-dde935289a83",
+          "text": "Cháu gái (con của con)"
+        },
+        {
+          "id": "f2d43a76-fc93-4184-97ff-5fd6497e2327",
+          "text": "Thuộc về thể chất"
+        },
+        {
+          "id": "1c8c0dc0-2d25-41bf-94f4-b23a510064d3",
+          "text": "Vợ"
+        },
+        {
+          "id": "9e5ebe18-5386-4729-8941-3b0ed826ae34",
+          "text": "Dễ dàng hơn"
+        }
+      ],
+      "correctAnswerId": "f2d43a76-fc93-4184-97ff-5fd6497e2327",
+      "enAnswers": [
+        {
+          "id": "b83a0d76-acc6-42fa-b6d2-04d9e5453c34",
+          "text": "physical (adj)"
+        },
+        {
+          "id": "3fe613ab-9f5c-463b-9b0f-413c99b72238",
+          "text": "sister (n)"
+        },
+        {
+          "id": "950b519d-d951-43f7-9ba7-7eea1cbac56b",
+          "text": "grandson (n)"
+        },
+        {
+          "id": "2e908a57-307c-4525-82d5-1e850834c2f2",
+          "text": "brother (n)"
+        }
+      ],
+      "correctEnAnswerId": "b83a0d76-acc6-42fa-b6d2-04d9e5453c34",
+      "hint": "Phiên âm: /ˈfɪz.ɪ.kəl/ - Nghĩa: Thuộc về thể chất"
+    },
+    {
+      "id": "737c19b9-9a7a-44bc-985a-d3fb7bc435ca",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "term": "plan (n, v)",
+      "ipa": "/plæn/",
+      "definition": "Kế hoạch; lên kế hoạch",
+      "question": "plan (n, v)",
+      "answers": [
+        {
+          "id": "0defa089-efc0-4922-91f5-16e0d144386c",
+          "text": "Tập thể dục; bài tập"
+        },
+        {
+          "id": "2918c59b-458c-419e-b6ed-b9915ba16206",
+          "text": "Tin, tin tưởng"
+        },
+        {
+          "id": "5686f1ce-ad2d-47c5-8a72-5fdb6f1849bf",
+          "text": "Tốt, hay"
+        },
+        {
+          "id": "c4a9cbec-8526-48e0-bfaa-822631fa3487",
+          "text": "Kế hoạch; lên kế hoạch"
+        }
+      ],
+      "correctAnswerId": "c4a9cbec-8526-48e0-bfaa-822631fa3487",
+      "enAnswers": [
+        {
+          "id": "b8b8f82b-3502-43a1-93c9-20e1348a0447",
+          "text": "wife (n)"
+        },
+        {
+          "id": "aa63003c-eaea-4eb3-906b-ec66bcb1f3ed",
+          "text": "plan (n, v)"
+        },
+        {
+          "id": "faaed27b-c25e-4650-8371-20e0d39d9bcf",
+          "text": "time (n)"
+        },
+        {
+          "id": "cb4a82c1-7bea-4e0f-aed1-b25dbb02fee1",
+          "text": "exercising (n, v-ing)"
+        }
+      ],
+      "correctEnAnswerId": "aa63003c-eaea-4eb3-906b-ec66bcb1f3ed",
+      "hint": "Phiên âm: /plæn/ - Nghĩa: Kế hoạch; lên kế hoạch"
+    },
+    {
+      "id": "ee172b7e-2d6b-40dc-bb20-67cee4296c9e",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "term": "save (v)",
+      "ipa": "/seɪv/",
+      "definition": "Tiết kiệm, lưu lại, cứu",
+      "question": "save (v)",
+      "answers": [
+        {
+          "id": "e962a3d8-d777-43bd-ab3d-048c101d6afc",
+          "text": "Tiết kiệm, lưu lại, cứu"
+        },
+        {
+          "id": "7ca55e7e-45f6-423c-b492-ab3c04e45825",
+          "text": "Cháu trai (con của anh/chị/em)"
+        },
+        {
+          "id": "a6b1729f-aec6-49ee-9786-62173a5e9b39",
+          "text": "Các thói quen"
+        },
+        {
+          "id": "ed637c83-4ed2-4981-b934-69b59ba5c610",
+          "text": "Cháu gái (con của con)"
+        }
+      ],
+      "correctAnswerId": "e962a3d8-d777-43bd-ab3d-048c101d6afc",
+      "enAnswers": [
+        {
+          "id": "c2e676c5-29aa-4697-b5a2-8c1b4cdf4030",
+          "text": "save (v)"
+        },
+        {
+          "id": "59e7f52d-2a72-4ebe-8dfd-1482bac185d6",
+          "text": "make (v)"
+        },
+        {
+          "id": "84c5ff87-5711-4ef3-8e51-725c940964f9",
+          "text": "husband (n)"
+        },
+        {
+          "id": "800deb4a-cee5-47b3-8251-53e9f6c043f7",
+          "text": "life (n)"
+        }
+      ],
+      "correctEnAnswerId": "c2e676c5-29aa-4697-b5a2-8c1b4cdf4030",
+      "hint": "Phiên âm: /seɪv/ - Nghĩa: Tiết kiệm, lưu lại, cứu"
+    },
+    {
+      "id": "fa0cab6e-3d08-4448-b494-d0e965de0c12",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "term": "statements (n, số nhiều)",
+      "ipa": "/ˈsteɪt.mənts/",
+      "definition": "Các phát biểu, câu nhận định",
+      "question": "statements (n, số nhiều)",
+      "answers": [
+        {
+          "id": "de7f9aa8-213d-4d52-94bd-792e75399ade",
+          "text": "Chơi; trò chơi"
+        },
+        {
+          "id": "92470b50-c3b1-4b12-ad63-c8da24a581ad",
+          "text": "Các phát biểu, câu nhận định"
+        },
+        {
+          "id": "ed7fdd61-07a4-426a-bfeb-b8f685b31a44",
+          "text": "Mẹ"
+        },
+        {
+          "id": "065acc8a-91d7-4e55-9002-71b98bbf5d40",
+          "text": "Tập thể dục; bài tập"
+        }
+      ],
+      "correctAnswerId": "92470b50-c3b1-4b12-ad63-c8da24a581ad",
+      "enAnswers": [
+        {
+          "id": "1d5ddb55-7ea4-49a2-b082-0f590f8c38b0",
+          "text": "statements (n, số nhiều)"
+        },
+        {
+          "id": "d85e0566-0672-4546-9098-2ef7bb7aeee1",
+          "text": "cousin (n)"
+        },
+        {
+          "id": "95313e0e-a16e-472f-903d-cc90428a4b9c",
+          "text": "wife (n)"
+        },
+        {
+          "id": "a4239791-8011-4ea5-b1be-89679dbf76ee",
+          "text": "only (adv, adj)"
+        }
+      ],
+      "correctEnAnswerId": "1d5ddb55-7ea4-49a2-b082-0f590f8c38b0",
+      "hint": "Phiên âm: /ˈsteɪt.mənts/ - Nghĩa: Các phát biểu, câu nhận định"
+    },
+    {
+      "id": "5960cb37-6a4e-475a-8a92-c27a2c803592",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "term": "time (n)",
+      "ipa": "/taɪm/",
+      "definition": "Thời gian",
+      "question": "time (n)",
+      "answers": [
+        {
+          "id": "630df142-7d3d-41d7-ae37-d061fd7f0729",
+          "text": "Anh/em rể"
+        },
+        {
+          "id": "9ae8135c-6d61-4163-b7bb-af7add2e4ea5",
+          "text": "Những đứa trẻ"
+        },
+        {
+          "id": "483e0379-ee20-4093-80cd-9238b9a2e50c",
+          "text": "Thuộc về tinh thần, tâm trí"
+        },
+        {
+          "id": "af619c9c-83b3-4d0e-baa4-a77e86675afe",
+          "text": "Thời gian"
+        }
+      ],
+      "correctAnswerId": "af619c9c-83b3-4d0e-baa4-a77e86675afe",
+      "enAnswers": [
+        {
+          "id": "d48aa2c8-6c60-4cdb-981a-87c245a1a6e8",
+          "text": "easier (adj)"
+        },
+        {
+          "id": "1589b799-a55a-43f9-ab19-0aa02db1f12c",
+          "text": "plan (n, v)"
+        },
+        {
+          "id": "75d4bdc1-085e-4207-b16a-49f23a097643",
+          "text": "sister-in-law (n)"
+        },
+        {
+          "id": "d0652f87-9ea2-46ec-9f70-f442c5f25a29",
+          "text": "time (n)"
+        }
+      ],
+      "correctEnAnswerId": "d0652f87-9ea2-46ec-9f70-f442c5f25a29",
+      "hint": "Phiên âm: /taɪm/ - Nghĩa: Thời gian"
+    },
+    {
+      "id": "5325fa0b-121f-46df-8f2d-632f440429fa",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "term": "agree with these statements (phrase)",
+      "ipa": "/əˈɡriː wɪð ðiːz ˈsteɪt.mənts/",
+      "definition": "Đồng ý với những nhận định này",
+      "question": "agree with these statements (phrase)",
+      "answers": [
+        {
+          "id": "3bac5da8-6601-4dcf-bd63-7b6e4ce051da",
+          "text": "Nhờ có, nhờ vào"
+        },
+        {
+          "id": "39136782-901f-4685-9773-614554e950bf",
+          "text": "Bảo trọng, giữ gìn sức khỏe"
+        },
+        {
+          "id": "e1444adc-4772-4283-9a67-e4a55ae18e33",
+          "text": "Làm cho cuộc sống dễ dàng hơn"
+        },
+        {
+          "id": "f428f13b-6a37-402c-9cd1-e3501cc3e15b",
+          "text": "Đồng ý với những nhận định này"
+        }
+      ],
+      "correctAnswerId": "f428f13b-6a37-402c-9cd1-e3501cc3e15b",
+      "enAnswers": [
+        {
+          "id": "610dbc3a-63b0-42b4-9ec0-d0d004e4fd48",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "e29be90a-e672-41d0-afe6-08f6a48c1082",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "b2237afd-f78e-4d63-aae3-560cdbb459ab",
+          "text": "Have a good time (phrase)"
+        },
+        {
+          "id": "bb195f9b-83de-467c-b3e8-a8551e6aa007",
+          "text": "physical health (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "610dbc3a-63b0-42b4-9ec0-d0d004e4fd48",
+      "hint": "Phiên âm: /əˈɡriː wɪð ðiːz ˈsteɪt.mənts/ - Nghĩa: Đồng ý với những nhận định này"
+    },
+    {
+      "id": "058278c7-b1b5-4f68-bd70-cec140322d42",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "term": "such as (phrase)",
+      "ipa": "/sʌtʃ æz/",
+      "definition": "Chẳng hạn như, ví dụ như",
+      "question": "such as (phrase)",
+      "answers": [
+        {
+          "id": "9d330b21-ef94-4004-8d3c-98e443299c69",
+          "text": "Làm theo kế hoạch"
+        },
+        {
+          "id": "c30f0601-7721-4bc2-83c7-2df56482faca",
+          "text": "Chẳng hạn như, ví dụ như"
+        },
+        {
+          "id": "5970a242-4332-48d9-8b92-87768fcf502b",
+          "text": "Ăn sáng"
+        },
+        {
+          "id": "7fbb2636-1f89-4d5b-87aa-6ae72588733e",
+          "text": "Tiết kiệm thời gian"
+        }
+      ],
+      "correctAnswerId": "c30f0601-7721-4bc2-83c7-2df56482faca",
+      "enAnswers": [
+        {
+          "id": "1328529d-80f6-44f6-9eaf-c95719a5e551",
+          "text": "thanks to (phrase)"
+        },
+        {
+          "id": "019eb504-05cf-4188-b6c9-2c02ea981091",
+          "text": "Smile! (phrase)"
+        },
+        {
+          "id": "ee5a9160-3534-4b21-bdd1-113232206975",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "97c4e1fc-6f66-41aa-8491-7fd2f8aa152e",
+          "text": "Have a good time (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "ee5a9160-3534-4b21-bdd1-113232206975",
+      "hint": "Phiên âm: /sʌtʃ æz/ - Nghĩa: Chẳng hạn như, ví dụ như"
+    },
+    {
+      "id": "a450266e-b69f-494e-bedf-ad152d4c8a60",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "term": "wake up early / waking up early (phrase)",
+      "ipa": "/weɪk ʌp ˈɜː.li/",
+      "definition": "Thức dậy sớm",
+      "question": "wake up early / waking up early (phrase)",
+      "answers": [
+        {
+          "id": "bab97508-6223-40dd-8c2e-c4d4368fceb2",
+          "text": "Chúc một ngày tốt lành"
+        },
+        {
+          "id": "865fdbf8-ba6e-445c-8d2e-cd8dc9f6f048",
+          "text": "Chúc vui vẻ"
+        },
+        {
+          "id": "07813407-36bb-4980-9138-43db93d00011",
+          "text": "Cười lên!"
+        },
+        {
+          "id": "8c6d0396-f549-4195-a984-eec09bf02545",
+          "text": "Thức dậy sớm"
+        }
+      ],
+      "correctAnswerId": "8c6d0396-f549-4195-a984-eec09bf02545",
+      "enAnswers": [
+        {
+          "id": "0ae78fd9-29fd-45b4-afb7-5c0e66b8de76",
+          "text": "save a lot of time (phrase)"
+        },
+        {
+          "id": "d49e2420-1045-4acb-a71d-e95a76abc1da",
+          "text": "wake up early / waking up early (phrase)"
+        },
+        {
+          "id": "206bb7f1-d8ac-42a6-be69-c714cd2fdfcd",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "b8a1031a-fd77-4036-9b18-11a4543c4273",
+          "text": "physical health (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "d49e2420-1045-4acb-a71d-e95a76abc1da",
+      "hint": "Phiên âm: /weɪk ʌp ˈɜː.li/ - Nghĩa: Thức dậy sớm"
+    },
+    {
+      "id": "c06ef15a-105b-4beb-bbc2-ef27031a3187",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "term": "have breakfast / having breakfast (phrase)",
+      "ipa": "/hæv ˈbrek.fəst/",
+      "definition": "Ăn sáng",
+      "question": "have breakfast / having breakfast (phrase)",
+      "answers": [
+        {
+          "id": "26cac129-133b-45e1-81d3-ff0a0c2399e7",
+          "text": "Ăn sáng"
+        },
+        {
+          "id": "1498646e-8c3f-4aa2-b24a-2afbc1be157f",
+          "text": "Thức dậy sớm"
+        },
+        {
+          "id": "fc3056c3-af36-45dc-8081-19cce0e7341f",
+          "text": "Sức khỏe tinh thần"
+        },
+        {
+          "id": "336bcbfc-8901-43ae-bc8f-d01b6d9458c8",
+          "text": "Chúc vui vẻ"
+        }
+      ],
+      "correctAnswerId": "26cac129-133b-45e1-81d3-ff0a0c2399e7",
+      "enAnswers": [
+        {
+          "id": "f859b799-da55-4934-ae90-a41dca5280ec",
+          "text": "Take care (phrase)"
+        },
+        {
+          "id": "5d16b41d-ebbf-4a69-8e26-6c413397e080",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "99c9418c-e435-4572-beb2-2301fc8d1842",
+          "text": "Don't forget your keys (phrase)"
+        },
+        {
+          "id": "b95fadbd-5878-44be-9765-c82a61a876fa",
+          "text": "have breakfast / having breakfast (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "b95fadbd-5878-44be-9765-c82a61a876fa",
+      "hint": "Phiên âm: /hæv ˈbrek.fəst/ - Nghĩa: Ăn sáng"
+    },
+    {
+      "id": "97883fc1-c432-48f9-9dc6-a88df1a4dc9b",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "term": "make life easier (phrase)",
+      "ipa": "/meɪk laɪf ˈiː.zi.ər/",
+      "definition": "Làm cho cuộc sống dễ dàng hơn",
+      "question": "make life easier (phrase)",
+      "answers": [
+        {
+          "id": "19d1eba4-2025-418a-82c9-db9cf9839360",
+          "text": "Cười lên!"
+        },
+        {
+          "id": "3483bf09-f2ea-4ee6-8b08-d741657d0cf3",
+          "text": "Làm cho cuộc sống dễ dàng hơn"
+        },
+        {
+          "id": "01414f9a-bfbe-4978-8b9c-978721e3be26",
+          "text": "Bảo trọng, giữ gìn sức khỏe"
+        },
+        {
+          "id": "69d330c7-d7b6-4922-a5f4-a0dc7795d8ae",
+          "text": "Đừng quên chìa khóa của bạn"
+        }
+      ],
+      "correctAnswerId": "3483bf09-f2ea-4ee6-8b08-d741657d0cf3",
+      "enAnswers": [
+        {
+          "id": "9c608ff1-2e89-49fe-b094-11666b963529",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "55c9e69f-4cb4-47e3-a4b5-cec1117df476",
+          "text": "mental health (phrase)"
+        },
+        {
+          "id": "742d2972-bac1-48f5-87df-281468760456",
+          "text": "Have a good day (phrase)"
+        },
+        {
+          "id": "e57afcab-0008-44a3-a40a-affb54d880dd",
+          "text": "make life easier (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "e57afcab-0008-44a3-a40a-affb54d880dd",
+      "hint": "Phiên âm: /meɪk laɪf ˈiː.zi.ər/ - Nghĩa: Làm cho cuộc sống dễ dàng hơn"
+    },
+    {
+      "id": "6d14c9b3-892c-4493-9dfb-31e22e599a88",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "term": "it is good for (phrase)",
+      "ipa": "/ɪt ɪz ɡʊd fɔːr/",
+      "definition": "Nó tốt cho...",
+      "question": "it is good for (phrase)",
+      "answers": [
+        {
+          "id": "c0aa97f2-e631-4d0b-a2d6-d568074bb5b9",
+          "text": "Quản lý thời gian của tôi tốt hơn"
+        },
+        {
+          "id": "4b4875bc-7192-4916-bf63-7fe3d764acfb",
+          "text": "Nó tốt cho..."
+        },
+        {
+          "id": "3894121e-57c5-410d-9e09-6410adc93e71",
+          "text": "Tiết kiệm rất nhiều thời gian"
+        },
+        {
+          "id": "1927d522-d560-402e-bcf8-ae53d45faebf",
+          "text": "Ăn sáng"
+        }
+      ],
+      "correctAnswerId": "4b4875bc-7192-4916-bf63-7fe3d764acfb",
+      "enAnswers": [
+        {
+          "id": "78e05e9b-b33c-4ba9-b6a0-9a30d75eaa94",
+          "text": "it is good for (phrase)"
+        },
+        {
+          "id": "23579829-2dcc-4ff6-b395-55730ba9bca6",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "13cb8803-0535-4bd9-9802-cc571e609bf0",
+          "text": "physical health (phrase)"
+        },
+        {
+          "id": "8bcba6a5-86b5-4a5c-91dd-506f08a63c51",
+          "text": "Call us (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "78e05e9b-b33c-4ba9-b6a0-9a30d75eaa94",
+      "hint": "Phiên âm: /ɪt ɪz ɡʊd fɔːr/ - Nghĩa: Nó tốt cho..."
+    },
+    {
+      "id": "2b48b4b2-4357-432b-9033-8af2b7a7bb48",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "term": "physical health (phrase)",
+      "ipa": "/ˈfɪz.ɪ.kəl helθ/",
+      "definition": "Sức khỏe thể chất",
+      "question": "physical health (phrase)",
+      "answers": [
+        {
+          "id": "29d1e88a-7c79-41e0-af9e-c5ae19abfe6d",
+          "text": "Bảo trọng, giữ gìn sức khỏe"
+        },
+        {
+          "id": "a2cb9bc5-91f3-479d-a49c-1fef9832cc6d",
+          "text": "Đừng lo lắng"
+        },
+        {
+          "id": "061d376e-6d63-4cd6-991c-aabb8a61c903",
+          "text": "Sức khỏe thể chất và tinh thần"
+        },
+        {
+          "id": "9d3a6890-3c43-45f4-95f7-644e3459e107",
+          "text": "Sức khỏe thể chất"
+        }
+      ],
+      "correctAnswerId": "9d3a6890-3c43-45f4-95f7-644e3459e107",
+      "enAnswers": [
+        {
+          "id": "c454e8c1-5a07-423e-81ec-1b78dccff92e",
+          "text": "save time (phrase)"
+        },
+        {
+          "id": "c0ba1c0e-9667-4a64-a5c4-a95d2718952f",
+          "text": "Drive carefully (phrase)"
+        },
+        {
+          "id": "9123558b-c9af-43fa-aebc-094bd78b2d10",
+          "text": "physical health (phrase)"
+        },
+        {
+          "id": "7c337e21-a0a1-4e9a-9cf9-a16c4529bad6",
+          "text": "Smile! (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "9123558b-c9af-43fa-aebc-094bd78b2d10",
+      "hint": "Phiên âm: /ˈfɪz.ɪ.kəl helθ/ - Nghĩa: Sức khỏe thể chất"
+    },
+    {
+      "id": "33ca4c33-959b-45fc-8980-5d09121ac3c7",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "term": "mental health (phrase)",
+      "ipa": "/ˈmen.təl helθ/",
+      "definition": "Sức khỏe tinh thần",
+      "question": "mental health (phrase)",
+      "answers": [
+        {
+          "id": "00efe221-c8e9-4505-a9cf-949a1e0101c2",
+          "text": "Chúc vui vẻ"
+        },
+        {
+          "id": "b6284817-c891-4edc-a8d4-9573bf7819ba",
+          "text": "Sức khỏe tinh thần"
+        },
+        {
+          "id": "03c93586-e050-49bd-b661-f8974633fd85",
+          "text": "Nó tốt cho..."
+        },
+        {
+          "id": "461e116b-ea0b-4324-aa15-2496e3ef16bf",
+          "text": "Quản lý thời gian của tôi tốt hơn"
+        }
+      ],
+      "correctAnswerId": "b6284817-c891-4edc-a8d4-9573bf7819ba",
+      "enAnswers": [
+        {
+          "id": "688e04d8-e572-4ba2-80b7-f265112a651e",
+          "text": "mental health (phrase)"
+        },
+        {
+          "id": "a5d069d3-0173-4ffc-8cd2-9dbb475c750a",
+          "text": "thanks to (phrase)"
+        },
+        {
+          "id": "6c10afdc-53f2-4fb5-988b-5a163af97e36",
+          "text": "Take care (phrase)"
+        },
+        {
+          "id": "bb4b6af6-3875-412f-9744-2aaae36bd65a",
+          "text": "Don't forget your keys (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "688e04d8-e572-4ba2-80b7-f265112a651e",
+      "hint": "Phiên âm: /ˈmen.təl helθ/ - Nghĩa: Sức khỏe tinh thần"
+    },
+    {
+      "id": "316fd0c7-6bf5-4d19-a8fb-7890dc6f4dbf",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "term": "physical and mental health (phrase)",
+      "ipa": "/ˈfɪz.ɪ.kəl ænd ˈmen.təl helθ/",
+      "definition": "Sức khỏe thể chất và tinh thần",
+      "question": "physical and mental health (phrase)",
+      "answers": [
+        {
+          "id": "0288e724-7270-4045-b429-09edbd61d2bf",
+          "text": "Nhờ có, nhờ vào"
+        },
+        {
+          "id": "b6b1318b-f3cc-437e-8e50-2d855c7d447e",
+          "text": "Đừng quên chìa khóa của bạn"
+        },
+        {
+          "id": "9ec6325a-f8d6-43fc-bde0-e520f5a0bf34",
+          "text": "Ăn sáng"
+        },
+        {
+          "id": "94bd3c29-d3c9-4998-9d9b-ba591e9ce5be",
+          "text": "Sức khỏe thể chất và tinh thần"
+        }
+      ],
+      "correctAnswerId": "94bd3c29-d3c9-4998-9d9b-ba591e9ce5be",
+      "enAnswers": [
+        {
+          "id": "1a26db96-e34c-4da1-91ef-8199ab71bfd9",
+          "text": "manage my time better (phrase)"
+        },
+        {
+          "id": "dad78493-0ced-4a30-b832-9370cdf06e4d",
+          "text": "thanks to (phrase)"
+        },
+        {
+          "id": "aae7019f-373c-4ac2-bfdc-f41861a57955",
+          "text": "mental health (phrase)"
+        },
+        {
+          "id": "36754803-09d9-428c-8e40-62ccdf853667",
+          "text": "physical and mental health (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "36754803-09d9-428c-8e40-62ccdf853667",
+      "hint": "Phiên âm: /ˈfɪz.ɪ.kəl ænd ˈmen.təl helθ/ - Nghĩa: Sức khỏe thể chất và tinh thần"
+    },
+    {
+      "id": "96424cb0-9105-491d-aa83-a2d63844137a",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "term": "follow the plan / following the plan (phrase)",
+      "ipa": "/ˈfɒl.əʊ ðə plæn/",
+      "definition": "Làm theo kế hoạch",
+      "question": "follow the plan / following the plan (phrase)",
+      "answers": [
+        {
+          "id": "5966f9be-0ece-4bb8-9573-2e9363f284e6",
+          "text": "Làm theo kế hoạch"
+        },
+        {
+          "id": "f924035f-52b6-46b0-ac54-02eee8fcf77a",
+          "text": "Chúc một ngày tốt lành"
+        },
+        {
+          "id": "04612413-65e3-47e0-af67-4cb5407cf029",
+          "text": "Đừng quên chìa khóa của bạn"
+        },
+        {
+          "id": "cb011b95-0487-4ab0-9b84-e6baaabab88c",
+          "text": "Tiết kiệm thời gian"
+        }
+      ],
+      "correctAnswerId": "5966f9be-0ece-4bb8-9573-2e9363f284e6",
+      "enAnswers": [
+        {
+          "id": "e5d22e15-b820-4794-9452-db8768fb9f9b",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "e5d22994-98fb-4ffd-a63a-47f396778bd6",
+          "text": "Smile! (phrase)"
+        },
+        {
+          "id": "e600fd7b-4a6e-4ccc-99b6-0932d933a722",
+          "text": "Take care (phrase)"
+        },
+        {
+          "id": "c76bf07a-bafe-4ac7-a98f-8b1c1f8f340c",
+          "text": "follow the plan / following the plan (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "c76bf07a-bafe-4ac7-a98f-8b1c1f8f340c",
+      "hint": "Phiên âm: /ˈfɒl.əʊ ðə plæn/ - Nghĩa: Làm theo kế hoạch"
+    },
+    {
+      "id": "cf588cbf-f555-444b-bc1d-05f66dbc6d5b",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "term": "save time (phrase)",
+      "ipa": "/seɪv taɪm/",
+      "definition": "Tiết kiệm thời gian",
+      "question": "save time (phrase)",
+      "answers": [
+        {
+          "id": "0e557200-9637-49c0-992e-d4c3b820282b",
+          "text": "Sức khỏe tinh thần"
+        },
+        {
+          "id": "a5eaa89f-bc0d-4eeb-a0ae-4e69c6e69890",
+          "text": "Ăn sáng"
+        },
+        {
+          "id": "3fb737b7-c2f4-49c9-aa2a-a850f75d0657",
+          "text": "Tiết kiệm thời gian"
+        },
+        {
+          "id": "7eb3d927-338c-4311-8a68-4dbac1a7af0b",
+          "text": "Cười lên!"
+        }
+      ],
+      "correctAnswerId": "3fb737b7-c2f4-49c9-aa2a-a850f75d0657",
+      "enAnswers": [
+        {
+          "id": "b06809d6-7c2a-486d-897a-3463b6fb35dc",
+          "text": "such as (phrase)"
+        },
+        {
+          "id": "d41b3614-965c-4e0b-a069-b4dd7c96983e",
+          "text": "Drive carefully (phrase)"
+        },
+        {
+          "id": "934e0a4d-3ece-4489-a2f7-61fa9e8ec8a4",
+          "text": "Have a good time (phrase)"
+        },
+        {
+          "id": "ba057921-17f0-4196-aeaa-4380911c6476",
+          "text": "save time (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "ba057921-17f0-4196-aeaa-4380911c6476",
+      "hint": "Phiên âm: /seɪv taɪm/ - Nghĩa: Tiết kiệm thời gian"
+    },
+    {
+      "id": "2f5f5964-3c0c-42ad-beef-ac850a69febf",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "term": "save a lot of time (phrase)",
+      "ipa": "/seɪv ə lɒt əv taɪm/",
+      "definition": "Tiết kiệm rất nhiều thời gian",
+      "question": "save a lot of time (phrase)",
+      "answers": [
+        {
+          "id": "99b8499f-9ba0-4e9b-a398-e06063ff9cf0",
+          "text": "Sức khỏe thể chất"
+        },
+        {
+          "id": "1bebfc4e-91ae-4ce6-a795-09475766e39e",
+          "text": "Tiết kiệm rất nhiều thời gian"
+        },
+        {
+          "id": "1530d555-ba24-496a-b133-d76dd77c3bd6",
+          "text": "Chẳng hạn như, ví dụ như"
+        },
+        {
+          "id": "3f545ba2-d2f8-49c2-995f-fd4ed867c2f7",
+          "text": "Làm theo kế hoạch"
+        }
+      ],
+      "correctAnswerId": "1bebfc4e-91ae-4ce6-a795-09475766e39e",
+      "enAnswers": [
+        {
+          "id": "c16bebac-13c4-45e8-a5d1-44dff5958b26",
+          "text": "save a lot of time (phrase)"
+        },
+        {
+          "id": "be9787f4-10f4-4020-9a77-addc2e792564",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "faaa7b9d-ceff-4c82-ab45-c213e5378cf7",
+          "text": "wake up early / waking up early (phrase)"
+        },
+        {
+          "id": "645bd4da-09ae-41c6-b9aa-7396708c04f1",
+          "text": "Have a good day (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "c16bebac-13c4-45e8-a5d1-44dff5958b26",
+      "hint": "Phiên âm: /seɪv ə lɒt əv taɪm/ - Nghĩa: Tiết kiệm rất nhiều thời gian"
+    },
+    {
+      "id": "b28ff0af-0b3f-45bc-8314-465320b32488",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "term": "thanks to (phrase)",
+      "ipa": "/θæŋks tuː/",
+      "definition": "Nhờ có, nhờ vào",
+      "question": "thanks to (phrase)",
+      "answers": [
+        {
+          "id": "0e17c720-cfd4-42de-9b31-6ff4ea8c757e",
+          "text": "Tiết kiệm thời gian"
+        },
+        {
+          "id": "bc1613bf-0a63-4c93-abf2-7dfa4a8480e6",
+          "text": "Nhờ có, nhờ vào"
+        },
+        {
+          "id": "95d60f04-1309-4f6c-9002-c9230217162d",
+          "text": "Sức khỏe tinh thần"
+        },
+        {
+          "id": "2e9f78b6-4343-4a16-bc98-980bbbd782bc",
+          "text": "Tiết kiệm rất nhiều thời gian"
+        }
+      ],
+      "correctAnswerId": "bc1613bf-0a63-4c93-abf2-7dfa4a8480e6",
+      "enAnswers": [
+        {
+          "id": "6f101015-b690-41ee-9584-dd7e51ca112b",
+          "text": "thanks to (phrase)"
+        },
+        {
+          "id": "fb954fd2-ac9e-4d17-9b00-70f1e0678a1b",
+          "text": "it is good for (phrase)"
+        },
+        {
+          "id": "d9925fe2-18e3-4a4c-894d-ea3c886e7675",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "79b757c1-6de9-424b-8408-9f000674e69e",
+          "text": "Don't worry (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "6f101015-b690-41ee-9584-dd7e51ca112b",
+      "hint": "Phiên âm: /θæŋks tuː/ - Nghĩa: Nhờ có, nhờ vào"
+    },
+    {
+      "id": "113bcf09-38bd-42a3-8e9d-ddf1866a7e9f",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "term": "manage my time better (phrase)",
+      "ipa": "/ˈmæn.ɪdʒ maɪ taɪm ˈbet.ər/",
+      "definition": "Quản lý thời gian của tôi tốt hơn",
+      "question": "manage my time better (phrase)",
+      "answers": [
+        {
+          "id": "b08c9040-fb23-4ea4-b858-d74d5c449804",
+          "text": "Chúc một ngày tốt lành"
+        },
+        {
+          "id": "a89e7e91-1d4e-4e80-afde-b8ca075b3544",
+          "text": "Nhờ có, nhờ vào"
+        },
+        {
+          "id": "9603de74-bf22-4a63-895e-7dc99feadc50",
+          "text": "Đồng ý với những nhận định này"
+        },
+        {
+          "id": "6ea37b5a-19b2-4ecd-96af-9ff1a1370409",
+          "text": "Quản lý thời gian của tôi tốt hơn"
+        }
+      ],
+      "correctAnswerId": "6ea37b5a-19b2-4ecd-96af-9ff1a1370409",
+      "enAnswers": [
+        {
+          "id": "f8c38628-ab93-4b87-81b8-fa01cbc83805",
+          "text": "follow the plan / following the plan (phrase)"
+        },
+        {
+          "id": "c204c5e6-5430-46e2-bcef-5805bfad07ce",
+          "text": "thanks to (phrase)"
+        },
+        {
+          "id": "25984ed4-1923-4807-a005-eb4674f0a6cf",
+          "text": "agree with these statements (phrase)"
+        },
+        {
+          "id": "ae0ea997-631d-4ced-9d60-6ad251d06a46",
+          "text": "manage my time better (phrase)"
+        }
+      ],
+      "correctEnAnswerId": "ae0ea997-631d-4ced-9d60-6ad251d06a46",
+      "hint": "Phiên âm: /ˈmæn.ɪdʒ maɪ taɪm ˈbet.ər/ - Nghĩa: Quản lý thời gian của tôi tốt hơn"
     }
   ]
 }
