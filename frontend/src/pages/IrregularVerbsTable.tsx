@@ -8,12 +8,10 @@ import {
   Menu,
   Lightbulb,
   Command,
-  Keyboard,
-  ArrowLeftRight
+  Keyboard
 } from 'lucide-react';
 import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
 import IrregularVerbsDrill from '../components/IrregularVerbsDrill';
-import IrregularVerbsSort from '../components/IrregularVerbsSort';
 import type { IrregularVerbItem } from '../utils/irregularVerbDrill';
 
 type VerbItem = IrregularVerbItem;
@@ -21,11 +19,9 @@ type VerbItem = IrregularVerbItem;
 export default function IrregularVerbsTable() {
   const location = useLocation();
   const navigate = useNavigate();
-  const activeMode: 'table' | 'practice' | 'sort' = location.pathname.endsWith('/sort')
-    ? 'sort'
-    : location.pathname.endsWith('/practice')
-      ? 'practice'
-      : 'table';
+  const activeMode: 'table' | 'practice' = location.pathname.endsWith('/practice')
+    ? 'practice'
+    : 'table';
   const [verbs, setVerbs] = useState<VerbItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
@@ -209,8 +205,8 @@ export default function IrregularVerbsTable() {
 
   return (
     <div style={{ width: '100%', maxWidth: '1200px', margin: '0 auto', paddingBottom: '3rem' }}>
-      {/* Thanh chuyển chế độ: Tra cứu bảng, Nhập 2 dạng & Kéo thả V1-V2-V3 */}
-      <div className="verbs-mode-tabs three-tabs" role="tablist" aria-label="Chế độ học động từ bất quy tắc">
+      {/* Thanh chuyển chế độ: Tra cứu bảng & Nhập 2 dạng */}
+      <div className="verbs-mode-tabs" role="tablist" aria-label="Chế độ học động từ bất quy tắc">
         <button
           type="button"
           role="tab"
@@ -238,20 +234,6 @@ export default function IrregularVerbsTable() {
           <Keyboard size={15} />
           <span>Nhập 2 dạng</span>
         </button>
-
-        <button
-          type="button"
-          role="tab"
-          aria-selected={activeMode === 'sort'}
-          className={`verbs-mode-tab-btn ${activeMode === 'sort' ? 'active' : ''}`}
-          onClick={() => {
-            stopAudio();
-            if (activeMode !== 'sort') navigate('/irregular-verbs/sort');
-          }}
-        >
-          <ArrowLeftRight size={15} />
-          <span>Kéo thả thì</span>
-        </button>
       </div>
 
       {activeMode === 'practice' ? (
@@ -261,18 +243,6 @@ export default function IrregularVerbsTable() {
           </div>
         ) : (
           <IrregularVerbsDrill
-            verbs={verbs}
-            speechRate={speechRate}
-            onChangeSpeechRate={handleSpeechRateChange}
-          />
-        )
-      ) : activeMode === 'sort' ? (
-        loading ? (
-          <div className="card" style={{ textAlign: 'center', padding: '3rem' }}>
-            Đang tải dữ liệu 100 động từ bất quy tắc...
-          </div>
-        ) : (
-          <IrregularVerbsSort
             verbs={verbs}
             speechRate={speechRate}
             onChangeSpeechRate={handleSpeechRateChange}

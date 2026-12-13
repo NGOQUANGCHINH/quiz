@@ -96,7 +96,6 @@ function App() {
     if (pathname === '/english') return 'Tài liệu Tiếng Anh';
     if (pathname.startsWith('/tenses')) return '12 Thì Tiếng Anh';
     if (pathname === '/irregular-verbs/practice') return 'Nhập 2 dạng BQT';
-    if (pathname === '/irregular-verbs/sort') return 'Kéo thả V1–V2–V3';
     if (pathname.startsWith('/irregular-verbs')) return 'Động từ BQT';
     if (pathname.startsWith('/prepositions')) return 'Giới từ';
     if (pathname === '/ed-rules') return 'Quy tắc đuôi -ed';
@@ -187,7 +186,6 @@ function App() {
             <Route path="/review/:progressId" element={<QuizReview />} />
             <Route path="/irregular-verbs" element={<IrregularVerbsTable />} />
             <Route path="/irregular-verbs/practice" element={<IrregularVerbsTable />} />
-            <Route path="/irregular-verbs/sort" element={<IrregularVerbsTable />} />
             <Route path="/ed-rules" element={<PronunciationEdPage />} />
             <Route path="/tenses" element={<EnglishTensesPage />} />
             <Route path="/tenses/:tenseId" element={<EnglishTensesPage />} />

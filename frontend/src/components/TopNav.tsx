@@ -25,7 +25,6 @@ import {
   Users,
   FileCheck2,
   Keyboard,
-  ArrowLeftRight,
 } from "lucide-react";
 
 interface TopNavProps {
@@ -146,15 +145,6 @@ export const TopNav: React.FC<TopNavProps> = ({
         </span>
       ),
       isActive: pathname === "/irregular-verbs/practice",
-    },
-    {
-      id: "mega-verbs-sort",
-      to: "/irregular-verbs/sort",
-      label: "Kéo thả V1 – V2 – V3",
-      desc: "Sắp xếp 3 dạng động từ vào đúng cột thì",
-      icon: ArrowLeftRight,
-      iconTone: "green",
-      isActive: pathname === "/irregular-verbs/sort",
     },
     {
       id: "mega-verbs-table",

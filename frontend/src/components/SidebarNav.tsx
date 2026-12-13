@@ -21,8 +21,7 @@ import {
   Type,
   HelpCircle,
   ListChecks,
-  Keyboard,
-  ArrowLeftRight
+  Keyboard
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -83,13 +82,6 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
           label: 'Nhập 2 dạng còn lại (BQT)',
           icon: Keyboard,
           isActive: pathname === '/irregular-verbs/practice'
-        },
-        {
-          id: 'irregular-verbs-sort',
-          to: '/irregular-verbs/sort',
-          label: 'Kéo thả V1 – V2 – V3',
-          icon: ArrowLeftRight,
-          isActive: pathname === '/irregular-verbs/sort'
         },
         { id: 'ed-rules', to: '/ed-rules', label: 'Quy tắc đọc đuôi -ed', icon: Sparkles, isActive: pathname === '/ed-rules' },
         { id: 'tenses', to: '/tenses', label: '12 Thì trong Tiếng Anh', icon: Clock, isActive: pathname.startsWith('/tenses') },
