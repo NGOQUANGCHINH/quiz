@@ -284,7 +284,7 @@ export const TopNav: React.FC<TopNavProps> = ({
       id: "mega-quiz-family",
       to: "/setup/english-family",
       label: "Từ vựng",
-      desc: "64 từ vựng & cụm từ kèm phát âm",
+      desc: "357 từ vựng & cụm từ kèm phát âm",
       icon: Users,
       iconTone: "teal",
       isActive: pathname === "/setup/english-family",
