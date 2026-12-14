@@ -435,6 +435,15 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                   <RotateCcw size={15} /> <span>Làm lại câu</span>
                 </button>
               )}
+              {!isEnglishQuiz && currentQuestion.hint && (
+                <button 
+                  className={classNames('quiz-tool-btn', showHint && 'btn-active-hint')} 
+                  onClick={() => setShowHint(!showHint)}
+                  title="Bật/tắt gợi ý câu hỏi"
+                >
+                  <Lightbulb size={15} /> <span>Gợi ý</span>
+                </button>
+              )}
               <button 
                 className={classNames('quiz-tool-btn', progress.markedQuestions.includes(currentQuestion.id) && 'btn-marked')} 
                 onClick={toggleMark}
@@ -452,19 +461,9 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
             </div>
           </div>
 
-          {/* Hàng công cụ thao tác phụ (ẩn Gợi ý ở phần Tiếng Anh) */}
-          {((!isEnglishQuiz && currentQuestion.hint) || isReloading) && (
+          {isReloading && (
             <div className="quiz-header-tools-bar">
-              {!isEnglishQuiz && currentQuestion.hint && (
-                <button 
-                  className={classNames('quiz-tool-btn', showHint && 'btn-active-hint')} 
-                  onClick={() => setShowHint(!showHint)}
-                  title="Bật/tắt gợi ý câu hỏi"
-                >
-                  <Lightbulb size={15} /> <span>Gợi ý</span>
-                </button>
-              )}
-              {isReloading && <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>}
+              <span style={{ fontSize: '0.85rem', color: 'var(--text-secondary)' }}>Đang cập nhật...</span>
             </div>
           )}
         </div>
