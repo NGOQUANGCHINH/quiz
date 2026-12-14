@@ -1,0 +1,3908 @@
+{
+  "id": "triet-hoc-mac-lenin",
+  "title": "Triết học Mác – Lênin",
+  "category": "materials",
+  "description": "150 câu trắc nghiệm Triết học Mác – Lênin (100 câu Trung bình + 50 câu Khó)",
+  "questions": [
+    {
+      "id": "thml-q-001",
+      "stt": 1,
+      "nhan": "Câu 1",
+      "question": "Tìm đáp án thiếu nội dung nhất về vai trò của thực tiễn đối với nhận thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-001-a",
+          "text": "Là cơ sở, mục đích, động lực chủ yếu và trực tiếp của nhận thức và là tiêu chuẩn của chân lý."
+        },
+        {
+          "id": "thml-q-001-b",
+          "text": "Là nguồn gốc, cơ sở, mục đích của nhận thức."
+        },
+        {
+          "id": "thml-q-001-c",
+          "text": "Là mục đích, cơ sở, động lực của nhận thức và làm tiêu chuẩn cho kinh nghiệm."
+        },
+        {
+          "id": "thml-q-001-d",
+          "text": "Thước đo để phát hiện sự đúng sai của cảm giác, của kinh nghiệm và của lý luận."
+        }
+      ],
+      "correctAnswerId": "thml-q-001-d",
+      "hint": "Nhóm Trung bình (Câu 1 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-002",
+      "stt": 2,
+      "nhan": "Câu 2",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-002-a",
+          "text": "Chân lý là tri thức phản ánh đúng hiện thực khách quan và đã được thực tiễn kiểm nghiệm, vì vậy, có thể áp dụng chân lý đó vào mọi nơi, mọi lúc, mọi việc đều đúng."
+        },
+        {
+          "id": "thml-q-002-b",
+          "text": "Giới động vật và thực vật hoàn toàn tách rời nhau, không có nguồn gốc chung."
+        },
+        {
+          "id": "thml-q-002-c",
+          "text": "Sự phát huy tính năng động chủ quan của con người muốn có hiệu quả bao giờ cũng phải dựa vào cơ sở vật chất."
+        },
+        {
+          "id": "thml-q-002-d",
+          "text": "Chân lý chỉ tồn tại trong nhận thức con người. Vì vậy nội dung của chân lý là do chủ quan của con người tạo ra."
+        }
+      ],
+      "correctAnswerId": "thml-q-002-d",
+      "hint": "Nhóm Trung bình (Câu 2 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-003",
+      "stt": 3,
+      "nhan": "Câu 3",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-003-a",
+          "text": "Không có lý luận thì hoạt động thực tiễn của con người mò mẫm, mất phương hướng. Do đó lý luận phải có trước và không phụ thuộc vào thực tiễn."
+        },
+        {
+          "id": "thml-q-003-b",
+          "text": "Sự phát huy tính năng động chủ quan của con người muốn có hiệu quả bao giờ cũng phải dựa vào cơ sở vật chất."
+        },
+        {
+          "id": "thml-q-003-c",
+          "text": "Mọi tri thức dù trực tiếp hay gián tiếp, dù trình độ cao hay thấp, xét đến cùng đều bắt nguồn từ thực tiễn."
+        },
+        {
+          "id": "thml-q-003-d",
+          "text": "Động vật và thực vật hoàn toàn khác nhau, không có nguồn gốc chung."
+        }
+      ],
+      "correctAnswerId": "thml-q-003-a",
+      "hint": "Nhóm Trung bình (Câu 3 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-004",
+      "stt": 4,
+      "nhan": "Câu 4",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật biện chứng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-004-a",
+          "text": "Thế giới tồn tại khách quan, còn quy luật vận động và phát triển của thế giới do ý thức con người tạo ra."
+        },
+        {
+          "id": "thml-q-004-b",
+          "text": "Phát triển là quá trình tiến bộ, theo đường thẳng."
+        },
+        {
+          "id": "thml-q-004-c",
+          "text": "Mỗi chân lý khoa học dù có tính tương đối vẫn chứa đựng yếu tố của chân lý tuyệt đối."
+        },
+        {
+          "id": "thml-q-004-d",
+          "text": "Vật chất là thực tại, tồn tại phụ thuộc vào cảm giác của con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-004-c",
+      "hint": "Nhóm Trung bình (Câu 4 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-005",
+      "stt": 5,
+      "nhan": "Câu 5",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật siêu hình trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-005-a",
+          "text": "Mâu thuẫn là nguồn gốc, động lực của mọi sự vận động và phát triển."
+        },
+        {
+          "id": "thml-q-005-b",
+          "text": "Phủ định của phủ định là sự loại bỏ hoàn toàn sự vật cũ."
+        },
+        {
+          "id": "thml-q-005-c",
+          "text": "Nhân quả là mối liên hệ có tính chủ quan, do con người xác lập."
+        },
+        {
+          "id": "thml-q-005-d",
+          "text": "Nhận thức chẳng qua chỉ là phức hợp các cảm giác của con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-005-b",
+      "hint": "Nhóm Trung bình (Câu 5 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-006",
+      "stt": 6,
+      "nhan": "Câu 6",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật siêu hình trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-006-a",
+          "text": "Nhận thức của con người là một quá trình biện chứng."
+        },
+        {
+          "id": "thml-q-006-b",
+          "text": "Cái tất nhiên và ngẫu nhiên không có quan hệ với nhau vì cái tất nhiên sâu sắc, bên trong, ổn định còn cái ngẫu nhiên phong phú, bên ngoài, biến đổi."
+        },
+        {
+          "id": "thml-q-006-c",
+          "text": "Nội dung chân lý có tính khách quan còn hình thức chân lý có tính chủ quan."
+        },
+        {
+          "id": "thml-q-006-d",
+          "text": "Phủ định của phủ định là quy luật phổ biến trong tự nhiên, trong xã hội và tư duy."
+        }
+      ],
+      "correctAnswerId": "thml-q-006-b",
+      "hint": "Nhóm Trung bình (Câu 6 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-007",
+      "stt": 7,
+      "nhan": "Câu 7",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy vật siêu hình về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-007-a",
+          "text": "Quan hệ sản xuất có tính vật chất, quyết định mọi quan hệ xã hội khác."
+        },
+        {
+          "id": "thml-q-007-b",
+          "text": "Nguyên nhân của mọi biến đổi trong lịch sử, xét đến cùng là do tư tưởng của con người đang luôn luôn thay đổi."
+        },
+        {
+          "id": "thml-q-007-c",
+          "text": "Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử."
+        },
+        {
+          "id": "thml-q-007-d",
+          "text": "Cơ sở hạ tầng quyết định kiến trúc thượng tầng, đồng thời kiến trúc thượng tầng tác động ngược trở lại đối với cơ sở hạ tầng."
+        }
+      ],
+      "correctAnswerId": "thml-q-007-c",
+      "hint": "Nhóm Trung bình (Câu 7 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-008",
+      "stt": 8,
+      "nhan": "Câu 8",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-008-a",
+          "text": "Sự thịnh suy của mỗi dân tộc là do ý chí của người đứng đầu quốc gia quyết định."
+        },
+        {
+          "id": "thml-q-008-b",
+          "text": "Quan hệ sản xuất là những quan hệ xã hội có tính vật chất được hình thành không tuỳ thuộc ý muốn của những người sản xuất."
+        },
+        {
+          "id": "thml-q-008-c",
+          "text": "Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử."
+        },
+        {
+          "id": "thml-q-008-d",
+          "text": "Trong một cung điện, người ta suy nghĩ khác trong một túp lều tranh."
+        }
+      ],
+      "correctAnswerId": "thml-q-008-a",
+      "hint": "Nhóm Trung bình (Câu 8 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-009",
+      "stt": 9,
+      "nhan": "Câu 9",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy vật siêu hình về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-009-a",
+          "text": "Phương thức sản xuất là cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người."
+        },
+        {
+          "id": "thml-q-009-b",
+          "text": "Xã hội là một tổng số các bộ phận được cấu thành và biến đổi tuỳ ý muốn con người."
+        },
+        {
+          "id": "thml-q-009-c",
+          "text": "Xã hội là một tổ hợp các bộ phận được cấu thành và biến đổi một cách ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-009-d",
+          "text": "Tất cả cái gì thúc đẩy con người hành động đều phải thông qua đầu óc của họ. Vì vậy phải tìm động lực sâu xa của lịch sử ở trong tư tưởng và ý chí của con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-009-c",
+      "hint": "Nhóm Trung bình (Câu 9 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-010",
+      "stt": 10,
+      "nhan": "Câu 10",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-010-a",
+          "text": "Dân dĩ thực vi thiên."
+        },
+        {
+          "id": "thml-q-010-b",
+          "text": "Do có được những Lực lượng sản xuất mới, loài người thay đổi Phương thức sản xuất của mình, đồng thời thay đổi tất cả những quan hệ xã hội của mình."
+        },
+        {
+          "id": "thml-q-010-c",
+          "text": "Trong tất cả những chuyển biến lịch sử thì chuyển biến về kinh tế là chuyển biến quan trọng nhất, quyết định sự phát triển của lịch sử."
+        },
+        {
+          "id": "thml-q-010-d",
+          "text": "Xã hội vận động theo những quy luật phụ thuộc vào ý thức con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-010-d",
+      "hint": "Nhóm Trung bình (Câu 10 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-011",
+      "stt": 11,
+      "nhan": "Câu 11",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-011-a",
+          "text": "Về mặt khách quan, nhà nước xuất hiện là do mâu thuẫn giai cấp không thể điều hoà được."
+        },
+        {
+          "id": "thml-q-011-b",
+          "text": "Cơ sở trưc tiếp hình thành các giai cấp là lòng tham của con người."
+        },
+        {
+          "id": "thml-q-011-c",
+          "text": "Giai cấp nào chi phối những tư liệu sản xuất vật chất thì cũng chi phối luôn cả những tư liệu và điều kiện sản xuất tinh thần."
+        },
+        {
+          "id": "thml-q-011-d",
+          "text": "Đạo đức và nghệ thuật là các yếu tố phản ánh và phụ thuộc vào các hoạt động kinh tế."
+        }
+      ],
+      "correctAnswerId": "thml-q-011-b",
+      "hint": "Nhóm Trung bình (Câu 11 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-012",
+      "stt": 12,
+      "nhan": "Câu 12",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-012-a",
+          "text": "Chỉ dựa vào các quan hệ kinh tế hiện có cũng có thể giải thích đầy đủ bất kỳ học thuyết chính trị nào."
+        },
+        {
+          "id": "thml-q-012-b",
+          "text": "Chỉ dựa vào các quan hệ kinh tế hiện có cũng có thể giải thích đúng bất kỳ tư tưởng pháp quyền nào."
+        },
+        {
+          "id": "thml-q-012-c",
+          "text": "Mọi thuyết đạo đức có từ trước đến nay, xét đến cùng, đều là sản phẩm của tình hình kinh tế lúc bấy giờ."
+        },
+        {
+          "id": "thml-q-012-d",
+          "text": "Hoạt động của con người khác với động vật là có ý thức, vì thế ý thức của con người quyết định sự tồn tại của họ."
+        }
+      ],
+      "correctAnswerId": "thml-q-012-d",
+      "hint": "Nhóm Trung bình (Câu 12 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-013",
+      "stt": 13,
+      "nhan": "Câu 13",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy vật lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-013-a",
+          "text": "Quan hệ sản xuất là những quan hệ xã hội có tính vật chất quyết định mọi quan hệ xã hội khác."
+        },
+        {
+          "id": "thml-q-013-b",
+          "text": "Nguyên nhân của mọi biến đổi trong lịch sử, xét đến cùng là do tư tưởng của con người đang luôn luôn thay đổi."
+        },
+        {
+          "id": "thml-q-013-c",
+          "text": "Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử."
+        },
+        {
+          "id": "thml-q-013-d",
+          "text": "Sự thịnh suy của mỗi dân tộc là do ý chí của người đứng đầu quốc gia quyết định."
+        }
+      ],
+      "correctAnswerId": "thml-q-013-a",
+      "hint": "Nhóm Trung bình (Câu 13 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-014",
+      "stt": 14,
+      "nhan": "Câu 14",
+      "question": "Hãy chỉ ra luận điểm thể hiện lập trường Duy tâm về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-014-a",
+          "text": "Những quy luật kinh tế có vai trò quyết định sự vận động, phát triển của xã hội, nhưng chính sách kinh tế có thể kìm hãm hoặc thúc đẩy tác động của những quy luật kinh tế đó"
+        },
+        {
+          "id": "thml-q-014-b",
+          "text": "Xã hội là một tổng số các bộ phận được cấu thành và biến đổi tuỳ theo hoàn cảnh địa lý."
+        },
+        {
+          "id": "thml-q-014-c",
+          "text": "Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử."
+        },
+        {
+          "id": "thml-q-014-d",
+          "text": "Sự thịnh suy của mỗi dân tộc là do ý chí của người đứng đầu quốc gia quyết định."
+        }
+      ],
+      "correctAnswerId": "thml-q-014-d",
+      "hint": "Nhóm Trung bình (Câu 14 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-015",
+      "stt": 15,
+      "nhan": "Câu 15",
+      "question": "Tìm luận điểm tóm tắt sai về khái niệm Tồn tại xã hội trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-015-a",
+          "text": "Đó là một khái niệm cơ bản của chủ nghĩa duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-015-b",
+          "text": "Chỉ toàn bộ các yếu tố vật chất bảo đảm cho sự tồn tại và phát triển của xã hội loài người. Bao gồm hoàn cảnh địa lý tự nhiên, dân cư và phương thức sản xuất."
+        },
+        {
+          "id": "thml-q-015-c",
+          "text": "Trong ba yếu tố của Tồn tại xã hội thì hoàn cảnh địa lý tự nhiên là yếu tố quan trọng nhất, quyết định sự biến đổi, phát triển của xã hội."
+        },
+        {
+          "id": "thml-q-015-d",
+          "text": "Trong ba yếu tố của Tồn tại xã hội thì phương thức sản xuất là yếu tố quan trọng nhất, quyết định sự biến đổi, phát triển của xã hội."
+        }
+      ],
+      "correctAnswerId": "thml-q-015-c",
+      "hint": "Nhóm Trung bình (Câu 15 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-016",
+      "stt": 16,
+      "nhan": "Câu 16",
+      "question": "Tìm đáp án tóm tắt sai về khái niệm Quan hệ sản xuất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-016-a",
+          "text": "Mối quan hệ giữa người và người trong quá trình sản xuất của cải vật chất được gọi là Quan hệ sản xuất."
+        },
+        {
+          "id": "thml-q-016-b",
+          "text": "Cũng như Lực lượng sản xuất, Quan hệ sản xuất thuộc lĩnh vực đời sống vật chất xã hội."
+        },
+        {
+          "id": "thml-q-016-c",
+          "text": "Tính vật chất của Quan hệ sản xuất được biểu hiện ở chỗ chúng tồn tại khách quan, phụ thuộc vào ý thức con người."
+        },
+        {
+          "id": "thml-q-016-d",
+          "text": "Quan hệ sản xuất là quan hệ kinh tế cơ bản của một hình thái kinh tế-xã hội."
+        }
+      ],
+      "correctAnswerId": "thml-q-016-c",
+      "hint": "Nhóm Trung bình (Câu 16 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-017",
+      "stt": 17,
+      "nhan": "Câu 17",
+      "question": "Tìm đáp án tóm tắt sai về mối quan hệ biện chứng giữa Lực lượng sản xuất và Quan hệ sản xuất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-017-a",
+          "text": "Lực lượng sản xuất và Quan hệ sản xuất là hai mặt của Phương thức sản xuất, tồn tại không tách rời nhau."
+        },
+        {
+          "id": "thml-q-017-b",
+          "text": "Mối quan hệ biện chứng giữa Lực lượng sản xuất và Quan hệ sản xuất là nội dung quy luật về sự phù hợp của Quan hệ sản xuất với trình độ và tính chất của Lực lượng sản xuất."
+        },
+        {
+          "id": "thml-q-017-c",
+          "text": "Quy luật về sự phù hợp của Quan hệ sản xuất với trình độ và tính chất của Lực lượng sản xuất là quy luật xã hội phổ biến trong tất cả các xã hội có đối kháng giai cấp."
+        },
+        {
+          "id": "thml-q-017-d",
+          "text": "Quy luật về sự phù hợp của Quan hệ sản xuất với trình độ và tính chất của Lực lượng sản xuất vạch rõ sự phụ thuộc khách quan của Quan hệ sản xuất vào sự phát triển của Lực lượng sản xuất, đồng thời Quan hệ sản xuất cũng tác động trở lại Lực lượng sản xuất."
+        }
+      ],
+      "correctAnswerId": "thml-q-017-c",
+      "hint": "Nhóm Trung bình (Câu 17 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-018",
+      "stt": 18,
+      "nhan": "Câu 18",
+      "question": "Phát hiện luận điểm sai về Lực lượng sản xuất trong các luận điểm sau đây:",
+      "answers": [
+        {
+          "id": "thml-q-018-a",
+          "text": "Đối tượng lao động là yếu tố động nhất và cách mạng nhất trong Lực lượng sản xuất."
+        },
+        {
+          "id": "thml-q-018-b",
+          "text": "Tư liệu lao động là cơ sở của sự kế tục lịch sử xã hội."
+        },
+        {
+          "id": "thml-q-018-c",
+          "text": "Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa phong kiến."
+        },
+        {
+          "id": "thml-q-018-d",
+          "text": "Năng suất lao động xã hội là thước đo trình độ phát triển của Lực lượng sản xuất."
+        }
+      ],
+      "correctAnswerId": "thml-q-018-a",
+      "hint": "Nhóm Trung bình (Câu 18 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-019",
+      "stt": 19,
+      "nhan": "Câu 19",
+      "question": "Phát hiện luận điểm sai về Lực lượng sản xuất trong các luận điểm sau đây:",
+      "answers": [
+        {
+          "id": "thml-q-019-a",
+          "text": "Cái cối xay chạy bằng hơi nước đưa lại xã hội có nhà tư bản công nghiệp."
+        },
+        {
+          "id": "thml-q-019-b",
+          "text": "Tư liệu lao động là cơ sở của sự kế tục lịch sử xã hội."
+        },
+        {
+          "id": "thml-q-019-c",
+          "text": "Các quan hệ xã hội tồn tại độc lập với Lực lượng sản xuất của xã hội."
+        },
+        {
+          "id": "thml-q-019-d",
+          "text": "Trình độ phát triển của Tư liệu lao động là thước đo trình độ chinh phục tự nhiên của loài người."
+        }
+      ],
+      "correctAnswerId": "thml-q-019-c",
+      "hint": "Nhóm Trung bình (Câu 19 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-020",
+      "stt": 20,
+      "nhan": "Câu 20",
+      "question": "Luận điểm: “Từ sự phân công xã hội lớn đầu tiên, đã nảy sinh sự phân chia lớn đầu tiên trong xã hội thành hai giai cấp: chủ nô và nô lệ, kẻ bóc lột và người bị bóc lột” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-020-a",
+          "text": "Chủ nghĩa duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-020-b",
+          "text": "Chủ nghĩa duy tâm lịch sử."
+        },
+        {
+          "id": "thml-q-020-c",
+          "text": "Chủ nghĩa duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-020-d",
+          "text": "Chủ nghĩa duy tâm chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-020-a",
+      "hint": "Nhóm Trung bình (Câu 20 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-021",
+      "stt": 21,
+      "nhan": "Câu 21",
+      "question": "Tìm luận điểm trả lời đúng nhất về Phủ định biện chứng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-021-a",
+          "text": "Là sự phủ định có tính khách quan, tự thân, có tính kế thừa và có thêm yếu tố mới."
+        },
+        {
+          "id": "thml-q-021-b",
+          "text": "Là sự phủ định có sự can thiệp của con người, có tính kế thừa và làm chấm dứt quá trình phát triển."
+        },
+        {
+          "id": "thml-q-021-c",
+          "text": "Là tự thân phủ định làm cho cái cũ hoàn toàn mất đi và làm cho cái mới khác nhau về chất với cái cũ."
+        },
+        {
+          "id": "thml-q-021-d",
+          "text": "Là sự phủ nhận hoàn toàn cái cũ, xác lập cái mới khác cái cũ do có sự can thiệp của con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-021-a",
+      "hint": "Nhóm Trung bình (Câu 21 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-022",
+      "stt": 22,
+      "nhan": "Câu 22",
+      "question": "Tìm luận điểm trả lời đúng nhất về phạm trù Cái chung trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-022-a",
+          "text": "Là cái được tập hợp từ tất cả Cái riêng lại, mang tính khách quan, phổ biến trong tự nhiên, xã hội, tư duy"
+        },
+        {
+          "id": "thml-q-022-b",
+          "text": "Là phạm trù triết học dùng để chỉ những thuộc tính chung lặp lại trong nhiều sự vật, hiện tượng hay quá trình riêng lẻ khác"
+        },
+        {
+          "id": "thml-q-022-c",
+          "text": "Là cái toàn thể được tập hợp lại từ nhiều bộ phận hợp thành mang tính khách quan, phổ biến."
+        },
+        {
+          "id": "thml-q-022-d",
+          "text": "Là những mặt, thuộc tính, quá trình có trong nhiều Cái riêng được con người tạo ra rất phổ biến."
+        }
+      ],
+      "correctAnswerId": "thml-q-022-b",
+      "hint": "Nhóm Trung bình (Câu 22 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-023",
+      "stt": 23,
+      "nhan": "Câu 23",
+      "question": "Tìm luận điểm trả lời đúng nhất về phạm trù Cái riêng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-023-a",
+          "text": "Cái riêng là phạm trù triết học dùng để chỉ một sự vật, một hiện tượng, một quá trình riêng lẻ nhất định."
+        },
+        {
+          "id": "thml-q-023-b",
+          "text": "Chỉ một sự vật, hiện tượng, quá trình tồn tại ngẫu nhiên, không lặp lại với Cái riêng khác."
+        },
+        {
+          "id": "thml-q-023-c",
+          "text": "Chỉ một cái khác với Cái chung, là cái bộ phận của Cái chung."
+        },
+        {
+          "id": "thml-q-023-d",
+          "text": "Chỉ một sự vật, hiện tượng có tính quy định không chỉnh thể, phụ thuộc vào Cái riêng khác."
+        }
+      ],
+      "correctAnswerId": "thml-q-023-a",
+      "hint": "Nhóm Trung bình (Câu 23 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-024",
+      "stt": 24,
+      "nhan": "Câu 24",
+      "question": "Tìm luận điểm trả lời đúng về phạm trù Hiện tượng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-024-a",
+          "text": "Là những mặt, mối liên hệ, yếu tố bên ngoài có tính chủ quan, là hình thức của Bản chất."
+        },
+        {
+          "id": "thml-q-024-b",
+          "text": "Hiện tượng là phạm trù triết học phản ánh tất cả mọi biểu hiện ra bên ngoài của bản chất"
+        },
+        {
+          "id": "thml-q-024-c",
+          "text": "Chỉ phương thức tồn tại, tổ chức kết cấu của Nội dung."
+        },
+        {
+          "id": "thml-q-024-d",
+          "text": "Là những mặt, mối liên hệ, yếu tố biểu hiện bên trong của Bản chất."
+        }
+      ],
+      "correctAnswerId": "thml-q-024-b",
+      "hint": "Nhóm Trung bình (Câu 24 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-025",
+      "stt": 25,
+      "nhan": "Câu 25",
+      "question": "Tìm luận điểm trả lời đúng nhất về phạm trù Nội dung trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-025-a",
+          "text": "Nội dung là phạm trù triết học phản ánh tổng hợp tất cả những mặt, những yếu tố, những quá trình tạo nên sự vật."
+        },
+        {
+          "id": "thml-q-025-b",
+          "text": "Là tổng hợp các mặt, yếu tố, quan hệ, do con người tạo nên sự vật, hiện tượng nào đó."
+        },
+        {
+          "id": "thml-q-025-c",
+          "text": "Là tổng số các mặt, yếu tố, quan hệ được sắp xếp tùy ý để tạo nên sự vật, hiện tượng nào đó."
+        },
+        {
+          "id": "thml-q-025-d",
+          "text": "Là tổng hợp các mặt có tính quy định tạo nên sự vật."
+        }
+      ],
+      "correctAnswerId": "thml-q-025-a",
+      "hint": "Nhóm Trung bình (Câu 25 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-026",
+      "stt": 26,
+      "nhan": "Câu 26",
+      "question": "Tìm luận điểm trả lời đúng nhất về phạm trù Hình thức trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-026-a",
+          "text": "Hình thức là phạm trù triết học dùng để chỉ phương thức tồn tại và phát triển của sự vật, phản ánh kết cấu, hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố của sự vật đó."
+        },
+        {
+          "id": "thml-q-026-b",
+          "text": "Là tổng số các mặt biểu hiện bên ngoài của nội dung."
+        },
+        {
+          "id": "thml-q-026-c",
+          "text": "Là vẻ bề ngoài của nội dung."
+        },
+        {
+          "id": "thml-q-026-d",
+          "text": "Là phương thức kết cấu của nội dung, có tính chủ quan do con người tạo ra cho phù hợp với nội dung."
+        }
+      ],
+      "correctAnswerId": "thml-q-026-a",
+      "hint": "Nhóm Trung bình (Câu 26 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-027",
+      "stt": 27,
+      "nhan": "Câu 27",
+      "question": "Tìm quan niệm sai về Thực tiễn trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-027-a",
+          "text": "Thực tiễn là nguồn gốc của nhận thức vì qua thực tiễn bộc lộ các thuộc tính, mối liên hệ bản chất của đối tượng."
+        },
+        {
+          "id": "thml-q-027-b",
+          "text": "Thực tiễn là hoạt động sản xuất của con người do đó thực tiễn không cần gắn với lý luận."
+        },
+        {
+          "id": "thml-q-027-c",
+          "text": "Thực tiễn là cơ sở, động lực của nhận thức."
+        },
+        {
+          "id": "thml-q-027-d",
+          "text": "Thực tiễn là tiêu chuẩn để kiểm tra tính đúng đắn của chân lý."
+        }
+      ],
+      "correctAnswerId": "thml-q-027-b",
+      "hint": "Nhóm Trung bình (Câu 27 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-028",
+      "stt": 28,
+      "nhan": "Câu 28",
+      "question": "Tìm luận điểm thể hiện lập trường Duy vật về lịch sử trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-028-a",
+          "text": "Quan hệ sản xuất là những quan hệ xã hội có tính pháp lý, quyết định mọi quan hệ xã hội khác."
+        },
+        {
+          "id": "thml-q-028-b",
+          "text": "Trong sự sản xuất ra đời sống của mình, con người có những quan hệ nhất định, tất yếu, không tuỳ thuộc vào ý muốn của họ."
+        },
+        {
+          "id": "thml-q-028-c",
+          "text": "Xã hội là một tổ hợp các bộ phận được cấu thành và biến đổi một cách ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-028-d",
+          "text": "Sự thịnh suy của mỗi dân tộc là do định mệnh chi phối."
+        }
+      ],
+      "correctAnswerId": "thml-q-028-b",
+      "hint": "Nhóm Trung bình (Câu 28 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-029",
+      "stt": 29,
+      "nhan": "Câu 29",
+      "question": "Tìm đáp án thể hiện lập trường Duy tâm về lịch sử trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-029-a",
+          "text": "Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử."
+        },
+        {
+          "id": "thml-q-029-b",
+          "text": "Vì cơ sở hạ tầng quyết định kiến trúc thượng tầng nên kiến trúc thượng tầng chỉ đóng vai trò thụ động trong sự phát triển lịch sử."
+        },
+        {
+          "id": "thml-q-029-c",
+          "text": "Quan hệ sản xuất là những quan hệ xã hội có tính vật chất quyết định mọi quan hệ xã hội khác."
+        },
+        {
+          "id": "thml-q-029-d",
+          "text": "Xã hội là một tổ hợp các bộ phận được cấu thành và biến đổi tuỳ theo ý muốn của người đứng đầu."
+        }
+      ],
+      "correctAnswerId": "thml-q-029-d",
+      "hint": "Nhóm Trung bình (Câu 29 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-030",
+      "stt": 30,
+      "nhan": "Câu 30",
+      "question": "Tìm đáp án thể hiện lập trường Duy vật tầm thường trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-030-a",
+          "text": "Dân dĩ thực vi thiên."
+        },
+        {
+          "id": "thml-q-030-b",
+          "text": "Do có được những lực lượng sản xuất mới, loài người thay đổi phương thức sản xuất của mình, đồng thời thay đổi tất cả những quan hệ xã hội của mình."
+        },
+        {
+          "id": "thml-q-030-c",
+          "text": "Trong tất cả những chuyển biến lịch sử thì chuyển biến về chính trị là chuyển biến quan trọng nhất, quyết định sự phát triển của lịch sử."
+        },
+        {
+          "id": "thml-q-030-d",
+          "text": "Duy chỉ có kinh tế là nhân tố quyết định trong lịch sử."
+        }
+      ],
+      "correctAnswerId": "thml-q-030-d",
+      "hint": "Nhóm Trung bình (Câu 30 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-031",
+      "stt": 31,
+      "nhan": "Câu 31",
+      "question": "Tìm đáp án sai về các yếu tố cấu thành Quan hệ sản xuất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-031-a",
+          "text": "Quan hệ thuê mướn người lao động."
+        },
+        {
+          "id": "thml-q-031-b",
+          "text": "Quan hệ về sở hữu tư liệu sản xuất."
+        },
+        {
+          "id": "thml-q-031-c",
+          "text": "Quan hệ về tổ chức quản lý."
+        },
+        {
+          "id": "thml-q-031-d",
+          "text": "Quan hệ phân phối sản phẩm lao động."
+        }
+      ],
+      "correctAnswerId": "thml-q-031-a",
+      "hint": "Nhóm Trung bình (Câu 31 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-032",
+      "stt": 32,
+      "nhan": "Câu 32",
+      "question": "Tìm yếu tố viết sai về các bộ phận cấu thành Hình thái Kinh tế - xã hội trong các yếu tố dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-032-a",
+          "text": "Lực lượng sản xuất"
+        },
+        {
+          "id": "thml-q-032-b",
+          "text": "Cơ sở hạ tầng"
+        },
+        {
+          "id": "thml-q-032-c",
+          "text": "Điều kiện địa lý – tự nhiên"
+        },
+        {
+          "id": "thml-q-032-d",
+          "text": "Kiến trúc thượng tầng"
+        }
+      ],
+      "correctAnswerId": "thml-q-032-c",
+      "hint": "Nhóm Trung bình (Câu 32 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-033",
+      "stt": 33,
+      "nhan": "Câu 33",
+      "question": "Tìm đáp án viết sai về tính độc lập tương đối của Ý thức xã hội trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-033-a",
+          "text": "Ý thức xã hội thường lạc hậu hơn so với Tồn tại xã hội."
+        },
+        {
+          "id": "thml-q-033-b",
+          "text": "Ý thức xã hội quyết định Tồn tại xã hội."
+        },
+        {
+          "id": "thml-q-033-c",
+          "text": "Ý thức xã hội có tính kế thừa trong sự phát triển."
+        },
+        {
+          "id": "thml-q-033-d",
+          "text": "Ý thức xã hội tác động trở lại Tồn tại xã hội."
+        }
+      ],
+      "correctAnswerId": "thml-q-033-b",
+      "hint": "Nhóm Trung bình (Câu 33 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-034",
+      "stt": 34,
+      "nhan": "Câu 34",
+      "question": "Tìm đáp án viết sai về vai trò Lực lượng sản xuất trong một Hình thái kinh tế - xã hội trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-034-a",
+          "text": "Lực lượng sản xuất là nền tảng vật chất- kỹ thuật của xã hội."
+        },
+        {
+          "id": "thml-q-034-b",
+          "text": "Lực lượng sản xuất là nhân tố, xét đến cùng, quyết định sự hình thành và phát triển của mọi xã hội."
+        },
+        {
+          "id": "thml-q-034-c",
+          "text": "Lực lượng sản xuất thể hiện tính liên tục trong sự phát triển của xã hội loài người."
+        },
+        {
+          "id": "thml-q-034-d",
+          "text": "Lực lượng sản xuất đại diện cho bộ mặt của xã hội ở mỗi giai đoạn phát triển."
+        }
+      ],
+      "correctAnswerId": "thml-q-034-d",
+      "hint": "Nhóm Trung bình (Câu 34 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-035",
+      "stt": 35,
+      "nhan": "Câu 35",
+      "question": "Tìm đáp án bị viết sai về vai trò Quan hệ sản xuất trong một Hình thái kinh tế - xã hội trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-035-a",
+          "text": "Quan hệ sản xuất là quan hệ cơ bản, quyết định tất cả các quan hệ xã hội khác."
+        },
+        {
+          "id": "thml-q-035-b",
+          "text": "Quan hệ sản xuất là cơ sở kinh tế của các hiện tượng xã hội."
+        },
+        {
+          "id": "thml-q-035-c",
+          "text": "Quan hệ sản xuất thể hiện tính năng động trong sự phát triển của xã hội loài người."
+        },
+        {
+          "id": "thml-q-035-d",
+          "text": "Quan hệ sản xuất tiêu biểu cho bộ mặt của xã hội ở mỗi giai đoạn phát triển nhất định."
+        }
+      ],
+      "correctAnswerId": "thml-q-035-c",
+      "hint": "Nhóm Trung bình (Câu 35 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-036",
+      "stt": 36,
+      "nhan": "Câu 36",
+      "question": "Xác định quan niệm đúng nhất về xã hội trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-036-a",
+          "text": "Xã hội là một tổng số những bộ phận rời rạc."
+        },
+        {
+          "id": "thml-q-036-b",
+          "text": "Xã hội là một tổng hợp có tính máy móc, ngẫu nhiên các yếu tố."
+        },
+        {
+          "id": "thml-q-036-c",
+          "text": "Xã hội là một chỉnh thể phức tạp, vận động và phát triển theo các quy luật khách quan."
+        },
+        {
+          "id": "thml-q-036-d",
+          "text": "Xã hội là một tổng thể được cấu thành chỉ bởi những con người sinh vật."
+        }
+      ],
+      "correctAnswerId": "thml-q-036-c",
+      "hint": "Nhóm Trung bình (Câu 36 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-037",
+      "stt": 37,
+      "nhan": "Câu 37",
+      "question": "Luận điểm “Những thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì mà là ở chỗ chúng sản xuất bằng cách nào, với những tư liệu lao động nào” nhấn mạnh yếu tố nào trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-037-a",
+          "text": "Công cụ lao động."
+        },
+        {
+          "id": "thml-q-037-b",
+          "text": "Người lao động."
+        },
+        {
+          "id": "thml-q-037-c",
+          "text": "Đối tượng lao động."
+        },
+        {
+          "id": "thml-q-037-d",
+          "text": "Công cụ phụ trợ."
+        }
+      ],
+      "correctAnswerId": "thml-q-037-a",
+      "hint": "Nhóm Trung bình (Câu 37 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-038",
+      "stt": 38,
+      "nhan": "Câu 38",
+      "question": "Hãy chỉ ra nguyên nhân đúng và cơ bản nhất dẫn tới sự phân chia xã hội thành giai cấp trong các nguyên nhân dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-038-a",
+          "text": "Nguyên nhân kinh tế."
+        },
+        {
+          "id": "thml-q-038-b",
+          "text": "Nguyên nhân chính trị."
+        },
+        {
+          "id": "thml-q-038-c",
+          "text": "Nguyên nhân năng lực bẩm sinh ở từng nhóm người."
+        },
+        {
+          "id": "thml-q-038-d",
+          "text": "Nguyên nhân nghề nghiệp khác nhau."
+        }
+      ],
+      "correctAnswerId": "thml-q-038-a",
+      "hint": "Nhóm Trung bình (Câu 38 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-039",
+      "stt": 39,
+      "nhan": "Câu 39",
+      "question": "Chọn đáp án đúng nhất về cơ sở triết học của bệnh chủ quan duy ý chí trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-039-a",
+          "text": "Chủ nghĩa duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-039-b",
+          "text": "Chủ nghĩa duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-039-c",
+          "text": "Chủ nghĩa duy tâm chủ quan."
+        },
+        {
+          "id": "thml-q-039-d",
+          "text": "Chủ nghĩa duy tâm khách quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-039-c",
+      "hint": "Nhóm Trung bình (Câu 39 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-040",
+      "stt": 40,
+      "nhan": "Câu 40",
+      "question": "Hãy chọn đáp án đúng nhất về chân lý trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-040-a",
+          "text": "Chân lý là quan điểm được đa số ủng hộ."
+        },
+        {
+          "id": "thml-q-040-b",
+          "text": "Chân lý là quan điểm được mọi người trong cuộc họp bỏ phiếu tán thành."
+        },
+        {
+          "id": "thml-q-040-c",
+          "text": "Chân lý là một quan điểm được nhiều nhà khoa học thừa nhận."
+        },
+        {
+          "id": "thml-q-040-d",
+          "text": "Chân lý là một quan điểm được chứng minh trong thực tiễn là đúng."
+        }
+      ],
+      "correctAnswerId": "thml-q-040-d",
+      "hint": "Nhóm Trung bình (Câu 40 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-041",
+      "stt": 41,
+      "nhan": "Câu 41",
+      "question": "Chọn đáp án viết sai về biểu hiện của bệnh chủ quan duy ý chí trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-041-a",
+          "text": "Suy nghĩ và hành động nóng vội."
+        },
+        {
+          "id": "thml-q-041-b",
+          "text": "Chạy theo nguyện vọng chủ quan."
+        },
+        {
+          "id": "thml-q-041-c",
+          "text": "Không tính tới điều kiện và khả năng thực tế."
+        },
+        {
+          "id": "thml-q-041-d",
+          "text": "Luôn luôn tôn trọng quy luật khách quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-041-d",
+      "hint": "Nhóm Trung bình (Câu 41 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-042",
+      "stt": 42,
+      "nhan": "Câu 42",
+      "question": "Hãy chỉ ra một nguyên tắc sai trong việc phòng ngừa và khắc phục bệnh chủ quan duy ý chí trong các nguyên tắc dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-042-a",
+          "text": "Nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật."
+        },
+        {
+          "id": "thml-q-042-b",
+          "text": "Tôn trọng và hành động theo quy luật khách quan."
+        },
+        {
+          "id": "thml-q-042-c",
+          "text": "Lấy dân làm gốc, lắng nghe nguyện vọng chính đáng của dân."
+        },
+        {
+          "id": "thml-q-042-d",
+          "text": "Lấy ý chí và nguyện vọng làm điểm khởi đầu cho mọi chủ trương, kế hoạch công tác."
+        }
+      ],
+      "correctAnswerId": "thml-q-042-d",
+      "hint": "Nhóm Trung bình (Câu 42 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-043",
+      "stt": 43,
+      "nhan": "Câu 43",
+      "question": "Hãy chỉ ra một đáp án thể hiện nhận thức sai về hoàn cảnh địa lý trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-043-a",
+          "text": "Hoàn cảnh địa lý là một trong ba yếu tố cấu thành tồn tại xã hội."
+        },
+        {
+          "id": "thml-q-043-b",
+          "text": "Hoàn cảnh địa lý giữ vai trò quan trọng trong sự phát triển xã hội."
+        },
+        {
+          "id": "thml-q-043-c",
+          "text": "Hoàn cảnh địa lý là yếu tố thường xuyên, tất yếu của sự tồn tại và phát triển của xã hội."
+        },
+        {
+          "id": "thml-q-043-d",
+          "text": "Hoàn cảnh địa lý là nhân tố quyết định sự tồn vong và phát triển của xã hội loài người."
+        }
+      ],
+      "correctAnswerId": "thml-q-043-d",
+      "hint": "Nhóm Trung bình (Câu 43 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-044",
+      "stt": 44,
+      "nhan": "Câu 44",
+      "question": "Hãy chỉ ra một đáp án thể hiện nhận thức sai về vấn đề môi trường trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-044-a",
+          "text": "Vấn đề môi trường phụ thuộc vào trình độ nhận thức của con người."
+        },
+        {
+          "id": "thml-q-044-b",
+          "text": "Vấn đề môi trường phụ thuộc vào năng lực vận dụng các quy luật tự nhiên."
+        },
+        {
+          "id": "thml-q-044-c",
+          "text": "Vấn đề môi trường phụ thuộc vào mật độ dân số."
+        },
+        {
+          "id": "thml-q-044-d",
+          "text": "Vấn đề môi trường không lệ thuộc vào trình độ sản xuất vật chất."
+        }
+      ],
+      "correctAnswerId": "thml-q-044-d",
+      "hint": "Nhóm Trung bình (Câu 44 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-045",
+      "stt": 45,
+      "nhan": "Câu 45",
+      "question": "Hãy chỉ ra một đáp án thể hiện nhận thức sai về vấn đề dân cư trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-045-a",
+          "text": "Dân cư là điều kiện tất yếu, thường xuyên của sự phát triển xã hội."
+        },
+        {
+          "id": "thml-q-045-b",
+          "text": "Vấn đề dân cư diễn ra theo quy luật tự nhiên, nhưng bị điều chỉnh bởi quy luật xã hội."
+        },
+        {
+          "id": "thml-q-045-c",
+          "text": "Dân cư không giữ vai trò quyết định sự phát triển xã hội."
+        },
+        {
+          "id": "thml-q-045-d",
+          "text": "Vấn đề dân cư giữ vai trò quyết định sự phát triển của xã hội"
+        }
+      ],
+      "correctAnswerId": "thml-q-045-d",
+      "hint": "Nhóm Trung bình (Câu 45 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-046",
+      "stt": 46,
+      "nhan": "Câu 46",
+      "question": "Tìm nhận định sai về giai đoạn nhận thức trực quan sinh động trong các nhận định dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-046-a",
+          "text": "Giai đoạn nhận thức trực quan sinh động là giai đoạn đầu tiên của quá trình nhận thức."
+        },
+        {
+          "id": "thml-q-046-b",
+          "text": "Giai đoạn nhận thức trực quan sinh động là giai đoạn phản ánh trực tiếp khách thể bằng các phán đoán."
+        },
+        {
+          "id": "thml-q-046-c",
+          "text": "Giai đoạn nhận thức trực quan sinh động là giai đoạn nhận thức đối tượng bằng các hình thức: cảm giác, tri giác, biểu tượng."
+        },
+        {
+          "id": "thml-q-046-d",
+          "text": "Giai đoạn nhận thức trực quan sinh động là giai đoạn chưa nhận thức được bản chất, quy luật của sự vật."
+        }
+      ],
+      "correctAnswerId": "thml-q-046-b",
+      "hint": "Nhóm Trung bình (Câu 46 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-047",
+      "stt": 47,
+      "nhan": "Câu 47",
+      "question": "Tìm định nghĩa sai về giai đoạn tư duy trừu tượng (nhận thức lý tính) trong các định nghĩa dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-047-a",
+          "text": "Là giai đoạn nhận thức tiếp theo giai đoạn trực quan sinh động."
+        },
+        {
+          "id": "thml-q-047-b",
+          "text": "Là giai đoạn nhận thức cao hơn dựa trên cơ sở những tài liệu do trực quan sinh động đem lại."
+        },
+        {
+          "id": "thml-q-047-c",
+          "text": "Là giai đoạn phản ánh gián tiếp hiện thực nên có nguy cơ phản ánh sai lệch hiện thực."
+        },
+        {
+          "id": "thml-q-047-d",
+          "text": "Là giai đoạn nhận thức bằng cảm giác, tri giác và biểu tượng"
+        }
+      ],
+      "correctAnswerId": "thml-q-047-d",
+      "hint": "Nhóm Trung bình (Câu 47 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-048",
+      "stt": 48,
+      "nhan": "Câu 48",
+      "question": "Tìm đáp án giải thích chưa đúng về Nguyên tắc Toàn diện trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-048-a",
+          "text": "Cơ sở lý luận của nguyên tắc này là Nguyên lý về mối liên hệ phổ biến."
+        },
+        {
+          "id": "thml-q-048-b",
+          "text": "Nguyên tắc này đòi hỏi khi nhận thức sự vật phải xem xét tất cả các mặt, các mối liên hệ của nó."
+        },
+        {
+          "id": "thml-q-048-c",
+          "text": "Phải xem xét sự vật trong tính toàn vẹn và phức tạp của nó."
+        },
+        {
+          "id": "thml-q-048-d",
+          "text": "Căn cứ của nguyên tắc này là tư duy của con người ở mỗi thời điểm đều có thể bao quát được hết mọi mặt phong phú của sự vật."
+        }
+      ],
+      "correctAnswerId": "thml-q-048-d",
+      "hint": "Nhóm Trung bình (Câu 48 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-049",
+      "stt": 49,
+      "nhan": "Câu 49",
+      "question": "Tìm đáp án giải thích sai về Nguyên tắc Phát triển trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-049-a",
+          "text": "Cơ sở lý luận của nguyên tắc này là nguyên lý về sự phát triển."
+        },
+        {
+          "id": "thml-q-049-b",
+          "text": "Theo nguyên tắc này, cần vận dụng quy luật Lượng-chất để hiểu được cách thức phát triển của sự vật."
+        },
+        {
+          "id": "thml-q-049-c",
+          "text": "Theo nguyên tắc này cần phân đôi cái thống nhất và nhận thức các bộ phận đối lập của nó để hiểu được nguồn gốc và động lực phát triển của sự vật."
+        },
+        {
+          "id": "thml-q-049-d",
+          "text": "Theo nguyên tắc này ta chỉ cần thống kê các giai đoạn vận động lịch sử mà sự vật đã trải qua là hiểu được thực chất sự phát triển của sự vật."
+        }
+      ],
+      "correctAnswerId": "thml-q-049-d",
+      "hint": "Nhóm Trung bình (Câu 49 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-050",
+      "stt": 50,
+      "nhan": "Câu 50",
+      "question": "Tìm đáp án trả lời sai về phạm trù Kiến trúc thượng tầng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-050-a",
+          "text": "Sự hình thành và phát triển của Kiến trúc thượng tầng là do cơ sở hạ tầng quyết định."
+        },
+        {
+          "id": "thml-q-050-b",
+          "text": "Đồng thời Kiến trúc thượng tầng còn có quan hệ kế thừa đối với một số yếu tố của kiến trúc thượng tầng của xã hội cũ."
+        },
+        {
+          "id": "thml-q-050-c",
+          "text": "Bất cứ sự biến đổi nào trong Kiến trúc thượng tầng cũng chỉ do nguyên nhân kinh tế."
+        },
+        {
+          "id": "thml-q-050-d",
+          "text": "Bản thân những yếu tố trong Kiến trúc thượng tầng cũng tác động lẫn nhau, gây ra những biến đổi nhất định của những yếu tố đó."
+        }
+      ],
+      "correctAnswerId": "thml-q-050-c",
+      "hint": "Nhóm Trung bình (Câu 50 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-051",
+      "stt": 51,
+      "nhan": "Câu 51",
+      "question": "Tìm đáp án trả lời sai về phạm trù Kiến trúc thượng tầng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-051-a",
+          "text": "Các yếu tố của Kiến trúc thượng tầng không tồn tại tách rời nhau, mà tác động qua lại lẫn nhau."
+        },
+        {
+          "id": "thml-q-051-b",
+          "text": "Những tác động qua lại trong nội bộ Kiến trúc thượng tầng dẫn tới những kết quả nhiều khi không thể giải thích được chỉ bằng những nguyên nhân kinh tế."
+        },
+        {
+          "id": "thml-q-051-c",
+          "text": "Các yếu tố của Kiến trúc thượng tầng đều nảy sinh trên Cơ sở hạ tầng, phản ánh Cơ sở hạ tầng."
+        },
+        {
+          "id": "thml-q-051-d",
+          "text": "Các yếu tố thuộc Kiến trúc thượng tầng đều có mối quan hệ như nhau đối với Cơ sở hạ tầng."
+        }
+      ],
+      "correctAnswerId": "thml-q-051-d",
+      "hint": "Nhóm Trung bình (Câu 51 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-052",
+      "stt": 52,
+      "nhan": "Câu 52",
+      "question": "Tìm đáp án trả lời sai về vai trò của Cơ sở hạ tầng đối với Kiến trúc thượng tầng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-052-a",
+          "text": "Cơ sở hạ tầng nào thì sinh ra Kiến trúc thượng tầng ấy."
+        },
+        {
+          "id": "thml-q-052-b",
+          "text": "Những biến đổi căn bản trong Cơ sở hạ tầng sớm hay muộn cũng sẽ dẫn tới sự biến đổi căn bản trong Kiến trúc thượng tầng."
+        },
+        {
+          "id": "thml-q-052-c",
+          "text": "Cơ sở hạ tầng cũ mất đi thì Kiến trúc thượng tầng tương ứng với nó sẽ mất theo ngay tức khắc."
+        },
+        {
+          "id": "thml-q-052-d",
+          "text": "Cũng có những yếu tố thuộc Kiến trúc thượng tầng cũ tồn tại dai dẳng sau khi Cơ sở kinh tế sinh ra nó không tồn tại."
+        }
+      ],
+      "correctAnswerId": "thml-q-052-c",
+      "hint": "Nhóm Trung bình (Câu 52 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-053",
+      "stt": 53,
+      "nhan": "Câu 53",
+      "question": "Xác định quan niệm sai về Phủ định biện chứng trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-053-a",
+          "text": "Là phủ định có tính kế thừa."
+        },
+        {
+          "id": "thml-q-053-b",
+          "text": "Là phủ định đồng thời cũng là sự khẳng định."
+        },
+        {
+          "id": "thml-q-053-c",
+          "text": "Là phủ định chấm dứt quá trình phát triển."
+        },
+        {
+          "id": "thml-q-053-d",
+          "text": "Là phủ định có tính khách quan, phổ biến"
+        }
+      ],
+      "correctAnswerId": "thml-q-053-c",
+      "hint": "Nhóm Trung bình (Câu 53 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-054",
+      "stt": 54,
+      "nhan": "Câu 54",
+      "question": "Xác định quan niệm sai về mối quan hệ giữa Cái Chung với Cái Riêng trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-054-a",
+          "text": "Cái Chung chỉ tồn tại trong Cái Riêng, thông qua Cái Riêng mà biểu hiện sự tồn tại của mình."
+        },
+        {
+          "id": "thml-q-054-b",
+          "text": "Quan hệ giữa Cái Chung và Cái Riêng là quan hệ có tính chủ quan."
+        },
+        {
+          "id": "thml-q-054-c",
+          "text": "Quan hệ giữa Cái Chung và Cái Riêng là có tính phổ biến."
+        },
+        {
+          "id": "thml-q-054-d",
+          "text": "Cái Riêng là cái toàn bộ, phong phú hơn Cái chung, Cái chung là cái bộ phận, nhưng sâu sắc hơn Cái riêng."
+        }
+      ],
+      "correctAnswerId": "thml-q-054-b",
+      "hint": "Nhóm Trung bình (Câu 54 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-055",
+      "stt": 55,
+      "nhan": "Câu 55",
+      "question": "Chọn đáp án trả lời đúng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-055-a",
+          "text": "Triết học Mác là triết học tách rời giữa lý luận và thực tiễn."
+        },
+        {
+          "id": "thml-q-055-b",
+          "text": "Triết học Mác là triết học thống nhất giữa lý luận và thực tiễn."
+        },
+        {
+          "id": "thml-q-055-c",
+          "text": "Triết học Mác là triết học chỉ coi trọng thực tiễn."
+        },
+        {
+          "id": "thml-q-055-d",
+          "text": "Triết học Mác là triết học chỉ coi trọng lý luận."
+        }
+      ],
+      "correctAnswerId": "thml-q-055-b",
+      "hint": "Nhóm Trung bình (Câu 55 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-056",
+      "stt": 56,
+      "nhan": "Câu 56",
+      "question": "Quan điểm: “Ý thức thật sự chỉ có tác dụng khi nó thông qua hoạt động thực tiễn của con người” thuộc về lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-056-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-056-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-056-c",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-056-d",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-056-a",
+      "hint": "Nhóm Trung bình (Câu 56 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-057",
+      "stt": 57,
+      "nhan": "Câu 57",
+      "question": "Quan điểm: “Nội dung của chân lý lệ thuộc vào chủ quan của con người” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-057-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-057-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-057-c",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        },
+        {
+          "id": "thml-q-057-d",
+          "text": "Chủ nghĩa Duy tâm khách quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-057-c",
+      "hint": "Nhóm Trung bình (Câu 57 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-058",
+      "stt": 58,
+      "nhan": "Câu 58",
+      "question": "Quan điểm: “Không có lý luận thì hoạt động thực tiễn của con người mò mẫm mất phương hướng. Lý luận không phục vụ cho thực tiễn, trở thành lý luận suông, giáo điều” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-058-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-058-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-058-c",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-058-d",
+          "text": "Chủ nghĩa Duy tâm khách quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-058-a",
+      "hint": "Nhóm Trung bình (Câu 58 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-059",
+      "stt": 59,
+      "nhan": "Câu 59",
+      "question": "Quan điểm “Tính năng động chủ quan của ý thức con người muốn phát huy có hiệu quả bao giờ cũng phải dựa trên cơ sở vật chất” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-059-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-059-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-059-c",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-059-d",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-059-a",
+      "hint": "Nhóm Trung bình (Câu 59 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-060",
+      "stt": 60,
+      "nhan": "Câu 60",
+      "question": "Quan điểm “Mọi tri thức, dù trực tiếp hay gián tiếp, dù ở trình độ cao hay thấp, xét đến cùng đều dựa trên cơ sở thực tiễn” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-060-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-060-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-060-c",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-060-d",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-060-a",
+      "hint": "Nhóm Trung bình (Câu 60 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-061",
+      "stt": 61,
+      "nhan": "Câu 61",
+      "question": "Quan điểm “Thực tiễn là tiêu chuẩn của chân lý” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-061-a",
+          "text": "Chủ nghĩa Duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-061-b",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-061-c",
+          "text": "Chủ nghĩa Duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-061-d",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-061-a",
+      "hint": "Nhóm Trung bình (Câu 61 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-062",
+      "stt": 62,
+      "nhan": "Câu 62",
+      "question": "Luận điểm “Những thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì, mà là ở chỗ chúng sản xuất bằng cách nào, với những tư liệu lao động nào” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-062-a",
+          "text": "Chủ nghĩa Duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-062-b",
+          "text": "Chủ nghĩa Duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-062-c",
+          "text": "Thuyết không thể biết."
+        },
+        {
+          "id": "thml-q-062-d",
+          "text": "Chủ nghĩa Duy tâm lịch sử."
+        }
+      ],
+      "correctAnswerId": "thml-q-062-a",
+      "hint": "Nhóm Trung bình (Câu 62 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-063",
+      "stt": 63,
+      "nhan": "Câu 63",
+      "question": "Điền đáp án đúng vào chỗ trống trong luận điểm sau: “Phương thức sản xuất đời sống vật chất ............ toàn bộ quá trình đời sống xã hội, đời sống chính trị và đời sống tinh thần của xã hội”:",
+      "answers": [
+        {
+          "id": "thml-q-063-a",
+          "text": "thúc đẩy."
+        },
+        {
+          "id": "thml-q-063-b",
+          "text": "chi phối."
+        },
+        {
+          "id": "thml-q-063-c",
+          "text": "phụ thuộc."
+        },
+        {
+          "id": "thml-q-063-d",
+          "text": "liên quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-063-b",
+      "hint": "Nhóm Trung bình (Câu 63 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-064",
+      "stt": 64,
+      "nhan": "Câu 64",
+      "question": "Hãy chỉ ra một đáp án sai về yếu tố cấu thành Tồn tại xã hội trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-064-a",
+          "text": "Hoàn cảnh tự nhiên."
+        },
+        {
+          "id": "thml-q-064-b",
+          "text": "Văn hoá phi vật thể"
+        },
+        {
+          "id": "thml-q-064-c",
+          "text": "Dân cư."
+        },
+        {
+          "id": "thml-q-064-d",
+          "text": "Phương thức sản xuất."
+        }
+      ],
+      "correctAnswerId": "thml-q-064-b",
+      "hint": "Nhóm Trung bình (Câu 64 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-065",
+      "stt": 65,
+      "nhan": "Câu 65",
+      "question": "Hãy chỉ ra một đáp án sai về kết cấu vật chất của Lực lượng sản xuất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-065-a",
+          "text": "Đối tượng lao động."
+        },
+        {
+          "id": "thml-q-065-b",
+          "text": "Công cụ lao động."
+        },
+        {
+          "id": "thml-q-065-c",
+          "text": "Người lao động."
+        },
+        {
+          "id": "thml-q-065-d",
+          "text": "Tư liệu lao động."
+        }
+      ],
+      "correctAnswerId": "thml-q-065-b",
+      "hint": "Nhóm Trung bình (Câu 65 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-066",
+      "stt": 66,
+      "nhan": "Câu 66",
+      "question": "Điền đáp án đúng vào chỗ trống trong luận điểm sau: “Theo quan điểm duy vật lịch sử, nhân tố ................ trong lịch sử, xét đến cùng là sự sản xuất và tái sản xuất ra đời sống hiện thực”:",
+      "answers": [
+        {
+          "id": "thml-q-066-a",
+          "text": "thứ yếu."
+        },
+        {
+          "id": "thml-q-066-b",
+          "text": "chủ yếu."
+        },
+        {
+          "id": "thml-q-066-c",
+          "text": "quan trọng."
+        },
+        {
+          "id": "thml-q-066-d",
+          "text": "quyết định."
+        }
+      ],
+      "correctAnswerId": "thml-q-066-d",
+      "hint": "Nhóm Trung bình (Câu 66 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-067",
+      "stt": 67,
+      "nhan": "Câu 67",
+      "question": "Điền đáp án đúng vào chỗ trống trong luận điểm sau: “Quy luật về sự phù hợp của quan hệ sản xuất với trình độ và tính chất của lực lượng sản xuất là quy luật......... của sự phát triển xã hội”:",
+      "answers": [
+        {
+          "id": "thml-q-067-a",
+          "text": "đặc thù."
+        },
+        {
+          "id": "thml-q-067-b",
+          "text": "tạm thời."
+        },
+        {
+          "id": "thml-q-067-c",
+          "text": "riêng biệt."
+        },
+        {
+          "id": "thml-q-067-d",
+          "text": "chung nhất."
+        }
+      ],
+      "correctAnswerId": "thml-q-067-d",
+      "hint": "Nhóm Trung bình (Câu 67 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-068",
+      "stt": 68,
+      "nhan": "Câu 68",
+      "question": "Quan niệm “Sự thay thế phương thức sản xuất đã lỗi thời bằng phương thức sản xuất tiến bộ hơn, đó là cách mạng xã hội” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-068-a",
+          "text": "Chủ nghĩa Duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-068-b",
+          "text": "Chủ nghĩa Duy tâm lịch sử."
+        },
+        {
+          "id": "thml-q-068-c",
+          "text": "Chủ nghĩa Duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-068-d",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        }
+      ],
+      "correctAnswerId": "thml-q-068-a",
+      "hint": "Nhóm Trung bình (Câu 68 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-069",
+      "stt": 69,
+      "nhan": "Câu 69",
+      "question": "Luận điểm “Ý thức xã hội là sự phản ánh tích cực, năng động, sáng tạo tồn tại xã hội” thể hiện lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-069-a",
+          "text": "Chủ nghĩa Duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-069-b",
+          "text": "Chủ nghĩa Duy vật tầm thường."
+        },
+        {
+          "id": "thml-q-069-c",
+          "text": "Chủ nghĩa Duy tâm chủ quan."
+        },
+        {
+          "id": "thml-q-069-d",
+          "text": "Chủ nghĩa Duy tâm khách quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-069-a",
+      "hint": "Nhóm Trung bình (Câu 69 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-070",
+      "stt": 70,
+      "nhan": "Câu 70",
+      "question": "Quan điểm “Ý thức xã hội là cái phản ánh tồn tại xã hội, vì vậy nó không có vai trò gì đối với tồn tại xã hội” biểu hiện lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-070-a",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-070-b",
+          "text": "Chủ nghĩa Duy vật lịch sử."
+        },
+        {
+          "id": "thml-q-070-c",
+          "text": "Chủ nghĩa Duy vật siêu hình."
+        },
+        {
+          "id": "thml-q-070-d",
+          "text": "Chủ nghĩa Duy tâm lịch sử."
+        }
+      ],
+      "correctAnswerId": "thml-q-070-c",
+      "hint": "Nhóm Trung bình (Câu 70 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-071",
+      "stt": 71,
+      "nhan": "Câu 71",
+      "question": "Hãy chọn đáp án đúng về mặt thứ nhất trong vấn đề cơ bản của triết học trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-071-a",
+          "text": "Giữa vật chất và ý thức cái nào có trước, cái nào có sau, cái nào quyết định cái nào."
+        },
+        {
+          "id": "thml-q-071-b",
+          "text": "Con người có khả năng nhận thức được thế giới hay không."
+        },
+        {
+          "id": "thml-q-071-c",
+          "text": "Vấn đề mối quan hệ giữa vật chất và ý thức."
+        },
+        {
+          "id": "thml-q-071-d",
+          "text": "Vấn đề mối quan hệ giữa tư duy và tồn tại."
+        }
+      ],
+      "correctAnswerId": "thml-q-071-a",
+      "hint": "Nhóm Trung bình (Câu 71 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-072",
+      "stt": 72,
+      "nhan": "Câu 72",
+      "question": "Hãy chọn đáp án đúng trong quan điểm về vật chất của các nhà triết học duy vật thời kỳ cổ đại trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-072-a",
+          "text": "Xuất phát từ thế giới vật chất để đưa ra quan niệm về vật chất."
+        },
+        {
+          "id": "thml-q-072-b",
+          "text": "Xuất phát từ Chúa trời để giải thích về vật chất."
+        },
+        {
+          "id": "thml-q-072-c",
+          "text": "Xuất phát từ kinh nghiệm để giải thích về vật chất."
+        },
+        {
+          "id": "thml-q-072-d",
+          "text": "Xuất phát từ trí tưởng tượng để giải thích về vật chất."
+        }
+      ],
+      "correctAnswerId": "thml-q-072-a",
+      "hint": "Nhóm Trung bình (Câu 72 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-073",
+      "stt": 73,
+      "nhan": "Câu 73",
+      "question": "Quan niệm coi vận động của vật chất chỉ là biểu hiện của vận động cơ học, là quan niệm của trường phái triết học nào trong các trường phái dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-073-a",
+          "text": "Chủ nghĩa duy vật ngây thơ chất phác thời cổ đại."
+        },
+        {
+          "id": "thml-q-073-b",
+          "text": "Chủ nghĩa duy vật siêu hình thế kỷ 17-18."
+        },
+        {
+          "id": "thml-q-073-c",
+          "text": "Chủ nghĩa duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-073-d",
+          "text": "Chủ nghĩa duy tâm thế kỷ 17-18."
+        }
+      ],
+      "correctAnswerId": "thml-q-073-b",
+      "hint": "Nhóm Trung bình (Câu 73 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-074",
+      "stt": 74,
+      "nhan": "Câu 74",
+      "question": "Quan điểm: “Vận động của tự nhiên và lịch sử là sự tha hóa từ sự vận động của ý niệm tuyệt đối” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-074-a",
+          "text": "Chủ nghĩa duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-074-b",
+          "text": "Chủ nghĩa duy tâm chủ quan."
+        },
+        {
+          "id": "thml-q-074-c",
+          "text": "Chủ nghĩa duy tâm khách quan."
+        },
+        {
+          "id": "thml-q-074-d",
+          "text": "Chủ nghĩa duy vật siêu hình."
+        }
+      ],
+      "correctAnswerId": "thml-q-074-c",
+      "hint": "Nhóm Trung bình (Câu 74 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-075",
+      "stt": 75,
+      "nhan": "Câu 75",
+      "question": "Thế giới quan khoa học dựa trên lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-075-a",
+          "text": "Chủ nghĩa duy tâm chủ quan."
+        },
+        {
+          "id": "thml-q-075-b",
+          "text": "Chủ nghĩa duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-075-c",
+          "text": "Chủ nghĩa duy tâm khách quan."
+        },
+        {
+          "id": "thml-q-075-d",
+          "text": "Nhị nguyên luận."
+        }
+      ],
+      "correctAnswerId": "thml-q-075-b",
+      "hint": "Nhóm Trung bình (Câu 75 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-076",
+      "stt": 76,
+      "nhan": "Câu 76",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật siêu hình trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-076-a",
+          "text": "Vật chất và ý thức là hai nguồn gốc riêng biệt hình thành nên thế giới."
+        },
+        {
+          "id": "thml-q-076-b",
+          "text": "Vận động là thuộc tính cố hữu của vật chất, gắn liền với vật chất."
+        },
+        {
+          "id": "thml-q-076-c",
+          "text": "Vật chất và ý thức đều cùng tồn tại nên không có cái nào có trước và quyết định cái nào cả."
+        },
+        {
+          "id": "thml-q-076-d",
+          "text": "Vật chất là cái có trước, ý thức là cái có sau; vật chất quyết định ý thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-076-a",
+      "hint": "Nhóm Trung bình (Câu 76 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-077",
+      "stt": 77,
+      "nhan": "Câu 77",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật biện chứng trong những luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-077-a",
+          "text": "Việc phát huy tính năng động chủ quan phụ thuộc vào tính sáng tạo chủ quan của con người, không phụ thuộc vào hiện thực khách quan."
+        },
+        {
+          "id": "thml-q-077-b",
+          "text": "Phát huy tính sáng tạo của con người bao giờ cũng dựa vào tiền đề vật chất."
+        },
+        {
+          "id": "thml-q-077-c",
+          "text": "Ý thức do vật chất sinh ra và quyết định nên nó không có vai trò gì đối với hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-077-d",
+          "text": "Ý thức của con người chẳng qua là bắt chước hiện thực khách quan và làm đúng như nó nên con người không có gì là sáng tạo cả."
+        }
+      ],
+      "correctAnswerId": "thml-q-077-b",
+      "hint": "Nhóm Trung bình (Câu 77 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-078",
+      "stt": 78,
+      "nhan": "Câu 78",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy tâm khách quan trong những luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-078-a",
+          "text": "Vận động của tự nhiên và lịch sử là sự tha hóa từ sự vận động của ý niệm tuyệt đối."
+        },
+        {
+          "id": "thml-q-078-b",
+          "text": "Vận động là thuộc tính cố hữu của vật chất, là phương thức tồn tại của vật chất."
+        },
+        {
+          "id": "thml-q-078-c",
+          "text": "Đứng im là một trường hợp đặc biệt của vận động."
+        },
+        {
+          "id": "thml-q-078-d",
+          "text": "Vận động của vật chất mang tính khách quan còn vận động của tinh thần mang tính chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-078-a",
+      "hint": "Nhóm Trung bình (Câu 78 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-079",
+      "stt": 79,
+      "nhan": "Câu 79",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật siêu hình trong những luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-079-a",
+          "text": "Ý thức do vật chất sinh ra và quyết định nhưng nó có tác động ngược trở lại với hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-079-b",
+          "text": "Sự tác động của ý thức đối với vật chất phải thông qua hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-079-c",
+          "text": "Ý thức giúp con người có tri thức về các sự vật, hiện tượng trong thế giới khách quan và các quy luật của sự vận động."
+        },
+        {
+          "id": "thml-q-079-d",
+          "text": "Ý thức là sự phản ánh hiện thực khách quan một cách thụ động giống chiếc gương soi."
+        }
+      ],
+      "correctAnswerId": "thml-q-079-d",
+      "hint": "Nhóm Trung bình (Câu 79 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-080",
+      "stt": 80,
+      "nhan": "Câu 80",
+      "question": "Hãy chọn ra quan điểm đúng nhất về triết học Mác trong các quan điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-080-a",
+          "text": "Triết học Mác được xem là khoa học của các khoa học."
+        },
+        {
+          "id": "thml-q-080-b",
+          "text": "Triết học Mác nghiên cứu những quy luật chung nhất của tự nhiên, xã hội và tư duy trên lập trường duy vật triệt để."
+        },
+        {
+          "id": "thml-q-080-c",
+          "text": "Triết học Mác xem xét thế giới như một bức tranh do các yếu tố rời rạc cấu thành."
+        },
+        {
+          "id": "thml-q-080-d",
+          "text": "Triết học Mác xem xét giới tự nhiên và con người như những hệ thống máy móc phức tạp, không liên quan gì đến nhau."
+        }
+      ],
+      "correctAnswerId": "thml-q-080-b",
+      "hint": "Nhóm Trung bình (Câu 80 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-081",
+      "stt": 81,
+      "nhan": "Câu 81",
+      "question": "Nhận định: “Nhân tố kinh tế là nhân tố duy nhất quyết định sự phát triển của xã hội” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-081-a",
+          "text": "Chủ nghĩa duy vật biện chứng."
+        },
+        {
+          "id": "thml-q-081-b",
+          "text": "Chủ nghĩa duy tâm."
+        },
+        {
+          "id": "thml-q-081-c",
+          "text": "Nhị nguyên luận."
+        },
+        {
+          "id": "thml-q-081-d",
+          "text": "Chủ nghĩa duy kinh tế."
+        }
+      ],
+      "correctAnswerId": "thml-q-081-d",
+      "hint": "Nhóm Trung bình (Câu 81 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-082",
+      "stt": 82,
+      "nhan": "Câu 82",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy vật biện chứng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-082-a",
+          "text": "Vật chất là cái có trước, ý thức là cái có sau và phụ thuộc hoàn toàn vào vật chất."
+        },
+        {
+          "id": "thml-q-082-b",
+          "text": "Vật chất là cái sinh ra ý thức, ý thức do vật chất quyết định nhưng sau khi ra đời nó tác động trở lại vật chất thông qua hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-082-c",
+          "text": "Ý thức do vật chất sinh ra và tác động trở lại vật chất nên chúng có vai trò như nhau trong hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-082-d",
+          "text": "Ý thức là cái có trước và quyết định vật chất. Vật chất là cái có sau, phụ thuộc vào ý thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-082-b",
+      "hint": "Nhóm Trung bình (Câu 82 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-083",
+      "stt": 83,
+      "nhan": "Câu 83",
+      "question": "Hãy chỉ ra luận điểm thuộc lập trường Duy tâm chủ quan trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-083-a",
+          "text": "Cảm giác, ý thức là cái có trước và tồn tại sẵn trong con người, các sự vật bên ngoài chỉ là phức hợp của các cảm giác ấy mà thôi."
+        },
+        {
+          "id": "thml-q-083-b",
+          "text": "Vận động của tự nhiên và lịch sử là sự tha hóa từ sự vận động của ý niệm tuyệt đối."
+        },
+        {
+          "id": "thml-q-083-c",
+          "text": "Ý thức do vật chất sinh ra và quyết định, vì vậy nó không có vai trò gì đối với hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-083-d",
+          "text": "Vật chất là cái có trước và quyết định ý thức, nhưng sau khi ra đời ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người."
+        }
+      ],
+      "correctAnswerId": "thml-q-083-a",
+      "hint": "Nhóm Trung bình (Câu 83 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-084",
+      "stt": 84,
+      "nhan": "Câu 84",
+      "question": "Xác định đáp án đúng nhất về nguyên tắc được rút ra từ nguyên lý về mối quan hệ biện chứng giữa vật chất và ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-084-a",
+          "text": "Nguyên tắc toàn diện."
+        },
+        {
+          "id": "thml-q-084-b",
+          "text": "Nguyên tắc lịch sử - cụ thể."
+        },
+        {
+          "id": "thml-q-084-c",
+          "text": "Nguyên tắc khách quan."
+        },
+        {
+          "id": "thml-q-084-d",
+          "text": "Nguyên tắc phát triển."
+        }
+      ],
+      "correctAnswerId": "thml-q-084-c",
+      "hint": "Nhóm Trung bình (Câu 84 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-085",
+      "stt": 85,
+      "nhan": "Câu 85",
+      "question": "Xác định đáp án sai về kết cấu của ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-085-a",
+          "text": "Theo chiều sâu của ý thức bao gồm các yếu tố: tự ý thức, tiềm thức, vô thức."
+        },
+        {
+          "id": "thml-q-085-b",
+          "text": "Theo chiều ngang của ý thức bao gồm các yếu tố: tri thức, tình cảm, niềm tin, ý chí… trong đó tri thức là yếu tố cơ bản, cốt lõi nhất."
+        },
+        {
+          "id": "thml-q-085-c",
+          "text": "Theo chiều ngang của ý thức bao gồm các yếu tố: tự ý thức, tiềm thức, vô thức."
+        },
+        {
+          "id": "thml-q-085-d",
+          "text": "Tự ý thức là ý thức hướng về nhận thức bản thân mình trong mối quan hệ với ý thức về thế giới bên ngoài."
+        }
+      ],
+      "correctAnswerId": "thml-q-085-c",
+      "hint": "Nhóm Trung bình (Câu 85 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-086",
+      "stt": 86,
+      "nhan": "Câu 86",
+      "question": "Xác định đáp án sai về tiềm thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-086-a",
+          "text": "Tiềm thức là những hoạt động tâm lý diễn ra bên ngoài sự kiểm soát của ý thức."
+        },
+        {
+          "id": "thml-q-086-b",
+          "text": "Tiềm thức là những tri thức mà chủ thể đã có từ trước nhưng đã hình thành bản năng, thành kỹ năng trong tầng sâu ý thức của chủ thể, là ý thức ở dạng tiềm tàng."
+        },
+        {
+          "id": "thml-q-086-c",
+          "text": "Tiềm thức có thể tự động gây ra các hoạt động tâm lý và nhận thức mà chủ thể không cần kiểm soát chúng một cách trực tiếp."
+        },
+        {
+          "id": "thml-q-086-d",
+          "text": "Tiềm thức không thể tự động gây ra các hoạt động tâm lý và nhận thức mà chủ thể không cần kiểm soát chúng một cách trực tiếp."
+        }
+      ],
+      "correctAnswerId": "thml-q-086-d",
+      "hint": "Nhóm Trung bình (Câu 86 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-087",
+      "stt": 87,
+      "nhan": "Câu 87",
+      "question": "Xác định đáp án sai về bản chất của ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-087-a",
+          "text": "Ý thức là hình ảnh chủ quan của thế giới khách quan."
+        },
+        {
+          "id": "thml-q-087-b",
+          "text": "Ý thức có tính tích cực, sáng tạo gắn bó chặt chẽ với thực tiễn xã hội."
+        },
+        {
+          "id": "thml-q-087-c",
+          "text": "Ý thức là hình thức phản ánh cao nhất riêng có của óc người về hiện thực khách quan trên cơ sở thực tiễn – xã hội."
+        },
+        {
+          "id": "thml-q-087-d",
+          "text": "Ý thức là hình ảnh khách quan về thế giới chủ quan."
+        }
+      ],
+      "correctAnswerId": "thml-q-087-d",
+      "hint": "Nhóm Trung bình (Câu 87 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-088",
+      "stt": 88,
+      "nhan": "Câu 88",
+      "question": "Xác định đáp án đúng nhất về nguyên tắc được rút ra từ nguyên lý về mối liên hệ phổ biến trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-088-a",
+          "text": "Nguyên tắc khách quan."
+        },
+        {
+          "id": "thml-q-088-b",
+          "text": "Nguyên tắc phát triển."
+        },
+        {
+          "id": "thml-q-088-c",
+          "text": "Nguyên tắc toàn diện."
+        },
+        {
+          "id": "thml-q-088-d",
+          "text": "Nguyên tắc khách quan và nguyên tắc phát triển."
+        }
+      ],
+      "correctAnswerId": "thml-q-088-c",
+      "hint": "Nhóm Trung bình (Câu 88 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-089",
+      "stt": 89,
+      "nhan": "Câu 89",
+      "question": "Xác định đáp án đúng về vị trí, vai trò của quy luật mâu thuẫn trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-089-a",
+          "text": "Là khuynh hướng của sự vận động, phát triển của sự vật hiện tượng."
+        },
+        {
+          "id": "thml-q-089-b",
+          "text": "Là nguồn gốc, động lực của sự vận động, phát triển của sự vật hiện tượng."
+        },
+        {
+          "id": "thml-q-089-c",
+          "text": "Là cách thức diễn ra sự vận động phát triển của sự vật hiện tượng."
+        },
+        {
+          "id": "thml-q-089-d",
+          "text": "Là cơ sở của sự vận động, phát triển của sự vật hiện tượng."
+        }
+      ],
+      "correctAnswerId": "thml-q-089-b",
+      "hint": "Nhóm Trung bình (Câu 89 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-090",
+      "stt": 90,
+      "nhan": "Câu 90",
+      "question": "Xác định đáp án sai về sự đấu tranh của các mặt đối lập trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-090-a",
+          "text": "Sự đấu tranh của các mặt đối lập là tuyệt đối, là thường xuyên, gắn liền với tính tuyệt đối của sự vận động của sự vật nói riêng, của thế giới hiện thực nói chung."
+        },
+        {
+          "id": "thml-q-090-b",
+          "text": "Sự đấu tranh của các mặt đối lập là một quá trình phức tạp, chia thành nhiều giai đoạn, mỗi giai đoạn có những đặc điểm riêng."
+        },
+        {
+          "id": "thml-q-090-c",
+          "text": "Nhờ có sự đấu tranh của các mặt đối lập mà sự vật mới xuất hiện thay thế sự vật cũ, thế giới luôn luôn vận động, phát triển."
+        },
+        {
+          "id": "thml-q-090-d",
+          "text": "Sự đấu tranh của các mặt đối lập là tương đối, gắn liền với tính tương đối của sự vận động của sự vật nói riêng, của thế giới hiện thực nói chung."
+        }
+      ],
+      "correctAnswerId": "thml-q-090-d",
+      "hint": "Nhóm Trung bình (Câu 90 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-091",
+      "stt": 91,
+      "nhan": "Câu 91",
+      "question": "Điền từ vào chỗ trống để hoàn thiện luận điểm sau: “… hình thành một cách khách quan, là quan hệ đầu tiên, cơ bản chủ yếu, quyết định mọi quan hệ xã hội”.",
+      "answers": [
+        {
+          "id": "thml-q-091-a",
+          "text": "Quan hệ giai cấp."
+        },
+        {
+          "id": "thml-q-091-b",
+          "text": "Quan hệ dân tộc."
+        },
+        {
+          "id": "thml-q-091-c",
+          "text": "Quan hệ gia đình."
+        },
+        {
+          "id": "thml-q-091-d",
+          "text": "Quan hệ sản xuất."
+        }
+      ],
+      "correctAnswerId": "thml-q-091-d",
+      "hint": "Nhóm Trung bình (Câu 91 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-092",
+      "stt": 92,
+      "nhan": "Câu 92",
+      "question": "Tìm đáp án đúng nhất bàn về vai trò của Biểu tượng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-092-a",
+          "text": "Là hình ảnh chủ quan của thế giới khách quan."
+        },
+        {
+          "id": "thml-q-092-b",
+          "text": "Phản ánh khách thể một cách gián tiếp."
+        },
+        {
+          "id": "thml-q-092-c",
+          "text": "Là sản phẩm của những tri giác cảm tính trước đó"
+        },
+        {
+          "id": "thml-q-092-d",
+          "text": "Là khâu trung gian giữa trực quan sinh động và tư duy trừu tượng."
+        }
+      ],
+      "correctAnswerId": "thml-q-092-d",
+      "hint": "Nhóm Trung bình (Câu 92 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-093",
+      "stt": 93,
+      "nhan": "Câu 93",
+      "question": "Hãy chỉ ra một luận điểm viết sai về Tri giác trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-093-a",
+          "text": "Là hình thức cơ bản của nhận thức cảm tính."
+        },
+        {
+          "id": "thml-q-093-b",
+          "text": "Là hình thức liên hệ giữa các khái niệm."
+        },
+        {
+          "id": "thml-q-093-c",
+          "text": "Phản ánh đối tượng có tính toàn vẹn trực tiếp nhờ sự tổng hợp nhiều thuộc tính khác nhau của sự vật do nhiều cảm giác đem lại."
+        },
+        {
+          "id": "thml-q-093-d",
+          "text": "Từ tri giác nhận thức cảm tính chuyển sang hình thức cao hơn đó là biểu tượng."
+        }
+      ],
+      "correctAnswerId": "thml-q-093-b",
+      "hint": "Nhóm Trung bình (Câu 93 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-094",
+      "stt": 94,
+      "nhan": "Câu 94",
+      "question": "Tìm đáp án sai về Khái niệm trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-094-a",
+          "text": "Là hình thức cơ bản của tư duy trừu tượng."
+        },
+        {
+          "id": "thml-q-094-b",
+          "text": "Là kết quả của sự tổng hợp, khái quát những tài liệu do nhận thức cảm tính đem lại."
+        },
+        {
+          "id": "thml-q-094-c",
+          "text": "Bao quát những thuộc tính cơ bản có tính bản chất của cả một lớp sự vật."
+        },
+        {
+          "id": "thml-q-094-d",
+          "text": "Là giai đoạn đầu tiên, đơn giản nhất của nhận thức cảm tính."
+        }
+      ],
+      "correctAnswerId": "thml-q-094-d",
+      "hint": "Nhóm Trung bình (Câu 94 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-095",
+      "stt": 95,
+      "nhan": "Câu 95",
+      "question": "Hãy phát hiện một quan điểm sai về nguyên tắc thống nhất giữa lý luận và thực tiễn trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-095-a",
+          "text": "Lý luận đóng vai trò quyết định đối với thực tiễn."
+        },
+        {
+          "id": "thml-q-095-b",
+          "text": "Thực tiễn là hoạt động vật chất còn lý luận là hoạt động tinh thân."
+        },
+        {
+          "id": "thml-q-095-c",
+          "text": "Thực tiễn mà không có lý luận hướng dẫn thì thành thực tiễn mù quáng."
+        },
+        {
+          "id": "thml-q-095-d",
+          "text": "Lý luận không liên hệ với thực tiễn là lý luận suông."
+        }
+      ],
+      "correctAnswerId": "thml-q-095-a",
+      "hint": "Nhóm Trung bình (Câu 95 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-096",
+      "stt": 96,
+      "nhan": "Câu 96",
+      "question": "Xác định đáp án đúng nhất về cơ sở lý luận của nguyên tắc lịch sử - cụ thể trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-096-a",
+          "text": "Dựa trên nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển."
+        },
+        {
+          "id": "thml-q-096-b",
+          "text": "Dựa trên mối quan hệ biện chứng giữa tồn tại xã hội và ý thức xã hội."
+        },
+        {
+          "id": "thml-q-096-c",
+          "text": "Dựa trên mối quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất."
+        },
+        {
+          "id": "thml-q-096-d",
+          "text": "Dựa trên mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng."
+        }
+      ],
+      "correctAnswerId": "thml-q-096-a",
+      "hint": "Nhóm Trung bình (Câu 96 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-097",
+      "stt": 97,
+      "nhan": "Câu 97",
+      "question": "Xác định đáp án sai về khái niệm Phát triển trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-097-a",
+          "text": "Khái niệm phát triển không đồng nhất với khái niệm vận động nói chung."
+        },
+        {
+          "id": "thml-q-097-b",
+          "text": "Khái niệm phát triển đồng nhất với khái niệm vận động nói chung."
+        },
+        {
+          "id": "thml-q-097-c",
+          "text": "Sự phát triển là quá trình vận động tiến lên từ thấp đến cao, từ đơn giản đến phức tạp, từ kém hoàn thiện đến hoàn thiện hơn của một sự vật."
+        },
+        {
+          "id": "thml-q-097-d",
+          "text": "Sự phát triển là là kết quả thay đổi của quá trình thay đổi dần về lượng dẫn đến sự thay đổi về chất, quá trình diễn ra theo đường xoắn ốc và hết mỗi chu kỳ sự vật lặp lại dường như sự vật ban đầu nhưng ở mức độ cao hơn."
+        }
+      ],
+      "correctAnswerId": "thml-q-097-b",
+      "hint": "Nhóm Trung bình (Câu 97 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-098",
+      "stt": 98,
+      "nhan": "Câu 98",
+      "question": "Xác định đáp án thể hiện lập trường siêu hình về Sự phát triển trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-098-a",
+          "text": "Sự phát triển chỉ là sự tăng, giảm thuần tuý về lượng, không có sự thay đổi về chất của sự vật, hiện tượng."
+        },
+        {
+          "id": "thml-q-098-b",
+          "text": "Sự phát triển dùng để chỉ quá trình vận động của sự vật, hiện tượng theo khuynh hướng đi lên: từ trình độ thấp đến trình độ cao, từ kém hoàn thiện đến hoàn thiện hơn."
+        },
+        {
+          "id": "thml-q-098-c",
+          "text": "Sự phát triển không phải là sự biến đổi tăng lên hay giảm đi đơn thuần về lượng hay sự biến đổi tuần hoàn lặp đi lặp lại ở chất cũ mà là sự biến đổi về chất theo hướng càng ngày càng hoàn thiện của sự vật ở những trình độ ngày càng cao hơn."
+        },
+        {
+          "id": "thml-q-098-d",
+          "text": "Sự phát triển cũng là quá trình phát sinh và giải quyết mâu thuẫn khách quan vốn có của sự vật hiện tượng, là quá trình thống nhất giữa phủ định các nhân tố tiêu cực và kế thừa, nâng cao nhân tố tích cực từ sự vật, hiện tượng cũ trong hình thái của sự vật, hiện tượng mới."
+        }
+      ],
+      "correctAnswerId": "thml-q-098-a",
+      "hint": "Nhóm Trung bình (Câu 98 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-099",
+      "stt": 99,
+      "nhan": "Câu 99",
+      "question": "Xác định đáp án đúng nhất về nguyên tắc Phát triển trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-099-a",
+          "text": "Nguyên tắc phát triển đối lập với quan điểm chủ quan duy ý chí."
+        },
+        {
+          "id": "thml-q-099-b",
+          "text": "Nguyên tắc phát triển đối lập với quan điểm bảo thủ, trì trệ, định kiến."
+        },
+        {
+          "id": "thml-q-099-c",
+          "text": "Nguyên tắc phát triển đối lập với quan điểm lịch sử - cụ thể."
+        },
+        {
+          "id": "thml-q-099-d",
+          "text": "Nguyên tắc phát triển đối lập với quan điểm phiến diện, một chiều."
+        }
+      ],
+      "correctAnswerId": "thml-q-099-b",
+      "hint": "Nhóm Trung bình (Câu 99 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-100",
+      "stt": 100,
+      "nhan": "Câu 100",
+      "question": "Xác định đáp án sai về mối quan hệ giữa cái Riêng, cái Chung và cái Đơn nhất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-100-a",
+          "text": "Cái Chung chỉ tồn tại trong cái Riêng, thông qua cái Riêng mà biểu hiện sự tồn tại của mình."
+        },
+        {
+          "id": "thml-q-100-b",
+          "text": "Cái Riêng chỉ tồn tại trong mối liên hệ với cái Chung."
+        },
+        {
+          "id": "thml-q-100-c",
+          "text": "Cái Riêng là cái toàn bộ, phong phú hơn cái Chung, cái Chung là cái bộ phận, nhưng sâu sắc hơn cái Riêng."
+        },
+        {
+          "id": "thml-q-100-d",
+          "text": "Cái Riêng là cái bộ phận, sâu sắc hơn cái Chung, cái Chung là cái toàn thể, phong phú hơn cái Riêng."
+        }
+      ],
+      "correctAnswerId": "thml-q-100-d",
+      "hint": "Nhóm Trung bình (Câu 100 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-101",
+      "stt": 101,
+      "nhan": "Câu 101",
+      "question": "Hãy xác định đáp án đúng theo quan điểm Chủ nghĩa duy vật biên chứng về vai trò của Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-101-a",
+          "text": "Ý thức tự nó chỉ làm thay đổi tư tưởng. Như vậy ý thức hoàn toàn không có tác dụng gì đối với thực tiễn."
+        },
+        {
+          "id": "thml-q-101-b",
+          "text": "Ý thức là phản ánh năng động, sáng tạo thực tại khách quan và đồng thời có tác động trở lại mạnh mẽ thực tại đó thông qua hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-101-c",
+          "text": "Ý thức là cái phụ thuộc vào nguồn gốc sinh ra nó. Vì thế chỉ có vật chất mới là cái năng động, tích cực."
+        },
+        {
+          "id": "thml-q-101-d",
+          "text": "Ý thức là cái quyết định vật chất . Vật chất chỉ là cái thụ động."
+        }
+      ],
+      "correctAnswerId": "thml-q-101-b",
+      "hint": "Nhóm câu khó (Câu 1 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-102",
+      "stt": 102,
+      "nhan": "Câu 102",
+      "question": "Hãy xác định câu trả lời theo quan điểm siêu hình về Mối liên hệ giữa các sự vật, hiện tượng trong thế giới hiện thực khách quan trong các câu trả lời dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-102-a",
+          "text": "Là sự tác động lẫn nhau, chi phối chuyển hoá lẫn nhau một cách khách quan, phổ biến, nhiều vẻ giữa các mặt, quá trình của sự vật, hiện tượng, hoặc giữa các sự vật, hiện tượng."
+        },
+        {
+          "id": "thml-q-102-b",
+          "text": "Là sự thừa nhận rằng giữa các mặt của sự vật, hiện tượng và giữa các sự vật với nhau trong thực tế khách quan không có mối liên hệ nào cả."
+        },
+        {
+          "id": "thml-q-102-c",
+          "text": "Quan điểm cho rằng ngoài tính khách quan, tính phổ biến của mối liên hệ còn có quan điểm về tính phong phú của mối liên hệ."
+        },
+        {
+          "id": "thml-q-102-d",
+          "text": "Là sự tác động lẫn nhau, có tính khách quan, phổ biến, nhiều vẻ, có thể chuyển hoá cho nhau."
+        }
+      ],
+      "correctAnswerId": "thml-q-102-b",
+      "hint": "Nhóm câu khó (Câu 2 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-103",
+      "stt": 103,
+      "nhan": "Câu 103",
+      "question": "Hãy xác định luận điểm thể hiện quan điểm siêu hình về Sự phát triển trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-103-a",
+          "text": "Sự phát triển là xu hướng vận động làm nảy sinh cái mới"
+        },
+        {
+          "id": "thml-q-103-b",
+          "text": "Sự phát triển là xu hướng thống trị của thế giới, tiến lên từ đơn giản đến phức tạp, từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn theo những quy luật nhất định."
+        },
+        {
+          "id": "thml-q-103-c",
+          "text": "Sự phát triển là xu hướng vận động tiến lên từ thấp đến cao, từ đơn giản đến phức tạp, từ kém hoàn thiện đến hoàn thiện hơn của các sự vật hiện tượng."
+        },
+        {
+          "id": "thml-q-103-d",
+          "text": "Sự phát triển là xu hướng vận động làm cho sự vật, hiện tượng tăng lên chỉ về khối lượng, thể tích, quy mô, trọng lượng, kích thước."
+        }
+      ],
+      "correctAnswerId": "thml-q-103-d",
+      "hint": "Nhóm câu khó (Câu 3 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-104",
+      "stt": 104,
+      "nhan": "Câu 104",
+      "question": "Hãy xác định luận điểm thể hiện quan điểm siêu hình về ý nghĩa phương pháp luận của Mối quan hệ biện chứng giữa Bản chất và Hiện tượng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-104-a",
+          "text": "Hiện tượng thường làm sai lệch bản chất nên cần thận trọng trong nghiên cứu những biểu hiện bên ngoài của sự vật."
+        },
+        {
+          "id": "thml-q-104-b",
+          "text": "Phương pháp nhận thức đúng là đi từ hiện tượng đến bản chất, đi từ bản chất ít sâu sắc đến bản chất sâu sắc hơn, không nhầm lẫn hiện tượng với bản chất."
+        },
+        {
+          "id": "thml-q-104-c",
+          "text": "Để nghiên cứu bản chất của sự vật cần nghiên cứu toàn diện các hiện tượng của nó."
+        },
+        {
+          "id": "thml-q-104-d",
+          "text": "Muốn nhận thức đúng bản chất, con người đi thẳng vào tìm hiểu và nắm lấy bản chất sẽ tránh được sai lầm."
+        }
+      ],
+      "correctAnswerId": "thml-q-104-d",
+      "hint": "Nhóm câu khó (Câu 4 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-105",
+      "stt": 105,
+      "nhan": "Câu 105",
+      "question": "Hãy chỉ ra luận điểm sai về ý nghĩa phương pháp luận của mối quan hệ giữa Nội dung và Hình thức trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-105-a",
+          "text": "Trong nhận thức và hành động không được tách rời hoặc tuyệt đối hoá một mặt nội dung hay hình thức."
+        },
+        {
+          "id": "thml-q-105-b",
+          "text": "Trong nhận thức và hành động không được tách rời, tuyệt đối hoá một mặt nội dung hay hình thức. Trước hết phải chú trọng vai trò quyết định của hình thức đồng thời coi trọng nội dung."
+        },
+        {
+          "id": "thml-q-105-c",
+          "text": "Trong nhận thức và hành động không được tách rời, tuyệt đối hoá một mặt nội dung hay hình thức. Trước hết phải chú trọng vai trò quyết định của nội dung, nhưng phải chú trọng tới hình thức."
+        },
+        {
+          "id": "thml-q-105-d",
+          "text": "Trong nhận thức và hành động không được tuyệt đối hoá một mặt nội dung hay hình thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-105-b",
+      "hint": "Nhóm câu khó (Câu 5 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-106",
+      "stt": 106,
+      "nhan": "Câu 106",
+      "question": "Tìm luận điểm Siêu hình về quan hệ giữa Nguyên nhân và Kết quả trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-106-a",
+          "text": "Trong những điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân sinh ra nhiều kết quả và ngược lại, nguyên nhân và kết quả có thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-106-b",
+          "text": "Trong điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân chỉ sinh ra một kết quả và ngược lại, nguyên nhân và kết quả không thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-106-c",
+          "text": "Trong điều kiện xác định, nguyên nhân có sau kết quả. Một nguyên nhân có thể sinh ra nhiều kết quả và ngược lại. Nguyên nhân và kết quả có thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-106-d",
+          "text": "Trong điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân sinh ra nhiều kết quả và ngược lại. Nguyên nhân và kết quả có thể chuyển hoá cho nhau trong quá trình vận động."
+        }
+      ],
+      "correctAnswerId": "thml-q-106-b",
+      "hint": "Nhóm câu khó (Câu 6 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-107",
+      "stt": 107,
+      "nhan": "Câu 107",
+      "question": "Tìm luận điểm Duy tâm về quan hệ Nguyên nhân – Kết quả trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-107-a",
+          "text": "Để có kết quả theo mong muốn phải biết phát hiện và điều khiển các nguyên nhân, khắc phục những nguyên nhân ngược chiều, tạo điều kiện cho nguyên nhân cùng chiều hướng tới kết quả."
+        },
+        {
+          "id": "thml-q-107-b",
+          "text": "Trong quá trình vận động, phát triển, nguyên nhân và kết quả có thể đổi chỗ, chuyển hóa cho nhau."
+        },
+        {
+          "id": "thml-q-107-c",
+          "text": "Quan hệ nhân quả là quan hệ do chủ quan của con người tạo ra cho nên trong nhận thức và hành động con người chắc chắn nhận được kết quả do mình tạo ra."
+        },
+        {
+          "id": "thml-q-107-d",
+          "text": "Nguyên nhân có trước kết quả vì thế cứ chờ đợi thì sớm hay muộn kết quả sẽ tới."
+        }
+      ],
+      "correctAnswerId": "thml-q-107-c",
+      "hint": "Nhóm câu khó (Câu 7 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-108",
+      "stt": 108,
+      "nhan": "Câu 108",
+      "question": "Tìm luận điểm Bất khả tri về mối quan hệ giữa cái Tất nhiên và Ngẫu nhiên trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-108-a",
+          "text": "Thông qua nghiên cứu nhiều cái ngẫu nhiên để phát hiện cái tất nhiên. Nắm lấy cái tất nhiên để hành động đồng thời dự phòng xử lý kịp thời với cái ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-108-b",
+          "text": "Mục đích của nhận thức và hành động là đạt tới cái tất nhiên để có tự do. Nhưng cái tất nhiên tồn tại như vật tự nó nên con người chỉ có thể nắm được cái ngẫu nhiên"
+        },
+        {
+          "id": "thml-q-108-c",
+          "text": "Nắm lấy cái tất nhiên, chi phối, điều khiển, phòng ngừa cái ngẫu nhiên. Đó là mục đích của nhận thức và hành động của con người trong khi giải quyết mối quan hệ giữa tất nhiên và ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-108-d",
+          "text": "Nắm lấy cái tất nhiên để chi phối, điều khiển, phòng ngừa mặt tác hại của ngẫu nhiên. Đó là mục đích của nhận thức và hành động không phải bằng cách đi từ phân tích ngẫu nhiên mà đi thẳng vào cái tất nhiên."
+        }
+      ],
+      "correctAnswerId": "thml-q-108-b",
+      "hint": "Nhóm câu khó (Câu 8 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-109",
+      "stt": 109,
+      "nhan": "Câu 109",
+      "question": "Tìm đáp án thể hiện quan điểm Duy tâm về Thực tiễn trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-109-a",
+          "text": "Là toàn bộ những hoạt động có tính vật chất, tính mục đích, tính xã hội - lịch sử của con người làm biến đổi tự nhiên, xã hội theo hướng tích cực, tiến bộ, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-109-b",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính xã hội- lịch sử làm biến đổi tự nhiên, xã hội theo hướng tích cực, tiến bộ, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-109-c",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính vật chất, làm biến đổi tự nhiên, xã hội theo hướng tích cực, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-109-d",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính vật chất, tính lịch sử - xã hội, trong đó sản xuất tinh thần là thực tiễn cơ bản nhất."
+        }
+      ],
+      "correctAnswerId": "thml-q-109-d",
+      "hint": "Nhóm câu khó (Câu 9 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-110",
+      "stt": 110,
+      "nhan": "Câu 110",
+      "question": "Vận dụng quan điểm Duy vật biện chứng để tìm đáp án đúng nhất trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-110-a",
+          "text": "Do vật chất quyết định ý thức nên chỉ cần tăng lương cho người lao động là họ sẽ hăng hái sản xuất ra nhiều sản phẩm tốt."
+        },
+        {
+          "id": "thml-q-110-b",
+          "text": "Do vai trò tác động tích cực của ý thức nên chỉ cần thường xuyên giáo dục ý thức, tư tưởng cho người lao động là họ sẽ tự giác hăng hái sản xuất ra nhiều sản phẩm tốt."
+        },
+        {
+          "id": "thml-q-110-c",
+          "text": "Vì vật chất và ý thức có quan hệ biện chứng nên đối với người lao động phải vừa khuyến khích vật chất vừa giáo dục chính trị tư tưởng."
+        },
+        {
+          "id": "thml-q-110-d",
+          "text": "Vì chân lý là cụ thể nên phải tuỳ hoàn cảnh, tuỳ đối tượng cụ thể mà tăng thêm khuyến khích vật chất hoặc tăng cường giáo dục chính trị tư tưởng."
+        }
+      ],
+      "correctAnswerId": "thml-q-110-d",
+      "hint": "Nhóm câu khó (Câu 10 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-111",
+      "stt": 111,
+      "nhan": "Câu 111",
+      "question": "Chọn luận điểm đúng nhất về quy luật Phủ định của phủ định trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-111-a",
+          "text": "Đặc điểm quan trọng nhất của quy luật phủ định của phủ định là phủ định hai lần"
+        },
+        {
+          "id": "thml-q-111-b",
+          "text": "Đặc điểm quan trọng nhất của quy luật phủ định của phủ định là sự phát triển do mâu thuẫn bên trong."
+        },
+        {
+          "id": "thml-q-111-c",
+          "text": "Đặc điểm quan trọng nhất của quy luật phủ định của phủ định là phát triển theo chu kỳ."
+        },
+        {
+          "id": "thml-q-111-d",
+          "text": "Đặc điểm quan trọng nhất của quy luật phủ định của phủ định là tính kế thừa, tính lặp lại và tính chất tiến lên của sự phát triển."
+        }
+      ],
+      "correctAnswerId": "thml-q-111-d",
+      "hint": "Nhóm câu khó (Câu 11 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-112",
+      "stt": 112,
+      "nhan": "Câu 112",
+      "question": "Tìm đáp án đúng và đầy đủ nhất về nội dung quy luật Phủ định của phủ định trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-112-a",
+          "text": "Phủ định của phủ định là sự lặp lại hoàn toàn cái ban đầu."
+        },
+        {
+          "id": "thml-q-112-b",
+          "text": "Phủ định của phủ định là sự tổng hợp biện chứng của cái khẳng định ban đầu và cái phủ định lần thứ nhất."
+        },
+        {
+          "id": "thml-q-112-c",
+          "text": "Phủ định của phủ định là sự phủ định trong đó sự xuất hiện cái mới như là kết quả tổng hợp của những yếu tố tích cực trong cái khẳng định ban đầu và trong cái phủ định lần thứ nhất."
+        },
+        {
+          "id": "thml-q-112-d",
+          "text": "Phủ định của phủ định là sự phủ định trong đó sự xuất hiện cái mới có nội dung toàn diện, phong phú và cao hơn cái khẳng định ban đầu và cái phủ định lần thứ nhất."
+        }
+      ],
+      "correctAnswerId": "thml-q-112-d",
+      "hint": "Nhóm câu khó (Câu 12 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-113",
+      "stt": 113,
+      "nhan": "Câu 113",
+      "question": "Tìm đáp án đúng và đầy đủ nhất về Vận động trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-113-a",
+          "text": "Là phương thức tồn tại, thuộc tính cố hữu của vật chất, bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ, kể từ sự thay đổi vị trí đơn giản cho đến tư duy."
+        },
+        {
+          "id": "thml-q-113-b",
+          "text": "Là phương thức tồn tại của vật chất, bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ, kể từ sự thay đổi vị trí đơn giản đến vận động tư duy."
+        },
+        {
+          "id": "thml-q-113-c",
+          "text": "Là phương thức tồn tại, thuộc tính cố hữu của vật chất bao gồm mọi sự thay đổi và mọi quá trình diễn ra trong hành tinh của chúng ta kể từ sự thay đổi vị trí giản đơn đến tư duy."
+        },
+        {
+          "id": "thml-q-113-d",
+          "text": "Là phương thức tồn tại, thuộc tính cố hữu của vật chất bao gồm mọi sự thay đổi và mọi quá trình diễn ra trong trái đất của chúng ta, kể từ sự thay đổi vị trí giản đơn đến tư duy."
+        }
+      ],
+      "correctAnswerId": "thml-q-113-a",
+      "hint": "Nhóm câu khó (Câu 13 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-114",
+      "stt": 114,
+      "nhan": "Câu 114",
+      "question": "Tìm luận điểm đúng nhất về mối quan hệ biện chứng giữa Đứng im và Vận động của vật chất trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-114-a",
+          "text": "Vận động của vật chất là tuyệt đối, còn sự đứng im là tương đối nhằm bảo đảm các dạng cụ thể của vật chất phân hoá trong tồn tại. Đứng im và vận động là một mâu thuẫn biện chứng."
+        },
+        {
+          "id": "thml-q-114-b",
+          "text": "Từng hình thức vận động của vật chất chỉ tồn tại tương đối với đặc trưng của những dạng vật chất cụ thể, còn sự vận động của vật chất là tuyệt đối nói chung, nó chỉ khác nhau mà không có mâu thuẫn."
+        },
+        {
+          "id": "thml-q-114-c",
+          "text": "Các hình thức vận động chuyển hoá cho nhau từ thấp đến cao và ngược lại gây ra sự đứng im là tương đối, sự vận động là một mâu thuẫn biện chứng."
+        },
+        {
+          "id": "thml-q-114-d",
+          "text": "Sự đứng im tương đối và sự vận động là tuyệt đối của vật chất thể hiện sự phân hoá của vật chất về lượng mà không thay đổi về chất."
+        }
+      ],
+      "correctAnswerId": "thml-q-114-a",
+      "hint": "Nhóm câu khó (Câu 14 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-115",
+      "stt": 115,
+      "nhan": "Câu 115",
+      "question": "Tìm đáp án đúng nhất về nguồn gốc tự nhiên của Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-115-a",
+          "text": "Bộ óc người cùng với thế giới bên ngoài tác động lên bộ óc- đó là nguồn gốc tự nhiên của ý thức."
+        },
+        {
+          "id": "thml-q-115-b",
+          "text": "Ý thức có nguồn gốc siêu nhiên, đó là sản phẩm tinh thần đặc biệt được tạo hoá kết tinh lại gọi là tinh thần thế giới tha hoá vào con người."
+        },
+        {
+          "id": "thml-q-115-c",
+          "text": "Ý thức có nguồn gốc tự nhiên, ở mọi dạng vật chất đều có vì thế con người có ý thức cũng giống như gan tiết ra mật, cây sinh ra quả vậy."
+        },
+        {
+          "id": "thml-q-115-d",
+          "text": "Đi tìm nguồn gốc của sự hình thành ý thức không phải tìm ở thế giới bên ngoài con người, mà tìm thấy từ bên trong con người. Đó là tổng hợp các cảm giác của con người. Điều đó khẳng định không có cảm giác thì không có ý thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-115-a",
+      "hint": "Nhóm câu khó (Câu 15 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-116",
+      "stt": 116,
+      "nhan": "Câu 116",
+      "question": "Tìm đáp án đúng nhất về nguồn gốc xã hội của Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-116-a",
+          "text": "Ý thức con người trực tiếp được hình thành từ quá trình lao động và ngôn ngữ."
+        },
+        {
+          "id": "thml-q-116-b",
+          "text": "Sự hình thành ý thức con người có 2 nguồn gốc tự nhiên và xã hội, trong đó nguồn gốc xã hội là gián tiếp còn nguồn gốc tự nhiên là trực tiếp hình thành."
+        },
+        {
+          "id": "thml-q-116-c",
+          "text": "Ý thức có hai nguồn gốc: tự nhiên và xã hội. Nguồn gốc xã hội chứng tỏ ý thức con người giống động vật cũng có hệ thần kinh trung ương - não người."
+        },
+        {
+          "id": "thml-q-116-d",
+          "text": "Triết học duy tâm chủ quan cho ý thức con người là tổng hợp của các cảm giác."
+        }
+      ],
+      "correctAnswerId": "thml-q-116-a",
+      "hint": "Nhóm câu khó (Câu 16 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-117",
+      "stt": 117,
+      "nhan": "Câu 117",
+      "question": "Xác định đáp án đúng nhất về bản chất của Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-117-a",
+          "text": "Là sản phẩm của một dạng vật chất - đó là não người. Não người sinh ra ý thức cũng như mọi sản phẩm vật chất khác do con người tạo ra."
+        },
+        {
+          "id": "thml-q-117-b",
+          "text": "Là hình ảnh khách quan của thế giới chủ quan."
+        },
+        {
+          "id": "thml-q-117-c",
+          "text": "Triết học duy vật siêu hình giải thích bản chất ý thức là sự phản ánh hiện thực khách quan một cách thụ động hoàn toàn giống cái gương soi."
+        },
+        {
+          "id": "thml-q-117-d",
+          "text": "Là sự phản ánh tích cực, năng động, sáng tạo thế giới khách quan bằng não người."
+        }
+      ],
+      "correctAnswerId": "thml-q-117-d",
+      "hint": "Nhóm câu khó (Câu 17 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-118",
+      "stt": 118,
+      "nhan": "Câu 118",
+      "question": "Tìm đáp án đúng nhất về mối quan hệ giữa Vật chất và Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-118-a",
+          "text": "Giới tự nhiên, xã hội có trước và sinh ra ý thức, còn ý thức có sau và phụ thuộc hoàn toàn vào vật chất."
+        },
+        {
+          "id": "thml-q-118-b",
+          "text": "Ý thức được vật chất sinh ra và quyết định, nhưng sau khi ra đời nó tác động tích cực trở lại vật chất thông qua nhận thức và hoạt động thực tiễn."
+        },
+        {
+          "id": "thml-q-118-c",
+          "text": "Không có con người, không có cảm giác của con người thì mọi cái tồn tại ngoài con người đều trở thành không xác định. Vì thế sự tồn tại con người có trước tất cả và quyết định tất cả."
+        },
+        {
+          "id": "thml-q-118-d",
+          "text": "Thế giới trước hết có cái tinh thần. Nó được triển khai do quá trình phát triển theo các quy luật biện chứng thành thế giới vật chất và con người. Con người trở lại tự nhận thức mình cũng là cái tinh thần có đầu tiên trở lại tự nhận thức mình."
+        }
+      ],
+      "correctAnswerId": "thml-q-118-b",
+      "hint": "Nhóm câu khó (Câu 18 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-119",
+      "stt": 119,
+      "nhan": "Câu 119",
+      "question": "Tìm câu trả lời đúng nhất về những điều kiện đảm bảo cho Ý thức có tính năng động, sáng tạo trong những câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-119-a",
+          "text": "Ý thức chỉ phụ thuộc vật chất khi nó sinh ra (nguồn gốc). Còn khi đã hình thành thì nó không còn phụ thuộc vào vật chất nữa, nó có đời sống riêng. Chỉ khi đó ý thức mới phát huy được tính năng động, sáng tạo."
+        },
+        {
+          "id": "thml-q-119-b",
+          "text": "Sự năng động, sáng tạo của ý thức luôn luôn dựa trên những tiền đề vật chất và hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-119-c",
+          "text": "Sáng tạo của ý thức không phụ thuộc vào điều kiện vật chất. Nó hoạt động độc lập, năng động, chủ quan."
+        },
+        {
+          "id": "thml-q-119-d",
+          "text": "Ý thức và vật chất có vai trò ngang nhau, chúng tự thân vận động theo quy luật riêng của chúng."
+        }
+      ],
+      "correctAnswerId": "thml-q-119-b",
+      "hint": "Nhóm câu khó (Câu 19 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-120",
+      "stt": 120,
+      "nhan": "Câu 120",
+      "question": "Tìm câu trả lời đúng nhất về mối quan hệ biện chứng giữa Lượng và Chất của sự vật trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-120-a",
+          "text": "Sự vật nào cũng có sự thống nhất giữa Lượng và Chất. Chất và Lượng có mâu thuẫn với nhau. Sự biến đổi về Lượng tích luỹ lại dẫn đến sự biến đổi về Chất. Sự biến đổi căn bản về Chất tạo ra bước nhảy và chuyển sự vật cũ sang sự vật mới."
+        },
+        {
+          "id": "thml-q-120-b",
+          "text": "Sự biến đổi về Chất và Lượng không phải mâu thuẫn. Chỉ có sự khác nhau là Lượng biến đổi nhanh hơn Chất. Bước nhảy chỉ xảy ra khi chất biến đổi căn bản."
+        },
+        {
+          "id": "thml-q-120-c",
+          "text": "Sự biến đổi về Chất nhanh hơn biến đổi về Lượng mới tạo ra bước thay đổi căn bản về Chất. Chất cũ mất đi, sự vật cũ bị phá vỡ, sự vật mới sinh ra."
+        },
+        {
+          "id": "thml-q-120-d",
+          "text": "Chỉ có sự thay đổi từ Lượng đến Chất là theo xu hướng tiến lên. Còn sự thay đổi từ Chất đến Lượng là không thể diễn ra."
+        }
+      ],
+      "correctAnswerId": "thml-q-120-a",
+      "hint": "Nhóm câu khó (Câu 20 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-121",
+      "stt": 121,
+      "nhan": "Câu 121",
+      "question": "Tìm câu trả lời đúng nhất về nội dung quy luật Phủ định của phủ định trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-121-a",
+          "text": "Là phủ định lần thứ hai, vừa phủ định lại vừa khẳng định lần phủ định thứ nhất, làm cho sự vận động diễn ra theo đường xoáy ốc, sự vật hình như lặp lại cái cũ nhưng trên cơ sở cao hơn."
+        },
+        {
+          "id": "thml-q-121-b",
+          "text": "Là sự phát triển cao hơn, có hình thức đa dạng, phong phú theo đường thẳng, đường xoáy ốc hay đường sin."
+        },
+        {
+          "id": "thml-q-121-c",
+          "text": "Là vừa phủ định và phủ nhận mang nhiều hình thức phong phú, nhiều vẻ như đường tròn, đường xoáy ốc hoặc đường thẳng theo xu hướng tiến lên đến vô cùng."
+        },
+        {
+          "id": "thml-q-121-d",
+          "text": "Là sự khẳng định có tính kế thừa làm cho hình thức phủ định qua nhiều giai đoạn phong phú và được lặp lại theo đường tròn khép kín, đường dích dắc, đường xoáy ốc."
+        }
+      ],
+      "correctAnswerId": "thml-q-121-a",
+      "hint": "Nhóm câu khó (Câu 21 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-122",
+      "stt": 122,
+      "nhan": "Câu 122",
+      "question": "Tìm câu trả lời đúng nhất theo quan điểm Mác-xít về những nguyên tắc cơ bản của Lý luận nhận thức trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-122-a",
+          "text": "Là sự thừa nhận thế giới khách quan tồn tại độc lập với ý thức, thừa nhận ý thức có khả năng phản ánh đúng thế giới khách quan, nhận thức là một quá trình biện chứng, cơ sở chủ yếu, trực tiếp nhất của nhận thức là thực tiễn ."
+        },
+        {
+          "id": "thml-q-122-b",
+          "text": "Là sự thừa nhận thế giới khách quan tồn tại độc lập với ý thức, thừa nhận khả năng nhận thức của con người, thừa nhận con người có nhiều điều không thể biết."
+        },
+        {
+          "id": "thml-q-122-c",
+          "text": "Sự thừa nhận nhận thức là một quá trình biện chứng, thừa nhận đối tượng nhận thức là khách quan; khả năng nhận thức của con người là có hạn."
+        },
+        {
+          "id": "thml-q-122-d",
+          "text": "Là sự thừa nhận đối tượng nhận thức tồn tại khách quan; chủ thể nhận thức là con người, có thể nhận thức đúng, quá trình nhận thức diễn ra trực tiếp một lần là hoàn thiện."
+        }
+      ],
+      "correctAnswerId": "thml-q-122-a",
+      "hint": "Nhóm câu khó (Câu 22 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-123",
+      "stt": 123,
+      "nhan": "Câu 123",
+      "question": "Tìm câu trả lời đúng nhất về khả năng nhận thức thế giới hiện thực khách quan của con người trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-123-a",
+          "text": "Con người có khả năng nhận thức thế giới hiện thực khách quan, đối với con người không có điều gì là không thể biết, mà chỉ có cái chưa biết. Sự hiểu biết là một quá trình tuân theo các quy luật biện chứng như quy luật mâu thuẫn, quy luật lượng chất, quy luật phủ định của phủ định và những quy luật khác của tư duy."
+        },
+        {
+          "id": "thml-q-123-b",
+          "text": "Con người có khả năng nhận thức thế giới hiện thực khách quan, đối với con người không phải là cái gì cũng biết mà có những cái không thể biết. Sự hiểu biết của con người là quá trình cộng dần những hiểu biết có hạn lại thành cái vô hạn."
+        },
+        {
+          "id": "thml-q-123-c",
+          "text": "Con người có khả năng nhận thức thế giới hiện thực khách quan, đối với con người không có gì là không thể biết chỉ có những cái chưa biết. Sự hiểu biết đó diễn ra bằng con đường tích luỹ dần của từng người cộng lại nhiều lần tạo thành."
+        },
+        {
+          "id": "thml-q-123-d",
+          "text": "Con người không có khả năng nhận thức thế giới hiện thực khách quan, đối với con người có phần nhận thức đúng, có phần không thể hiểu biết đúng được thế giới. Vì thế giới là mênh mông vô hạn. Còn mỗi con người chỉ là có hạn mà thôi."
+        }
+      ],
+      "correctAnswerId": "thml-q-123-a",
+      "hint": "Nhóm câu khó (Câu 23 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-124",
+      "stt": 124,
+      "nhan": "Câu 124",
+      "question": "Tìm đáp án đúng nhất về những tính chất của Chân lý trong những đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-124-a",
+          "text": "Chân lý có tính cụ thể, có nội dung khách quan, vừa có tính tuyệt đối, vừa có tính tương đối."
+        },
+        {
+          "id": "thml-q-124-b",
+          "text": "Không có chân lý trừu tượng, chân lý có hình thức chủ quan, nội dung khách quan, không có tính tương đối vì chân lý luôn luôn đúng trong mọi hoàn cảnh."
+        },
+        {
+          "id": "thml-q-124-c",
+          "text": "Chân lý có nội dung khách quan, hình thức chủ quan, chân lý có tính trừu tượng cao siêu, chân lý còn có tính tuyệt đối và tính tương đối."
+        },
+        {
+          "id": "thml-q-124-d",
+          "text": "Chân lý có hình thức chủ quan và nội dung khách quan, chân lý bao giờ cũng cụ thể, chỉ có chân lý tương đối, không có chân lý tuyệt đối vì thực tiễn luôn luôn biến đổi và nhận thức của con người là có hạn."
+        }
+      ],
+      "correctAnswerId": "thml-q-124-a",
+      "hint": "Nhóm câu khó (Câu 24 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-125",
+      "stt": 125,
+      "nhan": "Câu 125",
+      "question": "Tìm câu trả lời đúng nhất về ý nghĩa phương pháp luận của quy luật Phủ định của phủ định trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-125-a",
+          "text": "Phủ định của phủ định là quá trình cái cũ mất đi, cái mới hợp quy luật ra đời. Cần có thái độ tích cực ủng hộ, giúp đỡ, bảo vệ cái mới và kiên quyết từ bỏ cái cũ lỗi thời. Cái mới ra đời thường gặp nhiều khó khăn, trở ngại."
+        },
+        {
+          "id": "thml-q-125-b",
+          "text": "Phủ định của phủ định là quá trình cái mới ra đời. Cần có thái độ giúp đỡ, ủng hộ, bảo vệ cái mới. Vì khi nó ra đời thường gặp nhiều khó khăn."
+        },
+        {
+          "id": "thml-q-125-c",
+          "text": "Phủ định của phủ định là làm cho cái cũ mất đi, cái mới ra đời phù hợp quy luật. Cần phải xây dựng thái độ ủng hộ, giúp đỡ, phê phán cái mới."
+        },
+        {
+          "id": "thml-q-125-d",
+          "text": "Phủ định của phủ định là quá trình cái cũ mất đi, cái mới ra đời hợp quy luật. Cần có nhận thức đúng về vai trò tích cực, tiến bộ của cái mới."
+        }
+      ],
+      "correctAnswerId": "thml-q-125-a",
+      "hint": "Nhóm câu khó (Câu 25 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-126",
+      "stt": 126,
+      "nhan": "Câu 126",
+      "question": "Tìm câu trả lời đúng nhất về quan hệ biện chứng giữa Lượng và Chất trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-126-a",
+          "text": "Lượng- chất có quan hệ biện chứng. Phải kiên trì tích luỹ về lượng mới có sự thay đổi về chất, tạo ra bước ngoặt. Không được nóng vội, chủ quan, duy ý chí, đốt cháy giai đoạn. Ngược lại, chỉ có thay đổi căn bản về chất mới chuyển được cái cũ sang cái mới."
+        },
+        {
+          "id": "thml-q-126-b",
+          "text": "Lượng- chất có quan hệ biện chứng. Không được nóng vội, chủ quan, duy ý chí khi chưa tích luỹ được lượng cần thiết. Nhưng đôi khi chưa tích luỹ đủ lượng cũng phải thay đổi về chất."
+        },
+        {
+          "id": "thml-q-126-c",
+          "text": "Lượng- chất có quan hệ biện chứng. Không được nóng vội, chủ quan, duy ý chí khi lượng đã được tích luỹ đầy đủ.."
+        },
+        {
+          "id": "thml-q-126-d",
+          "text": "Phải kiên quyết, không chần chừ, do dự, thay đổi về chất khi lượng đã được tích luỹ đủ."
+        }
+      ],
+      "correctAnswerId": "thml-q-126-a",
+      "hint": "Nhóm câu khó (Câu 26 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-127",
+      "stt": 127,
+      "nhan": "Câu 127",
+      "question": "Xác định quan niệm siêu hình về Chân lý trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-127-a",
+          "text": "Nội dung chân lý có tính khách quan, còn hình thức biểu hiện chân lý thì mang tính chủ quan."
+        },
+        {
+          "id": "thml-q-127-b",
+          "text": "Chân lý bao giờ cũng cụ thể, không có chân lý trừu tượng."
+        },
+        {
+          "id": "thml-q-127-c",
+          "text": "Chân lý không bao giờ chuyển hoá thành sai lầm."
+        },
+        {
+          "id": "thml-q-127-d",
+          "text": "Chân lý là kiến thức đúng đắn được thực tiễn kiểm nghiệm."
+        }
+      ],
+      "correctAnswerId": "thml-q-127-c",
+      "hint": "Nhóm câu khó (Câu 27 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-128",
+      "stt": 128,
+      "nhan": "Câu 128",
+      "question": "Hãy xác định nhận định về chủ trương có tính Duy tâm chủ quan trong các nhận định dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-128-a",
+          "text": "Đại hội VIII năm 1996 nhận định: Nhiệm vụ chuẩn bị các tiền đề cho công nghiệp hoá đã cơ bản hoàn thành, cho phép chuyển sang thời kì mới đẩy mạnh công nghiệp hoá, hiện đại hoá đất nước."
+        },
+        {
+          "id": "thml-q-128-b",
+          "text": "Đại hội IX năm 2001 chủ trương: trước hết phải phát triển mạnh lực lượng sản xuất, rồi tuỳ theo trình độ phát triển của lực lượng sản xuất mà quan hệ sản xuất từng bước được cải tiến theo cho phù hợp."
+        },
+        {
+          "id": "thml-q-128-c",
+          "text": "Trong điều kiện lực lượng sản xuất phát triển không đồng đều như ở nước ta hiện nay, chúng ta chủ trương thực hiện nhiều loại hình sở hữu, do đó tồn tại nhiều thành phần kinh tế."
+        },
+        {
+          "id": "thml-q-128-d",
+          "text": "Trong 5 năm (1976- 1980) khi bố trí cơ cấu kinh tế, các nhà lãnh đạo nước ta thường xuất phát từ lòng mong muốn đi nhanh, không tính tới điều kiện và khả năng thực tế của đất nước."
+        }
+      ],
+      "correctAnswerId": "thml-q-128-d",
+      "hint": "Nhóm câu khó (Câu 28 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-129",
+      "stt": 129,
+      "nhan": "Câu 129",
+      "question": "Hãy xác định đáp án đúng về cấu trúc của cơ sở hạ tầng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-129-a",
+          "text": "Bao gồm quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống. Trong đó quan hệ sản xuất thống trị là đặc trưng cho cơ sở hạ tầng của xã hội đó."
+        },
+        {
+          "id": "thml-q-129-b",
+          "text": "Bao gồm quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống. Trong đó quan hệ sản xuất mầm mống đặc trưng cho cơ sở hạ tầng của xã hội đó."
+        },
+        {
+          "id": "thml-q-129-c",
+          "text": "Bao gồm lực lượng sản xuất, quan hệ sản xuất và hoàn cảnh địa lý tự nhiên"
+        },
+        {
+          "id": "thml-q-129-d",
+          "text": "Bao gồm hệ thống điện, đường, trường, trạm"
+        }
+      ],
+      "correctAnswerId": "thml-q-129-a",
+      "hint": "Nhóm câu khó (Câu 29 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-130",
+      "stt": 130,
+      "nhan": "Câu 130",
+      "question": "Luận điểm: “Cơ sở kinh tế thay đổi thì toàn bộ cái kiến trúc thượng tầng đồ sộ cũng bị đảo lộn ít nhiều nhanh chóng” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-130-a",
+          "text": "Chủ nghĩa duy vật lịch sử"
+        },
+        {
+          "id": "thml-q-130-b",
+          "text": "Chủ nghĩa duy tâm lịch sử"
+        },
+        {
+          "id": "thml-q-130-c",
+          "text": "Chủ nghĩa duy vật tầm thường"
+        },
+        {
+          "id": "thml-q-130-d",
+          "text": "Chủ nghĩa duy tâm chủ quan"
+        }
+      ],
+      "correctAnswerId": "thml-q-130-a",
+      "hint": "Nhóm câu khó (Câu 30 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-131",
+      "stt": 131,
+      "nhan": "Câu 131",
+      "question": "Xác định lập trường duy vật lịch sử về mối quan hệ giữa cơ sở hạ tầng và kiến trúc thượng tầng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-131-a",
+          "text": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là cơ sở khoa học cho việc nhận thức một cách đúng đắn mối quan hệ giữa văn hóa và xã hội"
+        },
+        {
+          "id": "thml-q-131-b",
+          "text": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là cơ sở khoa học cho việc nhận thức một cách đúng đắn mối quan hệ giữa kinh tế và chính trị."
+        },
+        {
+          "id": "thml-q-131-c",
+          "text": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là cơ sở khoa học cho việc nhận thức một cách đúng đắn mối quan hệ giữa tôn giáo và nghệ thuật."
+        },
+        {
+          "id": "thml-q-131-d",
+          "text": "Quy luật về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là cơ sở khoa học cho việc nhận thức một cách đúng đắn mối quan hệ giữa đạo đức và pháp quyền."
+        }
+      ],
+      "correctAnswerId": "thml-q-131-b",
+      "hint": "Nhóm câu khó (Câu 31 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-132",
+      "stt": 132,
+      "nhan": "Câu 132",
+      "question": "Tìm luận điểm viết sai về đặc trưng cơ bản của giai cấp trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-132-a",
+          "text": "Giai cấp là những tập đoàn người có địa vị kinh tế - xã hội khác nhau trong một hệ thống sản xuất xã hội nhất định trong lịch sử."
+        },
+        {
+          "id": "thml-q-132-b",
+          "text": "Dấu hiệu chủ yếu quy đinh địa vị kinh tế - xã hội của các giai cấp là các mối quan hệ kinh tế - vật chất giữa các tập đoàn người trong phương thức sản xuất."
+        },
+        {
+          "id": "thml-q-132-c",
+          "text": "Thực chất của quan hệ giai cấp là quan hệ giữa bóc lột và bị bóc lột, là tập đoàn người này chiếm đoạt lao động của tập đoàn người khác do đối lập về địa vị trong một chế độ kinh tế - xã hội nhất định."
+        },
+        {
+          "id": "thml-q-132-d",
+          "text": "Giai cấp là những tập đoàn người có địa vị văn hóa - xã hội khác nhau trong một hệ thống sản xuất xã hội nhất định trong lịch sử."
+        }
+      ],
+      "correctAnswerId": "thml-q-132-d",
+      "hint": "Nhóm câu khó (Câu 32 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-133",
+      "stt": 133,
+      "nhan": "Câu 133",
+      "question": "Tìm đáp án thiếu chính xác về đặc trưng của dân tộc trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-133-a",
+          "text": "Dân tộc là một cộng đồng người ổn định trên một lãnh thổ thống nhất."
+        },
+        {
+          "id": "thml-q-133-b",
+          "text": "Dân tộc là một cộng đồng thống nhất về ngôn ngữ."
+        },
+        {
+          "id": "thml-q-133-c",
+          "text": "Dân tộc là một cộng đồng thống nhất về kinh tế."
+        },
+        {
+          "id": "thml-q-133-d",
+          "text": "Dân tộc là một cộng đồng bền vững về tình cảm, lối sống"
+        }
+      ],
+      "correctAnswerId": "thml-q-133-d",
+      "hint": "Nhóm câu khó (Câu 33 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-134",
+      "stt": 134,
+      "nhan": "Câu 134",
+      "question": "Luận điểm: “Sự phát triển của chính trị, pháp luật, triết học, tôn giáo, văn học, nghệ thuật, v.v. đều dựa trên cơ sở phát triển kinh tế. Nhưng tất cả chúng cũng có ảnh hưởng lẫn nhau và ảnh hưởng đến cơ sở kinh tế” thuộc lập trường triết học nào dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-134-a",
+          "text": "Chủ nghĩa duy vật lịch sử"
+        },
+        {
+          "id": "thml-q-134-b",
+          "text": "Chủ nghĩa duy tâm lịch sử"
+        },
+        {
+          "id": "thml-q-134-c",
+          "text": "Chủ nghĩa duy tâm chủ quan"
+        },
+        {
+          "id": "thml-q-134-d",
+          "text": "Chủ nghĩa duy kinh tế"
+        }
+      ],
+      "correctAnswerId": "thml-q-134-a",
+      "hint": "Nhóm câu khó (Câu 34 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-135",
+      "stt": 135,
+      "nhan": "Câu 135",
+      "question": "Phát hiện đáp án sai về con người theo quan điểm của chủ nghĩa Mác Lênin trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-135-a",
+          "text": "Con người là thực thể sinh học - xã hội"
+        },
+        {
+          "id": "thml-q-135-b",
+          "text": "Con người là sản phẩm của lịch sử và của chính bản thân con người"
+        },
+        {
+          "id": "thml-q-135-c",
+          "text": "Con người vừa là chủ thể của lịch sử, vừa là sản phẩm của lịch sử"
+        },
+        {
+          "id": "thml-q-135-d",
+          "text": "Con người là sản phẩm của thượng đế"
+        }
+      ],
+      "correctAnswerId": "thml-q-135-d",
+      "hint": "Nhóm câu khó (Câu 35 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-136",
+      "stt": 136,
+      "nhan": "Câu 136",
+      "question": "Phát hiện đáp án sai về Sự phát triển trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-136-a",
+          "text": "Phát triển là quá trình vận động từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn."
+        },
+        {
+          "id": "thml-q-136-b",
+          "text": "Phát triển là sự tăng lên hoặc giảm đi về mặt lượng, chỉ là sự tuần hoàn, lặp đi, lặp lại mà không có sự thay đổi về chất."
+        },
+        {
+          "id": "thml-q-136-c",
+          "text": "Phát triển là vận động nhưng không phải mọi vận động đều là phát triển."
+        },
+        {
+          "id": "thml-q-136-d",
+          "text": "Đặc điểm chung của sự phát triển là tính tiến lên theo đường xoáy ốc, có kế thừa, có sự dường như lặp lại sự vật, hiện tượng cũ nhưng trên cơ sở cao hơn."
+        }
+      ],
+      "correctAnswerId": "thml-q-136-b",
+      "hint": "Nhóm câu khó (Câu 36 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-137",
+      "stt": 137,
+      "nhan": "Câu 137",
+      "question": "Phát hiện đáp án sai về Nhận thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-137-a",
+          "text": "Nhận thức là quá trình phản ánh hiện thực khách quan, là quá trình tạo thành tri thức về thế giới khách quan trong bộ óc con người"
+        },
+        {
+          "id": "thml-q-137-b",
+          "text": "Nhận thức là quá trình tác động biện chứng giữa chủ thể nhận thức và khách thể nhận thức trên cơ sở hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-137-c",
+          "text": "Nhận thức là quá trình phản ánh hiện thực khách quan một cách tích cực, chủ động, sáng tạo bởi con người trên cơ sở thực tiễn mang tính lịch sử cụ thể."
+        },
+        {
+          "id": "thml-q-137-d",
+          "text": "Nhận thức là quá trình phản ánh hiện thực khách quan một cách thụ động của con người trên cơ sở thực tiễn mang tính lịch sử cụ thể."
+        }
+      ],
+      "correctAnswerId": "thml-q-137-d",
+      "hint": "Nhóm câu khó (Câu 37 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-138",
+      "stt": 138,
+      "nhan": "Câu 138",
+      "question": "Tìm đáp án thể hiện quan điểm Duy tâm về vai trò của Ý thức trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-138-a",
+          "text": "Ý thức tự nó chỉ làm thay đổi tư tưởng. Như vậy ý thức hoàn toàn không có tác dụng gì đối với thực tiễn."
+        },
+        {
+          "id": "thml-q-138-b",
+          "text": "Ý thức là phản ánh sáng tạo thực tại khách quan và đồng thời có tác động trở lại mạnh mẽ thực tại đó thông qua hoạt động thực tiễn của con người."
+        },
+        {
+          "id": "thml-q-138-c",
+          "text": "Ý thức là cái phụ thuộc vào nguồn gốc sinh ra nó. Vì thế chỉ có vật chất mới là cái năng động, tích cực"
+        },
+        {
+          "id": "thml-q-138-d",
+          "text": "Ý thức là cái quyết định vật chất. Vật chất chỉ là cái thụ động, phụ thuộc vào ý thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-138-d",
+      "hint": "Nhóm câu khó (Câu 38 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-139",
+      "stt": 139,
+      "nhan": "Câu 139",
+      "question": "Tìm đáp án thể hiện đúng nhất quan điểm Duy vật biện chứng về mối liên hệ của các sự vật, hiện tượng trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-139-a",
+          "text": "Là sự tác động lẫn nhau, chi phối chuyển hoá lẫn nhau một cách khách quan, phổ biến, nhiều vẻ giữa các mặt, quá trình của sự vật, hiện tượng, hoặc giữa các sự vật, hiện tượng."
+        },
+        {
+          "id": "thml-q-139-b",
+          "text": "Là sự thừa nhận rằng giữa các mặt, các yêu tố cấu thành sự vật, hiện tượng và giữa các sự vật với nhau trong thực tế khách quan không có mối liên hệ nào cả."
+        },
+        {
+          "id": "thml-q-139-c",
+          "text": "Sai lầm của phép siêu hình là ở chỗ ngoài tính khách quan, tính phổ biến của mối liên hệ còn đưa ra quan điểm về tính phong phú của mối liên hệ."
+        },
+        {
+          "id": "thml-q-139-d",
+          "text": "Là sự tác động lẫn nhau, có tính khách quan, phổ biến, nhiều vẻ, có thể chuyển hoá cho nhau."
+        }
+      ],
+      "correctAnswerId": "thml-q-139-a",
+      "hint": "Nhóm câu khó (Câu 39 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-140",
+      "stt": 140,
+      "nhan": "Câu 140",
+      "question": "Tìm đáp án đúng nhất về tính chất của sự Phát triển theo Phép biện chứng duy vật trong các đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-140-a",
+          "text": "Tính khách quan, tính phổ biến, tính kế thừa và tính đa dạng phong phú"
+        },
+        {
+          "id": "thml-q-140-b",
+          "text": "Tính sáng tạo, tính phổ biến, tính kế thừa và tính đa dạng phong phú"
+        },
+        {
+          "id": "thml-q-140-c",
+          "text": "Tính chủ quan, tính phổ biến, tính kế thừa và tính đa dạng phong phú"
+        },
+        {
+          "id": "thml-q-140-d",
+          "text": "Tính chọn lọc, tính phổ biến, tính kế thừa và tính đa dạng phong phú"
+        }
+      ],
+      "correctAnswerId": "thml-q-140-a",
+      "hint": "Nhóm câu khó (Câu 40 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-141",
+      "stt": 141,
+      "nhan": "Câu 141",
+      "question": "Xác định đáp án đúng và đầy đủ nhất về Thực tiễn trong những đáp án dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-141-a",
+          "text": "Là toàn bộ những hoạt động của con người có tính vật chất, tính mục đích, tính xã hội - lịch sử làm biến đổi tự nhiên, xã hội theo hướng tích cực, tiến bộ, phục vụ cho lợi ích con người, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-141-b",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính xã hội - lịch sử làm biến đổi tự nhiên, xã hội theo hướng tích cực, tiến bộ, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-141-c",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính vật chất, làm biến đổi tự nhiên - xã hội theo hướng tích cực, trong đó sản xuất vật chất là thực tiễn cơ bản nhất."
+        },
+        {
+          "id": "thml-q-141-d",
+          "text": "Là toàn bộ những hoạt động của con người có tính mục đích, tính vật chất, tính lịch sử - xã hội, trong đó sản xuất tinh thần là thực tiễn cơ bản nhất."
+        }
+      ],
+      "correctAnswerId": "thml-q-141-a",
+      "hint": "Nhóm câu khó (Câu 41 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-142",
+      "stt": 142,
+      "nhan": "Câu 142",
+      "question": "Xác định quan niệm sai về Chân lý trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-142-a",
+          "text": "Nội dung chân lý là chủ quan vì nó do đầu óc con người tạo ra."
+        },
+        {
+          "id": "thml-q-142-b",
+          "text": "Chân lý bao giờ cũng cụ thể, không có chân lý trừu tượng."
+        },
+        {
+          "id": "thml-q-142-c",
+          "text": "Có thể hiểu chân lý cũng là sự phù hợp giữa chủ quan với khách quan."
+        },
+        {
+          "id": "thml-q-142-d",
+          "text": "Chân lý là kiến thức đúng đắn được thực tiễn kiểm nghiệm."
+        }
+      ],
+      "correctAnswerId": "thml-q-142-a",
+      "hint": "Nhóm câu khó (Câu 42 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-143",
+      "stt": 143,
+      "nhan": "Câu 143",
+      "question": "Xác định quan niệm sai về Chân lý trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-143-a",
+          "text": "Nội dung chân lý có tính khách quan, còn hình thức biểu hiện chân lý thì mang tính chủ quan."
+        },
+        {
+          "id": "thml-q-143-b",
+          "text": "Chân lý bao giờ cũng là chân lý trừu tượng."
+        },
+        {
+          "id": "thml-q-143-c",
+          "text": "Có thể hiểu chân lý cũng là sự phù hợp giữa chủ quan với khách quan."
+        },
+        {
+          "id": "thml-q-143-d",
+          "text": "Chân lý là kiến thức đúng đắn được thực tiễn kiểm nghiệm."
+        }
+      ],
+      "correctAnswerId": "thml-q-143-b",
+      "hint": "Nhóm câu khó (Câu 43 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-144",
+      "stt": 144,
+      "nhan": "Câu 144",
+      "question": "Xác định quan niệm sai về Chân lý trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-144-a",
+          "text": "Nội dung chân lý có tính khách quan, còn hình thức biểu hiện chân lý thì mang tính chủ quan."
+        },
+        {
+          "id": "thml-q-144-b",
+          "text": "Chân lý bao giờ cũng cụ thể, không có chân lý trừu tượng."
+        },
+        {
+          "id": "thml-q-144-c",
+          "text": "Có thể hiểu chân lý là sự phù hợp giữa nhận thức với các nguyên lý trong sách vở."
+        },
+        {
+          "id": "thml-q-144-d",
+          "text": "Chân lý là kiến thức đúng đắn được thực tiễn kiểm nghiệm."
+        }
+      ],
+      "correctAnswerId": "thml-q-144-c",
+      "hint": "Nhóm câu khó (Câu 44 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-145",
+      "stt": 145,
+      "nhan": "Câu 145",
+      "question": "Xác định quan niệm sai về Chân lý trong các quan niệm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-145-a",
+          "text": "Nội dung chân lý có tính khách quan, còn hình thức biểu hiện chân lý thì mang tính chủ quan."
+        },
+        {
+          "id": "thml-q-145-b",
+          "text": "Chân lý bao giờ cũng cụ thể, không có chân lý trừu tượng."
+        },
+        {
+          "id": "thml-q-145-c",
+          "text": "Chân lý là kiến thức đúng đắn được thực tiễn kiểm nghiệm."
+        },
+        {
+          "id": "thml-q-145-d",
+          "text": "Chân lý là kiến thức được số đông chấp nhận."
+        }
+      ],
+      "correctAnswerId": "thml-q-145-d",
+      "hint": "Nhóm câu khó (Câu 45 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-146",
+      "stt": 146,
+      "nhan": "Câu 146",
+      "question": "Tìm luận điểm đúng nhất về mối quan hệ biện chứng giữa Bản chất và Hiện tượng trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-146-a",
+          "text": "Hiện tượng biểu hiện ra bên ngoài của bản chất, thường làm sai lệch bản chất nên tốt nhất là nhận thức, hành động đi thẳng vào bản chất sẽ tránh được sai lầm."
+        },
+        {
+          "id": "thml-q-146-b",
+          "text": "Phương pháp nhận thức đúng là đi từ hiện tượng đến bản chất, đi từ bản chất ít sâu sắc đến bản chất sâu sắc hơn, không nhầm lẫn hiện tượng với bản chất."
+        },
+        {
+          "id": "thml-q-146-c",
+          "text": "Nhận thức và hành động của con người không thể đạt tới bản chất của sự vật vì nó bị vô số hiện tượng bao bọc bên ngoài, trong đó lại có những hiện tượng làm sai lạc, xuyên tạc bản chất."
+        },
+        {
+          "id": "thml-q-146-d",
+          "text": "Chỉ có bản chất mới là mối quan hệ khách quan, còn hiện tượng là mối quan hệ chủ quan do tác động tiêu cực của con người tạo ra làm sai lạc bản chất. Nên muốn nhận thức đúng bản chất, con người đi thẳng vào tìm hiểu và nắm lấy bản chất sẽ tránh được sai lầm."
+        }
+      ],
+      "correctAnswerId": "thml-q-146-b",
+      "hint": "Nhóm câu khó (Câu 46 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-147",
+      "stt": 147,
+      "nhan": "Câu 147",
+      "question": "Tìm câu thể hiện đúng nhất về ý nghĩa phương pháp luận của mối quan hệ biện chứng giữa Nội dung và Hình thức trong các câu dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-147-a",
+          "text": "Trong nhận thức và hành động không được tách rời hoặc tuyệt đối hoá một mặt nội dung hay hình thức. Phải coi trọng nội dung đồng thời phải chú trọng thích đáng tới hình thức, bảo đảm cho nội dung có một hình thức phù hợp nhất. Khi một trong chúng đã tỏ ra lỗi thời thì phải thay đổi cho phù hợp."
+        },
+        {
+          "id": "thml-q-147-b",
+          "text": "Trong nhận thức và hành động không được tách rời, tuyệt đối hoá một mặt nội dung hay hình thức. Trước hết phải chú trọng vai trò quyết định của hình thức đồng thời coi trọng nội dung. Khi một trong chúng đã lỗi thời thì phải thay đổi cho phù hợp, chống chủ nghĩa hình thức."
+        },
+        {
+          "id": "thml-q-147-c",
+          "text": "Trong nhận thức và hành động không được tách rời, tuyệt đối hoá một mặt nội dung hay hình thức. Trước hết phải chú trọng vai trò quyết định của nội dung."
+        },
+        {
+          "id": "thml-q-147-d",
+          "text": "Trong nhận thức và hành động không được tuyệt đối hoá một mặt nội dung hay hình thức."
+        }
+      ],
+      "correctAnswerId": "thml-q-147-a",
+      "hint": "Nhóm câu khó (Câu 47 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-148",
+      "stt": 148,
+      "nhan": "Câu 148",
+      "question": "Tìm luận điểm thể hiện quan điểm Siêu hình về mối quan hệ giữa Nguyên nhân - Kết quả trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-148-a",
+          "text": "Trong những điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân sinh ra nhiều kết quả và ngược lại, nguyên nhân và kết quả có thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-148-b",
+          "text": "Trong điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân chỉ sinh ra một kết quả và ngược lại, nguyên nhân và kết quả không thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-148-c",
+          "text": "Trong điều kiện xác định, nguyên nhân có sau kết quả. Một nguyên nhân có thể sinh ra nhiều kết quả và ngược lại. Nguyên nhân và kết quả có thể chuyển hoá cho nhau."
+        },
+        {
+          "id": "thml-q-148-d",
+          "text": "Trong điều kiện xác định, nguyên nhân có trước kết quả, một nguyên nhân sinh ra nhiều kết quả và ngược lại. Nguyên nhân và kết quả có thể chuyển hoá cho nhau trong quá trình vận động."
+        }
+      ],
+      "correctAnswerId": "thml-q-148-b",
+      "hint": "Nhóm câu khó (Câu 48 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-149",
+      "stt": 149,
+      "nhan": "Câu 149",
+      "question": "Tìm luận điểm thể hiện quan điểm Duy tâm về ý nghĩa phương pháp luận rút ra từ quan hệ Nguyên nhân – Kết quả trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-149-a",
+          "text": "Để có kết quả theo mong muốn phải biết phát hiện và điều khiển các nguyên nhân, khắc phục những nguyên nhân ngược chiều, tạo điều kiện cho nguyên nhân cùng chiều hướng tới kết quả."
+        },
+        {
+          "id": "thml-q-149-b",
+          "text": "Vì nguyên nhân có trước kết quả nên muốn có kết quả theo mong muốn thì chờ đợi ở nguyên nhân sẽ xảy ra. Sau đó lại sử dụng kết quả đó tạo ra nguyên nhân tiếp sau để được hưởng kết quả cao hơn."
+        },
+        {
+          "id": "thml-q-149-c",
+          "text": "Quan hệ nhân quả là quan hệ do chủ quan của con người tạo ra cho nên trong nhận thức và hành động con người chắc chắn nhận được kết quả do mình tạo ra."
+        },
+        {
+          "id": "thml-q-149-d",
+          "text": "Nguyên nhân có trước kết quả vì thế cứ chờ đợi thì sớm hay muộn kết quả sẽ tới."
+        }
+      ],
+      "correctAnswerId": "thml-q-149-c",
+      "hint": "Nhóm câu khó (Câu 49 trong đề gốc)"
+    },
+    {
+      "id": "thml-q-150",
+      "stt": 150,
+      "nhan": "Câu 150",
+      "question": "Tìm luận điểm thể hiện đúng nhất về giá trị phương pháp luận của mối quan hệ giữa cái Tất nhiên và Ngẫu nhiên trong các luận điểm dưới đây:",
+      "answers": [
+        {
+          "id": "thml-q-150-a",
+          "text": "Thông qua nghiên cứu nhiều cái ngẫu nhiên để phát hiện cái tất nhiên. Dựa vào cái tất nhiên để hành động đồng thời dự phòng xử lý kịp thời với cái ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-150-b",
+          "text": "Mục đích của nhận thức và hành động là đạt tới cái tất nhiên để có tự do. Nhưng cái tất nhiên tồn tại như vật tự nó nên con người chỉ có thể nắm được cái ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-150-c",
+          "text": "Nắm lấy cái tất nhiên, chi phối, điều khiển, phòng ngừa cái ngẫu nhiên. Đó là mục đích của nhận thức và hành động của con người trong khi giải quyết mối quan hệ giữa tất nhiên và ngẫu nhiên."
+        },
+        {
+          "id": "thml-q-150-d",
+          "text": "Nắm lấy cái tất nhiên để chi phối, điều khiển, phòng ngừa mặt tác hại của ngẫu nhiên. Nhận thức không phải bằng cách đi từ phân tích ngẫu nhiên mà đi thẳng vào cái tất nhiên."
+        }
+      ],
+      "correctAnswerId": "thml-q-150-a",
+      "hint": "Nhóm câu khó (Câu 50 trong đề gốc)"
+    }
+  ]
+}

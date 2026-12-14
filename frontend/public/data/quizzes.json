@@ -1,5 +1,13 @@
 [
   {
+    "id": "triet-hoc-mac-lenin",
+    "title": "Triết học Mác – Lênin",
+    "description": "150 câu trắc nghiệm Triết học Mác – Lênin (100 câu Trung bình + 50 câu Khó)",
+    "questionCount": 150,
+    "category": "materials",
+    "fileUrl": "triet-hoc-mac-lenin.json"
+  },
+  {
     "id": "lap-trinh-mang",
     "title": "Lập trình mạng",
     "description": "200 câu trắc nghiệm Lập trình mạng (có 25 câu đoạn code và 2 câu có hình vẽ)",
