@@ -254,6 +254,9 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
 
   useEffect(() => {
     setShowHint(false);
+    if (window.scrollY > 0) {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    }
   }, [currentQIndex]);
 
   const handleReload = async () => {
@@ -444,7 +447,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
   return (
     <div className="quiz-taking-grid">
       {/* Left Area - Question */}
-      <div style={{ display: 'flex', flexDirection: 'column' }}>
+      <div className="quiz-left-area">
         <div className="quiz-header-row">
           {/* Hàng điều hướng: Thoát (trái) - Số câu (giữa) - Đánh dấu & Timer (phải) */}
           <div className="quiz-header-top-bar">
@@ -860,7 +863,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
 
       {/* Right Area - Question List */}
       <div className="quiz-right-area">
-        <div className="card quiz-question-list-card">
+        <div className={classNames('card quiz-question-list-card', !showQuestionList && 'is-collapsed')}>
           <div className="quiz-desktop-nav-controls" style={{ display: 'flex', flexDirection: 'column', gap: '1rem', flexShrink: 0, marginBottom: '1rem' }}>
           <div style={{ display: 'flex', gap: '0.5rem' }}>
             <button className="btn btn-neutral" style={{ flex: 1, padding: '0.75rem 0.5rem' }} disabled={currentQIndex === 0} onClick={() => changeQuestion(currentQIndex - 1)}>
