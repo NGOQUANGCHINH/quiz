@@ -64,6 +64,30 @@ export const formatQuestionText = (text: string) => {
   return html;
 };
 
+/**
+ * Tìm chỉ số câu hỏi CHƯA LÀM tiếp theo (ưu tiên tìm từ sau `fromIndex` đến cuối,
+ * nếu không còn thì vòng lại tìm từ đầu đến trước `fromIndex`).
+ * Trả về -1 nếu tất cả câu hỏi đều đã được trả lời.
+ */
+const findNextUnansweredIndex = (
+  questions: Question[],
+  answers: Record<string, string>,
+  fromIndex: number
+): number => {
+  const total = questions.length;
+  for (let i = fromIndex + 1; i < total; i++) {
+    if (!answers[questions[i].id]) {
+      return i;
+    }
+  }
+  for (let i = 0; i < fromIndex; i++) {
+    if (!answers[questions[i].id]) {
+      return i;
+    }
+  }
+  return -1;
+};
+
 
 export default function QuizTaking() {
   const { progressId } = useParams<{ progressId: string }>();
@@ -159,6 +183,20 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
   const progressRef = useRef(progress);
   const timeLeftRef = useRef(timeLeft);
   const currentQIndexRef = useRef(currentQIndex);
+  const autoNextTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearAutoNextTimer = () => {
+    if (autoNextTimerRef.current !== null) {
+      clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+  };
+
+  useEffect(() => {
+    return () => {
+      clearAutoNextTimer();
+    };
+  }, []);
 
   useEffect(() => {
     progressRef.current = progress;
@@ -242,6 +280,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
   };
 
   const confirmRestart = () => {
+    clearAutoNextTimer();
     setProgress(prev => {
       let newQuestions = [...prev.questions];
       
@@ -272,6 +311,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
   };
 
   const handleClearAnswer = () => {
+    clearAutoNextTimer();
     if (!progress.answers[currentQuestion.id]) return;
     setProgress(prev => {
       const newAnswers = { ...prev.answers };
@@ -296,6 +336,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
     const canSelect = !hasAnswered || progress.config.mode === 'exam';
     if (!canSelect) return;
 
+    clearAutoNextTimer();
     setProgress(prev => ({
       ...prev,
       answers: { ...prev.answers, [currentQuestion.id]: answerId }
@@ -303,10 +344,16 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
 
     if (progress.config.autoNextQuestion) {
       const savedIndex = currentQIndex;
-      setTimeout(() => {
+      const savedQuestionId = currentQuestion.id;
+      autoNextTimerRef.current = setTimeout(() => {
+        autoNextTimerRef.current = null;
         setProgress(prev => {
-          if (prev.currentQuestionIndex === savedIndex && prev.currentQuestionIndex < totalQuestions - 1) {
-            return { ...prev, currentQuestionIndex: prev.currentQuestionIndex + 1 };
+          if (prev.currentQuestionIndex !== savedIndex || !prev.answers[savedQuestionId]) {
+            return prev;
+          }
+          const nextIdx = findNextUnansweredIndex(prev.questions, prev.answers, savedIndex);
+          if (nextIdx !== -1) {
+            return { ...prev, currentQuestionIndex: nextIdx };
           }
           return prev;
         });
@@ -329,6 +376,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
 
   const changeQuestion = (idx: number) => {
     if (idx >= 0 && idx < totalQuestions) {
+      clearAutoNextTimer();
       setProgress(prev => ({ ...prev, currentQuestionIndex: idx }));
     }
   };
@@ -362,7 +410,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [currentQIndex, currentQuestion, activeAnswers]);
+  }, [currentQIndex, currentQuestion, activeAnswers, progress.answers, progress.config]);
 
   const handleSubmit = (force: boolean = false) => {
     const unansweredCount = totalQuestions - Object.keys(progress.answers).length;
