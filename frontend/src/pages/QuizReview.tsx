@@ -4,6 +4,7 @@ import type { ProgressData } from '../types';
 import { api } from '../utils/api';
 import { ArrowLeft, Check, X, AlertTriangle } from 'lucide-react';
 import { formatQuestionText } from './QuizTaking';
+import { highlightAnswerDiffs } from '../utils/highlightDiffs';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 
@@ -177,7 +178,12 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                   >
                     Câu hỏi này không có phương án trả lời trong dữ liệu gốc.
                   </div>
-                ) : activeAnswers.map((ans, aIdx) => {
+                ) : (() => {
+                  const isVocabQ = !!(q.term && q.definition);
+                  const diffHighlighted = !isVocabQ
+                    ? highlightAnswerDiffs(activeAnswers)
+                    : activeAnswers.map(a => a.text);
+                  return activeAnswers.map((ans, aIdx) => {
                   const isSelected = selectedId === ans.id;
                   const isActuallyCorrect = !!activeCorrectId && activeCorrectId === ans.id;
 
@@ -222,12 +228,13 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                         {LABELS[aIdx] ?? String.fromCharCode(65 + aIdx)}
                       </div>
                       <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '1px' }}>
-                        {ans.text}
+                        {diffHighlighted[aIdx]}
                       </div>
                       {icon}
                     </div>
                   );
-                })}
+                  });
+                })()}
               </div>
 
             </div>

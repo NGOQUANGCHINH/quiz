@@ -6,13 +6,9 @@ import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, Aler
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
+import { highlightAnswerDiffs } from '../utils/highlightDiffs';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
-
-// Trả về text đáp án nguyên bản, không bôi màu đỏ
-const highlightDiffs = (answers: { id: string; text: string }[]) => {
-  return answers.map(a => a.text);
-};
 
 
 const escapeHtml = (str: string) => {
@@ -747,7 +743,7 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
                     Câu hỏi này không có phương án trả lời trong dữ liệu gốc.
                   </div>
                 ) : (() => {
-                  const diffHighlighted = highlightDiffs(currentQuestion.answers);
+                  const diffHighlighted = highlightAnswerDiffs(currentQuestion.answers);
                   const hasKnownCorrect = !!currentQuestion.correctAnswerId;
                   return currentQuestion.answers.map((ans, idx) => {
                     const hasAnswered = !!progress.answers[currentQuestion.id];
