@@ -372,7 +372,7 @@
         }
       ],
       "correctAnswerId": "dm-q-014-a",
-      "image": "img-data-mining/cau_014_1.png"
+      "image": "img-data-mining/cau_014_1.jpg"
     },
     {
       "id": "dm-q-015",
@@ -506,7 +506,7 @@
         }
       ],
       "correctAnswerId": "dm-q-019-a",
-      "image": "img-data-mining/cau_019_1.png",
+      "image": "img-data-mining/cau_019_1.jpg",
       "hint": "Từ khóa gợi ý (bôi vàng trong đề gốc): A-->C"
     },
     {
