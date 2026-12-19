@@ -36,6 +36,8 @@ export interface QuestionLookupCardProps {
   showQuizTag?: boolean;
   /** Có tô xanh đáp án đúng hay không (mặc định true) */
   showCorrectAnswer?: boolean;
+  /** Nhãn nhỏ khi hiển thị kết quả gần đúng (vd "Khớp 4/5") */
+  matchBadge?: string;
   canJump?: boolean;
   onJump?: (questionId: string) => void;
 }
@@ -45,6 +47,7 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
   tokens,
   showQuizTag = true,
   showCorrectAnswer = true,
+  matchBadge,
   canJump = false,
   onJump,
 }: QuestionLookupCardProps) {
@@ -65,6 +68,7 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
           </span>
         )}
         <div className="qs-card-head-right">
+          {matchBadge && <span className="qs-match-badge">{matchBadge}</span>}
           {showQuizTag && (
             <span className="qs-q-label">
               <HighlightedText text={entry.label} tokens={tokens} />

@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { api } from '../utils/api';
 import { buildEntriesForQuiz, searchEntries } from '../utils/questionSearch';
-import type { SearchEntry, SearchToken } from '../utils/questionSearch';
+import type { SearchEntry, SearchHit, SearchToken } from '../utils/questionSearch';
 import type { Quiz } from '../types';
 import QuestionLookupCard from '../components/QuestionLookupCard';
 
@@ -84,8 +84,9 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
     [baseEntries, deferredQuery, hasQuery],
   );
 
+  const displayedHits: SearchHit[] = hasQuery && searchRes ? searchRes.hits : [];
   const displayedEntries: SearchEntry[] = hasQuery
-    ? (searchRes ? searchRes.hits.map(h => h.entry) : [])
+    ? displayedHits.map(h => h.entry)
     : baseEntries;
   const activeTokens = hasQuery && searchRes ? searchRes.tokens : EMPTY_TOKENS;
   const visibleEntries = displayedEntries.slice(0, limit);
@@ -221,6 +222,12 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
 
       {/* Danh sách câu hỏi từ đầu đến cuối — tự động ẩn các câu không khớp thanh tìm kiếm */}
       <div className={`ql-list ${isStale ? 'stale' : ''}`}>
+        {hasQuery && searchRes?.isPartialFallback && displayedEntries.length > 0 && (
+          <div className="ql-fallback-banner">
+            Không có câu khớp đủ 100% từ khóa — đang gợi ý <strong>{displayedEntries.length}</strong> câu gần giống
+            nhất.
+          </div>
+        )}
         {displayedEntries.length === 0 ? (
           <div className="ql-empty">
             <p>
@@ -232,15 +239,21 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
           </div>
         ) : (
           <>
-            {visibleEntries.map(entry => (
-              <QuestionLookupCard
-                key={entry.key}
-                entry={entry}
-                tokens={activeTokens}
-                showQuizTag={false}
-                showCorrectAnswer={showCorrectAnswer}
-              />
-            ))}
+            {visibleEntries.map((entry, idx) => {
+              const hit = hasQuery ? displayedHits[idx] : undefined;
+              const matchBadge =
+                hit && !hit.isFullMatch ? `Khớp ${hit.matchedCount}/${hit.totalTokens}` : undefined;
+              return (
+                <QuestionLookupCard
+                  key={entry.key}
+                  entry={entry}
+                  tokens={activeTokens}
+                  showQuizTag={false}
+                  showCorrectAnswer={showCorrectAnswer}
+                  matchBadge={matchBadge}
+                />
+              );
+            })}
 
             {remaining > 0 && (
               <>

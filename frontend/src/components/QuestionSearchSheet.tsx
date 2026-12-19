@@ -8,7 +8,7 @@ import React, {
 } from 'react';
 import { History, Loader2, Search, X } from 'lucide-react';
 import { loadSearchIndex, searchEntries } from '../utils/questionSearch';
-import type { SearchEntry, SearchIndex, SearchToken } from '../utils/questionSearch';
+import type { SearchEntry, SearchHit, SearchIndex, SearchToken } from '../utils/questionSearch';
 import QuestionLookupCard from './QuestionLookupCard';
 
 const PAGE_SIZE = 30;
@@ -147,8 +147,9 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     return () => window.clearTimeout(t);
   }, [deferredQuery, result]);
 
+  const displayedHits: SearchHit[] = hasQuery && result ? result.hits : [];
   const displayedEntries: SearchEntry[] = hasQuery
-    ? (result ? result.hits.map(h => h.entry) : [])
+    ? displayedHits.map(h => h.entry)
     : browseEntries;
   const activeTokens = hasQuery && result ? result.tokens : EMPTY_TOKENS;
   const visibleEntries = displayedEntries.slice(0, limit);
@@ -310,12 +311,18 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
             <div className="qs-summary">
               {hasQuery && result ? (
                 result.hits.length > 0 ? (
-                  <>
-                    Hiện <strong>{result.hits.length}</strong> / {browseEntries.length} câu khớp
-                    {quizId !== 'all' && result.total !== result.hits.length
-                      ? ` (tổng ${result.total} ở mọi bộ đề)`
-                      : ''}
-                  </>
+                  result.isPartialFallback ? (
+                    <>
+                      Gợi ý <strong>{result.hits.length}</strong> câu gần giống nhất (tự bỏ qua từ thừa / lỗi gõ)
+                    </>
+                  ) : (
+                    <>
+                      Hiện <strong>{result.hits.length}</strong> / {browseEntries.length} câu khớp
+                      {quizId !== 'all' && result.total !== result.hits.length
+                        ? ` (tổng ${result.total} ở mọi bộ đề)`
+                        : ''}
+                    </>
+                  )
                 ) : (
                   <div className="qs-empty-wrap">
                     <span>
@@ -342,7 +349,10 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
               )}
             </div>
 
-            {visibleEntries.map(entry => {
+            {visibleEntries.map((entry, idx) => {
+              const hit = hasQuery ? displayedHits[idx] : undefined;
+              const matchBadge =
+                hit && !hit.isFullMatch ? `Khớp ${hit.matchedCount}/${hit.totalTokens}` : undefined;
               const canJump = Boolean(
                 activeQuizId &&
                 activeQuizId === entry.quizId &&
@@ -354,6 +364,7 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
                   entry={entry}
                   tokens={activeTokens}
                   showQuizTag={quizId === 'all'}
+                  matchBadge={matchBadge}
                   canJump={canJump}
                   onJump={handleJump}
                 />

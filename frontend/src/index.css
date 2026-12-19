@@ -5306,6 +5306,32 @@ h1, h2, h3, h4 {
   font-weight: 800;
 }
 
+.qs-match-badge {
+  flex-shrink: 0;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+[data-theme='dark'] .qs-match-badge {
+  color: #fbbf24;
+}
+
+.ql-fallback-banner {
+  margin: 0 0 0.7rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 0.7rem;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
 .qs-q-label-main {
   display: inline-flex;
   align-items: center;
