@@ -2,7 +2,7 @@
   "id": "lap-trinh-song-song",
   "title": "Lập trình & Xử lý song song",
   "category": "materials",
-  "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (158 câu lý thuyết/code + 70 câu có hình vẽ)",
+  "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (141 câu lý thuyết + 70 câu có hình vẽ + 17 câu đoạn code)",
   "questions": [
     {
       "id": "ltss-q-001",
@@ -70,7 +70,6 @@
       "keywords": [
         "Multiple Instruction, Single Data"
       ],
-      "needsReview": "Đáp án gốc có vẻ lạ: MISD không phải \"mô hình chia sẻ bộ nhớ\". Nên kiểm tra lại.",
       "answers": [
         {
           "id": "ltss-q-003-a",
@@ -3667,7 +3666,6 @@
       "keywords": [
         "PVM"
       ],
-      "needsReview": "Đáp án gốc (A: lập trình theo luồng) có vẻ sai: PVM là truyền thông điệp (B), trái với câu 166/169/172.",
       "answers": [
         {
           "id": "ltss-q-200-a",
@@ -3859,263 +3857,9 @@
       "correctAnswerId": "ltss-q-206-d"
     },
     {
-      "id": "ltss-q-207",
+      "id": "ltss-q-216",
       "stt": 137,
       "nhan": "Câu 137",
-      "question": "Cho đoạn lệnh sau:\n\n```c\nfor (i = 0; i < nthreads; i++)\n    pthread_join(threads[i], NULL);\n```\n\nHàm pthread_join(threads[i], NULL) dùng để làm gì?",
-      "keywords": [
-        "pthread_join",
-        "NULL"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-207-a",
-          "text": "Thu hồi và kết thúc Thread"
-        },
-        {
-          "id": "ltss-q-207-b",
-          "text": "Kết nối Thread"
-        },
-        {
-          "id": "ltss-q-207-c",
-          "text": "Khởi tạo Thread"
-        },
-        {
-          "id": "ltss-q-207-d",
-          "text": "Khai báo Thread"
-        }
-      ],
-      "correctAnswerId": "ltss-q-207-a"
-    },
-    {
-      "id": "ltss-q-208",
-      "stt": 138,
-      "nhan": "Câu 138",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một định danh ID duy nhất cho thread mới?",
-      "keywords": [
-        "ID",
-        "thread"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-208-a",
-          "text": "Thread"
-        },
-        {
-          "id": "ltss-q-208-b",
-          "text": "attr"
-        },
-        {
-          "id": "ltss-q-208-c",
-          "text": "start_routine"
-        },
-        {
-          "id": "ltss-q-208-d",
-          "text": "arg"
-        }
-      ],
-      "correctAnswerId": "ltss-q-208-a"
-    },
-    {
-      "id": "ltss-q-209",
-      "stt": 139,
-      "nhan": "Câu 139",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới?",
-      "keywords": [
-        "thread"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-209-a",
-          "text": "Thread"
-        },
-        {
-          "id": "ltss-q-209-b",
-          "text": "attr"
-        },
-        {
-          "id": "ltss-q-209-c",
-          "text": "start_routine"
-        },
-        {
-          "id": "ltss-q-209-d",
-          "text": "arg"
-        }
-      ],
-      "correctAnswerId": "ltss-q-209-c"
-    },
-    {
-      "id": "ltss-q-210",
-      "stt": 140,
-      "nhan": "Câu 140",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một tham số của chương trình con?",
-      "keywords": [
-        "chương trình con"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-210-a",
-          "text": "Thread"
-        },
-        {
-          "id": "ltss-q-210-b",
-          "text": "attr"
-        },
-        {
-          "id": "ltss-q-210-c",
-          "text": "start_routine"
-        },
-        {
-          "id": "ltss-q-210-d",
-          "text": "arg"
-        }
-      ],
-      "correctAnswerId": "ltss-q-210-d"
-    },
-    {
-      "id": "ltss-q-211",
-      "stt": 141,
-      "nhan": "Câu 141",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nGiá trị nào là tham số của Thread mới?",
-      "keywords": [
-        "Thread"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-211-a",
-          "text": "Thread"
-        },
-        {
-          "id": "ltss-q-211-b",
-          "text": "attr"
-        },
-        {
-          "id": "ltss-q-211-c",
-          "text": "start_routine"
-        },
-        {
-          "id": "ltss-q-211-d",
-          "text": "arg"
-        }
-      ],
-      "correctAnswerId": "ltss-q-211-b"
-    },
-    {
-      "id": "ltss-q-212",
-      "stt": 142,
-      "nhan": "Câu 142",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo Thread để làm gì",
-      "keywords": [
-        "Thread"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-212-a",
-          "text": "Một định danh ID duy nhất cho thread mới?"
-        },
-        {
-          "id": "ltss-q-212-b",
-          "text": "Lưu trữ các tham số của thread mới"
-        },
-        {
-          "id": "ltss-q-212-c",
-          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
-        },
-        {
-          "id": "ltss-q-212-d",
-          "text": "Tham số của chương trình con"
-        }
-      ],
-      "correctAnswerId": "ltss-q-212-a"
-    },
-    {
-      "id": "ltss-q-213",
-      "stt": 143,
-      "nhan": "Câu 143",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo start_routine để làm gì",
-      "keywords": [
-        "start_routine"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-213-a",
-          "text": "Một định danh ID duy nhất cho thread mới?"
-        },
-        {
-          "id": "ltss-q-213-b",
-          "text": "Lưu trữ các tham số của thread mới"
-        },
-        {
-          "id": "ltss-q-213-c",
-          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
-        },
-        {
-          "id": "ltss-q-213-d",
-          "text": "Tham số của chương trình con"
-        }
-      ],
-      "correctAnswerId": "ltss-q-213-c"
-    },
-    {
-      "id": "ltss-q-214",
-      "stt": 144,
-      "nhan": "Câu 144",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo arg để làm gì",
-      "keywords": [
-        "arg"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-214-a",
-          "text": "Một định danh ID duy nhất cho thread mới?"
-        },
-        {
-          "id": "ltss-q-214-b",
-          "text": "Lưu trữ các tham số của thread mới"
-        },
-        {
-          "id": "ltss-q-214-c",
-          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
-        },
-        {
-          "id": "ltss-q-214-d",
-          "text": "Tham số của chương trình con"
-        }
-      ],
-      "correctAnswerId": "ltss-q-214-d"
-    },
-    {
-      "id": "ltss-q-215",
-      "stt": 145,
-      "nhan": "Câu 145",
-      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo attr để làm gì?",
-      "keywords": [
-        "attr"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-215-a",
-          "text": "Một định danh ID duy nhất cho thread mới"
-        },
-        {
-          "id": "ltss-q-215-b",
-          "text": "Lưu trữ các tham số của thread mới"
-        },
-        {
-          "id": "ltss-q-215-c",
-          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
-        },
-        {
-          "id": "ltss-q-215-d",
-          "text": "Tham số của chương trình con"
-        }
-      ],
-      "correctAnswerId": "ltss-q-215-b"
-    },
-    {
-      "id": "ltss-q-216",
-      "stt": 146,
-      "nhan": "Câu 146",
       "question": "Lệnh nào để tạo ra Thread mới?",
       "keywords": [
         "Thread"
@@ -4142,8 +3886,8 @@
     },
     {
       "id": "ltss-q-217",
-      "stt": 147,
-      "nhan": "Câu 147",
+      "stt": 138,
+      "nhan": "Câu 138",
       "question": "Lệnh nào để thu hồi và kết thúc Thread?",
       "keywords": [
         "Thread"
@@ -4170,8 +3914,8 @@
     },
     {
       "id": "ltss-q-218",
-      "stt": 148,
-      "nhan": "Câu 148",
+      "stt": 139,
+      "nhan": "Câu 139",
       "question": "Trong lập trình đa luồng?",
       "keywords": [
         "đa luồng"
@@ -4197,132 +3941,13 @@
       "correctAnswerId": "ltss-q-218-a"
     },
     {
-      "id": "ltss-q-219",
-      "stt": 149,
-      "nhan": "Câu 149",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ tiến trình đầu đến tiến trình cuối",
-      "keywords": [
-        "véc tơ",
-        "ma trận"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-219-a",
-          "text": "nrow"
-        },
-        {
-          "id": "ltss-q-219-b",
-          "text": "oldrow"
-        },
-        {
-          "id": "ltss-q-219-c",
-          "text": "j"
-        },
-        {
-          "id": "ltss-q-219-d",
-          "text": "t"
-        }
-      ],
-      "correctAnswerId": "ltss-q-219-a"
-    },
-    {
-      "id": "ltss-q-220",
-      "stt": 150,
-      "nhan": "Câu 150",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ phần tử đầu đến phần tử cuối trong mỗi tiến trình",
-      "keywords": [
-        "véc tơ",
-        "ma trận"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-220-a",
-          "text": "nrow"
-        },
-        {
-          "id": "ltss-q-220-b",
-          "text": "oldrow"
-        },
-        {
-          "id": "ltss-q-220-c",
-          "text": "j"
-        },
-        {
-          "id": "ltss-q-220-d",
-          "text": "t"
-        }
-      ],
-      "correctAnswerId": "ltss-q-220-b"
-    },
-    {
-      "id": "ltss-q-221",
-      "stt": 151,
-      "nhan": "Câu 151",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nĐoạn lệnh trên thực hiện song song hóa như thế nào ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận",
-        "song song hóa"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-221-a",
-          "text": "Đồng thời từng dòng của ma trận nhân với véc tơ"
-        },
-        {
-          "id": "ltss-q-221-b",
-          "text": "Đồng thời từng đoạn của dòng ma trận nhân với các tọa độ của véc tơ"
-        },
-        {
-          "id": "ltss-q-221-c",
-          "text": "Tất cả đều đúng"
-        },
-        {
-          "id": "ltss-q-221-d",
-          "text": "Tất cả đều sai"
-        }
-      ],
-      "correctAnswerId": "ltss-q-221-b"
-    },
-    {
-      "id": "ltss-q-222",
-      "stt": 152,
-      "nhan": "Câu 152",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào dùng để lưu tọa độ vecto kết quả ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận",
-        "vecto"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-222-a",
-          "text": "Biến t"
-        },
-        {
-          "id": "ltss-q-222-b",
-          "text": "Biến j"
-        },
-        {
-          "id": "ltss-q-222-c",
-          "text": "Biến P"
-        },
-        {
-          "id": "ltss-q-222-d",
-          "text": "Biến nrow"
-        }
-      ],
-      "correctAnswerId": "ltss-q-222-a"
-    },
-    {
       "id": "ltss-q-223",
-      "stt": 153,
-      "nhan": "Câu 153",
+      "stt": 140,
+      "nhan": "Câu 140",
       "question": "Thuật toán sắp xếp theo kiểu đếm, sắp xếp mảng a[N] tăng dần thực hiện thế nào?",
       "keywords": [
         "sắp xếp"
       ],
-      "needsReview": "Đáp án gốc (C: đổi chỗ 2 phần tử kề cận) có vẻ sai: sắp xếp kiểu đếm là phương án A.",
       "answers": [
         {
           "id": "ltss-q-223-a",
@@ -4345,15 +3970,14 @@
     },
     {
       "id": "ltss-q-224",
-      "stt": 154,
-      "nhan": "Câu 154",
+      "stt": 141,
+      "nhan": "Câu 141",
       "question": "Thuật toán sắp xếp theo kiểu đếm, sắp xếp mảng a[N] tăng dần thực hiện, có n bộ xử lý thực hiện song song hóa thế nào?",
       "keywords": [
         "sắp xếp",
         "bộ xử lý",
         "song song hóa"
       ],
-      "needsReview": "Đáp án gốc (C) có vẻ sai: mỗi bộ xử lý đếm phần tử nhỏ hơn phần tử của mình rồi đặt vào mảng B là phương án A.",
       "answers": [
         {
           "id": "ltss-q-224-a",
@@ -4375,129 +3999,9 @@
       "correctAnswerId": "ltss-q-224-c"
     },
     {
-      "id": "ltss-q-225",
-      "stt": 155,
-      "nhan": "Câu 155",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn sửa đoạn lệnh trên thành cộng cuối ma trận thì sửa dòng lệnh nào ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-225-a",
-          "text": "Dòng 4"
-        },
-        {
-          "id": "ltss-q-225-b",
-          "text": "Dòng 2"
-        },
-        {
-          "id": "ltss-q-225-c",
-          "text": "Dòng 8"
-        },
-        {
-          "id": "ltss-q-225-d",
-          "text": "Dòng 9"
-        }
-      ],
-      "correctAnswerId": "ltss-q-225-c"
-    },
-    {
-      "id": "ltss-q-226",
-      "stt": 156,
-      "nhan": "Câu 156",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh ở vị trí nào ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận",
-        "lớn nhất"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-226-a",
-          "text": "Trước dòng 4"
-        },
-        {
-          "id": "ltss-q-226-b",
-          "text": "Sau dòng 10"
-        },
-        {
-          "id": "ltss-q-226-c",
-          "text": "Sau dòng 7"
-        },
-        {
-          "id": "ltss-q-226-d",
-          "text": "Trước dòng 7"
-        }
-      ],
-      "correctAnswerId": "ltss-q-226-c"
-    },
-    {
-      "id": "ltss-q-227",
-      "stt": 157,
-      "nhan": "Câu 157",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận",
-        "lớn nhất"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-227-a",
-          "text": "if Max< A[oldrow * N + j] Max= A[oldrow * N + j]"
-        },
-        {
-          "id": "ltss-q-227-b",
-          "text": "if Max> A[oldrow * N + j] Max= A[oldrow * N + j]"
-        },
-        {
-          "id": "ltss-q-227-c",
-          "text": "if Max< A[oldrow, j] Max= A[oldrow,j]"
-        },
-        {
-          "id": "ltss-q-227-d",
-          "text": "if Max< A[nrow, j] Max= A[nrow,j]"
-        }
-      ],
-      "correctAnswerId": "ltss-q-227-a"
-    },
-    {
-      "id": "ltss-q-228",
-      "stt": 158,
-      "nhan": "Câu 158",
-      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm tọa độ lớn nhất của vec tơ kết quả thì thêm 1 dòng lệnh ở vị trí nào ?",
-      "keywords": [
-        "véc tơ",
-        "ma trận",
-        "lớn nhất",
-        "vec tơ"
-      ],
-      "answers": [
-        {
-          "id": "ltss-q-228-a",
-          "text": "Trước dòng 4"
-        },
-        {
-          "id": "ltss-q-228-b",
-          "text": "Trước dòng 7"
-        },
-        {
-          "id": "ltss-q-228-c",
-          "text": "Sau dòng 8"
-        },
-        {
-          "id": "ltss-q-228-d",
-          "text": "Sau dòng10"
-        }
-      ],
-      "correctAnswerId": "ltss-q-228-c"
-    },
-    {
       "id": "ltss-q-033",
-      "stt": 159,
-      "nhan": "Câu 159",
+      "stt": 142,
+      "nhan": "Câu 142",
       "question": "Hình vẽ trên phát biểu nào sai?",
       "keywords": [
         "sai"
@@ -4525,8 +4029,8 @@
     },
     {
       "id": "ltss-q-034",
-      "stt": 160,
-      "nhan": "Câu 160",
+      "stt": 143,
+      "nhan": "Câu 143",
       "question": "Hình vẽ trên khi thiết kế chương trình song song theo mô hình gì?",
       "keywords": [
         "song song"
@@ -4554,8 +4058,8 @@
     },
     {
       "id": "ltss-q-035",
-      "stt": 161,
-      "nhan": "Câu 161",
+      "stt": 144,
+      "nhan": "Câu 144",
       "question": "Hình vẽ trên từ: proc2 có nghĩa là gì?",
       "keywords": [
         "proc2"
@@ -4583,8 +4087,8 @@
     },
     {
       "id": "ltss-q-036",
-      "stt": 162,
-      "nhan": "Câu 162",
+      "stt": 145,
+      "nhan": "Câu 145",
       "question": "Hình vẽ trên từ: mem2 viết tắt của từ nào?",
       "keywords": [
         "mem2"
@@ -4612,8 +4116,8 @@
     },
     {
       "id": "ltss-q-037",
-      "stt": 163,
-      "nhan": "Câu 163",
+      "stt": 146,
+      "nhan": "Câu 146",
       "question": "Hình trên từ: proc2 viết tắt của từ nào?",
       "keywords": [
         "proc2"
@@ -4641,8 +4145,8 @@
     },
     {
       "id": "ltss-q-038",
-      "stt": 164,
-      "nhan": "Câu 164",
+      "stt": 147,
+      "nhan": "Câu 147",
       "question": "Hình trên phát biểu nào đúng?",
       "keywords": [
         "đúng"
@@ -4670,8 +4174,8 @@
     },
     {
       "id": "ltss-q-039",
-      "stt": 165,
-      "nhan": "Câu 165",
+      "stt": 148,
+      "nhan": "Câu 148",
       "question": "Hình vẽ trên là theo mô hình song song nào?",
       "keywords": [
         "song song"
@@ -4699,8 +4203,8 @@
     },
     {
       "id": "ltss-q-040",
-      "stt": 166,
-      "nhan": "Câu 166",
+      "stt": 149,
+      "nhan": "Câu 149",
       "question": "Hình vẽ trên là theo mô hình song song nào?",
       "keywords": [
         "song song"
@@ -4728,8 +4232,8 @@
     },
     {
       "id": "ltss-q-041",
-      "stt": 167,
-      "nhan": "Câu 167",
+      "stt": 150,
+      "nhan": "Câu 150",
       "question": "Hình vẽ trên phát biểu nào đúng?",
       "keywords": [
         "đúng"
@@ -4757,8 +4261,8 @@
     },
     {
       "id": "ltss-q-042",
-      "stt": 168,
-      "nhan": "Câu 168",
+      "stt": 151,
+      "nhan": "Câu 151",
       "question": "Hình vẽ trên phát biểu nào sai?",
       "keywords": [
         "sai"
@@ -4786,8 +4290,8 @@
     },
     {
       "id": "ltss-q-049",
-      "stt": 169,
-      "nhan": "Câu 169",
+      "stt": 152,
+      "nhan": "Câu 152",
       "question": "Mô hình trên thuộc loại mô hình nào?",
       "keywords": [
         "thuộc loại"
@@ -4815,8 +4319,8 @@
     },
     {
       "id": "ltss-q-050",
-      "stt": 170,
-      "nhan": "Câu 170",
+      "stt": 153,
+      "nhan": "Câu 153",
       "question": "Mô hình trên từ nào là ký hiệu của luồng lệnh?",
       "keywords": [
         "ký hiệu",
@@ -4845,8 +4349,8 @@
     },
     {
       "id": "ltss-q-051",
-      "stt": 171,
-      "nhan": "Câu 171",
+      "stt": 154,
+      "nhan": "Câu 154",
       "question": "Mô hình trên từ nào là ký hiệu của luồng dữ liệu?",
       "keywords": [
         "ký hiệu",
@@ -4875,8 +4379,8 @@
     },
     {
       "id": "ltss-q-052",
-      "stt": 172,
-      "nhan": "Câu 172",
+      "stt": 155,
+      "nhan": "Câu 155",
       "question": "Mô hình trên từ nào là ký hiệu của bộ nhớ cục bộ?",
       "keywords": [
         "ký hiệu",
@@ -4905,8 +4409,8 @@
     },
     {
       "id": "ltss-q-053",
-      "stt": 173,
-      "nhan": "Câu 173",
+      "stt": 156,
+      "nhan": "Câu 156",
       "question": "Mô hình trên từ nào là ký hiệu của bộ xử lý?",
       "keywords": [
         "ký hiệu",
@@ -4935,8 +4439,8 @@
     },
     {
       "id": "ltss-q-054",
-      "stt": 174,
-      "nhan": "Câu 174",
+      "stt": 157,
+      "nhan": "Câu 157",
       "question": "Mô hình trên từ IS là viết tắt của từ nào?",
       "keywords": [
         "IS"
@@ -4964,8 +4468,8 @@
     },
     {
       "id": "ltss-q-055",
-      "stt": 175,
-      "nhan": "Câu 175",
+      "stt": 158,
+      "nhan": "Câu 158",
       "question": "Mô hình trên từ DS là viết tắt của từ nào?",
       "keywords": [
         "DS"
@@ -4993,8 +4497,8 @@
     },
     {
       "id": "ltss-q-056",
-      "stt": 176,
-      "nhan": "Câu 176",
+      "stt": 159,
+      "nhan": "Câu 159",
       "question": "Mô hình trên từ LM là viết tắt của từ nào?",
       "keywords": [
         "LM"
@@ -5022,8 +4526,8 @@
     },
     {
       "id": "ltss-q-057",
-      "stt": 177,
-      "nhan": "Câu 177",
+      "stt": 160,
+      "nhan": "Câu 160",
       "question": "Mô hình trên từ P1, P2, ..., Pn là viết tắt của từ nào?",
       "keywords": [
         "P1, P2",
@@ -5052,8 +4556,8 @@
     },
     {
       "id": "ltss-q-058",
-      "stt": 178,
-      "nhan": "Câu 178",
+      "stt": 161,
+      "nhan": "Câu 161",
       "question": "Căn cứ vào yếu tố nào trong mô hình trên khẳng định đây là mô hình SIMD?",
       "keywords": [
         "SIMD"
@@ -5081,8 +4585,8 @@
     },
     {
       "id": "ltss-q-059",
-      "stt": 179,
-      "nhan": "Câu 179",
+      "stt": 162,
+      "nhan": "Câu 162",
       "question": "Mô hình trên thể hiện điều gì?",
       "keywords": [
         "thể hiện"
@@ -5110,8 +4614,8 @@
     },
     {
       "id": "ltss-q-060",
-      "stt": 180,
-      "nhan": "Câu 180",
+      "stt": 163,
+      "nhan": "Câu 163",
       "question": "Mô hình trên là mô hình gì?",
       "keywords": [
         "mô hình gì"
@@ -5139,8 +4643,8 @@
     },
     {
       "id": "ltss-q-061",
-      "stt": 181,
-      "nhan": "Câu 181",
+      "stt": 164,
+      "nhan": "Câu 164",
       "question": "Mô hình trên thuộc loại mô hình nào?",
       "keywords": [
         "thuộc loại"
@@ -5168,8 +4672,8 @@
     },
     {
       "id": "ltss-q-062",
-      "stt": 182,
-      "nhan": "Câu 182",
+      "stt": 165,
+      "nhan": "Câu 165",
       "question": "Mô hình trên có tên gọi là gì?",
       "keywords": [
         "tên gọi"
@@ -5197,14 +4701,13 @@
     },
     {
       "id": "ltss-q-063",
-      "stt": 183,
-      "nhan": "Câu 183",
+      "stt": 166,
+      "nhan": "Câu 166",
       "question": "Mô hình trên có nghĩa là gì?",
       "keywords": [
         "có nghĩa"
       ],
       "image": "img-song-song/fig_06.png",
-      "needsReview": "Đáp án C và D trong đề gốc giống hệt nhau.",
       "answers": [
         {
           "id": "ltss-q-063-a",
@@ -5227,8 +4730,8 @@
     },
     {
       "id": "ltss-q-064",
-      "stt": 184,
-      "nhan": "Câu 184",
+      "stt": 167,
+      "nhan": "Câu 167",
       "question": "Căn cứ vào yếu tố nào để xác định đây là mô hình đa luồng lệnh?",
       "keywords": [
         "đa luồng"
@@ -5256,8 +4759,8 @@
     },
     {
       "id": "ltss-q-065",
-      "stt": 185,
-      "nhan": "Câu 185",
+      "stt": 168,
+      "nhan": "Câu 168",
       "question": "Căn cứ vào yếu tố nào để xác định đây là mô hình đơn luồng dữ liệu?",
       "keywords": [
         "đơn luồng"
@@ -5285,8 +4788,8 @@
     },
     {
       "id": "ltss-q-066",
-      "stt": 186,
-      "nhan": "Câu 186",
+      "stt": 169,
+      "nhan": "Câu 169",
       "question": "Từ CU trong mô hình viết tắt của từ gì?",
       "keywords": [
         "CU"
@@ -5314,8 +4817,8 @@
     },
     {
       "id": "ltss-q-067",
-      "stt": 187,
-      "nhan": "Câu 187",
+      "stt": 170,
+      "nhan": "Câu 170",
       "question": "Hình trên thuộc mô hình gì?",
       "keywords": [
         "mô hình gì"
@@ -5343,8 +4846,8 @@
     },
     {
       "id": "ltss-q-068",
-      "stt": 188,
-      "nhan": "Câu 188",
+      "stt": 171,
+      "nhan": "Câu 171",
       "question": "Hình ảnh trên diễn tả điều gì?",
       "keywords": [
         "diễn tả"
@@ -5372,8 +4875,8 @@
     },
     {
       "id": "ltss-q-069",
-      "stt": 189,
-      "nhan": "Câu 189",
+      "stt": 172,
+      "nhan": "Câu 172",
       "question": "Hình ảnh trên viết tên gọi đầy đủ là gì?",
       "keywords": [
         "tên gọi"
@@ -5401,8 +4904,8 @@
     },
     {
       "id": "ltss-q-076",
-      "stt": 190,
-      "nhan": "Câu 190",
+      "stt": 173,
+      "nhan": "Câu 173",
       "question": "Trong hình trên căn cứ vào đâu để xác định đa luồng lệnh?",
       "keywords": [
         "đa luồng"
@@ -5430,8 +4933,8 @@
     },
     {
       "id": "ltss-q-077",
-      "stt": 191,
-      "nhan": "Câu 191",
+      "stt": 174,
+      "nhan": "Câu 174",
       "question": "Trong hình trên căn cứ vào đâu để xác định đa luồng dữ liệu?",
       "keywords": [
         "đa luồng"
@@ -5459,8 +4962,8 @@
     },
     {
       "id": "ltss-q-078",
-      "stt": 192,
-      "nhan": "Câu 192",
+      "stt": 175,
+      "nhan": "Câu 175",
       "question": "Hình trên thuộc mô hình gì?",
       "keywords": [
         "mô hình gì"
@@ -5488,8 +4991,8 @@
     },
     {
       "id": "ltss-q-079",
-      "stt": 193,
-      "nhan": "Câu 193",
+      "stt": 176,
+      "nhan": "Câu 176",
       "question": "Hình trên tên gọi là gì?",
       "keywords": [
         "tên gọi"
@@ -5517,8 +5020,8 @@
     },
     {
       "id": "ltss-q-080",
-      "stt": 194,
-      "nhan": "Câu 194",
+      "stt": 177,
+      "nhan": "Câu 177",
       "question": "Hình trên có thực hiện theo cách thức nào gì?",
       "keywords": [
         "cách thức"
@@ -5546,8 +5049,8 @@
     },
     {
       "id": "ltss-q-081",
-      "stt": 195,
-      "nhan": "Câu 195",
+      "stt": 178,
+      "nhan": "Câu 178",
       "question": "Hình trên tại một thời điểm thực hiện lệnh như thế nào?",
       "keywords": [
         "một thời điểm"
@@ -5575,8 +5078,8 @@
     },
     {
       "id": "ltss-q-082",
-      "stt": 196,
-      "nhan": "Câu 196",
+      "stt": 179,
+      "nhan": "Câu 179",
       "question": "Hình trên, một thời điểm thực hiện bao nhiêu lệnh?",
       "keywords": [
         "một thời điểm",
@@ -5605,8 +5108,8 @@
     },
     {
       "id": "ltss-q-083",
-      "stt": 197,
-      "nhan": "Câu 197",
+      "stt": 180,
+      "nhan": "Câu 180",
       "question": "Hình trên phát biểu nào sai?",
       "keywords": [
         "sai"
@@ -5634,8 +5137,8 @@
     },
     {
       "id": "ltss-q-084",
-      "stt": 198,
-      "nhan": "Câu 198",
+      "stt": 181,
+      "nhan": "Câu 181",
       "question": "Hình trên phát biểu nào đúng?",
       "keywords": [
         "đúng"
@@ -5663,8 +5166,8 @@
     },
     {
       "id": "ltss-q-085",
-      "stt": 199,
-      "nhan": "Câu 199",
+      "stt": 182,
+      "nhan": "Câu 182",
       "question": "Hình trên là tên gọi là gì?",
       "keywords": [
         "tên gọi"
@@ -5692,8 +5195,8 @@
     },
     {
       "id": "ltss-q-086",
-      "stt": 200,
-      "nhan": "Câu 200",
+      "stt": 183,
+      "nhan": "Câu 183",
       "question": "Hình trên là mô hình gì?",
       "keywords": [
         "mô hình gì"
@@ -5721,8 +5224,8 @@
     },
     {
       "id": "ltss-q-087",
-      "stt": 201,
-      "nhan": "Câu 201",
+      "stt": 184,
+      "nhan": "Câu 184",
       "question": "Hình trên thực hiện như thế nào?",
       "keywords": [
         "thực hiện như thế nào"
@@ -5750,8 +5253,8 @@
     },
     {
       "id": "ltss-q-088",
-      "stt": 202,
-      "nhan": "Câu 202",
+      "stt": 185,
+      "nhan": "Câu 185",
       "question": "Hình trên cụm từ: Data Input stream A nghĩa là gì?",
       "keywords": [
         "Data Input stream A"
@@ -5779,8 +5282,8 @@
     },
     {
       "id": "ltss-q-089",
-      "stt": 203,
-      "nhan": "Câu 203",
+      "stt": 186,
+      "nhan": "Câu 186",
       "question": "Hình trên cụm từ: Data Output stream A nghĩa là gì?",
       "keywords": [
         "Data Output stream A"
@@ -5808,8 +5311,8 @@
     },
     {
       "id": "ltss-q-090",
-      "stt": 204,
-      "nhan": "Câu 204",
+      "stt": 187,
+      "nhan": "Câu 187",
       "question": "Hình trên cụm từ: Instruction Stream A nghĩa là gì?",
       "keywords": [
         "Instruction Stream A"
@@ -5837,8 +5340,8 @@
     },
     {
       "id": "ltss-q-091",
-      "stt": 205,
-      "nhan": "Câu 205",
+      "stt": 188,
+      "nhan": "Câu 188",
       "question": "Hình trên cụm từ: Data Output stream A nghĩa là gì?",
       "keywords": [
         "Data Output stream A"
@@ -5866,8 +5369,8 @@
     },
     {
       "id": "ltss-q-103",
-      "stt": 206,
-      "nhan": "Câu 206",
+      "stt": 189,
+      "nhan": "Câu 189",
       "question": "Hình trên là bộ nhớ song song nào?",
       "keywords": [
         "song song"
@@ -5895,8 +5398,8 @@
     },
     {
       "id": "ltss-q-104",
-      "stt": 207,
-      "nhan": "Câu 207",
+      "stt": 190,
+      "nhan": "Câu 190",
       "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu vào?",
       "keywords": [
         "bộ nhớ kết hợp",
@@ -5925,8 +5428,8 @@
     },
     {
       "id": "ltss-q-105",
-      "stt": 208,
-      "nhan": "Câu 208",
+      "stt": 191,
+      "nhan": "Câu 191",
       "question": "Hình trên là loại bộ nhớ nào của máy tính song song?",
       "keywords": [
         "máy tính song song"
@@ -5954,8 +5457,8 @@
     },
     {
       "id": "ltss-q-106",
-      "stt": 209,
-      "nhan": "Câu 209",
+      "stt": 192,
+      "nhan": "Câu 192",
       "question": "Hình trên xây dựng theo cách thức nào?",
       "keywords": [
         "cách thức"
@@ -5983,8 +5486,8 @@
     },
     {
       "id": "ltss-q-107",
-      "stt": 210,
-      "nhan": "Câu 210",
+      "stt": 193,
+      "nhan": "Câu 193",
       "question": "Hình trên xây dựng theo công thức nào?",
       "keywords": [
         "công thức"
@@ -6012,8 +5515,8 @@
     },
     {
       "id": "ltss-q-108",
-      "stt": 211,
-      "nhan": "Câu 211",
+      "stt": 194,
+      "nhan": "Câu 194",
       "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu ra vào?",
       "keywords": [
         "bộ nhớ kết hợp",
@@ -6042,8 +5545,8 @@
     },
     {
       "id": "ltss-q-109",
-      "stt": 212,
-      "nhan": "Câu 212",
+      "stt": 195,
+      "nhan": "Câu 195",
       "question": "Hình trên thực hiện theo nguyên lý nào?",
       "keywords": [
         "nguyên lý"
@@ -6071,8 +5574,8 @@
     },
     {
       "id": "ltss-q-110",
-      "stt": 213,
-      "nhan": "Câu 213",
+      "stt": 196,
+      "nhan": "Câu 196",
       "question": "Hình trên thuộc loại nào?",
       "keywords": [
         "thuộc loại"
@@ -6100,8 +5603,8 @@
     },
     {
       "id": "ltss-q-111",
-      "stt": 214,
-      "nhan": "Câu 214",
+      "stt": 197,
+      "nhan": "Câu 197",
       "question": "Hình trên thuộc loại nào?",
       "keywords": [
         "thuộc loại"
@@ -6129,8 +5632,8 @@
     },
     {
       "id": "ltss-q-114",
-      "stt": 215,
-      "nhan": "Câu 215",
+      "stt": 198,
+      "nhan": "Câu 198",
       "question": "Đặc điểm của bộ nhớ chia sẻ của máy tính song song?",
       "keywords": [
         "bộ nhớ chia sẻ",
@@ -6159,8 +5662,8 @@
     },
     {
       "id": "ltss-q-115",
-      "stt": 216,
-      "nhan": "Câu 216",
+      "stt": 199,
+      "nhan": "Câu 199",
       "question": "Hình trên là loại bộ nhớ nào của máy tính song song?",
       "keywords": [
         "máy tính song song"
@@ -6188,8 +5691,8 @@
     },
     {
       "id": "ltss-q-118",
-      "stt": 217,
-      "nhan": "Câu 217",
+      "stt": 200,
+      "nhan": "Câu 200",
       "question": "Trong bộ nhớ lai của máy tính song song?",
       "keywords": [
         "bộ nhớ lai",
@@ -6218,8 +5721,8 @@
     },
     {
       "id": "ltss-q-119",
-      "stt": 218,
-      "nhan": "Câu 218",
+      "stt": 201,
+      "nhan": "Câu 201",
       "question": "Hình trên thuộc loại bộ nhớ nào của máy tính song song?",
       "keywords": [
         "máy tính song song"
@@ -6247,8 +5750,8 @@
     },
     {
       "id": "ltss-q-125",
-      "stt": 219,
-      "nhan": "Câu 219",
+      "stt": 202,
+      "nhan": "Câu 202",
       "question": "Hình trên là mô hình nào?",
       "keywords": [
         "mô hình nào"
@@ -6276,8 +5779,8 @@
     },
     {
       "id": "ltss-q-132",
-      "stt": 220,
-      "nhan": "Câu 220",
+      "stt": 203,
+      "nhan": "Câu 203",
       "question": "Hình trên là mô hình nào?",
       "keywords": [
         "mô hình nào"
@@ -6305,8 +5808,8 @@
     },
     {
       "id": "ltss-q-137",
-      "stt": 221,
-      "nhan": "Câu 221",
+      "stt": 204,
+      "nhan": "Câu 204",
       "question": "Đặc điểm của mạng liên kết nhị phân?",
       "keywords": [
         "mạng liên kết nhị phân"
@@ -6334,8 +5837,8 @@
     },
     {
       "id": "ltss-q-138",
-      "stt": 222,
-      "nhan": "Câu 222",
+      "stt": 205,
+      "nhan": "Câu 205",
       "question": "Hình trên thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6363,8 +5866,8 @@
     },
     {
       "id": "ltss-q-139",
-      "stt": 223,
-      "nhan": "Câu 223",
+      "stt": 206,
+      "nhan": "Câu 206",
       "question": "Hình 2 thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6392,8 +5895,8 @@
     },
     {
       "id": "ltss-q-140",
-      "stt": 224,
-      "nhan": "Câu 224",
+      "stt": 207,
+      "nhan": "Câu 207",
       "question": "Hình 3 thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6421,8 +5924,8 @@
     },
     {
       "id": "ltss-q-141",
-      "stt": 225,
-      "nhan": "Câu 225",
+      "stt": 208,
+      "nhan": "Câu 208",
       "question": "Hình trên thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6450,8 +5953,8 @@
     },
     {
       "id": "ltss-q-142",
-      "stt": 226,
-      "nhan": "Câu 226",
+      "stt": 209,
+      "nhan": "Câu 209",
       "question": "Hình trên thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6479,8 +5982,8 @@
     },
     {
       "id": "ltss-q-143",
-      "stt": 227,
-      "nhan": "Câu 227",
+      "stt": 210,
+      "nhan": "Câu 210",
       "question": "Hình trên thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6508,8 +6011,8 @@
     },
     {
       "id": "ltss-q-144",
-      "stt": 228,
-      "nhan": "Câu 228",
+      "stt": 211,
+      "nhan": "Câu 211",
       "question": "Hình 1 thuộc mô hình mạng liên kết gì?",
       "keywords": [
         "mạng liên kết"
@@ -6534,6 +6037,498 @@
         }
       ],
       "correctAnswerId": "ltss-q-144-a"
+    },
+    {
+      "id": "ltss-q-207",
+      "stt": 212,
+      "nhan": "Câu 212",
+      "question": "Cho đoạn lệnh sau:\n\n```c\nfor (i = 0; i < nthreads; i++)\n    pthread_join(threads[i], NULL);\n```\n\nHàm pthread_join(threads[i], NULL) dùng để làm gì?",
+      "keywords": [
+        "pthread_join",
+        "NULL"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-207-a",
+          "text": "Thu hồi và kết thúc Thread"
+        },
+        {
+          "id": "ltss-q-207-b",
+          "text": "Kết nối Thread"
+        },
+        {
+          "id": "ltss-q-207-c",
+          "text": "Khởi tạo Thread"
+        },
+        {
+          "id": "ltss-q-207-d",
+          "text": "Khai báo Thread"
+        }
+      ],
+      "correctAnswerId": "ltss-q-207-a"
+    },
+    {
+      "id": "ltss-q-208",
+      "stt": 213,
+      "nhan": "Câu 213",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một định danh ID duy nhất cho thread mới?",
+      "keywords": [
+        "ID",
+        "thread"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-208-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-208-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-208-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-208-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-208-a"
+    },
+    {
+      "id": "ltss-q-209",
+      "stt": 214,
+      "nhan": "Câu 214",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới?",
+      "keywords": [
+        "thread"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-209-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-209-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-209-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-209-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-209-c"
+    },
+    {
+      "id": "ltss-q-210",
+      "stt": 215,
+      "nhan": "Câu 215",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nĐâu là một tham số của chương trình con?",
+      "keywords": [
+        "chương trình con"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-210-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-210-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-210-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-210-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-210-d"
+    },
+    {
+      "id": "ltss-q-211",
+      "stt": 216,
+      "nhan": "Câu 216",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nGiá trị nào là tham số của Thread mới?",
+      "keywords": [
+        "Thread"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-211-a",
+          "text": "Thread"
+        },
+        {
+          "id": "ltss-q-211-b",
+          "text": "attr"
+        },
+        {
+          "id": "ltss-q-211-c",
+          "text": "start_routine"
+        },
+        {
+          "id": "ltss-q-211-d",
+          "text": "arg"
+        }
+      ],
+      "correctAnswerId": "ltss-q-211-b"
+    },
+    {
+      "id": "ltss-q-212",
+      "stt": 217,
+      "nhan": "Câu 217",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo Thread để làm gì",
+      "keywords": [
+        "Thread"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-212-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-212-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-212-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-212-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-212-a"
+    },
+    {
+      "id": "ltss-q-213",
+      "stt": 218,
+      "nhan": "Câu 218",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo start_routine để làm gì",
+      "keywords": [
+        "start_routine"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-213-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-213-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-213-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-213-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-213-c"
+    },
+    {
+      "id": "ltss-q-214",
+      "stt": 219,
+      "nhan": "Câu 219",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo arg để làm gì",
+      "keywords": [
+        "arg"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-214-a",
+          "text": "Một định danh ID duy nhất cho thread mới?"
+        },
+        {
+          "id": "ltss-q-214-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-214-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-214-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-214-d"
+    },
+    {
+      "id": "ltss-q-215",
+      "stt": 220,
+      "nhan": "Câu 220",
+      "question": "Trong cú pháp hàm như sau:\n\n```c\nint pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *), void *arg);\n```\n\nKhai báo attr để làm gì?",
+      "keywords": [
+        "attr"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-215-a",
+          "text": "Một định danh ID duy nhất cho thread mới"
+        },
+        {
+          "id": "ltss-q-215-b",
+          "text": "Lưu trữ các tham số của thread mới"
+        },
+        {
+          "id": "ltss-q-215-c",
+          "text": "Địa chỉ của chương trình con mà chúng ra cần chạy trong thread mới"
+        },
+        {
+          "id": "ltss-q-215-d",
+          "text": "Tham số của chương trình con"
+        }
+      ],
+      "correctAnswerId": "ltss-q-215-b"
+    },
+    {
+      "id": "ltss-q-219",
+      "stt": 221,
+      "nhan": "Câu 221",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ tiến trình đầu đến tiến trình cuối",
+      "keywords": [
+        "véc tơ",
+        "ma trận"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-219-a",
+          "text": "nrow"
+        },
+        {
+          "id": "ltss-q-219-b",
+          "text": "oldrow"
+        },
+        {
+          "id": "ltss-q-219-c",
+          "text": "j"
+        },
+        {
+          "id": "ltss-q-219-d",
+          "text": "t"
+        }
+      ],
+      "correctAnswerId": "ltss-q-219-a"
+    },
+    {
+      "id": "ltss-q-220",
+      "stt": 222,
+      "nhan": "Câu 222",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào chạy từ phần tử đầu đến phần tử cuối trong mỗi tiến trình",
+      "keywords": [
+        "véc tơ",
+        "ma trận"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-220-a",
+          "text": "nrow"
+        },
+        {
+          "id": "ltss-q-220-b",
+          "text": "oldrow"
+        },
+        {
+          "id": "ltss-q-220-c",
+          "text": "j"
+        },
+        {
+          "id": "ltss-q-220-d",
+          "text": "t"
+        }
+      ],
+      "correctAnswerId": "ltss-q-220-b"
+    },
+    {
+      "id": "ltss-q-221",
+      "stt": 223,
+      "nhan": "Câu 223",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nĐoạn lệnh trên thực hiện song song hóa như thế nào ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận",
+        "song song hóa"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-221-a",
+          "text": "Đồng thời từng dòng của ma trận nhân với véc tơ"
+        },
+        {
+          "id": "ltss-q-221-b",
+          "text": "Đồng thời từng đoạn của dòng ma trận nhân với các tọa độ của véc tơ"
+        },
+        {
+          "id": "ltss-q-221-c",
+          "text": "Tất cả đều đúng"
+        },
+        {
+          "id": "ltss-q-221-d",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctAnswerId": "ltss-q-221-b"
+    },
+    {
+      "id": "ltss-q-222",
+      "stt": 224,
+      "nhan": "Câu 224",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow*N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\n```\n\nBiến nào dùng để lưu tọa độ vecto kết quả ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận",
+        "vecto"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-222-a",
+          "text": "Biến t"
+        },
+        {
+          "id": "ltss-q-222-b",
+          "text": "Biến j"
+        },
+        {
+          "id": "ltss-q-222-c",
+          "text": "Biến P"
+        },
+        {
+          "id": "ltss-q-222-d",
+          "text": "Biến nrow"
+        }
+      ],
+      "correctAnswerId": "ltss-q-222-a"
+    },
+    {
+      "id": "ltss-q-225",
+      "stt": 225,
+      "nhan": "Câu 225",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn sửa đoạn lệnh trên thành cộng cuối ma trận thì sửa dòng lệnh nào ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-225-a",
+          "text": "Dòng 4"
+        },
+        {
+          "id": "ltss-q-225-b",
+          "text": "Dòng 2"
+        },
+        {
+          "id": "ltss-q-225-c",
+          "text": "Dòng 8"
+        },
+        {
+          "id": "ltss-q-225-d",
+          "text": "Dòng 9"
+        }
+      ],
+      "correctAnswerId": "ltss-q-225-c"
+    },
+    {
+      "id": "ltss-q-226",
+      "stt": 226,
+      "nhan": "Câu 226",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh ở vị trí nào ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận",
+        "lớn nhất"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-226-a",
+          "text": "Trước dòng 4"
+        },
+        {
+          "id": "ltss-q-226-b",
+          "text": "Sau dòng 10"
+        },
+        {
+          "id": "ltss-q-226-c",
+          "text": "Sau dòng 7"
+        },
+        {
+          "id": "ltss-q-226-d",
+          "text": "Trước dòng 7"
+        }
+      ],
+      "correctAnswerId": "ltss-q-226-c"
+    },
+    {
+      "id": "ltss-q-227",
+      "stt": 227,
+      "nhan": "Câu 227",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận",
+        "lớn nhất"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-227-a",
+          "text": "if Max< A[oldrow * N + j] Max= A[oldrow * N + j]"
+        },
+        {
+          "id": "ltss-q-227-b",
+          "text": "if Max> A[oldrow * N + j] Max= A[oldrow * N + j]"
+        },
+        {
+          "id": "ltss-q-227-c",
+          "text": "if Max< A[oldrow, j] Max= A[oldrow,j]"
+        },
+        {
+          "id": "ltss-q-227-d",
+          "text": "if Max< A[nrow, j] Max= A[nrow,j]"
+        }
+      ],
+      "correctAnswerId": "ltss-q-227-a"
+    },
+    {
+      "id": "ltss-q-228",
+      "stt": 228,
+      "nhan": "Câu 228",
+      "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n\n```c\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow*N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\n```\n\nMuốn tìm tọa độ lớn nhất của vec tơ kết quả thì thêm 1 dòng lệnh ở vị trí nào ?",
+      "keywords": [
+        "véc tơ",
+        "ma trận",
+        "lớn nhất",
+        "vec tơ"
+      ],
+      "answers": [
+        {
+          "id": "ltss-q-228-a",
+          "text": "Trước dòng 4"
+        },
+        {
+          "id": "ltss-q-228-b",
+          "text": "Trước dòng 7"
+        },
+        {
+          "id": "ltss-q-228-c",
+          "text": "Sau dòng 8"
+        },
+        {
+          "id": "ltss-q-228-d",
+          "text": "Sau dòng10"
+        }
+      ],
+      "correctAnswerId": "ltss-q-228-c"
     }
   ]
 }
