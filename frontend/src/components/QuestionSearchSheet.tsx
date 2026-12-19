@@ -1,5 +1,4 @@
 import React, {
-  memo,
   useCallback,
   useDeferredValue,
   useEffect,
@@ -7,20 +6,15 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { AlertTriangle, ArrowUpRight, Check, History, Loader2, Search, X } from 'lucide-react';
-import {
-  getDisplayAnswers,
-  highlightRanges,
-  loadSearchIndex,
-  resolveImages,
-  searchEntries,
-  splitCodeBlocks,
-} from '../utils/questionSearch';
-import type { SearchHit, SearchIndex, SearchToken } from '../utils/questionSearch';
+import { History, Loader2, Search, X } from 'lucide-react';
+import { loadSearchIndex, searchEntries } from '../utils/questionSearch';
+import type { SearchEntry, SearchIndex, SearchToken } from '../utils/questionSearch';
+import QuestionLookupCard from './QuestionLookupCard';
 
 const PAGE_SIZE = 30;
 const RECENT_KEY = 'quiz-question-search-recent';
 const RECENT_MAX = 8;
+const EMPTY_TOKENS: SearchToken[] = [];
 
 const readRecent = (): string[] => {
   try {
@@ -39,132 +33,6 @@ const writeRecent = (list: string[]) => {
     /* bỏ qua nếu bộ nhớ đầy / chế độ riêng tư */
   }
 };
-
-/** Bôi đậm các từ khóa trùng khớp (không phân biệt hoa/thường & dấu). */
-const Highlighted: React.FC<{ text: string; tokens: SearchToken[] }> = ({ text, tokens }) => {
-  const ranges = highlightRanges(text, tokens);
-  if (ranges.length === 0) return <>{text}</>;
-  const out: React.ReactNode[] = [];
-  let pos = 0;
-  ranges.forEach(([start, end], i) => {
-    if (start > pos) out.push(text.slice(pos, start));
-    out.push(
-      <mark key={i} className="qs-mark">
-        {text.slice(start, end)}
-      </mark>,
-    );
-    pos = end;
-  });
-  if (pos < text.length) out.push(text.slice(pos));
-  return <>{out}</>;
-};
-
-interface ResultCardProps {
-  hit: SearchHit;
-  tokens: SearchToken[];
-  canJump: boolean;
-  onJump?: (questionId: string) => void;
-}
-
-const ResultCard = memo(function ResultCard({ hit, tokens, canJump, onJump }: ResultCardProps) {
-  const { entry } = hit;
-  const q = entry.question;
-  const [zoomed, setZoomed] = useState(false);
-  const images = useMemo(() => resolveImages(q), [q]);
-  const answers = useMemo(() => (entry.isVocab ? [] : getDisplayAnswers(q)), [entry.isVocab, q]);
-  const segments = useMemo(() => splitCodeBlocks(entry.plainQuestion), [entry.plainQuestion]);
-
-  return (
-    <article className="qs-card">
-      <header className="qs-card-head">
-        <span className="qs-quiz-tag">{entry.quizTitle}</span>
-        <div className="qs-card-head-right">
-          <span className="qs-q-label">{entry.label}</span>
-          {canJump && onJump && (
-            <button
-              type="button"
-              className="qs-jump-btn"
-              onClick={() => onJump(q.id)}
-              aria-label={`Đi tới ${entry.label}`}
-            >
-              Mở câu <ArrowUpRight size={13} />
-            </button>
-          )}
-        </div>
-      </header>
-
-      {entry.isVocab ? (
-        <div className="qs-vocab">
-          <div className="qs-vocab-term">
-            <Highlighted text={q.term || ''} tokens={tokens} />
-            {q.ipa && <span className="qs-ipa">{q.ipa}</span>}
-          </div>
-          <div className="qs-vocab-def">
-            <span className="qs-arrow">→</span>
-            <Highlighted text={q.definition || ''} tokens={tokens} />
-          </div>
-        </div>
-      ) : (
-        <>
-          {q.needsReview && (
-            <div className="qs-warn">
-              <AlertTriangle size={14} />
-              <span>Cần kiểm tra lại: {q.needsReview}</span>
-            </div>
-          )}
-
-          <div className="qs-question">
-            {segments.map((seg, i) =>
-              seg.code ? (
-                <pre key={i} className="qs-code">
-                  <code>
-                    <Highlighted text={seg.text} tokens={tokens} />
-                  </code>
-                </pre>
-              ) : (
-                <p key={i}>
-                  <Highlighted text={seg.text.trim()} tokens={tokens} />
-                </p>
-              ),
-            )}
-          </div>
-
-          {images.length > 0 && (
-            <div className="qs-images">
-              {images.map((src, i) => (
-                <button
-                  key={src + i}
-                  type="button"
-                  className={`qs-img-btn ${zoomed ? 'zoomed' : ''}`}
-                  onClick={() => setZoomed(z => !z)}
-                  aria-label={zoomed ? 'Thu nhỏ hình' : 'Phóng to hình'}
-                >
-                  <img src={src} alt={`Hình minh họa ${entry.label}`} loading="lazy" />
-                </button>
-              ))}
-            </div>
-          )}
-
-          {answers.length > 0 && (
-            <ul className="qs-answers">
-              {answers.map(a => (
-                <li key={a.id} className={`qs-answer ${a.correct ? 'correct' : ''}`}>
-                  <span className="qs-answer-mark" aria-hidden="true">
-                    {a.correct ? <Check size={15} strokeWidth={3} /> : null}
-                  </span>
-                  <span className="qs-answer-text">
-                    <Highlighted text={a.text} tokens={tokens} />
-                    {a.correct && <span className="qs-sr-only"> (đáp án đúng)</span>}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </>
-      )}
-    </article>
-  );
-});
 
 interface QuestionSearchSheetProps {
   open: boolean;
@@ -195,6 +63,7 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
   const internalInputRef = useRef<HTMLInputElement | null>(null);
   const inputRef = externalInputRef || internalInputRef;
   const bodyRef = useRef<HTMLDivElement | null>(null);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
   const lastContextQuizRef = useRef<string>(defaultQuizId || 'all');
   const deferredQuery = useDeferredValue(query);
 
@@ -231,9 +100,27 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
+  const hasQuery = deferredQuery.trim().length > 0;
+
+  // Khi chưa nhập từ khóa: hiện toàn bộ danh sách câu từ đầu đến cuối của bộ đề đang chọn
+  const browseEntries = useMemo<SearchEntry[]>(() => {
+    if (!index) return [];
+    if (quizId === 'all') return index.entries;
+    return index.entries.filter(e => e.quizId === quizId);
+  }, [index, quizId]);
+
+  const perQuizAll = useMemo<Record<string, number>>(() => {
+    if (!index) return {};
+    const counts: Record<string, number> = {};
+    for (const e of index.entries) {
+      counts[e.quizId] = (counts[e.quizId] || 0) + 1;
+    }
+    return counts;
+  }, [index]);
+
   const result = useMemo(
-    () => (index ? searchEntries(index.entries, deferredQuery, quizId) : null),
-    [index, deferredQuery, quizId],
+    () => (index && hasQuery ? searchEntries(index.entries, deferredQuery, quizId) : null),
+    [index, hasQuery, deferredQuery, quizId],
   );
 
   // Đưa bộ đề đang làm (hoặc đang chọn) lên ngay sau nút "Tất cả" để dễ bấm trên màn hình nhỏ
@@ -260,6 +147,28 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     return () => window.clearTimeout(t);
   }, [deferredQuery, result]);
 
+  const displayedEntries: SearchEntry[] = hasQuery
+    ? (result ? result.hits.map(h => h.entry) : [])
+    : browseEntries;
+  const activeTokens = hasQuery && result ? result.tokens : EMPTY_TOKENS;
+  const visibleEntries = displayedEntries.slice(0, limit);
+  const remaining = displayedEntries.length - visibleEntries.length;
+
+  // Tự động tải thêm câu khi cuộn xuống gần cuối danh sách
+  useEffect(() => {
+    if (!open || remaining <= 0 || !sentinelRef.current || !bodyRef.current) return;
+    const observer = new IntersectionObserver(
+      entries => {
+        if (entries[0]?.isIntersecting) {
+          setLimit(l => l + PAGE_SIZE);
+        }
+      },
+      { root: bodyRef.current, rootMargin: '320px' },
+    );
+    observer.observe(sentinelRef.current);
+    return () => observer.disconnect();
+  }, [open, remaining, limit]);
+
   const changeQuery = (value: string) => {
     setQuery(value);
     setLimit(PAGE_SIZE);
@@ -285,10 +194,7 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     [onJumpToQuestion, onClose],
   );
 
-  const hasQuery = deferredQuery.trim().length > 0;
   const isStale = query !== deferredQuery;
-  const visibleHits = result ? result.hits.slice(0, limit) : [];
-  const remaining = result ? result.hits.length - visibleHits.length : 0;
 
   return (
     <div
@@ -307,7 +213,7 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
             className="qs-input"
             value={query}
             onChange={e => changeQuery(e.target.value)}
-            placeholder="Gõ từ trong câu hỏi hoặc đáp án…"
+            placeholder="Gõ từ trong câu hỏi, đáp án hoặc số câu…"
             inputMode="search"
             enterKeyHint="search"
             autoComplete="off"
@@ -344,23 +250,25 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
             className={`qs-chip ${quizId === 'all' ? 'active' : ''}`}
             onClick={() => pickQuiz('all')}
           >
-            Tất cả{hasQuery && result ? ` (${result.total})` : ''}
+            Tất cả ({hasQuery && result ? result.total : index.entries.length})
           </button>
           {orderedQuizzes
             .filter(qz => !hasQuery || !result || (result.perQuiz[qz.id] || 0) > 0 || qz.id === quizId)
-            .map(qz => (
-              <button
-                key={qz.id}
-                type="button"
-                role="tab"
-                aria-selected={quizId === qz.id}
-                className={`qs-chip ${quizId === qz.id ? 'active' : ''}`}
-                onClick={() => pickQuiz(qz.id)}
-              >
-                {qz.title}
-                {hasQuery && result ? ` (${result.perQuiz[qz.id] || 0})` : ''}
-              </button>
-            ))}
+            .map(qz => {
+              const count = hasQuery && result ? (result.perQuiz[qz.id] || 0) : (perQuizAll[qz.id] || 0);
+              return (
+                <button
+                  key={qz.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={quizId === qz.id}
+                  className={`qs-chip ${quizId === qz.id ? 'active' : ''}`}
+                  onClick={() => pickQuiz(qz.id)}
+                >
+                  {qz.title} ({count})
+                </button>
+              );
+            })}
         </div>
       )}
 
@@ -381,79 +289,71 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
           </div>
         )}
 
-        {status === 'ready' && !hasQuery && (
-          <div className="qs-intro">
-            <p className="qs-intro-title">Tra nhanh đáp án</p>
-            <p className="qs-intro-text">
-              Gõ vài từ có trong <strong>câu hỏi</strong> hoặc <strong>đáp án</strong>. Không cần gõ dấu, gõ nhiều
-              từ thì câu phải chứa đủ các từ đó.
-            </p>
-            {index && (
-              <p className="qs-intro-meta">
-                Đang tra trong {index.entries.length.toLocaleString('vi-VN')} câu của {index.quizzes.length} bộ đề.
-              </p>
-            )}
-            {recent.length > 0 && (
-              <div className="qs-recent">
-                <div className="qs-recent-head">
-                  <span>
-                    <History size={14} /> Đã tra gần đây
-                  </span>
-                  <button type="button" onClick={clearRecent}>
-                    Xóa
+        {status === 'ready' && (
+          <>
+            {!hasQuery && recent.length > 0 && (
+              <div className="qs-recent-strip">
+                <span className="qs-recent-label">
+                  <History size={13} /> Gần đây:
+                </span>
+                {recent.map(r => (
+                  <button key={r} type="button" className="qs-chip qs-chip-sm" onClick={() => changeQuery(r)}>
+                    {r}
                   </button>
-                </div>
-                <div className="qs-recent-list">
-                  {recent.map(r => (
-                    <button key={r} type="button" className="qs-chip" onClick={() => changeQuery(r)}>
-                      {r}
-                    </button>
-                  ))}
-                </div>
+                ))}
+                <button type="button" className="qs-recent-clear" onClick={clearRecent}>
+                  Xóa
+                </button>
               </div>
             )}
-          </div>
-        )}
 
-        {status === 'ready' && hasQuery && result && (
-          <>
             <div className="qs-summary">
-              {result.hits.length > 0 ? (
-                <>
-                  Tìm thấy <strong>{result.hits.length}</strong> câu
-                  {quizId !== 'all' && result.total !== result.hits.length ? ` (tổng ${result.total} ở mọi bộ đề)` : ''}
-                </>
+              {hasQuery && result ? (
+                result.hits.length > 0 ? (
+                  <>
+                    Hiện <strong>{result.hits.length}</strong> / {browseEntries.length} câu khớp
+                    {quizId !== 'all' && result.total !== result.hits.length
+                      ? ` (tổng ${result.total} ở mọi bộ đề)`
+                      : ''}
+                  </>
+                ) : (
+                  <div className="qs-empty-wrap">
+                    <span>
+                      Không có câu nào chứa “{deferredQuery.trim()}”
+                      {quizId !== 'all' && result.total > 0 ? ' trong bộ đề này' : ''}.
+                      {quizId === 'all' || result.total === 0 ? ' Thử gõ ít từ hơn.' : ''}
+                    </span>
+                    {quizId !== 'all' && result.total > 0 && (
+                      <button
+                        type="button"
+                        className="qs-switch-all-btn"
+                        onClick={() => pickQuiz('all')}
+                      >
+                        Xem {result.total} câu ở tất cả bộ đề
+                      </button>
+                    )}
+                  </div>
+                )
               ) : (
-                <div className="qs-empty-wrap">
-                  <span>
-                    Không có câu nào chứa “{deferredQuery.trim()}”
-                    {quizId !== 'all' && result.total > 0 ? ' trong bộ đề này' : ''}.
-                    {quizId === 'all' || result.total === 0 ? ' Thử gõ ít từ hơn.' : ''}
-                  </span>
-                  {quizId !== 'all' && result.total > 0 && (
-                    <button
-                      type="button"
-                      className="qs-switch-all-btn"
-                      onClick={() => pickQuiz('all')}
-                    >
-                      Xem {result.total} câu ở tất cả bộ đề
-                    </button>
-                  )}
-                </div>
+                <>
+                  Danh sách <strong>{browseEntries.length.toLocaleString('vi-VN')}</strong> câu (từ đầu đến cuối) · Gõ
+                  từ khóa để lọc
+                </>
               )}
             </div>
 
-            {visibleHits.map(hit => {
+            {visibleEntries.map(entry => {
               const canJump = Boolean(
                 activeQuizId &&
-                activeQuizId === hit.entry.quizId &&
-                activeQuestionIds?.has(hit.entry.question.id),
+                activeQuizId === entry.quizId &&
+                activeQuestionIds?.has(entry.question.id),
               );
               return (
-                <ResultCard
-                  key={hit.entry.key}
-                  hit={hit}
-                  tokens={result.tokens}
+                <QuestionLookupCard
+                  key={entry.key}
+                  entry={entry}
+                  tokens={activeTokens}
+                  showQuizTag={quizId === 'all'}
                   canJump={canJump}
                   onJump={handleJump}
                 />
@@ -461,9 +361,12 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
             })}
 
             {remaining > 0 && (
-              <button type="button" className="qs-more" onClick={() => setLimit(l => l + PAGE_SIZE)}>
-                Hiện thêm {Math.min(PAGE_SIZE, remaining)} câu (còn {remaining})
-              </button>
+              <>
+                <div ref={sentinelRef} style={{ height: 1 }} aria-hidden="true" />
+                <button type="button" className="qs-more" onClick={() => setLimit(l => l + PAGE_SIZE)}>
+                  Hiện thêm {Math.min(PAGE_SIZE, remaining)} câu (còn {remaining})
+                </button>
+              </>
             )}
           </>
         )}

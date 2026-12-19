@@ -26,6 +26,8 @@ export interface SearchEntry {
   isVocab: boolean;
   foldQuestion: string;
   foldAnswers: string;
+  /** Nhãn câu (vd "cau 208") đã bỏ dấu để gõ "208" hoặc "cau 208" cũng ra ngay */
+  foldLabel: string;
   /** Bản chữ thường còn dấu tiếng Việt để ưu tiên xếp hạng khi người dùng gõ có dấu */
   lowerQuestion: string;
   lowerAnswers: string;
@@ -256,20 +258,28 @@ const buildEntry = (info: SearchQuizInfo, question: Question, index: number): Se
     foldAnswers = foldText(joinedAnswers);
     lowerAnswers = lowerText(joinedAnswers);
   }
+  const label = question.nhan || `Câu ${index + 1}`;
   return {
     key: `${info.id}::${question.id}`,
     quizId: info.id,
     quizTitle: info.title,
     index,
-    label: question.nhan || `Câu ${index + 1}`,
+    label,
     question,
     plainQuestion,
     isVocab,
     foldQuestion,
     foldAnswers,
+    foldLabel: foldText(`${label} ${index + 1}`),
     lowerQuestion,
     lowerAnswers,
   };
+};
+
+/** Tạo danh sách SearchEntry cho riêng 1 bộ đề (dùng trong Chế độ Tra câu /lookup/:quizId). */
+export const buildEntriesForQuiz = (quiz: Quiz): SearchEntry[] => {
+  const info: SearchQuizInfo = { id: quiz.id, title: quiz.title };
+  return (quiz.questions || []).map((q, i) => buildEntry(info, q, i));
 };
 
 let indexPromise: Promise<SearchIndex> | null = null;
@@ -338,12 +348,16 @@ export const searchEntries = (
     for (const token of tokens) {
       const q = findToken(entry.foldQuestion, token.folded) >= 0;
       const a = !q && findToken(entry.foldAnswers, token.folded) >= 0;
+      const lbl = !q && !a && findToken(entry.foldLabel, token.folded) >= 0;
       if (q) {
         inQuestion++;
         if (token.hasAccent && findToken(entry.lowerQuestion, token.raw) >= 0) exactBonus += 15;
       } else if (a) {
         inAnswers++;
         if (token.hasAccent && findToken(entry.lowerAnswers, token.raw) >= 0) exactBonus += 10;
+      } else if (lbl) {
+        inQuestion++;
+        exactBonus += 25;
       } else {
         matchedAll = false;
         break;

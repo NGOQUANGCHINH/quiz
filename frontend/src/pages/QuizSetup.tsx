@@ -19,7 +19,8 @@ import {
   SlidersHorizontal,
   Infinity as InfinityIcon,
   ArrowLeftRight,
-  ArrowRight
+  ArrowRight,
+  FileSearch
 } from 'lucide-react';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 
@@ -42,6 +43,7 @@ export default function QuizSetup() {
   const [isCustomQuestions, setIsCustomQuestions] = useState(false);
   const [customTimeLimit, setCustomTimeLimit] = useState<string>('');
   const [isCustomTime, setIsCustomTime] = useState(false);
+  const [selectedMode, setSelectedMode] = useState<'practice' | 'exam' | 'lookup'>('practice');
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -56,6 +58,11 @@ export default function QuizSetup() {
 
   const handleStart = async () => {
     if (!quiz) return;
+
+    if (selectedMode === 'lookup') {
+      navigate(`/lookup/${quiz.id}`);
+      return;
+    }
 
     let selectedQuestions = config.hideNeedsReview
       ? quiz.questions.filter(q => !q.needsReview)
@@ -175,15 +182,18 @@ export default function QuizSetup() {
           <div className="setup-mode-grid">
             {/* Card: Ôn tập */}
             <div 
-              className={`setup-mode-card ${config.mode === 'practice' ? 'active' : ''}`}
-              onClick={() => setConfig({ ...config, mode: 'practice' })}
+              className={`setup-mode-card ${selectedMode === 'practice' ? 'active' : ''}`}
+              onClick={() => {
+                setSelectedMode('practice');
+                setConfig({ ...config, mode: 'practice' });
+              }}
             >
               <div className="mode-card-left">
                 <div 
                   className="mode-icon-box"
                   style={{ 
-                    backgroundColor: config.mode === 'practice' ? 'var(--primary-color)' : 'var(--neutral-bg)',
-                    color: config.mode === 'practice' ? '#ffffff' : 'var(--text-secondary)'
+                    backgroundColor: selectedMode === 'practice' ? 'var(--primary-color)' : 'var(--neutral-bg)',
+                    color: selectedMode === 'practice' ? '#ffffff' : 'var(--text-secondary)'
                   }}
                 >
                   <BookOpen size={24} />
@@ -201,22 +211,25 @@ export default function QuizSetup() {
 
               <div className="mode-card-right">
                 <div className="mode-radio-indicator">
-                  {config.mode === 'practice' && <Check size={14} color="#ffffff" strokeWidth={3} />}
+                  {selectedMode === 'practice' && <Check size={14} color="#ffffff" strokeWidth={3} />}
                 </div>
               </div>
             </div>
 
             {/* Card: Thi thử */}
             <div 
-              className={`setup-mode-card ${config.mode === 'exam' ? 'active' : ''}`}
-              onClick={() => setConfig({ ...config, mode: 'exam' })}
+              className={`setup-mode-card ${selectedMode === 'exam' ? 'active' : ''}`}
+              onClick={() => {
+                setSelectedMode('exam');
+                setConfig({ ...config, mode: 'exam' });
+              }}
             >
               <div className="mode-card-left">
                 <div 
                   className="mode-icon-box"
                   style={{ 
-                    backgroundColor: config.mode === 'exam' ? 'var(--primary-color)' : 'var(--neutral-bg)',
-                    color: config.mode === 'exam' ? '#ffffff' : 'var(--text-secondary)'
+                    backgroundColor: selectedMode === 'exam' ? 'var(--primary-color)' : 'var(--neutral-bg)',
+                    color: selectedMode === 'exam' ? '#ffffff' : 'var(--text-secondary)'
                   }}
                 >
                   <Trophy size={24} />
@@ -234,14 +247,60 @@ export default function QuizSetup() {
 
               <div className="mode-card-right">
                 <div className="mode-radio-indicator">
-                  {config.mode === 'exam' && <Check size={14} color="#ffffff" strokeWidth={3} />}
+                  {selectedMode === 'exam' && <Check size={14} color="#ffffff" strokeWidth={3} />}
+                </div>
+              </div>
+            </div>
+
+            {/* Card: Tra câu */}
+            <div 
+              className={`setup-mode-card ${selectedMode === 'lookup' ? 'active' : ''}`}
+              onClick={() => setSelectedMode('lookup')}
+            >
+              <div className="mode-card-left">
+                <div 
+                  className="mode-icon-box"
+                  style={{ 
+                    backgroundColor: selectedMode === 'lookup' ? 'var(--primary-color)' : 'var(--neutral-bg)',
+                    color: selectedMode === 'lookup' ? '#ffffff' : 'var(--text-secondary)'
+                  }}
+                >
+                  <FileSearch size={24} />
+                </div>
+              </div>
+
+              <div className="mode-card-body">
+                <div className="mode-card-title-row">
+                  <span className="mode-card-title">Chế độ Tra câu</span>
+                </div>
+                <p className="mode-card-desc">
+                  Hiện toàn bộ danh sách câu hỏi và đáp án từ đầu đến cuối, kèm thanh tìm kiếm lọc nhanh câu phù hợp.
+                </p>
+              </div>
+
+              <div className="mode-card-right">
+                <div className="mode-radio-indicator">
+                  {selectedMode === 'lookup' && <Check size={14} color="#ffffff" strokeWidth={3} />}
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* 2. CẤU HÌNH CHI TIẾT DẠNG 3 CỘT DỌC (3 COLUMNS) */}
+        {/* 2. CẤU HÌNH CHI TIẾT (ẩn khi chọn Chế độ Tra câu) */}
+        {selectedMode === 'lookup' ? (
+          <div className="setup-section-block">
+            <div className="setup-lookup-info">
+              <FileSearch size={20} color="var(--primary-color)" style={{ flexShrink: 0, marginTop: '2px' }} />
+              <div>
+                <strong>Tra toàn bộ {quiz.questions.length} câu từ đầu đến cuối</strong>
+                <p>
+                  Gõ từ khóa trong câu hỏi, đáp án hoặc số câu để giữ lại câu khớp và ẩn các câu không liên quan.
+                </p>
+              </div>
+            </div>
+          </div>
+        ) : (
         <div className="setup-section-block">
           <div className="setup-section-label">
             <SlidersHorizontal size={16} color="var(--primary-color)" />
@@ -525,6 +584,7 @@ export default function QuizSetup() {
             </div>
           </div>
         </div>
+        )}
       </div>
 
         {/* 3. TỔNG KẾT VÀ NÚT BẮT ĐẦU */}
@@ -533,10 +593,22 @@ export default function QuizSetup() {
             <span className="summary-label">Tóm tắt:</span>
             <div className="summary-tags-group">
               <div className="summary-tag">
-                {config.mode === 'practice' ? <BookOpen size={14} color="var(--primary-color)" /> : <Trophy size={14} color="var(--primary-color)" />}
-                <span>{config.mode === 'practice' ? 'Ôn tập tức thì' : 'Thi thử tính giờ'}</span>
+                {selectedMode === 'lookup' ? (
+                  <FileSearch size={14} color="var(--primary-color)" />
+                ) : selectedMode === 'practice' ? (
+                  <BookOpen size={14} color="var(--primary-color)" />
+                ) : (
+                  <Trophy size={14} color="var(--primary-color)" />
+                )}
+                <span>
+                  {selectedMode === 'lookup'
+                    ? 'Tra cứu danh sách câu'
+                    : selectedMode === 'practice'
+                      ? 'Ôn tập tức thì'
+                      : 'Thi thử tính giờ'}
+                </span>
               </div>
-              {isEnglishQuiz && (
+              {selectedMode !== 'lookup' && isEnglishQuiz && (
                 <div className="summary-tag">
                   <ArrowLeftRight size={14} color="var(--primary-color)" />
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
@@ -548,12 +620,20 @@ export default function QuizSetup() {
               )}
               <div className="summary-tag">
                 <Layers size={14} color="var(--primary-color)" />
-                <span>{config.questionCount === 'all' ? `Toàn bộ (${totalQuestions} câu)` : `${config.questionCount} câu hỏi`}</span>
+                <span>
+                  {selectedMode === 'lookup'
+                    ? `Toàn bộ (${quiz.questions.length} câu)`
+                    : config.questionCount === 'all'
+                      ? `Toàn bộ (${totalQuestions} câu)`
+                      : `${config.questionCount} câu hỏi`}
+                </span>
               </div>
-              <div className="summary-tag">
-                <Clock size={14} color="var(--primary-color)" />
-                <span>{config.timeLimitMinutes ? `${config.timeLimitMinutes} phút` : 'Không giới hạn thời gian'}</span>
-              </div>
+              {selectedMode !== 'lookup' && (
+                <div className="summary-tag">
+                  <Clock size={14} color="var(--primary-color)" />
+                  <span>{config.timeLimitMinutes ? `${config.timeLimitMinutes} phút` : 'Không giới hạn thời gian'}</span>
+                </div>
+              )}
             </div>
           </div>
 
@@ -562,8 +642,8 @@ export default function QuizSetup() {
             className="setup-start-btn" 
             onClick={handleStart}
           >
-            <Play size={20} fill="white" />
-            <span>Bắt đầu làm bài thi ngay</span>
+            {selectedMode === 'lookup' ? <FileSearch size={20} /> : <Play size={20} fill="white" />}
+            <span>{selectedMode === 'lookup' ? 'Mở chế độ Tra câu' : 'Bắt đầu làm bài thi ngay'}</span>
           </button>
         </div>
       </div>

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard, FileSearch } from 'lucide-react';
 
 interface Props {
   activeTab: 'materials' | 'english';
@@ -205,6 +205,14 @@ export default function Dashboard({ activeTab }: Props) {
                       style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 1rem' }} 
                     >
                       <Play size={16} /> Bắt đầu làm
+                    </Link>
+                    <Link
+                      to={`/lookup/${quiz.id}`}
+                      className="btn btn-outline"
+                      style={{ whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem', padding: '0.65rem 0.85rem' }}
+                      title="Mở chế độ Tra câu (xem toàn bộ câu hỏi & đáp án kèm thanh tìm kiếm)"
+                    >
+                      <FileSearch size={16} /> Tra câu
                     </Link>
                   </div>
                 </div>

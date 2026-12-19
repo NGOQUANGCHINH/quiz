@@ -4,6 +4,7 @@ import { Routes, Route, Navigate, Link, useLocation, useNavigate } from 'react-r
 import Dashboard from './pages/Dashboard';
 import ImportQuiz from './pages/ImportQuiz';
 import QuizSetup from './pages/QuizSetup';
+import QuizLookup from './pages/QuizLookup';
 import QuizTaking from './pages/QuizTaking';
 import type { ActiveQuizSessionInfo } from './pages/QuizTaking';
 import QuizResult from './pages/QuizResult';
@@ -180,6 +181,7 @@ function App() {
     if (pathname === '/grammar/how-much-many') return 'How much & How many';
     if (pathname === '/grammar/some-any-a-an') return 'Some / Any / A / An';
     if (pathname.startsWith('/setup')) return 'Cấu hình bài thi';
+    if (pathname.startsWith('/lookup')) return 'Tra câu hỏi';
     if (pathname.startsWith('/taking')) return 'Làm bài thi';
     if (pathname.startsWith('/result')) return 'Kết quả bài thi';
     if (pathname.startsWith('/review')) return 'Xem lại bài làm';
@@ -188,9 +190,10 @@ function App() {
   };
 
   const isSetupPage = pathname.startsWith('/setup');
+  const isLookupPage = pathname.startsWith('/lookup');
   const isTakingPage = pathname.startsWith('/taking');
   const isDashboardPage = pathname === '/' || pathname === '/english';
-  const showMobileBottomNav = !isTakingPage;
+  const showMobileBottomNav = !isTakingPage && !isLookupPage;
 
   return (
     <div className={`app top-nav-layout ${isSetupPage ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
@@ -224,15 +227,17 @@ function App() {
           </div>
 
           <div className="mobile-header-actions">
-            <button
-              type="button"
-              className="mobile-theme-btn mobile-qsearch-btn"
-              onClick={() => openQuestionSearch()}
-              aria-label="Tra cứu câu hỏi và đáp án"
-              title="Tra cứu câu hỏi & đáp án"
-            >
-              <FileSearch size={19} />
-            </button>
+            {!isLookupPage && (
+              <button
+                type="button"
+                className="mobile-theme-btn mobile-qsearch-btn"
+                onClick={() => openQuestionSearch()}
+                aria-label="Tra cứu câu hỏi và đáp án"
+                title="Tra cứu câu hỏi & đáp án"
+              >
+                <FileSearch size={19} />
+              </button>
+            )}
             {pathname !== '/irregular-verbs' && !isTakingPage && (
               <button
                 type="button"
@@ -266,6 +271,7 @@ function App() {
             <Route path="/english" element={<Dashboard activeTab="english" />} />
             <Route path="/import" element={<ImportQuiz />} />
             <Route path="/setup/:quizId" element={<QuizSetup />} />
+            <Route path="/lookup/:quizId" element={<QuizLookup />} />
             <Route
               path="/taking/:progressId"
               element={
