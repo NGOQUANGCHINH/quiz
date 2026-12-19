@@ -21,7 +21,8 @@ import {
   Type,
   HelpCircle,
   ListChecks,
-  Keyboard
+  Keyboard,
+  FileSearch
 } from 'lucide-react';
 
 interface SidebarNavProps {
@@ -29,6 +30,7 @@ interface SidebarNavProps {
   onToggleExpand: () => void;
   currentTheme: 'light' | 'dark';
   onToggleTheme: () => void;
+  onOpenQuestionSearch?: () => void;
 }
 
 interface SidebarLinkItem {
@@ -45,7 +47,8 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
   isExpanded,
   onToggleExpand,
   currentTheme,
-  onToggleTheme
+  onToggleTheme,
+  onOpenQuestionSearch
 }) => {
   const { pathname } = useLocation();
 
@@ -60,7 +63,21 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
       title: 'Học tập & Ôn thi',
       items: [
         { id: 'quiz', to: '/', label: 'Ôn tập Quiz', icon: BookOpen, isActive: pathname === '/' },
-        { id: 'english', to: '/english', label: 'Tài liệu Tiếng Anh', icon: GraduationCap, isActive: pathname === '/english' }
+        { id: 'english', to: '/english', label: 'Tài liệu Tiếng Anh', icon: GraduationCap, isActive: pathname === '/english' },
+        ...(onOpenQuestionSearch
+          ? [
+              {
+                id: 'question-search',
+                label: 'Tra cứu câu hỏi & đáp án',
+                icon: FileSearch,
+                isActive: false,
+                onClick: () => {
+                  closeIfMobile();
+                  onOpenQuestionSearch();
+                }
+              }
+            ]
+          : [])
       ]
     },
     {

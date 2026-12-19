@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import type { ProgressData, Question } from '../types';
 import { api } from '../utils/api';
-import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, AlertTriangle, ArrowLeft, ArrowRight, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2, Timer } from 'lucide-react';
+import { Bookmark, ChevronLeft, ChevronRight, ChevronUp, ChevronDown, Send, AlertTriangle, ArrowLeft, ArrowRight, RefreshCw, Lightbulb, X, RotateCcw, Check, ArrowLeftRight, Volume2, Timer, Search } from 'lucide-react';
 import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
@@ -85,7 +85,18 @@ const findNextUnansweredIndex = (
 };
 
 
-export default function QuizTaking() {
+export interface ActiveQuizSessionInfo {
+  quizId: string;
+  questionIds: Set<string>;
+  jumpToQuestion: (questionId: string) => void;
+}
+
+interface QuizTakingProps {
+  onOpenSearch?: (quizId?: string | null) => void;
+  onSessionChange?: (session: ActiveQuizSessionInfo | null) => void;
+}
+
+export default function QuizTaking({ onOpenSearch, onSessionChange }: QuizTakingProps) {
   const { progressId } = useParams<{ progressId: string }>();
   const location = useLocation();
   const stateProgress = (location.state as { progress?: ProgressData } | null)?.progress;
@@ -95,10 +106,25 @@ export default function QuizTaking() {
     return <Navigate to="/" replace />;
   }
 
-  return <QuizTakingInner key={initialProgress.id} initialProgress={initialProgress} />;
+  return (
+    <QuizTakingInner
+      key={initialProgress.id}
+      initialProgress={initialProgress}
+      onOpenSearch={onOpenSearch}
+      onSessionChange={onSessionChange}
+    />
+  );
 }
 
-function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData }) {
+function QuizTakingInner({
+  initialProgress,
+  onOpenSearch,
+  onSessionChange,
+}: {
+  initialProgress: ProgressData;
+  onOpenSearch?: (quizId?: string | null) => void;
+  onSessionChange?: (session: ActiveQuizSessionInfo | null) => void;
+}) {
   const navigate = useNavigate();
   const [progress, setProgress] = useState<ProgressData>(initialProgress);
   const [timeLeft, setTimeLeft] = useState<number | null>(() => {
@@ -437,6 +463,26 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
     return () => window.removeEventListener('global-update', handleGlobalUpdate);
   }, [progress.quizId, isReloading]); // Add dependencies needed by handleReload
 
+  // Đồng bộ bộ đề đang làm cho lớp phủ tra cứu trên điện thoại để lọc đúng bộ đề & nhảy nhanh tới câu
+  useEffect(() => {
+    if (!onSessionChange) return;
+    const questionIds = new Set(progress.questions.map(q => q.id));
+    onSessionChange({
+      quizId: progress.quizId,
+      questionIds,
+      jumpToQuestion: (questionId: string) => {
+        const targetIdx = progress.questions.findIndex(q => q.id === questionId);
+        if (targetIdx >= 0) {
+          clearAutoNextTimer();
+          setProgress(prev => ({ ...prev, currentQuestionIndex: targetIdx }));
+        }
+      },
+    });
+    return () => {
+      onSessionChange(null);
+    };
+  }, [onSessionChange, progress.quizId, progress.questions]);
+
   // Layout styles
   const gridTemplate = '1fr 300px';
 
@@ -445,6 +491,17 @@ function QuizTakingInner({ initialProgress }: { initialProgress: ProgressData })
       {/* Left Area - Question */}
       <div className="quiz-left-area">
         <div className="quiz-header-row">
+          {/* Thanh tìm kiếm nhanh câu hỏi/đáp án — chỉ hiển thị trên điện thoại (<= 1023px) */}
+          <button
+            type="button"
+            className="mobile-quiz-search-bar"
+            onClick={() => onOpenSearch?.(progress.quizId)}
+            aria-label="Tìm nhanh câu hỏi hoặc đáp án"
+          >
+            <Search size={16} className="mobile-quiz-search-icon" aria-hidden="true" />
+            <span>Tìm câu hỏi hoặc đáp án…</span>
+          </button>
+
           {/* Hàng điều hướng: Thoát (trái) - Số câu (giữa) - Đánh dấu & Timer (phải) */}
           <div className="quiz-header-top-bar">
             <button className="quiz-tool-btn" onClick={handleExit} title="Lưu bài và quay lại">

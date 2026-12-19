@@ -5,6 +5,8 @@ export interface Answer {
 
 export interface Question {
   id: string;
+  stt?: number;
+  nhan?: string;
   question: string;
   image?: string;
   images?: string[];

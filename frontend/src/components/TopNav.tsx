@@ -25,6 +25,7 @@ import {
   Users,
   FileCheck2,
   Keyboard,
+  FileSearch,
 } from "lucide-react";
 
 interface TopNavProps {
@@ -32,11 +33,16 @@ interface TopNavProps {
   onToggleMobileMenu: () => void;
   currentTheme: "light" | "dark";
   onToggleTheme: () => void;
+  onOpenQuestionSearch?: () => void;
 }
 
 interface NavLinkItem {
   id: string;
-  to: string;
+  /** Đường dẫn trang. Bỏ trống khi mục chỉ chạy hành động (onClick), ví dụ mở lớp phủ tra cứu. */
+  to?: string;
+  onClick?: () => void;
+  /** Chỉ hiện ở menu điện thoại / máy tính bảng, ẩn khỏi Mega Menu trên máy tính. */
+  mobileOnly?: boolean;
   label: string;
   desc: string;
   icon: React.ComponentType<{ size?: number; className?: string }>;
@@ -50,6 +56,7 @@ export const TopNav: React.FC<TopNavProps> = ({
   onToggleMobileMenu,
   currentTheme,
   onToggleTheme,
+  onOpenQuestionSearch,
 }) => {
   const location = useLocation();
   const navigate = useNavigate();
@@ -130,6 +137,19 @@ export const TopNav: React.FC<TopNavProps> = ({
   // Danh sách phẳng tất cả tính năng trong Mega Menu (không chia tiêu đề cột).
   // QUY TẮC: Bất kỳ tính năng mới nào thêm vào dự án đều phải thêm vào danh sách này để tìm nhanh.
   const megaItems: NavLinkItem[] = [
+    {
+      id: "mega-question-search",
+      label: "Tra cứu câu hỏi & đáp án",
+      desc: "Gõ từ trong câu hỏi/đáp án để tra nhanh (điện thoại)",
+      icon: FileSearch,
+      iconTone: "blue",
+      mobileOnly: true,
+      isActive: false,
+      onClick: () => {
+        closeMenus();
+        onOpenQuestionSearch?.();
+      },
+    },
     {
       id: "mega-verbs-drill",
       to: "/irregular-verbs/practice",
@@ -489,12 +509,14 @@ export const TopNav: React.FC<TopNavProps> = ({
           >
             <div className="top-nav-mega-container">
               <div className="top-nav-mega-grid">
-                {megaItems.map((item) => {
+                {megaItems
+                  .filter((item) => !item.mobileOnly && item.to)
+                  .map((item) => {
                   const IconComp = item.icon;
                   return (
                     <Link
                       key={item.id}
-                      to={item.to}
+                      to={item.to ?? "/"}
                       role="menuitem"
                       className={`top-nav-mega-item ${item.isActive ? "active" : ""}`}
                       onClick={closeMenus}
@@ -581,14 +603,25 @@ export const TopNav: React.FC<TopNavProps> = ({
                   const IconComp = item.icon;
                   return (
                     <div key={item.id} className="mega-sidebar-item-wrapper">
-                      <Link
-                        to={item.to}
-                        className={`mega-sidebar-item ${item.isActive ? "active" : ""}`}
-                        onClick={closeMenus}
-                      >
-                        <IconComp size={19} className="item-icon" />
-                        <span className="item-label">{item.label}</span>
-                      </Link>
+                      {item.to ? (
+                        <Link
+                          to={item.to}
+                          className={`mega-sidebar-item ${item.isActive ? "active" : ""}`}
+                          onClick={closeMenus}
+                        >
+                          <IconComp size={19} className="item-icon" />
+                          <span className="item-label">{item.label}</span>
+                        </Link>
+                      ) : (
+                        <button
+                          type="button"
+                          className={`mega-sidebar-item ${item.isActive ? "active" : ""}`}
+                          onClick={item.onClick}
+                        >
+                          <IconComp size={19} className="item-icon" />
+                          <span className="item-label">{item.label}</span>
+                        </button>
+                      )}
                     </div>
                   );
                 })}

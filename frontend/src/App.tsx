@@ -1,9 +1,11 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
+import { flushSync } from 'react-dom';
 import { Routes, Route, Navigate, Link, useLocation, useNavigate } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
 import ImportQuiz from './pages/ImportQuiz';
 import QuizSetup from './pages/QuizSetup';
 import QuizTaking from './pages/QuizTaking';
+import type { ActiveQuizSessionInfo } from './pages/QuizTaking';
 import QuizResult from './pages/QuizResult';
 import QuizReview from './pages/QuizReview';
 import IrregularVerbsTable from './pages/IrregularVerbsTable';
@@ -11,10 +13,11 @@ import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
 import GrammarTopicPage from './pages/GrammarTopicPage';
 import PrepositionsPage from './pages/PrepositionsPage';
-import { Menu, Moon, Sun, Search } from 'lucide-react';
+import { Menu, Moon, Sun, Search, FileSearch } from 'lucide-react';
 
 import TopNav from './components/TopNav';
 import MobileBottomNav from './components/MobileBottomNav';
+import QuestionSearchSheet from './components/QuestionSearchSheet';
 
 function App() {
   const location = useLocation();
@@ -27,15 +30,87 @@ function App() {
     setIsMobileMenuOpen(prev => !prev);
   };
 
+  // Tra cứu câu hỏi & đáp án (chỉ dùng trên điện thoại / máy tính bảng ≤ 1023px).
+  // Mở bằng 1 lớp phủ toàn màn hình nên không làm mất bài đang làm; nút Back của điện thoại sẽ đóng lớp phủ.
+  const [isQuestionSearchOpen, setIsQuestionSearchOpen] = useState<boolean>(false);
+  const [searchTargetQuizId, setSearchTargetQuizId] = useState<string | null>(null);
+  const [activeQuizSession, setActiveQuizSession] = useState<ActiveQuizSessionInfo | null>(null);
+  const questionSearchOpenRef = useRef<boolean>(false);
+  const questionSearchInputRef = useRef<HTMLInputElement | null>(null);
+
+  const openQuestionSearch = useCallback(
+    (explicitQuizId?: string | null) => {
+      const targetQuiz = explicitQuizId !== undefined ? explicitQuizId : (activeQuizSession?.quizId ?? null);
+      if (questionSearchOpenRef.current) {
+        setSearchTargetQuizId(targetQuiz);
+        questionSearchInputRef.current?.focus();
+        return;
+      }
+      questionSearchOpenRef.current = true;
+      try {
+        window.history.pushState({ ...(window.history.state || {}), qsOpen: true }, '');
+      } catch {
+        /* bỏ qua nếu trình duyệt chặn pushState */
+      }
+      // flushSync để ô input hiện ngay trong cùng sự kiện chạm → iOS Safari tự bật bàn phím ở lần chạm đầu tiên
+      flushSync(() => {
+        setSearchTargetQuizId(targetQuiz);
+        setIsMobileMenuOpen(false);
+        setIsQuestionSearchOpen(true);
+      });
+      questionSearchInputRef.current?.focus();
+    },
+    [activeQuizSession?.quizId],
+  );
+
+  const closeQuestionSearch = useCallback(() => {
+    if (!questionSearchOpenRef.current) return;
+    questionSearchOpenRef.current = false;
+    setIsQuestionSearchOpen(false);
+    if (window.history.state && window.history.state.qsOpen) {
+      window.history.back();
+    }
+  }, []);
+
+  const handleJumpToQuizQuestion = useCallback(
+    (questionId: string) => {
+      activeQuizSession?.jumpToQuestion(questionId);
+    },
+    [activeQuizSession],
+  );
+
+  useEffect(() => {
+    const handlePopState = () => {
+      if (questionSearchOpenRef.current && !(window.history.state && window.history.state.qsOpen)) {
+        questionSearchOpenRef.current = false;
+        setIsQuestionSearchOpen(false);
+      }
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  // Đóng lớp phủ tra cứu nếu chuyển sang đường dẫn khác
+  useEffect(() => {
+    if (questionSearchOpenRef.current) {
+      questionSearchOpenRef.current = false;
+      setIsQuestionSearchOpen(false);
+    }
+  }, [pathname]);
+
   // Tự động cuộn lên đầu trang khi đổi đường dẫn URL
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, [pathname]);
 
-  // Khóa cuộn nền khi mở menu ngăn kéo trên điện thoại / máy tính bảng
+  // Khóa cuộn nền khi mở menu ngăn kéo / lớp phủ tra cứu trên điện thoại / máy tính bảng
   useEffect(() => {
     const syncLock = () => {
-      if (window.innerWidth <= 1023 && isMobileMenuOpen) {
+      if (window.innerWidth > 1023 && isQuestionSearchOpen) {
+        // Xoay sang màn hình rộng (giao diện máy tính): lớp phủ chỉ dành cho điện thoại nên tự đóng.
+        closeQuestionSearch();
+      }
+      if (window.innerWidth <= 1023 && (isMobileMenuOpen || isQuestionSearchOpen)) {
         document.body.style.overflow = 'hidden';
       } else {
         document.body.style.overflow = '';
@@ -47,7 +122,7 @@ function App() {
       document.body.style.overflow = '';
       window.removeEventListener('resize', syncLock);
     };
-  }, [isMobileMenuOpen]);
+  }, [isMobileMenuOpen, isQuestionSearchOpen, closeQuestionSearch]);
 
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     const saved = localStorage.getItem('quiz-theme');
@@ -126,6 +201,7 @@ function App() {
           onToggleMobileMenu={toggleMobileMenu}
           currentTheme={theme}
           onToggleTheme={toggleTheme}
+          onOpenQuestionSearch={openQuestionSearch}
         />
 
         {/* Mobile Top Header (only visible on mobile <= 1023px) */}
@@ -148,6 +224,15 @@ function App() {
           </div>
 
           <div className="mobile-header-actions">
+            <button
+              type="button"
+              className="mobile-theme-btn mobile-qsearch-btn"
+              onClick={() => openQuestionSearch()}
+              aria-label="Tra cứu câu hỏi và đáp án"
+              title="Tra cứu câu hỏi & đáp án"
+            >
+              <FileSearch size={19} />
+            </button>
             {pathname !== '/irregular-verbs' && !isTakingPage && (
               <button
                 type="button"
@@ -181,7 +266,15 @@ function App() {
             <Route path="/english" element={<Dashboard activeTab="english" />} />
             <Route path="/import" element={<ImportQuiz />} />
             <Route path="/setup/:quizId" element={<QuizSetup />} />
-            <Route path="/taking/:progressId" element={<QuizTaking />} />
+            <Route
+              path="/taking/:progressId"
+              element={
+                <QuizTaking
+                  onOpenSearch={openQuestionSearch}
+                  onSessionChange={setActiveQuizSession}
+                />
+              }
+            />
             <Route path="/result/:progressId" element={<QuizResult />} />
             <Route path="/review/:progressId" element={<QuizReview />} />
             <Route path="/irregular-verbs" element={<IrregularVerbsTable />} />
@@ -195,6 +288,17 @@ function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
+
+        {/* Lớp phủ tra cứu câu hỏi & đáp án (chỉ hiển thị trên điện thoại) */}
+        <QuestionSearchSheet
+          open={isQuestionSearchOpen}
+          onClose={closeQuestionSearch}
+          defaultQuizId={searchTargetQuizId}
+          activeQuizId={activeQuizSession?.quizId ?? null}
+          activeQuestionIds={activeQuizSession?.questionIds ?? null}
+          onJumpToQuestion={handleJumpToQuizQuestion}
+          inputRef={questionSearchInputRef}
+        />
 
         {/* Thanh điều hướng dưới đáy cho điện thoại (ẩn khi đang làm bài thi) */}
         {showMobileBottomNav && (
