@@ -8,6 +8,7 @@ export interface Question {
   stt?: number;
   nhan?: string;
   question: string;
+  keywords?: string[];
   image?: string;
   images?: string[];
   needsReview?: string | null;
@@ -69,6 +70,7 @@ export interface QuizConfig {
   mode: 'exam' | 'practice';
   autoNextQuestion?: boolean;
   hideNeedsReview?: boolean;
+  imageFilter?: 'all' | 'with-image' | 'without-image';
   vocabDirection?: 'en-vi' | 'vi-en' | 'mixed';
 }
 

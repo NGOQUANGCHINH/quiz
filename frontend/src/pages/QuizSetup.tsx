@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../utils/api';
-import type { Quiz, QuizConfig, ProgressData } from '../types';
+import type { Quiz, QuizConfig, ProgressData, Question } from '../types';
 import { v4 as uuidv4 } from 'uuid';
 import { 
   ArrowLeft, 
@@ -20,9 +20,12 @@ import {
   Infinity as InfinityIcon,
   ArrowLeftRight,
   ArrowRight,
-  FileSearch
+  FileSearch,
+  Image as ImageIcon
 } from 'lucide-react';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
+
+const hasQuestionImage = (q: Question) => Boolean(q.image || (q.images && q.images.length > 0));
 
 export default function QuizSetup() {
   const { quizId = '' } = useParams<{ quizId: string }>();
@@ -36,6 +39,7 @@ export default function QuizSetup() {
     mode: 'practice',
     autoNextQuestion: true,
     hideNeedsReview: false,
+    imageFilter: 'all',
     vocabDirection: (localStorage.getItem('quiz_vocab_direction') as any) || 'en-vi'
   });
 
@@ -64,11 +68,21 @@ export default function QuizSetup() {
       return;
     }
 
+    const imageFilter = config.imageFilter || 'all';
+    let pool = quiz.questions.filter(q => {
+      if (imageFilter === 'with-image') return hasQuestionImage(q);
+      if (imageFilter === 'without-image') return !hasQuestionImage(q);
+      return true;
+    });
+    if (pool.length === 0) {
+      pool = [...quiz.questions];
+    }
+
     let selectedQuestions = config.hideNeedsReview
-      ? quiz.questions.filter(q => !q.needsReview)
-      : [...quiz.questions];
+      ? pool.filter(q => !q.needsReview)
+      : [...pool];
     if (selectedQuestions.length === 0) {
-      selectedQuestions = [...quiz.questions];
+      selectedQuestions = [...pool];
     }
 
     if (config.questionCount !== 'all') {
@@ -124,11 +138,32 @@ export default function QuizSetup() {
     </div>
   );
 
-  const needsReviewCount = quiz.questions.filter(q => !!q.needsReview).length;
-  const canFilterNeedsReview = needsReviewCount > 0 && needsReviewCount < quiz.questions.length;
-  const totalQuestions = (canFilterNeedsReview && config.hideNeedsReview)
-    ? quiz.questions.length - needsReviewCount
-    : quiz.questions.length;
+  const imageQuestionCount = quiz.questions.filter(hasQuestionImage).length;
+  const textOnlyQuestionCount = quiz.questions.length - imageQuestionCount;
+  const canFilterByImage = imageQuestionCount > 0 && textOnlyQuestionCount > 0;
+  const activeImageFilter = canFilterByImage ? (config.imageFilter || 'all') : 'all';
+
+  const getFilteredCount = (imgFilter: 'all' | 'with-image' | 'without-image', hideReview: boolean) => {
+    const imgPool = quiz.questions.filter(q => {
+      if (imgFilter === 'with-image') return hasQuestionImage(q);
+      if (imgFilter === 'without-image') return !hasQuestionImage(q);
+      return true;
+    });
+    const revCount = imgPool.filter(q => !!q.needsReview).length;
+    if (hideReview && revCount > 0 && revCount < imgPool.length) {
+      return imgPool.length - revCount;
+    }
+    return imgPool.length;
+  };
+
+  const imagePool = quiz.questions.filter(q => {
+    if (activeImageFilter === 'with-image') return hasQuestionImage(q);
+    if (activeImageFilter === 'without-image') return !hasQuestionImage(q);
+    return true;
+  });
+  const needsReviewCount = imagePool.filter(q => !!q.needsReview).length;
+  const canFilterNeedsReview = needsReviewCount > 0 && needsReviewCount < imagePool.length;
+  const totalQuestions = getFilteredCount(activeImageFilter, !!config.hideNeedsReview);
   const isEnglishQuiz = !!(quiz.category === 'english' || quiz.id.startsWith('english-') || quiz.questions.some(q => !!(q.term && q.definition)));
 
   // Generate sensible question preset options
@@ -513,7 +548,7 @@ export default function QuizSetup() {
                       className={`setup-col-option-item ${config.hideNeedsReview ? 'active' : ''}`}
                       onClick={() => {
                         const nextHide = !config.hideNeedsReview;
-                        const nextTotal = nextHide ? quiz.questions.length - needsReviewCount : quiz.questions.length;
+                        const nextTotal = getFilteredCount(activeImageFilter, nextHide);
                         const nextQuestionCount =
                           typeof config.questionCount === 'number' && config.questionCount > nextTotal
                             ? 'all'
@@ -523,7 +558,7 @@ export default function QuizSetup() {
                         }
                         setConfig({ ...config, hideNeedsReview: nextHide, questionCount: nextQuestionCount });
                       }}
-                      title="Ẩn các câu bị lỗi định dạng trong file gốc (được gắn nhãn cần kiểm tra lại)"
+                      title="Ẩn các câu có ghi chú cần kiểm tra lại đáp án gốc"
                     >
                       <div className="setup-option-checkbox">
                         {config.hideNeedsReview && <Check size={14} color="#ffffff" strokeWidth={3} />}
@@ -531,6 +566,42 @@ export default function QuizSetup() {
                       <div className="setup-col-option-label">
                         <AlertTriangle size={17} color={config.hideNeedsReview ? 'var(--primary-color)' : 'var(--text-secondary)'} />
                         <span>Ẩn câu cần kiểm tra ({needsReviewCount})</span>
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Lọc câu hỏi có hình / không hình (tự động hiện khi bộ đề có cả hai loại) */}
+                  {canFilterByImage && (
+                    <div style={{ marginTop: '0.5rem', paddingTop: '0.65rem', borderTop: '1px dashed var(--border-color)' }}>
+                      <div style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--text-secondary)', marginBottom: '0.45rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                        <ImageIcon size={14} color="var(--primary-color)" /> Lọc câu hỏi:
+                      </div>
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '0.4rem' }}>
+                        {([
+                          { value: 'all', label: `Tất cả (${quiz.questions.length})` },
+                          { value: 'with-image', label: `Có hình (${imageQuestionCount})` },
+                          { value: 'without-image', label: `Không hình (${textOnlyQuestionCount})` },
+                        ] as const).map(opt => (
+                          <button
+                            key={opt.value}
+                            type="button"
+                            className={`btn ${activeImageFilter === opt.value ? 'btn-primary' : 'btn-neutral'}`}
+                            style={{ padding: '0.45rem 0.4rem', fontSize: '0.78rem', justifyContent: 'center', textAlign: 'center', whiteSpace: 'nowrap' }}
+                            onClick={() => {
+                              const nextTotal = getFilteredCount(opt.value, !!config.hideNeedsReview);
+                              const nextQuestionCount =
+                                typeof config.questionCount === 'number' && config.questionCount > nextTotal
+                                  ? 'all'
+                                  : config.questionCount;
+                              if (nextQuestionCount === 'all') {
+                                setIsCustomQuestions(false);
+                              }
+                              setConfig({ ...config, imageFilter: opt.value, questionCount: nextQuestionCount });
+                            }}
+                          >
+                            {opt.label}
+                          </button>
+                        ))}
                       </div>
                     </div>
                   )}
@@ -616,6 +687,12 @@ export default function QuizSetup() {
                       ? <>Việt <ArrowRight size={12} /> Anh</> 
                       : (config.vocabDirection === 'mixed' ? 'Đảo ngẫu nhiên' : <>Anh <ArrowRight size={12} /> Việt</>)}
                   </span>
+                </div>
+              )}
+              {selectedMode !== 'lookup' && canFilterByImage && activeImageFilter !== 'all' && (
+                <div className="summary-tag">
+                  <ImageIcon size={14} color="var(--primary-color)" />
+                  <span>{activeImageFilter === 'with-image' ? 'Chỉ câu có hình' : 'Chỉ câu không hình'}</span>
                 </div>
               )}
               <div className="summary-tag">

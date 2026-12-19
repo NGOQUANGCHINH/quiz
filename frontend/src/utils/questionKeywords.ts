@@ -102,6 +102,11 @@ const PLAIN_KEYWORD_PHRASES = [
 ];
 
 const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const escapeHtmlEntities = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+const WORD_START_RE = /^[\p{L}\p{N}_]/u;
+const WORD_END_RE = /[\p{L}\p{N}_]$/u;
 
 // Sắp xếp cụm dài trước để regex luôn ưu tiên khớp trọn cụm từ (vd "không phải là" thay vì "không")
 const SORTED_PLAIN_PHRASES = [...PLAIN_KEYWORD_PHRASES]
@@ -120,13 +125,37 @@ const KEYWORDS_SOURCE = `(?<![\\p{L}\\p{N}_])(?:${[
   ...CONDITIONAL_PATTERNS,
 ].join('|')})(?![\\p{L}\\p{N}_])`;
 
+const buildCustomKeywordsRegex = (
+  customKeywords: string[],
+  escapeForHtml: boolean,
+): RegExp | null => {
+  const unique = [...new Set(customKeywords.map(k => k.trim()).filter(Boolean))].sort(
+    (a, b) => b.length - a.length,
+  );
+  if (unique.length === 0) return null;
+  const parts = unique.map(kw => {
+    const startsWord = WORD_START_RE.test(kw);
+    const endsWord = WORD_END_RE.test(kw);
+    const body = escapeRegex(escapeForHtml ? escapeHtmlEntities(kw) : kw);
+    return `${startsWord ? '(?<![\\p{L}\\p{N}_])' : ''}${body}${endsWord ? '(?![\\p{L}\\p{N}_])' : ''}`;
+  });
+  return new RegExp(`(?:${parts.join('|')})`, 'giu');
+};
+
 /**
  * Bôi đỏ & in đậm các từ khóa quan trọng trong chuỗi HTML đã escape an toàn.
+ * Nếu câu hỏi có danh sách từ khóa riêng (customKeywords), ưu tiên bôi theo danh sách đó.
  * Không gọi trực tiếp lên code block hoặc thuộc tính thẻ HTML.
  */
-export const highlightKeywordsHtml = (safeHtmlText: string): string => {
+export const highlightKeywordsHtml = (
+  safeHtmlText: string,
+  customKeywords?: string[],
+): string => {
   if (!safeHtmlText) return '';
-  const regex = new RegExp(KEYWORDS_SOURCE, 'giu');
+  const regex =
+    (customKeywords && customKeywords.length > 0
+      ? buildCustomKeywordsRegex(customKeywords, true)
+      : null) || new RegExp(KEYWORDS_SOURCE, 'giu');
   return safeHtmlText.replace(
     regex,
     '<strong class="question-keyword-highlight">$&</strong>',
@@ -137,9 +166,15 @@ export const highlightKeywordsHtml = (safeHtmlText: string): string => {
  * Tìm các khoảng [start, end) của từ khóa trong chuỗi văn bản thuần
  * để render bằng React node an toàn (không dùng dangerouslySetInnerHTML).
  */
-export const findKeywordRanges = (text: string): [number, number][] => {
+export const findKeywordRanges = (
+  text: string,
+  customKeywords?: string[],
+): [number, number][] => {
   if (!text) return [];
-  const regex = new RegExp(KEYWORDS_SOURCE, 'giu');
+  const regex =
+    (customKeywords && customKeywords.length > 0
+      ? buildCustomKeywordsRegex(customKeywords, false)
+      : null) || new RegExp(KEYWORDS_SOURCE, 'giu');
   const ranges: [number, number][] = [];
   let match: RegExpExecArray | null;
   while ((match = regex.exec(text)) !== null) {

@@ -130,7 +130,7 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                         <strong>{q.term}</strong> {q.ipa && <span style={{ color: 'var(--primary-color)' }}> {q.ipa}</span>}
                       </>
                     ) : (
-                      <span dangerouslySetInnerHTML={{ __html: formatQuestionText(q.question) }} />
+                      <span dangerouslySetInnerHTML={{ __html: formatQuestionText(q.question, q.keywords) }} />
                     )}
                   </div>
                 )}

@@ -6,6 +6,10 @@ export interface Answer {
 export interface Question {
   id: string;
   question: string;
+  keywords?: string[];
+  image?: string;
+  images?: string[];
+  needsReview?: string | null;
   answers: Answer[];
   correctAnswerId: string | null;
 }

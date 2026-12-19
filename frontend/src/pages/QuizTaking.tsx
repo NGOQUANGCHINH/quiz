@@ -19,7 +19,7 @@ const escapeHtml = (str: string) => {
     .replace(/>/g, '&gt;');
 };
 
-export const formatQuestionText = (text: string) => {
+export const formatQuestionText = (text: string, customKeywords?: string[]) => {
   // Render code blocks with clean formatting and escaped HTML entities
   let html = text.replace(/```[a-z]*\n([\s\S]*?)\n?```/gi, (_match, code: string) => {
     const spans: string[] = [];
@@ -42,7 +42,7 @@ export const formatQuestionText = (text: string) => {
   html = html.replace(
     /(<span\s+style=['"][^'"]*['"]>)([\s\S]*?)(<\/span>)/gi,
     (_match, openTag: string, inner: string, closeTag: string) => {
-      codeBlocks.push(`${openTag}${highlightKeywordsHtml(inner)}${closeTag}`);
+      codeBlocks.push(`${openTag}${highlightKeywordsHtml(inner, customKeywords)}${closeTag}`);
       return `__CODE_BLOCK_${codeBlocks.length - 1}__`;
     },
   );
@@ -50,8 +50,8 @@ export const formatQuestionText = (text: string) => {
   // Escape các ký tự HTML đặc biệt (<, >, &) ngoài code block để biểu thức như 0<i<n hoặc <n hiển thị chuẩn xác
   html = escapeHtml(html);
 
-  // Bôi đỏ & in đậm từ khóa quan trọng trong phần text thường (dùng biên từ Unicode cho tiếng Việt có dấu)
-  html = highlightKeywordsHtml(html);
+  // Bôi đỏ & in đậm từ khóa quan trọng trong phần text thường (ưu tiên từ khóa riêng của câu nếu có)
+  html = highlightKeywordsHtml(html, customKeywords);
 
   // Khôi phục lại tất cả protected blocks
   html = html.replace(/__CODE_BLOCK_(\d+)__/g, (_, index) => {
@@ -755,7 +755,7 @@ function QuizTakingInner({
               <div
                 className="standard-question-text"
                 style={{ fontSize: '1.2rem', marginBottom: '2rem', whiteSpace: 'pre-wrap', flexShrink: 0 }}
-                dangerouslySetInnerHTML={{ __html: formatQuestionText(currentQuestion.question) }}
+                dangerouslySetInnerHTML={{ __html: formatQuestionText(currentQuestion.question, currentQuestion.keywords) }}
               />
               {(() => {
                 const imgs = currentQuestion.images && currentQuestion.images.length > 0
@@ -883,7 +883,7 @@ function QuizTakingInner({
                             )}
                             {hasKnownCorrect && isActuallyCorrect && (
                               <div style={{ fontWeight: 'bold', color: 'var(--correct-color)', display: 'inline-flex', alignItems: 'center', gap: '0.25rem', flexShrink: 0 }}>
-                                <Check size={16} strokeWidth={2.5} /> Đúng
+                                <Check size={16} strokeWidth={2.5} /> {isSelected ? 'Đúng' : 'Đáp án đúng'}
                               </div>
                             )}
                             {hasKnownCorrect && isSelected && !isActuallyCorrect && (

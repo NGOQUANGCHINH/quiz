@@ -6,11 +6,12 @@ import {
   ArrowUp,
   Eye,
   EyeOff,
+  Image as ImageIcon,
   Search,
   X,
 } from 'lucide-react';
 import { api } from '../utils/api';
-import { buildEntriesForQuiz, searchEntries } from '../utils/questionSearch';
+import { buildEntriesForQuiz, resolveImages, searchEntries } from '../utils/questionSearch';
 import type { SearchEntry, SearchHit, SearchToken } from '../utils/questionSearch';
 import type { Quiz } from '../types';
 import QuestionLookupCard from '../components/QuestionLookupCard';
@@ -29,6 +30,7 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
   const [query, setQuery] = useState('');
   const [showCorrectAnswer, setShowCorrectAnswer] = useState(true);
   const [hideNeedsReview, setHideNeedsReview] = useState(false);
+  const [imageFilter, setImageFilter] = useState<'all' | 'with-image' | 'without-image'>('all');
   const [limit, setLimit] = useState(PAGE_SIZE);
   const [showScrollTop, setShowScrollTop] = useState(false);
 
@@ -67,15 +69,28 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
     [quiz],
   );
 
-  const needsReviewCount = useMemo(
-    () => allEntries.filter(e => Boolean(e.question.needsReview)).length,
+  const imageCount = useMemo(
+    () => allEntries.filter(e => resolveImages(e.question).length > 0).length,
     [allEntries],
   );
-  const canFilterNeedsReview = needsReviewCount > 0 && needsReviewCount < allEntries.length;
+  const nonImageCount = allEntries.length - imageCount;
+  const canFilterByImage = imageCount > 0 && nonImageCount > 0;
+
+  const imageFilteredEntries = useMemo<SearchEntry[]>(() => {
+    if (!canFilterByImage || imageFilter === 'all') return allEntries;
+    if (imageFilter === 'with-image') return allEntries.filter(e => resolveImages(e.question).length > 0);
+    return allEntries.filter(e => resolveImages(e.question).length === 0);
+  }, [allEntries, canFilterByImage, imageFilter]);
+
+  const needsReviewCount = useMemo(
+    () => imageFilteredEntries.filter(e => Boolean(e.question.needsReview)).length,
+    [imageFilteredEntries],
+  );
+  const canFilterNeedsReview = needsReviewCount > 0 && needsReviewCount < imageFilteredEntries.length;
 
   const baseEntries = useMemo<SearchEntry[]>(
-    () => (hideNeedsReview && canFilterNeedsReview ? allEntries.filter(e => !e.question.needsReview) : allEntries),
-    [allEntries, hideNeedsReview, canFilterNeedsReview],
+    () => (hideNeedsReview && canFilterNeedsReview ? imageFilteredEntries.filter(e => !e.question.needsReview) : imageFilteredEntries),
+    [imageFilteredEntries, hideNeedsReview, canFilterNeedsReview],
   );
 
   const hasQuery = deferredQuery.trim().length > 0;
@@ -194,6 +209,32 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
             <span>{showCorrectAnswer ? 'Đang hiện đáp án' : 'Đang ẩn đáp án'}</span>
           </button>
 
+          {canFilterByImage && (
+            <>
+              <button
+                type="button"
+                className={`ql-tool-chip ${imageFilter === 'with-image' ? 'active' : ''}`}
+                onClick={() => {
+                  setImageFilter(v => (v === 'with-image' ? 'all' : 'with-image'));
+                  setLimit(PAGE_SIZE);
+                }}
+              >
+                <ImageIcon size={14} />
+                <span>Có hình ({imageCount})</span>
+              </button>
+              <button
+                type="button"
+                className={`ql-tool-chip ${imageFilter === 'without-image' ? 'active' : ''}`}
+                onClick={() => {
+                  setImageFilter(v => (v === 'without-image' ? 'all' : 'without-image'));
+                  setLimit(PAGE_SIZE);
+                }}
+              >
+                <span>Không hình ({nonImageCount})</span>
+              </button>
+            </>
+          )}
+
           {canFilterNeedsReview && (
             <button
               type="button"
@@ -204,15 +245,18 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
               }}
             >
               <AlertTriangle size={14} />
-              <span>Ẩn câu lỗi ({needsReviewCount})</span>
+              <span>Ẩn câu cần kiểm tra ({needsReviewCount})</span>
             </button>
           )}
 
-          {hasQuery && (
+          {(hasQuery || imageFilter !== 'all') && (
             <button
               type="button"
               className="ql-reset-link"
-              onClick={() => changeQuery('')}
+              onClick={() => {
+                changeQuery('');
+                setImageFilter('all');
+              }}
             >
               Hiện tất cả
             </button>

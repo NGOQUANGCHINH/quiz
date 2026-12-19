@@ -31,8 +31,8 @@ export const HighlightedText: React.FC<{ text: string; tokens: SearchToken[] }> 
 };
 
 /** Bôi đỏ từ khóa quan trọng trong câu hỏi + bôi vàng từ khóa đang tìm kiếm (an toàn, không dùng innerHTML). */
-const QuestionHighlightedText: React.FC<{ text: string; tokens: SearchToken[] }> = ({ text, tokens }) => {
-  const kwRanges = findKeywordRanges(text);
+const QuestionHighlightedText: React.FC<{ text: string; tokens: SearchToken[]; keywords?: string[] }> = ({ text, tokens, keywords }) => {
+  const kwRanges = findKeywordRanges(text, keywords);
   const searchRanges = highlightRanges(text, tokens);
   if (kwRanges.length === 0 && searchRanges.length === 0) return <>{text}</>;
 
@@ -173,7 +173,7 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
                 </pre>
               ) : (
                 <p key={i}>
-                  <QuestionHighlightedText text={seg.text.trim()} tokens={tokens} />
+                  <QuestionHighlightedText text={seg.text.trim()} tokens={tokens} keywords={q.keywords} />
                 </p>
               ),
             )}
