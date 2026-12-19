@@ -41,6 +41,7 @@ export interface QuizSummary {
   questionCount: number;
   category?: 'materials' | 'english';
   description?: string;
+  date?: string;
   fileUrl?: string;
 }
 

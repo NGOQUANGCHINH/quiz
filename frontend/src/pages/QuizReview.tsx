@@ -113,7 +113,8 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                 </div>
               )}
 
-              <div 
+              <div
+                className="standard-question-text"
                 style={{ fontSize: '1.1rem', marginBottom: '1.5rem', whiteSpace: 'pre-wrap' }}
               >
                 {isEnMode && q.definition ? (

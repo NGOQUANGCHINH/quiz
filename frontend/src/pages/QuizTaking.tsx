@@ -7,6 +7,7 @@ import classNames from 'classnames';
 import { shuffleQuestions, shuffleAnswers } from '../utils/shuffle';
 import { playGoogleVoice, preloadGoogleVoice, preloadGoogleVoices, stopAudio } from '../utils/tts';
 import { highlightAnswerDiffs } from '../utils/highlightDiffs';
+import { highlightKeywordsHtml } from '../utils/questionKeywords';
 
 const LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 
@@ -22,39 +23,39 @@ export const formatQuestionText = (text: string) => {
   // Render code blocks with clean formatting and escaped HTML entities
   let html = text.replace(/```[a-z]*\n([\s\S]*?)\n?```/gi, (_match, code: string) => {
     const spans: string[] = [];
-    let cleanCode = code.replace(/<span[^>]*>.*?<\/span>/gi, match => {
+    const cleanCode = code.replace(/<span[^>]*>.*?<\/span>/gi, match => {
       spans.push(match);
       return `__INLINE_SPAN_${spans.length - 1}__`;
     });
     let escapedCode = escapeHtml(cleanCode.trimEnd());
-    escapedCode = escapedCode.replace(/__INLINE_SPAN_(\d+)__/g, (_, idx) => spans[parseInt(idx)]);
+    escapedCode = escapedCode.replace(/__INLINE_SPAN_(\d+)__/g, (_, idx) => spans[parseInt(idx, 10)]);
     return `<pre class="code-block"><code>${escapedCode}</code></pre>`;
   });
-  
-  // Danh sách các từ khóa quan trọng cần bôi đậm (chỉ bôi đậm, không đổi màu)
-  const importantKeywords = /\b(không được|ngoại trừ|ngoại lệ|không thể|không|chưa|sai|nhất|tất cả|chỉ|duy nhất|luôn luôn|bắt buộc|tối đa|tối thiểu|cơ bản|chủ yếu|đặc trưng|quan trọng|bao gồm|chức năng|mục đích|nguyên tắc|tính chất|phân biệt|nào sau đây|là gì|tại sao|như thế nào|khi nào|đúng|chính xác)\b/gi;
-  
-  // Bảo vệ cả code blocks VÀ các thẻ <span style='...'> đã có
+
+  // Bảo vệ cả code blocks VÀ các thẻ <span style='...'> đã có (vẫn bôi đỏ từ khóa bên trong span)
   const codeBlocks: string[] = [];
   html = html.replace(/<pre class="code-block"><code>[\s\S]*?<\/code><\/pre>/gi, match => {
     codeBlocks.push(match);
     return `__CODE_BLOCK_${codeBlocks.length - 1}__`;
   });
-  // Bảo vệ span đã có (cả single-quote và double-quote variants)
-  html = html.replace(/<span style=['"][^'"]*['"]>[\s\S]*?<\/span>/gi, match => {
-    codeBlocks.push(match);
-    return `__CODE_BLOCK_${codeBlocks.length - 1}__`;
-  });
+  // Bảo vệ span đã có (cả single-quote và double-quote variants), không escape lại nội dung đã encode
+  html = html.replace(
+    /(<span\s+style=['"][^'"]*['"]>)([\s\S]*?)(<\/span>)/gi,
+    (_match, openTag: string, inner: string, closeTag: string) => {
+      codeBlocks.push(`${openTag}${highlightKeywordsHtml(inner)}${closeTag}`);
+      return `__CODE_BLOCK_${codeBlocks.length - 1}__`;
+    },
+  );
 
   // Escape các ký tự HTML đặc biệt (<, >, &) ngoài code block để biểu thức như 0<i<n hoặc <n hiển thị chuẩn xác
   html = escapeHtml(html);
 
-  // Bôi đậm từ khóa trong phần text thường (đã bảo vệ span và code blocks)
-  html = html.replace(importantKeywords, '<strong>$&</strong>');
+  // Bôi đỏ & in đậm từ khóa quan trọng trong phần text thường (dùng biên từ Unicode cho tiếng Việt có dấu)
+  html = highlightKeywordsHtml(html);
 
   // Khôi phục lại tất cả protected blocks
   html = html.replace(/__CODE_BLOCK_(\d+)__/g, (_, index) => {
-    return codeBlocks[parseInt(index)];
+    return codeBlocks[parseInt(index, 10)];
   });
 
   return html;

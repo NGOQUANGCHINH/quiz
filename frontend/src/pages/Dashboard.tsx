@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard, FileSearch } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard, FileSearch, Calendar } from 'lucide-react';
 
 interface Props {
   activeTab: 'materials' | 'english';
@@ -196,6 +196,14 @@ export default function Dashboard({ activeTab }: Props) {
             <div className="dashboard-cards-grid">
               {materialQuizzes.map(quiz => (
                 <div key={quiz.id} className="card dashboard-quiz-card">
+                  {quiz.date && (
+                    <div className="quiz-date-row">
+                      <span className="quiz-date-badge">
+                        <Calendar size={13} aria-hidden="true" />
+                        <span>{quiz.date}</span>
+                      </span>
+                    </div>
+                  )}
                   <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{quiz.title}</h3>
                   <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>{quiz.questionCount} câu hỏi</p>
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>

@@ -5,23 +5,26 @@
     "description": "150 câu trắc nghiệm Triết học Mác – Lênin (100 câu Trung bình + 50 câu Khó)",
     "questionCount": 150,
     "category": "materials",
-    "fileUrl": "triet-hoc-mac-lenin.json"
+    "fileUrl": "triet-hoc-mac-lenin.json",
+    "date": "30/12/2026"
   },
   {
     "id": "lap-trinh-mang",
     "title": "Lập trình mạng",
-    "description": "200 câu trắc nghiệm Lập trình mạng (có 25 câu đoạn code và 2 câu có hình vẽ)",
+    "description": "200 câu trắc nghiệm Lập trình mạng (198 câu lý thuyết + 2 câu có hình vẽ, có 25 câu đoạn code)",
     "questionCount": 200,
     "category": "materials",
-    "fileUrl": "lap-trinh-mang.json"
+    "fileUrl": "lap-trinh-mang.json",
+    "date": "27/12/2026"
   },
   {
     "id": "java-di-dong-1",
     "title": "Công nghệ Java cho di động 1",
-    "description": "240 câu trắc nghiệm Công nghệ Java cho di động 1 (Android)",
+    "description": "240 câu trắc nghiệm Công nghệ Java cho di động 1 (239 câu lý thuyết + 1 câu có hình vẽ)",
     "questionCount": 240,
     "category": "materials",
-    "fileUrl": "java-di-dong-1.json"
+    "fileUrl": "java-di-dong-1.json",
+    "date": "25/12/2026"
   },
   {
     "id": "java-di-dong-2",
@@ -29,7 +32,8 @@
     "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2 (Android)",
     "questionCount": 295,
     "category": "materials",
-    "fileUrl": "java-di-dong-2.json"
+    "fileUrl": "java-di-dong-2.json",
+    "date": "25/12/2026"
   },
   {
     "id": "data-mining",
@@ -37,15 +41,17 @@
     "description": "270 câu trắc nghiệm Khai phá dữ liệu (159 câu lý thuyết + 111 câu có hình vẽ)",
     "questionCount": 270,
     "category": "materials",
-    "fileUrl": "data-mining.json"
+    "fileUrl": "data-mining.json",
+    "date": "18/12/2026"
   },
   {
     "id": "lap-trinh-song-song",
     "title": "Lập trình & Xử lý song song",
-    "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (có hình vẽ và đoạn code)",
+    "description": "228 câu trắc nghiệm Lập trình & Xử lý song song (159 câu lý thuyết + 69 câu có hình vẽ, có đoạn code)",
     "questionCount": 228,
     "category": "materials",
-    "fileUrl": "lap-trinh-song-song.json"
+    "fileUrl": "lap-trinh-song-song.json",
+    "date": "22/12/2026"
   },
   {
     "id": "english-family",
