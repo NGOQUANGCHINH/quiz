@@ -7,7 +7,7 @@ import React, {
   useState,
 } from 'react';
 import { History, Loader2, Search, X } from 'lucide-react';
-import { loadSearchIndex, searchEntries } from '../utils/questionSearch';
+import { loadSearchIndex, resetSearchIndex, searchEntries } from '../utils/questionSearch';
 import type { SearchEntry, SearchHit, SearchIndex, SearchToken } from '../utils/questionSearch';
 import QuestionLookupCard from './QuestionLookupCard';
 
@@ -90,6 +90,20 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     return () => window.clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, defaultQuizId]);
+
+  // Khi người dùng bấm Update hoặc có bộ đề mới được thêm vào, làm mới chỉ mục tìm kiếm ngay
+  useEffect(() => {
+    const onGlobalUpdate = () => {
+      resetSearchIndex();
+      if (open || status === 'ready') {
+        startLoading();
+      } else {
+        setStatus('idle');
+      }
+    };
+    window.addEventListener('global-update', onGlobalUpdate);
+    return () => window.removeEventListener('global-update', onGlobalUpdate);
+  }, [open, status, startLoading]);
 
   useEffect(() => {
     if (!open) return;

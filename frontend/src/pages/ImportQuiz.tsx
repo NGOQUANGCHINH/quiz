@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { api } from '../utils/api';
+import { resetSearchIndex } from '../utils/questionSearch';
 import type {  Quiz  } from '../types';
 import { UploadCloud, CheckCircle, AlertTriangle, ArrowLeft, FileCheck } from 'lucide-react';
 
@@ -38,6 +39,7 @@ export default function ImportQuiz() {
     setLoading(true);
     try {
       await api.saveQuiz(previewQuiz);
+      resetSearchIndex();
       navigate('/');
     } catch (err: any) {
       setError(err.message || 'Lỗi khi lưu bộ đề');

@@ -249,6 +249,17 @@ export default function Dashboard({ activeTab }: Props) {
                       >
                         <Play size={16} /> Bắt đầu làm
                       </Link>
+                      <Link
+                        to={`/lookup/${topic.id}`}
+                        className="btn btn-outline"
+                        style={{ padding: '0.65rem 0.7rem', flexShrink: 0, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem' }}
+                        title="Mở chế độ Tra câu (xem toàn bộ câu hỏi & đáp án kèm thanh tìm kiếm)"
+                      >
+                        <FileSearch size={16} />
+                        {topic.id !== 'english-irregular-verbs' && topic.id !== 'english-12-tenses' && (
+                          <span>Tra câu</span>
+                        )}
+                      </Link>
                       
                       {topic.id === 'english-irregular-verbs' && (
                         <>

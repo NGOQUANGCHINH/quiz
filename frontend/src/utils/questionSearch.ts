@@ -1,12 +1,14 @@
 import type { Question, Quiz, QuizSummary } from '../types';
 
 /* ============================================================
-   Bộ tìm kiếm thông minh cho câu hỏi & đáp án (tối ưu gõ nhanh trên điện thoại)
+   Bộ tìm kiếm thông minh & tự thích ứng cho MỌI bộ đề (hiện có và bất kỳ đề mới nào được thêm về sau)
+   - Tự động đọc toàn bộ bộ đề từ quizzes.json (không phụ thuộc tên hay cấu trúc riêng của 1 đề nào)
+   - Tự động tính trọng số IDF theo tần suất từ của chính bộ đề đó (từ chuyên ngành hiếm tự lên top, từ lặp chung tự giảm trọng số — dùng tốt cho Tiếng Việt, Tiếng Anh, Code, Toán, Lý thuyết...)
    - Không phân biệt hoa/thường và dấu tiếng Việt
-   - Bỏ qua khác biệt dấu câu / gạch nối / khoảng trắng (vd: "fptree" / "fp tree" -> "FP-Tree", "2,5" -> "2.5", "x1,x2" -> "x1, x2")
-   - Chịu lỗi gõ nhầm chính tả & Telex (vd: "linkge" -> "Linkage", "lieen keet" -> "liên kết", "thuc tein" -> "thực tiễn")
-   - Hỗ trợ gõ dư từ / diễn đạt gần giống: ưu tiên câu khớp đủ 100%, tự động gợi ý câu gần giống nhất khi gõ thiếu hoặc lệch vài từ
-   - Hỗ trợ tra trực tiếp theo số câu (vd: "208" hoặc "cau 208")
+   - Bỏ qua khác biệt dấu câu / gạch nối / khoảng trắng / dấu thập phân
+   - Chịu lỗi gõ nhầm chính tả (Damerau-Levenshtein) & lỗi gõ Telex
+   - Hỗ trợ gõ dư từ / diễn đạt gần giống: ưu tiên câu khớp đủ, tự động gợi ý câu gần giống nhất
+   - Hỗ trợ tra trực tiếp theo số câu (vd: "208" hoặc "cau 208") và nội dung gợi ý (hint)
    ============================================================ */
 
 export interface SearchQuizInfo {
@@ -21,7 +23,7 @@ export interface SearchEntry {
   index: number;
   label: string;
   question: Question;
-  /** Câu hỏi đã bỏ các thẻ <span> bôi vàng, dùng để hiển thị & bôi đậm từ khóa */
+  /** Câu hỏi đã bỏ các thẻ định dạng HTML (giữ nguyên code/toán <n, <T>), dùng để hiển thị & bôi đậm */
   plainQuestion: string;
   /** Từ vựng (có term + definition): chỉ hiện "từ → nghĩa" và không tra trong đáp án nhiễu */
   isVocab: boolean;
@@ -30,6 +32,8 @@ export interface SearchEntry {
   /** Bản chỉ gồm chữ + số cách nhau 1 dấu cách (đã tách dấu câu, gạch nối, dấu chấm...) */
   normQuestion: string;
   normAnswers: string;
+  /** Nội dung phụ (hint, ghi chú phát âm...) để vẫn tìm thấy nếu người dùng nhớ gợi ý */
+  normExtra: string;
   /** Bản dính liền không dấu câu/khoảng trắng để khớp "fptree" <-> "FP-Tree", "datamining" <-> "Data Mining" */
   compactQuestion: string;
   compactAnswers: string;
@@ -38,6 +42,7 @@ export interface SearchEntry {
   aWords: string[];
   qWordSet: Set<string>;
   aWordSet: Set<string>;
+  extraWordSet: Set<string>;
   /** Nhãn câu (vd "cau 208") đã bỏ dấu để gõ "208" hoặc "cau 208" cũng ra ngay */
   foldLabel: string;
   labelWordSet: Set<string>;
@@ -58,7 +63,7 @@ export interface SearchToken {
   raw: string;
   /** Người dùng có gõ dấu tiếng Việt hoặc chữ đ trong từ này hay không */
   hasAccent: boolean;
-  /** Từ nối/phụ tiếng Việt phổ biến (vẫn cộng điểm nếu khớp nhưng có trọng số thấp hơn từ khóa chính) */
+  /** Từ nối/phụ cơ bản (Việt & Anh) */
   isStop: boolean;
   /** Bản đã gộp lỗi gõ Telex phổ biến (vd: "lieen" -> "lien", "phuwong" -> "phuong"), null nếu giống folded */
   telexAlt: string | null;
@@ -67,10 +72,10 @@ export interface SearchToken {
 export interface SearchHit {
   entry: SearchEntry;
   score: number;
-  /** Số từ khóa khớp (để hiển thị badge "Khớp X/Y từ" khi là kết quả gần đúng) */
+  /** Số từ khóa khớp (để hiển thị badge "Khớp X/Y" khi là kết quả gần đúng) */
   matchedCount: number;
   totalTokens: number;
-  /** True nếu khớp đầy đủ 100% các từ khóa (exact hoặc chịu lỗi chính tả) */
+  /** True nếu khớp đầy đủ 100% các từ khóa chính (exact hoặc chịu lỗi chính tả) */
   isFullMatch: boolean;
 }
 
@@ -80,28 +85,41 @@ export interface SearchResult {
   /** Số câu khớp ở từng bộ đề (đếm trước khi lọc theo bộ đề) */
   perQuiz: Record<string, number>;
   total: number;
-  /** True nếu không có câu nào khớp đủ 100% từ khóa và đang hiển thị các câu gần giống nhất */
+  /** True nếu không có câu nào khớp đủ 100% từ khóa chính và đang hiển thị các câu gần giống nhất */
   isPartialFallback: boolean;
 }
 
 const COMBINING_MARKS = /[\u0300-\u036f]/g;
 const ANSWER_SEPARATOR = ' ¦ ';
 
-/** Các từ phụ/từ nối rất phổ biến trong câu hỏi tiếng Việt — tránh việc gõ dư/lệch 1 từ phụ làm mất hết kết quả. */
+/** Từ nối/từ phụ phổ biến (cả tiếng Việt và tiếng Anh); ngoài ra hệ thống còn TỰ ĐỘNG phát hiện từ lặp nhiều theo từng bộ đề (IDF). */
 const STOP_WORDS = new Set([
+  // Tiếng Việt
   'la', 'cua', 'va', 'trong', 'cac', 'nhung', 'duoc', 'voi', 'cho', 'khi',
   'thi', 'co', 'nao', 'sau', 'day', 'gi', 'mot', 'hay', 'de', 've', 'tu',
   'tai', 'den', 'nhu', 'hinh', 'cau', 'hoi', 'dap', 'an', 'bang', 'bao',
-  'nhieu', 'hay', 've', 'sau', 'do', 'nay', 'o', 'the', 'of', 'in', 'to', 'is', 'the',
+  'nhieu', 'do', 'nay', 'o',
+  // Tiếng Anh
+  'the', 'of', 'in', 'to', 'is', 'are', 'was', 'were', 'be', 'a', 'an',
+  'and', 'or', 'for', 'on', 'at', 'by', 'with', 'from', 'as', 'that',
+  'this', 'which', 'what', 'following',
 ]);
 
-/** Bỏ thẻ <span ...> / </span> dùng để bôi vàng trong dữ liệu gốc, giữ nguyên các ký tự < > trong code. */
+/**
+ * Bỏ các thẻ định dạng HTML an toàn (span, b, strong, i, em, u, mark, br, p, div, sup, sub)
+ * và giải mã thực thể HTML phổ biến, đồng thời GIỮ NGUYÊN biểu thức code/toán như <T>, <String>, 0<i<n.
+ */
 export const stripMarkup = (s: string): string =>
   String(s ?? '')
-    .replace(/<\/?span[^>]*>/gi, '')
-    .replace(/&gt;/g, '>')
-    .replace(/&lt;/g, '<')
-    .replace(/&amp;/g, '&');
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(?:p|div)>/gi, '\n')
+    .replace(/<\/?(?:span|b|strong|i|em|u|mark|p|div|sup|sub)(?:\s[^>]*)?>/gi, '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&gt;/gi, '>')
+    .replace(/&lt;/gi, '<')
+    .replace(/&amp;/gi, '&');
 
 /** Chữ thường giữ dấu, chuẩn hóa NFC & gộp khoảng trắng. */
 export const lowerText = (s: string): string =>
@@ -157,12 +175,10 @@ const damerauWithin = (a: string, b: string, maxDist: number): number => {
   if (Math.abs(la - lb) > maxDist) return maxDist + 1;
   if (a === b) return 0;
 
-  // Nhanh cho trường hợp maxDist === 1 (phổ biến nhất)
   if (maxDist === 1) {
     let i = 0;
     while (i < la && i < lb && a[i] === b[i]) i++;
     if (la === lb) {
-      // 1 ký tự khác hoặc đảo chỗ 2 ký tự liền kề
       if (i + 1 < la && a[i] === b[i + 1] && a[i + 1] === b[i]) {
         return a.slice(i + 2) === b.slice(i + 2) ? 1 : 2;
       }
@@ -174,7 +190,6 @@ const damerauWithin = (a: string, b: string, maxDist: number): number => {
     return a.slice(i + 1) === b.slice(i) ? 1 : 2;
   }
 
-  // Trường hợp maxDist === 2 (từ dài >= 7 ký tự)
   const dp: number[][] = Array.from({ length: la + 1 }, () => new Array(lb + 1).fill(0));
   for (let i = 0; i <= la; i++) dp[i][0] = i;
   for (let j = 0; j <= lb; j++) dp[0][j] = j;
@@ -262,7 +277,7 @@ const lowerWithMap = (s: string): { text: string; map: number[] } => {
 
 /**
  * Tách câu truy vấn thành các từ khóa thông minh:
- * - Tách theo khoảng trắng và dấu câu phổ biến (dấu phẩy, ngoặc, gạch nối, hai chấm...) để "x1,x2", "fp-tree", "fcam:3", "2,5" đều tách gọn.
+ * - Tách theo khoảng trắng và dấu câu phổ biến (dấu phẩy, ngoặc, gạch nối, hai chấm, chấm, slash...).
  */
 export const tokenize = (query: string): SearchToken[] => {
   const cleaned = lowerText(query);
@@ -290,7 +305,7 @@ export const tokenize = (query: string): SearchToken[] => {
   return out;
 };
 
-/** Các đoạn [start, end) trong text gốc cần bôi đậm (hỗ trợ cả khớp dấu, khớp mờ do gõ nhầm, và khớp dính chữ như fptree -> FP-Tree). */
+/** Các đoạn [start, end) trong text gốc cần bôi đậm (hỗ trợ cả khớp dấu, Telex, dính chữ & khớp mờ). */
 export const highlightRanges = (text: string, tokens: SearchToken[]): [number, number][] => {
   if (!text || tokens.length === 0) return [];
   const { text: folded, map: foldMap } = foldWithMap(text);
@@ -298,7 +313,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
   const exact = needsExact ? lowerWithMap(text) : null;
   const rawRanges: [number, number][] = [];
 
-  // Chuẩn bị sẵn danh sách vị trí từng từ chữ-số trong folded để bôi đậm khớp mờ / compact khi cần
   let wordSpans: { word: string; start: number; end: number }[] | null = null;
   const getWordSpans = () => {
     if (wordSpans) return wordSpans;
@@ -337,7 +351,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
   for (const token of tokens) {
     if (!token.folded) continue;
 
-    // 1. Ưu tiên khớp đúng dấu tiếng Việt nếu người dùng có gõ dấu
     let matched = false;
     if (token.hasAccent && exact) {
       let from = 0;
@@ -353,7 +366,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
       }
     }
 
-    // 2. Khớp bỏ dấu tiêu chuẩn
     if (!matched) {
       let from = 0;
       for (;;) {
@@ -365,7 +377,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
       }
     }
 
-    // 3. Khớp bản sửa lỗi Telex (vd: "lieen" -> "liên")
     if (!matched && token.telexAlt) {
       let from = 0;
       for (;;) {
@@ -377,7 +388,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
       }
     }
 
-    // 4. Khớp dính chữ bỏ dấu câu (vd: "fptree" -> "FP-Tree", "datamining" -> "Data Mining")
     if (!matched && token.folded.length >= 4) {
       const comp = getCompact();
       let from = 0;
@@ -393,7 +403,6 @@ export const highlightRanges = (text: string, tokens: SearchToken[]): [number, n
       }
     }
 
-    // 5. Khớp mờ chịu lỗi gõ nhầm chính tả (vd: "linkge" -> "Linkage")
     if (!matched) {
       const maxD = maxFuzzyDist(token.folded.length);
       if (maxD > 0) {
@@ -437,21 +446,27 @@ export const splitCodeBlocks = (text: string): TextSegment[] => {
 };
 
 const buildEntry = (info: SearchQuizInfo, question: Question, index: number): SearchEntry => {
-  const isVocab = Boolean(question.term && question.definition);
-  const plainQuestion = stripMarkup(question.question);
+  const isVocab = Boolean(question?.term && question?.definition);
+  const plainQuestion = stripMarkup(question?.question || question?.term || '');
+  const safeAnswers = Array.isArray(question?.answers) ? question.answers : [];
+  const safeEnAnswers = Array.isArray(question?.enAnswers) ? question.enAnswers : [];
+
   let foldQuestion: string;
   let foldAnswers: string;
   let lowerQuestion: string;
   let lowerAnswers: string;
   if (isVocab) {
-    const combined = `${question.term} ${question.definition}`;
+    const combined = [question.term, question.v1, question.v2, question.v3, question.definition]
+      .filter(Boolean)
+      .join(' ');
     foldQuestion = foldText(combined);
     lowerQuestion = lowerText(combined);
     foldAnswers = '';
     lowerAnswers = '';
   } else {
-    const joinedAnswers = [...(question.answers || []), ...(question.enAnswers || [])]
-      .map(a => stripMarkup(a.text))
+    const joinedAnswers = [...safeAnswers, ...safeEnAnswers]
+      .map(a => stripMarkup(a?.text || ''))
+      .filter(Boolean)
       .join(ANSWER_SEPARATOR);
     foldQuestion = foldText(plainQuestion);
     lowerQuestion = lowerText(plainQuestion);
@@ -459,17 +474,25 @@ const buildEntry = (info: SearchQuizInfo, question: Question, index: number): Se
     lowerAnswers = lowerText(joinedAnswers);
   }
 
+  const extraRaw = [question?.hint, question?.pronunciationNote]
+    .filter((x): x is string => Boolean(x))
+    .map(stripMarkup)
+    .join(' ');
+  const extraWords = toAlnumWords(foldText(extraRaw));
+
   const qRawWords = toAlnumWords(foldQuestion);
   const aRawWords = toAlnumWords(foldAnswers);
   const qWordSet = new Set(qRawWords);
   const aWordSet = new Set(aRawWords);
+  const extraWordSet = new Set(extraWords);
 
-  const label = question.nhan || `Câu ${index + 1}`;
-  const foldLabel = foldText(`${label} ${index + 1}`);
+  const label = question?.nhan || (question?.stt ? `Câu ${question.stt}` : `Câu ${index + 1}`);
+  const foldLabel = foldText(`${label} ${question?.stt ?? index + 1} ${index + 1}`);
   const labelWordSet = new Set(toAlnumWords(foldLabel));
+  const safeId = question?.id || `q-${index}`;
 
   return {
-    key: `${info.id}::${question.id}`,
+    key: `${info.id}::${safeId}::${index}`,
     quizId: info.id,
     quizTitle: info.title,
     index,
@@ -481,12 +504,14 @@ const buildEntry = (info: SearchQuizInfo, question: Question, index: number): Se
     foldAnswers,
     normQuestion: qRawWords.join(' '),
     normAnswers: aRawWords.join(' '),
+    normExtra: extraWords.join(' '),
     compactQuestion: qRawWords.join(''),
     compactAnswers: aRawWords.join(''),
     qWords: [...qWordSet],
     aWords: [...aWordSet],
     qWordSet,
     aWordSet,
+    extraWordSet,
     foldLabel,
     labelWordSet,
     lowerQuestion,
@@ -494,17 +519,49 @@ const buildEntry = (info: SearchQuizInfo, question: Question, index: number): Se
   };
 };
 
-/** Tạo danh sách SearchEntry cho riêng 1 bộ đề (dùng trong Chế độ Tra câu /lookup/:quizId). */
+/** Tạo danh sách SearchEntry cho riêng 1 bộ đề (tự động áp dụng cho mọi bộ đề hiện có và đề mới thêm). */
 export const buildEntriesForQuiz = (quiz: Quiz): SearchEntry[] => {
   const info: SearchQuizInfo = { id: quiz.id, title: quiz.title };
-  return (quiz.questions || []).map((q, i) => buildEntry(info, q, i));
+  return (Array.isArray(quiz.questions) ? quiz.questions : []).map((q, i) => buildEntry(info, q, i));
+};
+
+/** Thống kê tần suất từ tự động (IDF) theo tập câu hỏi — giúp bộ tìm tự tối ưu cho mọi môn/ngôn ngữ mới. */
+interface CorpusStats {
+  total: number;
+  df: Map<string, number>;
+}
+
+const corpusStatsCache = new WeakMap<SearchEntry[], CorpusStats>();
+
+const getCorpusStats = (entries: SearchEntry[]): CorpusStats => {
+  const cached = corpusStatsCache.get(entries);
+  if (cached) return cached;
+  const df = new Map<string, number>();
+  for (const e of entries) {
+    // Mỗi từ chỉ đếm 1 lần cho mỗi câu hỏi
+    const seen = new Set<string>();
+    for (const w of e.qWords) seen.add(w);
+    for (const w of e.aWords) seen.add(w);
+    for (const w of seen) {
+      df.set(w, (df.get(w) || 0) + 1);
+    }
+  }
+  const stats: CorpusStats = { total: entries.length, df };
+  corpusStatsCache.set(entries, stats);
+  return stats;
 };
 
 let indexPromise: Promise<SearchIndex> | null = null;
 
+/** Xóa cache chỉ mục tìm kiếm để tải lại ngay các bộ đề mới thêm/cập nhật. */
+export const resetSearchIndex = (): void => {
+  indexPromise = null;
+};
+
 const buildIndex = async (): Promise<SearchIndex> => {
   const base = import.meta.env.BASE_URL || '/';
-  const listRes = await fetch(`${base}data/quizzes.json`, { cache: 'no-cache' });
+  const ts = Date.now();
+  const listRes = await fetch(`${base}data/quizzes.json?t=${ts}`, { cache: 'no-cache' });
   if (!listRes.ok) throw new Error('Không tải được danh sách bộ đề.');
   const list: (QuizSummary & { fileUrl?: string })[] = await listRes.json();
 
@@ -512,7 +569,7 @@ const buildIndex = async (): Promise<SearchIndex> => {
     list
       .filter(item => item.fileUrl)
       .map(async item => {
-        const res = await fetch(`${base}data/${item.fileUrl}`, { cache: 'no-cache' });
+        const res = await fetch(`${base}data/${item.fileUrl}?t=${ts}`, { cache: 'no-cache' });
         if (!res.ok) throw new Error(`Không tải được ${item.title}`);
         const quiz: Quiz = await res.json();
         return { item, quiz };
@@ -526,13 +583,13 @@ const buildIndex = async (): Promise<SearchIndex> => {
     const { item, quiz } = result.value;
     const info: SearchQuizInfo = { id: item.id, title: item.title };
     quizzes.push(info);
-    (quiz.questions || []).forEach((q, i) => entries.push(buildEntry(info, q, i)));
+    (Array.isArray(quiz.questions) ? quiz.questions : []).forEach((q, i) => entries.push(buildEntry(info, q, i)));
   }
   if (entries.length === 0) throw new Error('Không tải được dữ liệu câu hỏi.');
   return { quizzes, entries };
 };
 
-/** Tải & lập chỉ mục một lần, các lần mở sau dùng lại ngay. */
+/** Tải & lập chỉ mục toàn bộ bộ đề từ quizzes.json (tự động bao gồm mọi bộ đề mới thêm vào). */
 export const loadSearchIndex = (): Promise<SearchIndex> => {
   if (!indexPromise) {
     indexPromise = buildIndex().catch(err => {
@@ -553,18 +610,14 @@ const matchTokenInField = (
   compactStr: string,
 ): TokenMatchLevel => {
   const f = token.folded;
-  // 1. Khớp nguyên từ (nhanh nhất & chính xác nhất)
   if (wordSet.has(f)) return 3;
   if (token.telexAlt && wordSet.has(token.telexAlt)) return 3;
 
-  // 2. Khớp chuỗi con (cho từ >= 3 ký tự như "link" -> "linkage", "getlocal" -> "getlocalhost")
   if (f.length >= 3 && normStr.includes(f)) return 2;
   if (token.telexAlt && token.telexAlt.length >= 3 && normStr.includes(token.telexAlt)) return 2;
 
-  // 3. Khớp dính liền không khoảng trắng/dấu câu (vd: "fptree" -> "FP-Tree", "datamining" -> "Data Mining")
   if (f.length >= 4 && compactStr.includes(f)) return 2;
 
-  // 4. Khớp mờ chịu lỗi chính tả (vd: "linkge" -> "linkage", "tein" -> "tien")
   const maxD = maxFuzzyDist(f.length);
   if (maxD > 0) {
     for (let i = 0; i < words.length; i++) {
@@ -578,13 +631,6 @@ const matchTokenInField = (
   return 0;
 };
 
-const tokenWeight = (t: SearchToken): number => {
-  if (t.isStop) return 0.45;
-  if (t.folded.length >= 5) return 1.35;
-  if (t.folded.length >= 3) return 1.1;
-  return 0.9;
-};
-
 export const searchEntries = (
   entries: SearchEntry[],
   query: string,
@@ -595,20 +641,33 @@ export const searchEntries = (
     return { tokens, hits: [], perQuiz: {}, total: 0, isPartialFallback: false };
   }
 
+  const stats = getCorpusStats(entries);
   const normPhrase = tokens.map(t => t.folded).join(' ');
   const compactPhrase = tokens.map(t => t.folded).join('');
   const rawPhrase = tokens.length > 1 ? lowerText(query) : '';
   const phraseHasAccent = Boolean(rawPhrase && rawPhrase !== foldText(query));
 
-  const totalWeight = tokens.reduce((acc, t) => acc + tokenWeight(t), 0);
-  const meaningfulTokens = tokens.filter(t => !t.isStop);
-  const meaningfulCount = meaningfulTokens.length;
+  // Tính trọng số IDF tự động cho từng từ dựa trên chính dữ liệu các bộ đề đang có
+  const tokenMeta = tokens.map(t => {
+    const df = stats.df.get(t.folded) || 0;
+    const freqRatio = stats.total > 0 ? df / stats.total : 0;
+    // Từ xuất hiện ở >= 45% số câu trong bộ đề được coi như từ chung (stop-word động)
+    const isDynamicStop = t.isStop || (stats.total >= 20 && freqRatio >= 0.45 && t.folded.length <= 4);
+    const idf = stats.total > 0 ? Math.log2((stats.total + 2) / (df + 1)) + 1 : 1;
+    // Chuẩn hóa trọng số trong khoảng hợp lý để cân bằng giữa từ hiếm và độ dài từ
+    const weight = isDynamicStop
+      ? 0.45
+      : Math.min(3.2, Math.max(0.85, idf * 0.42 + (t.folded.length >= 5 ? 0.35 : 0)));
+    return { token: t, isStop: isDynamicStop, weight };
+  });
+
+  const totalWeight = tokenMeta.reduce((acc, m) => acc + m.weight, 0);
+  const meaningfulCount = tokenMeta.filter(m => !m.isStop).length;
 
   const fullPerQuiz: Record<string, number> = {};
   const fullHits: SearchHit[] = [];
   let fullTotal = 0;
 
-  // Lưu ứng viên khớp một phần (dự phòng khi người dùng gõ dư từ / diễn đạt hơi khác đề gốc)
   const partialCandidates: SearchHit[] = [];
 
   for (const entry of entries) {
@@ -618,7 +677,7 @@ export const searchEntries = (
     let baseScore = 0;
     let exactCount = 0;
 
-    for (const token of tokens) {
+    for (const { token, isStop, weight } of tokenMeta) {
       const qLevel = matchTokenInField(
         token,
         entry.qWordSet,
@@ -628,10 +687,9 @@ export const searchEntries = (
       );
       if (qLevel > 0) {
         matchedCount++;
-        if (!token.isStop) matchedMeaningful++;
-        const w = tokenWeight(token);
-        matchedWeight += w;
-        baseScore += (qLevel === 3 ? 12 : qLevel === 2 ? 9 : 5) * w;
+        if (!isStop) matchedMeaningful++;
+        matchedWeight += weight;
+        baseScore += (qLevel === 3 ? 12 : qLevel === 2 ? 9 : 5) * weight;
         if (qLevel >= 2) exactCount++;
         if (token.hasAccent && findToken(entry.lowerQuestion, token.raw) >= 0) baseScore += 14;
         continue;
@@ -646,10 +704,9 @@ export const searchEntries = (
       );
       if (aLevel > 0) {
         matchedCount++;
-        if (!token.isStop) matchedMeaningful++;
-        const w = tokenWeight(token);
-        matchedWeight += w;
-        baseScore += (aLevel === 3 ? 7 : aLevel === 2 ? 5 : 3) * w;
+        if (!isStop) matchedMeaningful++;
+        matchedWeight += weight;
+        baseScore += (aLevel === 3 ? 7 : aLevel === 2 ? 5 : 3) * weight;
         if (aLevel >= 2) exactCount++;
         if (token.hasAccent && findToken(entry.lowerAnswers, token.raw) >= 0) baseScore += 9;
         continue;
@@ -657,16 +714,26 @@ export const searchEntries = (
 
       if (entry.labelWordSet.has(token.folded)) {
         matchedCount++;
-        if (!token.isStop) matchedMeaningful++;
-        matchedWeight += tokenWeight(token);
+        if (!isStop) matchedMeaningful++;
+        matchedWeight += weight;
         baseScore += 32;
         exactCount++;
+        continue;
+      }
+
+      if (
+        entry.extraWordSet.has(token.folded) ||
+        (token.folded.length >= 4 && entry.normExtra.includes(token.folded))
+      ) {
+        matchedCount++;
+        if (!isStop) matchedMeaningful++;
+        matchedWeight += weight * 0.8;
+        baseScore += 4 * weight;
       }
     }
 
     if (matchedCount === 0) continue;
 
-    // Cộng điểm nếu khớp liền mạch cả cụm từ (hoặc bản dính liền không khoảng trắng)
     let phraseBonus = 0;
     if (tokens.length > 1) {
       if (entry.normQuestion.includes(normPhrase)) phraseBonus += 120;
@@ -690,7 +757,6 @@ export const searchEntries = (
       fullTotal++;
       fullPerQuiz[entry.quizId] = (fullPerQuiz[entry.quizId] || 0) + 1;
       if (quizId === 'all' || entry.quizId === quizId) {
-        // Ưu tiên câu khớp đủ 100%, tiếp theo là câu khớp đủ 100% từ khóa chính (chỉ lệch từ phụ như "là", "gì", "của")
         const tierBase = isFullMatch ? 1000 : 850;
         const score = tierBase + baseScore + phraseBonus + exactCount * 10;
         fullHits.push({
@@ -704,9 +770,8 @@ export const searchEntries = (
       continue;
     }
 
-    // Chỉ xét khớp một phần khi người dùng nhập từ 2 từ trở lên
     if (tokens.length >= 2) {
-      const coverage = matchedWeight / totalWeight;
+      const coverage = totalWeight > 0 ? matchedWeight / totalWeight : 0;
       const minRequired =
         tokens.length === 2
           ? 1
@@ -716,8 +781,7 @@ export const searchEntries = (
           ? matchedCount >= minRequired
           : matchedMeaningful >= (meaningfulCount <= 2 ? 1 : Math.ceil(meaningfulCount * 0.5));
 
-      if (matchedCount >= minRequired && hasEnoughMeaningful && coverage >= 0.48) {
-        // Loại bỏ trường hợp 2 từ mà từ khớp duy nhất lại là 1 từ quá ngắn/từ phụ
+      if (matchedCount >= minRequired && hasEnoughMeaningful && coverage >= 0.46) {
         if (tokens.length === 2 && matchedMeaningful === 0) continue;
         const score = Math.round(coverage * 300) + baseScore + phraseBonus;
         partialCandidates.push({
@@ -731,7 +795,6 @@ export const searchEntries = (
     }
   }
 
-  // Nếu có câu khớp đủ 100% ở bộ đề hiện tại (hoặc ở bộ đề khác khi đang lọc riêng 1 bộ đề) → ưu tiên trả về khớp đủ
   if (fullHits.length > 0) {
     fullHits.sort((a, b) => b.score - a.score);
     return {
@@ -743,10 +806,8 @@ export const searchEntries = (
     };
   }
 
-  // Không có câu khớp đủ ở bộ đề hiện tại: nếu có câu khớp gần giống (do gõ dư từ / diễn đạt hơi khác) thì tự gợi ý ngay!
   if (partialCandidates.length > 0) {
     partialCandidates.sort((a, b) => b.score - a.score);
-    // Giữ lại các ứng viên sát nhất (không quá yếu so với kết quả top 1)
     const topScore = partialCandidates[0].score;
     const filteredPartials = partialCandidates
       .filter(h => h.score >= topScore * 0.55)
@@ -789,18 +850,21 @@ export interface DisplayAnswer {
 }
 
 export const getDisplayAnswers = (question: Question): DisplayAnswer[] =>
-  (question.answers || []).map(a => ({
-    id: a.id,
-    text: stripMarkup(a.text),
-    correct: Boolean(question.correctAnswerId) && a.id === question.correctAnswerId,
+  (Array.isArray(question?.answers) ? question.answers : []).map((a, idx) => ({
+    id: a?.id || `ans-${idx}`,
+    text: stripMarkup(a?.text || ''),
+    correct: Boolean(question?.correctAnswerId) && a?.id === question.correctAnswerId,
   }));
 
 export const resolveImages = (question: Question): string[] => {
   const base = import.meta.env.BASE_URL || '/';
-  const raw = question.images && question.images.length > 0
+  const raw = Array.isArray(question?.images) && question.images.length > 0
     ? question.images
-    : question.image
+    : question?.image
       ? [question.image]
       : [];
-  return raw.map(src => `${base}${src.startsWith('/') ? src.slice(1) : src}`);
+  return raw
+    .map(src => String(src || '').trim())
+    .filter(Boolean)
+    .map(src => (/^https?:\/\//i.test(src) ? src : `${base}${src.startsWith('/') ? src.slice(1) : src}`));
 };
