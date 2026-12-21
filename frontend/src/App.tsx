@@ -14,6 +14,7 @@ import PronunciationEdPage from './pages/PronunciationEdPage';
 import EnglishTensesPage from './pages/EnglishTensesPage';
 import GrammarTopicPage from './pages/GrammarTopicPage';
 import PrepositionsPage from './pages/PrepositionsPage';
+import EnglishTimePage from './pages/EnglishTimePage';
 import { Menu, Moon, Sun, Search, FileSearch } from 'lucide-react';
 
 import TopNav from './components/TopNav';
@@ -175,6 +176,7 @@ function App() {
     if (pathname.startsWith('/irregular-verbs')) return 'Động từ BQT';
     if (pathname.startsWith('/prepositions')) return 'Giới từ';
     if (pathname === '/ed-rules') return 'Quy tắc đuôi -ed';
+    if (pathname === '/telling-time') return 'Đọc giờ Tiếng Anh';
     if (pathname === '/grammar/this-that') return 'This / That / These / Those';
     if (pathname === '/grammar/countable') return 'Đếm được & Không đếm được';
     if (pathname === '/grammar/a-an') return 'Mạo từ A / An';
@@ -290,6 +292,7 @@ function App() {
             <Route path="/tenses/:tenseId" element={<EnglishTensesPage />} />
             <Route path="/prepositions" element={<PrepositionsPage />} />
             <Route path="/prepositions/:prepId" element={<PrepositionsPage />} />
+            <Route path="/telling-time" element={<EnglishTimePage />} />
             <Route path="/grammar/:topic" element={<GrammarTopicPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

@@ -12,6 +12,7 @@ import {
   Search,
   Sparkles,
   Clock,
+  Clock3,
   X,
   Command,
   MapPin,
@@ -237,6 +238,15 @@ export const TopNav: React.FC<TopNavProps> = ({
       isActive: pathname.startsWith("/prepositions"),
     },
     {
+      id: "mega-telling-time",
+      to: "/telling-time",
+      label: "Cách đọc giờ Tiếng Anh",
+      desc: "Past – To – Half past – O'clock & đồng hồ tương tác",
+      icon: Clock3,
+      iconTone: "green",
+      isActive: pathname === "/telling-time",
+    },
+    {
       id: "mega-a-an",
       to: "/grammar/a-an",
       label: "Mạo từ A / An",
@@ -304,6 +314,7 @@ export const TopNav: React.FC<TopNavProps> = ({
   const isGrammarDropdownActive =
     pathname.startsWith("/grammar/") ||
     pathname === "/ed-rules" ||
+    pathname === "/telling-time" ||
     pathname.startsWith("/setup/english-");
 
   const primaryLinks = [

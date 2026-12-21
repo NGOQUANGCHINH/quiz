@@ -53,6 +53,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
   const isMenuActive =
     isSidebarOpen ||
     pathname === '/ed-rules' ||
+    pathname === '/telling-time' ||
     pathname.startsWith('/prepositions') ||
     pathname.startsWith('/grammar/') ||
     pathname === '/import';

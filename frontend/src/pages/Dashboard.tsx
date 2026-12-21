@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Keyboard, FileSearch, Calendar } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Clock3, Keyboard, FileSearch, Calendar } from 'lucide-react';
 
 interface Props {
   activeTab: 'materials' | 'english';
@@ -229,6 +229,21 @@ export default function Dashboard({ activeTab }: Props) {
           )
         ) : (
           <div className="dashboard-cards-grid">
+            <div className="card dashboard-quiz-card">
+              <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>Học cách đọc giờ Tiếng Anh</h3>
+              <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
+                Past – To – Half past – O&apos;clock &amp; đồng hồ tương tác
+              </p>
+              <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
+                <Link
+                  to="/telling-time"
+                  className="btn btn-primary"
+                  style={{ width: '100%', whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.45rem', padding: '0.65rem 1rem' }}
+                >
+                  <Clock3 size={16} /> Mở đồng hồ học giờ
+                </Link>
+              </div>
+            </div>
             {englishDisplayList.map(topic => (
               <div key={topic.id} className="card dashboard-quiz-card">
                 <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{topic.title}</h3>
