@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import {
-  GraduationCap,
   BookOpen,
   Clock,
   Volume2,
@@ -154,19 +153,8 @@ export default function EnglishTimePage() {
   return (
     <div className="et-page">
       <div className="et-layout">
-        {/* ================= CỘT TRÁI: TIÊU ĐỀ + QUY TẮC + SƠ ĐỒ ================= */}
+        {/* ================= CỘT TRÁI: QUY TẮC + SƠ ĐỒ ================= */}
         <aside className="et-left-col">
-          {/* Header Card */}
-          <div className="et-hero-card">
-            <div className="et-hero-badge" aria-hidden="true">
-              <GraduationCap size={26} />
-            </div>
-            <div className="et-hero-text">
-              <h1 className="et-hero-title">Học cách đọc giờ tiếng Anh</h1>
-              <p className="et-hero-sub">Past – To – Half past – O&apos;clock</p>
-            </div>
-          </div>
-
           {/* Card Quy tắc chính */}
           <section className="et-card et-rules-card" aria-label="Quy tắc chính">
             <h2 className="et-section-heading">

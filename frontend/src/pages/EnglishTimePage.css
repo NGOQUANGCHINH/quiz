@@ -6,8 +6,6 @@
   --et-card-bg: #ffffff;
   --et-card-border: #e7eaf3;
   --et-card-shadow: 0 8px 28px -8px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
-  --et-hero-bg: linear-gradient(135deg, #f4f7ff 0%, #eef2ff 100%);
-  --et-hero-border: #e0e7ff;
   --et-text: #0f172a;
   --et-text-muted: #475569;
   --et-heading-purple: #5b21b6;
@@ -101,8 +99,6 @@
   --et-card-bg: #1b2434;
   --et-card-border: #2e3b52;
   --et-card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.45);
-  --et-hero-bg: linear-gradient(135deg, #1d2842 0%, #232c48 100%);
-  --et-hero-border: #33456b;
   --et-text: #f8fafc;
   --et-text-muted: #94a3b8;
   --et-heading-purple: #c4b5fd;
@@ -186,10 +182,6 @@
 .et-page .lucide {
   flex-shrink: 0;
 }
-.et-hero-badge .lucide {
-  width: 26px;
-  height: 26px;
-}
 .et-heading-icon {
   width: 20px;
   height: 20px;
@@ -222,7 +214,7 @@
   display: grid;
   grid-template-columns: minmax(350px, 425px) minmax(0, 1fr);
   gap: 18px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .et-left-col {
@@ -236,53 +228,6 @@
   border: 1px solid var(--et-card-border);
   border-radius: 18px;
   box-shadow: var(--et-card-shadow);
-}
-
-/* ==========================================================================
-   CỘT TRÁI — HEADER CARD
-   ========================================================================== */
-.et-hero-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 14px 16px;
-  border-radius: 18px;
-  background: var(--et-hero-bg);
-  border: 1px solid var(--et-hero-border);
-  box-shadow: var(--et-card-shadow);
-}
-
-.et-hero-badge {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
-}
-
-.et-hero-text {
-  min-width: 0;
-}
-
-.et-hero-title {
-  margin: 0;
-  font-size: 21px;
-  font-weight: 800;
-  line-height: 1.25;
-  color: var(--et-text);
-  letter-spacing: -0.02em;
-}
-
-.et-hero-sub {
-  margin: 3px 0 0;
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--et-text-muted);
 }
 
 /* ==========================================================================
@@ -441,12 +386,17 @@
    ========================================================================== */
 .et-diagram-card {
   padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .et-diagram-wrap {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  flex: 1;
   gap: 0;
   padding-top: 2px;
 }
@@ -617,14 +567,17 @@
   padding: 24px 26px 22px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   gap: 20px;
+  height: 100%;
 }
 
 .et-stage {
   display: grid;
-  grid-template-columns: minmax(250px, 315px) minmax(0, 1fr);
+  grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
   gap: 24px;
   align-items: center;
+  flex: 1;
 }
 
 .et-clock-col {
@@ -1123,25 +1076,23 @@
     gap: 14px;
   }
 
-  /* Trên điện thoại/tablet: Tiêu đề → Đồng hồ tương tác → Quy tắc → Sơ đồ */
+  /* Trên điện thoại/tablet: Đồng hồ tương tác → Quy tắc → Sơ đồ */
   .et-left-col {
     display: contents;
   }
 
-  .et-hero-card {
-    order: 1;
-  }
-
   .et-main-card {
-    order: 2;
+    order: 1;
+    height: auto;
   }
 
   .et-rules-card {
-    order: 3;
+    order: 2;
   }
 
   .et-diagram-card {
-    order: 4;
+    order: 3;
+    flex: initial;
   }
 }
 
