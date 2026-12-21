@@ -391,6 +391,52 @@
   flex-direction: column;
 }
 
+.et-diagram-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.et-diagram-heading {
+  margin: 0;
+}
+
+.et-diag-live-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: 1.5px solid transparent;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.et-diag-live-badge.tone-oclock {
+  background: var(--et-oclock-bg);
+  border-color: var(--et-oclock-accent);
+  color: var(--et-oclock-accent);
+}
+.et-diag-live-badge.tone-past {
+  background: var(--et-past-bg);
+  border-color: var(--et-past-accent);
+  color: var(--et-past-accent);
+}
+.et-diag-live-badge.tone-half {
+  background: var(--et-half-bg);
+  border-color: var(--et-half-accent);
+  color: var(--et-half-accent);
+}
+.et-diag-live-badge.tone-to {
+  background: var(--et-to-bg);
+  border-color: var(--et-to-accent);
+  color: var(--et-to-accent);
+}
+
 .et-diagram-wrap {
   display: flex;
   flex-direction: column;
@@ -506,13 +552,95 @@
 /* SVG Styles (cả đồng hồ mini và đồng hồ chính) */
 .et-svg-half-to {
   fill: var(--et-dial-to);
+  transition: opacity 0.16s ease;
 }
 .et-svg-half-past {
   fill: var(--et-dial-past);
+  transition: opacity 0.16s ease;
+}
+.et-svg-half-to.is-zone-dim,
+.et-svg-half-past.is-zone-dim {
+  opacity: 0.38;
 }
 .et-clickable-zone {
   cursor: pointer;
 }
+.et-svg-sweep-sector {
+  pointer-events: none;
+}
+.et-svg-sweep-sector.tone-past {
+  fill: rgba(34, 197, 94, 0.24);
+}
+.et-svg-sweep-sector.tone-to {
+  fill: rgba(249, 115, 22, 0.26);
+}
+.et-svg-sweep-sector.tone-half {
+  fill: rgba(168, 85, 247, 0.24);
+}
+
+.et-svg-sweep-arc {
+  fill: none;
+  stroke-width: 3.8;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.et-svg-sweep-arc.tone-past {
+  stroke: var(--et-past-accent);
+  filter: drop-shadow(0 0 3px rgba(34, 197, 94, 0.55));
+}
+.et-svg-sweep-arc.tone-to {
+  stroke: var(--et-to-accent);
+  filter: drop-shadow(0 0 3px rgba(249, 115, 22, 0.55));
+}
+.et-svg-sweep-arc.tone-half {
+  stroke: var(--et-half-accent);
+  filter: drop-shadow(0 0 3px rgba(168, 85, 247, 0.55));
+}
+
+.et-svg-diag-hand {
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  pointer-events: none;
+  opacity: 0.9;
+}
+.et-svg-diag-hand.tone-oclock {
+  stroke: var(--et-oclock-accent);
+}
+.et-svg-diag-hand.tone-past {
+  stroke: var(--et-past-accent);
+}
+.et-svg-diag-hand.tone-half {
+  stroke: var(--et-half-accent);
+}
+.et-svg-diag-hand.tone-to {
+  stroke: var(--et-to-accent);
+}
+
+.et-svg-diag-pivot,
+.et-svg-diag-dot {
+  pointer-events: none;
+}
+.et-svg-diag-dot {
+  stroke: var(--et-card-bg);
+  stroke-width: 1.5;
+}
+.et-svg-diag-pivot.tone-oclock,
+.et-svg-diag-dot.tone-oclock {
+  fill: var(--et-oclock-accent);
+}
+.et-svg-diag-pivot.tone-past,
+.et-svg-diag-dot.tone-past {
+  fill: var(--et-past-accent);
+}
+.et-svg-diag-pivot.tone-half,
+.et-svg-diag-dot.tone-half {
+  fill: var(--et-half-accent);
+}
+.et-svg-diag-pivot.tone-to,
+.et-svg-diag-dot.tone-to {
+  fill: var(--et-to-accent);
+}
+
 .et-svg-divider {
   stroke: var(--et-clock-divider);
   stroke-width: 1.25;
@@ -542,6 +670,7 @@
   dominant-baseline: central;
   cursor: pointer;
   user-select: none;
+  transition: opacity 0.16s ease;
 }
 .et-svg-zone-sub {
   font-size: 8.2px;
@@ -550,6 +679,11 @@
   dominant-baseline: central;
   cursor: pointer;
   user-select: none;
+  transition: opacity 0.16s ease;
+}
+.et-svg-zone-title.is-zone-dim,
+.et-svg-zone-sub.is-zone-dim {
+  opacity: 0.42;
 }
 .et-svg-zone-title.zone-to,
 .et-svg-zone-sub.zone-to {

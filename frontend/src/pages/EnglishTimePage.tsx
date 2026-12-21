@@ -29,6 +29,40 @@ const HOURS = Array.from({ length: 12 }, (_, i) => i + 1);
 const MINUTES = Array.from({ length: 60 }, (_, i) => i);
 const SLIDER_MARKS = [0, 15, 30, 45, 59];
 
+const polarToCartesian = (cx: number, cy: number, r: number, angleDeg: number) => {
+  const rad = ((angleDeg - 90) * Math.PI) / 180;
+  return {
+    x: cx + r * Math.cos(rad),
+    y: cy + r * Math.sin(rad),
+  };
+};
+
+const describeArc = (
+  cx: number,
+  cy: number,
+  r: number,
+  startDeg: number,
+  endDeg: number,
+) => {
+  const start = polarToCartesian(cx, cy, r, startDeg);
+  const end = polarToCartesian(cx, cy, r, endDeg);
+  const largeArc = endDeg - startDeg > 180 ? 1 : 0;
+  return `M ${start.x.toFixed(2)} ${start.y.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${end.x.toFixed(2)} ${end.y.toFixed(2)}`;
+};
+
+const describeSector = (
+  cx: number,
+  cy: number,
+  r: number,
+  startDeg: number,
+  endDeg: number,
+) => {
+  const start = polarToCartesian(cx, cy, r, startDeg);
+  const end = polarToCartesian(cx, cy, r, endDeg);
+  const largeArc = endDeg - startDeg > 180 ? 1 : 0;
+  return `M ${cx} ${cy} L ${start.x.toFixed(2)} ${start.y.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${end.x.toFixed(2)} ${end.y.toFixed(2)} Z`;
+};
+
 export default function EnglishTimePage() {
   const [hour, setHour] = useState<number>(DEFAULT_HOUR);
   const [minute, setMinute] = useState<number>(DEFAULT_MINUTE);
@@ -150,6 +184,42 @@ export default function EnglishTimePage() {
   const minuteAngle = minute * 6;
   const sliderPercent = (minute / 59) * 100;
 
+  // Trạng thái hiển thị liên tục trên Sơ đồ mặt đồng hồ theo mọi phút (0–59)
+  const isPastRange = minute >= 1 && minute <= 29;
+  const isToRange = minute >= 31 && minute <= 59;
+  const diagTone = timeInfo.rule; // 'oclock' | 'past' | 'half' | 'to'
+  const diagStatusLabel =
+    minute === 0
+      ? "O'clock · 00'"
+      : minute === 15
+        ? "Quarter past · 15'"
+        : minute === 30
+          ? "Half past · 30'"
+          : minute === 45
+            ? "Quarter to · 45'"
+            : isPastRange
+              ? `Past · ${minute}'`
+              : `To · ${minute}' (kém ${60 - minute}')`;
+
+  const diagPointerPos = polarToCartesian(90, 90, 68, minuteAngle);
+  const diagHandEnd = polarToCartesian(90, 90, 52, minuteAngle);
+  const diagSweepSector =
+    isPastRange
+      ? describeSector(90, 90, 68, 0, minuteAngle)
+      : minute === 30
+        ? describeSector(90, 90, 68, 0, 180)
+        : isToRange
+          ? describeSector(90, 90, 68, 180, minuteAngle)
+          : null;
+  const diagSweepArc =
+    isPastRange
+      ? describeArc(90, 90, 68, 0, minuteAngle)
+      : minute === 30
+        ? describeArc(90, 90, 68, 0, 180)
+        : isToRange
+          ? describeArc(90, 90, 68, 180, minuteAngle)
+          : null;
+
   return (
     <div className="et-page">
       <div className="et-layout">
@@ -252,10 +322,15 @@ export default function EnglishTimePage() {
 
           {/* Card Sơ đồ mặt đồng hồ */}
           <section className="et-card et-diagram-card" aria-label="Sơ đồ mặt đồng hồ">
-            <h2 className="et-section-heading">
-              <Compass size={20} className="et-heading-icon" />
-              <span>Sơ đồ mặt đồng hồ</span>
-            </h2>
+            <div className="et-diagram-header">
+              <h2 className="et-section-heading et-diagram-heading">
+                <Compass size={20} className="et-heading-icon" />
+                <span>Sơ đồ mặt đồng hồ</span>
+              </h2>
+              <span className={`et-diag-live-badge tone-${diagTone}`}>
+                {diagStatusLabel}
+              </span>
+            </div>
 
             <div className="et-diagram-wrap">
               {/* Top pill: O'CLOCK */}
@@ -291,7 +366,7 @@ export default function EnglishTimePage() {
                     viewBox="0 0 180 180"
                     className="et-diag-svg"
                     role="img"
-                    aria-label="Sơ đồ nửa phải Past và nửa trái To"
+                    aria-label={`Sơ đồ mặt đồng hồ đang ở ${diagStatusLabel}`}
                   >
                     <defs>
                       <clipPath id="et-mini-clock-clip">
@@ -306,7 +381,7 @@ export default function EnglishTimePage() {
                         y="22"
                         width="68"
                         height="136"
-                        className="et-svg-half-to et-clickable-zone"
+                        className={`et-svg-half-to et-clickable-zone ${isToRange ? 'is-zone-active' : isPastRange || minute === 30 ? 'is-zone-dim' : ''}`}
                         onClick={() => {
                           if (minute <= 30 || minute === 0) setMinute(50);
                         }}
@@ -316,11 +391,20 @@ export default function EnglishTimePage() {
                         y="22"
                         width="68"
                         height="136"
-                        className="et-svg-half-past et-clickable-zone"
+                        className={`et-svg-half-past et-clickable-zone ${isPastRange ? 'is-zone-active' : isToRange ? 'is-zone-dim' : ''}`}
                         onClick={() => {
                           if (minute === 0 || minute >= 30) setMinute(20);
                         }}
                       />
+
+                      {/* Vùng quét trực quan theo đúng số phút hiện tại */}
+                      {diagSweepSector && (
+                        <path
+                          d={diagSweepSector}
+                          className={`et-svg-sweep-sector tone-${diagTone}`}
+                        />
+                      )}
+
                       <line
                         x1="90"
                         y1="22"
@@ -333,6 +417,14 @@ export default function EnglishTimePage() {
 
                     {/* Viền tròn đồng hồ */}
                     <circle cx="90" cy="90" r="68" className="et-svg-mini-rim" />
+
+                    {/* Cung viền sáng thể hiện tiến trình phút đang kéo */}
+                    {diagSweepArc && (
+                      <path
+                        d={diagSweepArc}
+                        className={`et-svg-sweep-arc tone-${diagTone}`}
+                      />
+                    )}
 
                     {/* 12 vạch giờ */}
                     {HOURS.map(h => {
@@ -353,6 +445,22 @@ export default function EnglishTimePage() {
                       );
                     })}
 
+                    {/* Kim chỉ phút trực tiếp trên sơ đồ */}
+                    <line
+                      x1="90"
+                      y1="90"
+                      x2={diagHandEnd.x}
+                      y2={diagHandEnd.y}
+                      className={`et-svg-diag-hand tone-${diagTone}`}
+                    />
+                    <circle cx="90" cy="90" r="3.4" className={`et-svg-diag-pivot tone-${diagTone}`} />
+                    <circle
+                      cx={diagPointerPos.x}
+                      cy={diagPointerPos.y}
+                      r="4.5"
+                      className={`et-svg-diag-dot tone-${diagTone}`}
+                    />
+
                     {/* Các số 12, 3, 6, 9 */}
                     <text x="90" y="39" className="et-svg-mini-num">
                       12
@@ -371,7 +479,7 @@ export default function EnglishTimePage() {
                     <text
                       x="66"
                       y="85"
-                      className="et-svg-zone-title zone-to"
+                      className={`et-svg-zone-title zone-to ${isToRange ? 'is-zone-active' : isPastRange || minute === 30 ? 'is-zone-dim' : ''}`}
                       onClick={() => {
                         if (minute <= 30 || minute === 0) setMinute(50);
                       }}
@@ -381,7 +489,7 @@ export default function EnglishTimePage() {
                     <text
                       x="66"
                       y="100"
-                      className="et-svg-zone-sub zone-to"
+                      className={`et-svg-zone-sub zone-to ${isToRange ? 'is-zone-active' : isPastRange || minute === 30 ? 'is-zone-dim' : ''}`}
                       onClick={() => {
                         if (minute <= 30 || minute === 0) setMinute(50);
                       }}
@@ -392,7 +500,7 @@ export default function EnglishTimePage() {
                     <text
                       x="114"
                       y="85"
-                      className="et-svg-zone-title zone-past"
+                      className={`et-svg-zone-title zone-past ${isPastRange ? 'is-zone-active' : isToRange ? 'is-zone-dim' : ''}`}
                       onClick={() => {
                         if (minute === 0 || minute >= 30) setMinute(20);
                       }}
@@ -402,7 +510,7 @@ export default function EnglishTimePage() {
                     <text
                       x="114"
                       y="100"
-                      className="et-svg-zone-sub zone-past"
+                      className={`et-svg-zone-sub zone-past ${isPastRange ? 'is-zone-active' : isToRange ? 'is-zone-dim' : ''}`}
                       onClick={() => {
                         if (minute === 0 || minute >= 30) setMinute(20);
                       }}
