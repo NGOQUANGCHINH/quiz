@@ -11,20 +11,11 @@
   {
     "id": "lap-trinh-mang",
     "title": "Lập trình mạng",
-    "description": "200 câu trắc nghiệm Lập trình mạng (198 câu lý thuyết + 2 câu có hình vẽ, có 25 câu đoạn code)",
-    "questionCount": 200,
+    "description": "198 câu hỏi được nhận diện từ file Word Lập trình mạng",
+    "questionCount": 198,
     "category": "materials",
     "fileUrl": "lap-trinh-mang.json",
     "date": "27/12/2026"
-  },
-  {
-    "id": "java-di-dong-1",
-    "title": "Công nghệ Java cho di động 1",
-    "description": "240 câu trắc nghiệm Công nghệ Java cho di động 1 (239 câu lý thuyết + 1 câu có hình vẽ)",
-    "questionCount": 240,
-    "category": "materials",
-    "fileUrl": "java-di-dong-1.json",
-    "date": "25/12/2026"
   },
   {
     "id": "java-di-dong-2",
