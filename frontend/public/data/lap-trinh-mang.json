@@ -2,7 +2,7 @@
   "id": "lap-trinh-mang",
   "title": "Lập trình mạng",
   "category": "materials",
-  "description": "200 câu trắc nghiệm Lập trình mạng",
+  "description": "201 câu trắc nghiệm Lập trình mạng",
   "questions": [
     {
       "id": "ltm-q001",
@@ -3345,11 +3345,11 @@
       "id": "ltm-q104",
       "stt": 104,
       "nhan": "Câu 104",
-      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
+      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
       "keywords": [
         "class",
-        "khởi tạo",
-        "2"
+        "KiemTra",
+        "khởi tạo"
       ],
       "answerKeywords": [
         "1"
@@ -3443,11 +3443,11 @@
       "id": "ltm-q107",
       "stt": 107,
       "nhan": "Câu 107",
-      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId = 1;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n```",
+      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId = 1;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n```",
       "keywords": [
         "class",
-        "khởi tạo",
-        "2"
+        "KiemTra",
+        "khởi tạo"
       ],
       "answerKeywords": [
         "Chương trình báo lỗi"
@@ -4186,8 +4186,39 @@
       "correctAnswerId": "ltm-q130-c"
     },
     {
-      "id": "ltm-q132",
+      "id": "ltm-q131",
       "stt": 130,
+      "nhan": "Câu 131",
+      "question": "Biên dịch có lỗi và đưa ra thông báo lỗi \"Duplicate main() method declaration\"",
+      "keywords": [
+        "Biên dịch",
+        "lỗi",
+        "thông báo"
+      ],
+      "answerKeywords": [
+        "Biên dịch",
+        "màn hình",
+        "kết quả"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q131-a",
+          "text": "Biên dịch thành công và đưa ra màn hình kết quả \"a\" khi chạy với đối số của 'a'"
+        },
+        {
+          "id": "ltm-q131-b",
+          "text": "Biên dịch thành công nhưng sẽ đưa ra lỗi xảy ra ngoại lệ khi chạy"
+        },
+        {
+          "id": "ltm-q131-c",
+          "text": "Biên dịch thành công và đưa màn hình kết quả \"In first main()\" khi chạy với đối số của 'a'"
+        }
+      ],
+      "correctAnswerId": "ltm-q131-c"
+    },
+    {
+      "id": "ltm-q132",
+      "stt": 131,
       "nhan": "Câu 132",
       "question": "Cho đoạn mã: int a = 9/0. Kết quả của đoạn mã là gì?",
       "keywords": [
@@ -4220,7 +4251,7 @@
     },
     {
       "id": "ltm-q133",
-      "stt": 131,
+      "stt": 132,
       "nhan": "Câu 133",
       "question": "Lớp DatagramPacket trong lập trình mạng được sử dụng với mục đích gì",
       "keywords": [
@@ -4254,7 +4285,7 @@
     },
     {
       "id": "ltm-q134",
-      "stt": 132,
+      "stt": 133,
       "nhan": "Câu 134",
       "question": "Thư viện cần thiết được dùng để lập trình mạng",
       "keywords": [
@@ -4285,7 +4316,7 @@
     },
     {
       "id": "ltm-q135",
-      "stt": 133,
+      "stt": 134,
       "nhan": "Câu 135",
       "question": "Phương thức getFile( ) trong lớp URL có ý nghĩa gì",
       "keywords": [
@@ -4318,7 +4349,7 @@
     },
     {
       "id": "ltm-q136",
-      "stt": 134,
+      "stt": 135,
       "nhan": "Câu 136",
       "question": "Phương thức receive( DatagramPacket p) trong lớp DatagramSocket được sử dụng với mục đích gì",
       "keywords": [
@@ -4351,7 +4382,7 @@
     },
     {
       "id": "ltm-q137",
-      "stt": 135,
+      "stt": 136,
       "nhan": "Câu 137",
       "question": "Các máy tính trên Internet giao tiếp với nhau thông qua giao thức gì",
       "keywords": [
@@ -4382,7 +4413,7 @@
     },
     {
       "id": "ltm-q138",
-      "stt": 136,
+      "stt": 137,
       "nhan": "Câu 138",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf[], ……. len, InetAddress host, int port) trong lớp DatagramPacket",
       "keywords": [
@@ -4415,7 +4446,7 @@
     },
     {
       "id": "ltm-q139",
-      "stt": 137,
+      "stt": 138,
       "nhan": "Câu 139",
       "question": "Khi chạy ứng dụng theo mô hình Client/Server, thì chương trình nào phải chạy trước",
       "keywords": [
@@ -4448,7 +4479,7 @@
     },
     {
       "id": "ltm-q140",
-      "stt": 138,
+      "stt": 139,
       "nhan": "Câu 140",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( …… buf[], int len, InetAddress host, int port) trong lớp DatagramPacket",
       "keywords": [
@@ -4481,7 +4512,7 @@
     },
     {
       "id": "ltm-q141",
-      "stt": 139,
+      "stt": 140,
       "nhan": "Câu 141",
       "question": "Phương thức DatagramPacket( byte buf[], int len, InetAddress host, int port) trong lớp DatagramPacket được sử dụng với mục đích gì",
       "keywords": [
@@ -4512,7 +4543,7 @@
     },
     {
       "id": "ltm-q142",
-      "stt": 140,
+      "stt": 141,
       "nhan": "Câu 142",
       "question": "Multicast là gì?",
       "keywords": [
@@ -4543,7 +4574,7 @@
     },
     {
       "id": "ltm-q143",
-      "stt": 141,
+      "stt": 142,
       "nhan": "Câu 143",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.1 là nhóm gì?",
       "keywords": [
@@ -4576,7 +4607,7 @@
     },
     {
       "id": "ltm-q144",
-      "stt": 142,
+      "stt": 143,
       "nhan": "Câu 144",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.2 là nhóm gì?",
       "keywords": [
@@ -4609,7 +4640,7 @@
     },
     {
       "id": "ltm-q145",
-      "stt": 143,
+      "stt": 144,
       "nhan": "Câu 145",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.4 là nhóm gì?",
       "keywords": [
@@ -4643,7 +4674,7 @@
     },
     {
       "id": "ltm-q146",
-      "stt": 144,
+      "stt": 145,
       "nhan": "Câu 146",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.5 là nhóm gì?",
       "keywords": [
@@ -4677,7 +4708,7 @@
     },
     {
       "id": "ltm-q147",
-      "stt": 145,
+      "stt": 146,
       "nhan": "Câu 147",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.13 là nhóm gì?",
       "keywords": [
@@ -4711,7 +4742,7 @@
     },
     {
       "id": "ltm-q148",
-      "stt": 146,
+      "stt": 147,
       "nhan": "Câu 148",
       "question": "Việc chọn một giá trị time-to-live (TTL) tốt trên các gói tin multicast là khó xác định. Giá trị hợp lệ của TTL nằm trong khoảng nào?",
       "keywords": [
@@ -4744,7 +4775,7 @@
     },
     {
       "id": "ltm-q149",
-      "stt": 147,
+      "stt": 148,
       "nhan": "Câu 149",
       "question": "Lớp java.net.MulticastSocket được sử dụng như thế nào?",
       "keywords": [
@@ -4776,7 +4807,7 @@
     },
     {
       "id": "ltm-q150",
-      "stt": 148,
+      "stt": 149,
       "nhan": "Câu 150",
       "question": "Multicast là gì?",
       "keywords": [
@@ -4807,7 +4838,7 @@
     },
     {
       "id": "ltm-q151",
-      "stt": 149,
+      "stt": 150,
       "nhan": "Câu 151",
       "question": "Địa chỉ Multicast là dải địa chỉ nào?",
       "keywords": [
@@ -4840,7 +4871,7 @@
     },
     {
       "id": "ltm-q152",
-      "stt": 150,
+      "stt": 151,
       "nhan": "Câu 152",
       "question": "Một nhóm multicast là một tập hợp các host cùng chia sẻ một địa chỉ multicast. Để tạo một nhóm multicast ta làm như thế nào?",
       "keywords": [
@@ -4873,7 +4904,7 @@
     },
     {
       "id": "ltm-q153",
-      "stt": 151,
+      "stt": 152,
       "nhan": "Câu 153",
       "question": "Lớp java.net.MulticastSocket là lớp con của lớp nào?",
       "keywords": [
@@ -4905,7 +4936,7 @@
     },
     {
       "id": "ltm-q154",
-      "stt": 152,
+      "stt": 153,
       "nhan": "Câu 154",
       "question": "Một Multicast API không hỗ trợ hoạt động nào?",
       "keywords": [
@@ -4942,7 +4973,7 @@
     },
     {
       "id": "ltm-q155",
-      "stt": 153,
+      "stt": 154,
       "nhan": "Câu 155",
       "question": "Sự khác nhau cơ bản giữa truyền thông multicast và truyền thông broadcast là gì?",
       "keywords": [
@@ -4979,7 +5010,7 @@
     },
     {
       "id": "ltm-q156",
-      "stt": 154,
+      "stt": 155,
       "nhan": "Câu 156",
       "question": "Giao thức nào sử dụng địa chỉ IP là 224.0.0.5 và 224.0.0.6 cho truyền thông multicast?",
       "keywords": [
@@ -5012,7 +5043,7 @@
     },
     {
       "id": "ltm-q157",
-      "stt": 155,
+      "stt": 156,
       "nhan": "Câu 157",
       "question": "Sử dụng Internet Group Management Protocol version 2 (IGMPv2), một nút mạng làm thế nào để thoát ra hoặc ngừng tham gia vào một nhóm multicast?",
       "keywords": [
@@ -5045,7 +5076,7 @@
     },
     {
       "id": "ltm-q158",
-      "stt": 156,
+      "stt": 157,
       "nhan": "Câu 158",
       "question": "Sử dụng Internet Group Management Protocol version 1 (IGMPv1), một nút mạng làm thế nào để thoát ra hoặc ngừng tham gia vào một nhóm multicast?",
       "keywords": [
@@ -5078,7 +5109,7 @@
     },
     {
       "id": "ltm-q159",
-      "stt": 157,
+      "stt": 158,
       "nhan": "Câu 159",
       "question": "Giao thức multicast thực hiện trong lớp nào của mô hình OSI?",
       "keywords": [
@@ -5119,7 +5150,7 @@
     },
     {
       "id": "ltm-q160",
-      "stt": 158,
+      "stt": 159,
       "nhan": "Câu 160",
       "question": "Constructor là gì?",
       "keywords": [
@@ -5151,7 +5182,7 @@
     },
     {
       "id": "ltm-q161",
-      "stt": 159,
+      "stt": 160,
       "nhan": "Câu 161",
       "question": "Đâu là cách khai báo tạo ra chuỗi ký tự",
       "keywords": [
@@ -5183,7 +5214,7 @@
     },
     {
       "id": "ltm-q162",
-      "stt": 160,
+      "stt": 161,
       "nhan": "Câu 162",
       "question": "Phương thức getInetAddress() trong lớp Socket được dùng để làm gì ?",
       "keywords": [
@@ -5218,7 +5249,7 @@
     },
     {
       "id": "ltm-q163",
-      "stt": 161,
+      "stt": 162,
       "nhan": "Câu 163",
       "question": "Phương thức replaceFirst(char old, char new) được dùng để làm gì ?",
       "keywords": [
@@ -5250,7 +5281,7 @@
     },
     {
       "id": "ltm-q164",
-      "stt": 162,
+      "stt": 163,
       "nhan": "Câu 164",
       "question": "Cho đoạn chương trình, Chọn phát biểu đúng: int[] x = new int[25];",
       "keywords": [
@@ -5283,7 +5314,7 @@
     },
     {
       "id": "ltm-q165",
-      "stt": 163,
+      "stt": 164,
       "nhan": "Câu 165",
       "question": "Mô hình Client - Server thỏa mãn điều kiện nào?",
       "keywords": [
@@ -5315,7 +5346,7 @@
     },
     {
       "id": "ltm-q166",
-      "stt": 164,
+      "stt": 165,
       "nhan": "Câu 166",
       "question": "Chương trình được viết bằng ngôn ngữ Java có thể chạy trên bất kỳ nền nào bởi vì…",
       "keywords": [
@@ -5348,7 +5379,7 @@
     },
     {
       "id": "ltm-q167",
-      "stt": 165,
+      "stt": 166,
       "nhan": "Câu 167",
       "question": "Phương thức getPort() trong lớp URL có ý nghĩa gì ?",
       "keywords": [
@@ -5383,7 +5414,7 @@
     },
     {
       "id": "ltm-q168",
-      "stt": 166,
+      "stt": 167,
       "nhan": "Câu 168",
       "question": "Phương thức getData() trong lớp DatagramPacket được sử dụng với mục đích gì ?",
       "keywords": [
@@ -5417,9 +5448,9 @@
     },
     {
       "id": "ltm-q169",
-      "stt": 167,
+      "stt": 168,
       "nhan": "Câu 169",
-      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình là gì?\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
+      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
       "keywords": [
         "chuỗi",
         "địa chỉ",
@@ -5450,9 +5481,9 @@
     },
     {
       "id": "ltm-q170",
-      "stt": 168,
+      "stt": 169,
       "nhan": "Câu 170",
-      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình là gì?\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
+      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
       "keywords": [
         "chuỗi",
         "địa chỉ",
@@ -5483,7 +5514,7 @@
     },
     {
       "id": "ltm-q171",
-      "stt": 169,
+      "stt": 170,
       "nhan": "Câu 171",
       "question": "Phương thức getPort() trong lớp DatagramPacket được sử dụng với mục đích gì ?",
       "keywords": [
@@ -5516,9 +5547,9 @@
     },
     {
       "id": "ltm-q172",
-      "stt": 170,
+      "stt": 171,
       "nhan": "Câu 172",
-      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, ...., và số cổng",
+      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, ...., và số cổng\"",
       "keywords": [
         "gói dữ liệu",
         "cổng"
@@ -5548,9 +5579,9 @@
     },
     {
       "id": "ltm-q173",
-      "stt": 171,
+      "stt": 172,
       "nhan": "Câu 173",
-      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin:..., chiều dài gói, địa chỉ IP, và số cổng",
+      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin:..., chiều dài gói, địa chỉ IP, và số cổng\"",
       "keywords": [
         "gói dữ liệu",
         "địa chỉ",
@@ -5581,9 +5612,9 @@
     },
     {
       "id": "ltm-q174",
-      "stt": 172,
+      "stt": 173,
       "nhan": "Câu 174",
-      "question": "Điền vào phần …… cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, ……, địa chỉ IP, và số cổng",
+      "question": "Điền vào phần …… cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, ……, địa chỉ IP, và số cổng\"",
       "keywords": [
         "gói dữ liệu",
         "địa chỉ",
@@ -5614,9 +5645,9 @@
     },
     {
       "id": "ltm-q175",
-      "stt": 173,
+      "stt": 174,
       "nhan": "Câu 175",
-      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, địa chỉ IP , và ....",
+      "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, địa chỉ IP , và ....\"",
       "keywords": [
         "gói dữ liệu",
         "địa chỉ",
@@ -5647,7 +5678,7 @@
     },
     {
       "id": "ltm-q176",
-      "stt": 174,
+      "stt": 175,
       "nhan": "Câu 176",
       "question": "Các định nghĩa phương thức sau đây định nghĩa nào sai:",
       "keywords": [
@@ -5679,7 +5710,7 @@
     },
     {
       "id": "ltm-q177",
-      "stt": 175,
+      "stt": 176,
       "nhan": "Câu 177",
       "question": "Trong cùng một máy có nhiều ứng dụng mạng cùng chạy, để phân biệt các ứng dụng với nhau thường dùng thông số nào sau đây?",
       "keywords": [
@@ -5710,7 +5741,7 @@
     },
     {
       "id": "ltm-q178",
-      "stt": 176,
+      "stt": 177,
       "nhan": "Câu 178",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau DatagramPacket( …… buf[], int len) trong lớp DatagramPacket",
       "keywords": [
@@ -5742,7 +5773,7 @@
     },
     {
       "id": "ltm-q179",
-      "stt": 177,
+      "stt": 178,
       "nhan": "Câu 179",
       "question": "Package là tập hợp của:",
       "keywords": [
@@ -5773,7 +5804,7 @@
     },
     {
       "id": "ltm-q180",
-      "stt": 178,
+      "stt": 179,
       "nhan": "Câu 180",
       "question": "Mỗi gói dữ liệu trong lập trình mạng chứa thông tin gì",
       "keywords": [
@@ -5804,7 +5835,7 @@
     },
     {
       "id": "ltm-q181",
-      "stt": 179,
+      "stt": 180,
       "nhan": "Câu 181",
       "question": "Phương thức writeBytes( String v) trong lớp DataOutputStream được sử dụng với mục đích gì",
       "keywords": [
@@ -5837,7 +5868,7 @@
     },
     {
       "id": "ltm-q182",
-      "stt": 180,
+      "stt": 181,
       "nhan": "Câu 182",
       "question": "Phương thức getPort( ) trong lớp Socket được dùng để làm gì",
       "keywords": [
@@ -5869,7 +5900,7 @@
     },
     {
       "id": "ltm-q183",
-      "stt": 181,
+      "stt": 182,
       "nhan": "Câu 183",
       "question": "Phương thức ServerSocket(int port, int count) trong lớp ServerSocket được sử dụng với mục đích gì",
       "keywords": [
@@ -5904,7 +5935,7 @@
     },
     {
       "id": "ltm-q184",
-      "stt": 182,
+      "stt": 183,
       "nhan": "Câu 184",
       "question": "Lớp Socket trong lập trình mạng được sử dụng khi viết chương trình bên phía máy nào trong lập trình theo mô hình Client/Server:",
       "keywords": [
@@ -5937,7 +5968,7 @@
     },
     {
       "id": "ltm-q185",
-      "stt": 183,
+      "stt": 184,
       "nhan": "Câu 185",
       "question": "Phương thức writeInt( int v) trong lớp DataOutputStream được sử dụng với mục đích gì ?",
       "keywords": [
@@ -5970,7 +6001,7 @@
     },
     {
       "id": "ltm-q186",
-      "stt": 184,
+      "stt": 185,
       "nhan": "Câu 186",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf..., int len) trong lớp DatagramPacket",
       "keywords": [
@@ -6003,7 +6034,7 @@
     },
     {
       "id": "ltm-q187",
-      "stt": 185,
+      "stt": 186,
       "nhan": "Câu 187",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf[], ...len) trong lớp DatagramPacket",
       "keywords": [
@@ -6035,7 +6066,7 @@
     },
     {
       "id": "ltm-q188",
-      "stt": 186,
+      "stt": 187,
       "nhan": "Câu 188",
       "question": "Lệnh str.charAt(n) có tác dụng gì?",
       "keywords": [
@@ -6066,7 +6097,7 @@
     },
     {
       "id": "ltm-q189",
-      "stt": 187,
+      "stt": 188,
       "nhan": "Câu 189",
       "question": "Socket API dùng cơ chế gì?",
       "keywords": [
@@ -6098,7 +6129,7 @@
     },
     {
       "id": "ltm-q190",
-      "stt": 188,
+      "stt": 189,
       "nhan": "Câu 190",
       "question": "Việc gửi dữ liệu multicast gồm các đặc điểm nào?\nTruyền thông là không cần kết nối trước (1).\nCần phải tạo ra một MulticastSocket (2).\nCần phải thiết lập giá trị time-to-live đúng cho datagram (3).\nLà các UDP datagram gửi cho một địa chỉ multicast (4).",
       "keywords": [
@@ -6127,7 +6158,7 @@
     },
     {
       "id": "ltm-q191",
-      "stt": 189,
+      "stt": 190,
       "nhan": "Câu 191",
       "question": "Có 4 lớp chính trong Multicast API là các lớp nào?\nInetAddress (1).\nDatagramPacket (2).\nDatagramSocket (3).\nMulticastSocket (4).\nSocketAddress (5).",
       "keywords": [
@@ -6156,7 +6187,7 @@
     },
     {
       "id": "ltm-q192",
-      "stt": 190,
+      "stt": 191,
       "nhan": "Câu 192",
       "question": "Phát biểu nào đúng về multicasting?",
       "keywords": [
@@ -6188,7 +6219,7 @@
     },
     {
       "id": "ltm-q193",
-      "stt": 191,
+      "stt": 192,
       "nhan": "Câu 193",
       "question": "Trong giao thức IGMPv1, một nút mạng có phải chờ một khoảng thời gian truy vấn để xác nhận thành viên trước khi gia nhập một nhóm multicast hay không?",
       "keywords": [
@@ -6223,7 +6254,7 @@
     },
     {
       "id": "ltm-q194",
-      "stt": 192,
+      "stt": 193,
       "nhan": "Câu 194",
       "question": "IP multicasting được định nghĩa là gì?\nIP multicasting là một loạt các giao thức thường được sử dụng với các broadcast cơ bản để gửi đi các thông điệp đến ngắn (1).\nIP multicasting là một loạt các giao thức cho phép lựa chọn chuyển tiếp lưu lượng dựa trên lớp 2 và lớp 3 của mạng để chọn nhóm các nút mạng (2).\nIP multicasting về cơ bản giống như IP broadcasting nhưng với một số chức năng bổ sung của lớp 3 của mạng (3).\nIP multicasting là một công nghệ và hàng loạt các giao thức cho phép các broadcast lựa chọn xuyên qua lớp 3 để định tuyến các biên mạng theo các thông số multicast cụ thể (4).",
       "keywords": [
@@ -6252,7 +6283,7 @@
     },
     {
       "id": "ltm-q195",
-      "stt": 193,
+      "stt": 194,
       "nhan": "Câu 195",
       "question": "Hành động nào phải được thực hiện bởi một máy chủ nếu muốn tham gia vào một nhóm multicast?",
       "keywords": [
@@ -6284,7 +6315,7 @@
     },
     {
       "id": "ltm-q196",
-      "stt": 194,
+      "stt": 195,
       "nhan": "Câu 196",
       "question": "Địa chỉ IP nào dành riêng được sử dụng bởi Internet Group Management Protocol (IGMP) để khám phá và/ hoặc cung cấp dịch vụ keep-alive cho nút mạng tham gia multicast?",
       "keywords": [
@@ -6317,7 +6348,7 @@
     },
     {
       "id": "ltm-q197",
-      "stt": 195,
+      "stt": 196,
       "nhan": "Câu 197",
       "question": "Chọn câu trả lời chính xác nhất trong các câu trả lời sau:",
       "keywords": [
@@ -6349,7 +6380,7 @@
     },
     {
       "id": "ltm-q198",
-      "stt": 196,
+      "stt": 197,
       "nhan": "Câu 198",
       "question": "Cho đoạn chương trình bên phía Server, chương trình giao tiếp qua mạng dùng cơ chế TCP. Chọn câu lệnh đúng nhất điền vào câu lệnh còn thiếu?\n```java\nServerSocket ssk = new ServerSocket( 1234);\nSocket sk = ……………………… ;\nInputStream is = sk.getInputStream();\nOutputStream os = sk.getOutputStream();\n```",
       "keywords": [
@@ -6382,7 +6413,7 @@
     },
     {
       "id": "ltm-q199",
-      "stt": 197,
+      "stt": 198,
       "nhan": "Câu 199",
       "question": "Số hiệu cổng nào không được sử dụng khi lập trình",
       "keywords": [
@@ -6414,7 +6445,7 @@
     },
     {
       "id": "ltm-q200",
-      "stt": 198,
+      "stt": 199,
       "nhan": "Câu 200",
       "question": "Giá trị màu nào là sai trong các màu liệt kê sau khi dùng để thay đổi màu vẽ trên Applet",
       "keywords": [
@@ -6446,7 +6477,7 @@
     },
     {
       "id": "ltm-q201",
-      "stt": 199,
+      "stt": 200,
       "nhan": "Câu 201",
       "question": "Một địa chỉ URL để định dạng một file tài nguyên gồm mấy phần:",
       "keywords": [
@@ -6479,7 +6510,7 @@
     },
     {
       "id": "ltm-q202",
-      "stt": 200,
+      "stt": 201,
       "nhan": "Câu 202",
       "question": "Lớp Socket được dùng trong cơ chế lập trình nào sau đây?",
       "keywords": [
