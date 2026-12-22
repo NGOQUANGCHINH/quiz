@@ -1,3 +1,4 @@
+import { QuestionHighlightedText } from '../components/QuestionHighlightedText';
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import type { ProgressData, Question } from '../types';
@@ -872,7 +873,9 @@ function QuizTakingInner({
                           {LABELS[idx] ?? String.fromCharCode(65 + idx)}
                         </div>
                         <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '3px' }}>
-                          {diffHighlighted[idx]}
+                          {progress.config.mode === 'practice' && hasAnswered && isActuallyCorrect && currentQuestion.answerKeywords?.length
+                            ? <QuestionHighlightedText text={ans.text} keywords={currentQuestion.answerKeywords} />
+                            : diffHighlighted[idx]}
                         </div>
                         {progress.config.mode === 'practice' && hasAnswered && (
                           <>

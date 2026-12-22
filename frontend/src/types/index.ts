@@ -9,6 +9,7 @@ export interface Question {
   nhan?: string;
   question: string;
   keywords?: string[];
+  answerKeywords?: string[];
   image?: string;
   images?: string[];
   needsReview?: string | null;

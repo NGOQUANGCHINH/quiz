@@ -1,0 +1,5 @@
+Câu 131 (Một đáp án)
+Câu 11: Biên dịch có lỗi và đưa ra thông báo lỗi "Duplicate main() method declaration"
+Biên dịch thành công và đưa ra màn hình kết quả "a" khi chạy với đối số của 'a'
+Biên dịch thành công nhưng sẽ đưa ra lỗi xảy ra ngoại lệ khi chạy
+*Biên dịch thành công và đưa màn hình kết quả "In first main()" khi chạy với đối số của 'a'

@@ -6,7 +6,7 @@ import {
   resolveImages,
   splitCodeBlocks,
 } from '../utils/questionSearch';
-import { findKeywordRanges } from '../utils/questionKeywords';
+import { QuestionHighlightedText } from './QuestionHighlightedText';
 import type { SearchEntry, SearchToken } from '../utils/questionSearch';
 
 const OPTION_LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
@@ -27,59 +27,6 @@ export const HighlightedText: React.FC<{ text: string; tokens: SearchToken[] }> 
     pos = end;
   });
   if (pos < text.length) out.push(text.slice(pos));
-  return <>{out}</>;
-};
-
-/** Bôi đỏ từ khóa quan trọng trong câu hỏi + bôi vàng từ khóa đang tìm kiếm (an toàn, không dùng innerHTML). */
-const QuestionHighlightedText: React.FC<{ text: string; tokens: SearchToken[]; keywords?: string[] }> = ({ text, tokens, keywords }) => {
-  const kwRanges = findKeywordRanges(text, keywords);
-  const searchRanges = highlightRanges(text, tokens);
-  if (kwRanges.length === 0 && searchRanges.length === 0) return <>{text}</>;
-
-  const pointSet = new Set<number>([0, text.length]);
-  for (const [s, e] of kwRanges) {
-    pointSet.add(s);
-    pointSet.add(e);
-  }
-  for (const [s, e] of searchRanges) {
-    pointSet.add(s);
-    pointSet.add(e);
-  }
-  const points = [...pointSet].sort((a, b) => a - b);
-
-  const isInside = (ranges: [number, number][], pos: number) =>
-    ranges.some(([s, e]) => pos >= s && pos < e);
-
-  const out: React.ReactNode[] = [];
-  for (let i = 0; i < points.length - 1; i++) {
-    const start = points[i];
-    const end = points[i + 1];
-    if (start >= end) continue;
-    const chunk = text.slice(start, end);
-    const inKw = isInside(kwRanges, start);
-    const inSearch = isInside(searchRanges, start);
-    if (inSearch && inKw) {
-      out.push(
-        <mark key={i} className="qs-mark">
-          <strong className="question-keyword-highlight">{chunk}</strong>
-        </mark>,
-      );
-    } else if (inSearch) {
-      out.push(
-        <mark key={i} className="qs-mark">
-          {chunk}
-        </mark>,
-      );
-    } else if (inKw) {
-      out.push(
-        <strong key={i} className="question-keyword-highlight">
-          {chunk}
-        </strong>,
-      );
-    } else {
-      out.push(chunk);
-    }
-  }
   return <>{out}</>;
 };
 
@@ -206,7 +153,9 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
                       {isCorrect ? <Check size={14} strokeWidth={3} /> : optLabel}
                     </span>
                     <span className="qs-answer-text">
-                      <HighlightedText text={a.text} tokens={tokens} />
+                      {isCorrect && q.answerKeywords?.length
+                        ? <QuestionHighlightedText text={a.text} tokens={tokens} keywords={q.answerKeywords} />
+                        : <HighlightedText text={a.text} tokens={tokens} />}
                       {isCorrect && <span className="qs-sr-only"> (đáp án đúng)</span>}
                     </span>
                   </li>

@@ -11,8 +11,8 @@
   {
     "id": "lap-trinh-mang",
     "title": "Lập trình mạng",
-    "description": "198 câu hỏi được nhận diện từ file Word Lập trình mạng",
-    "questionCount": 198,
+    "description": "200 câu trắc nghiệm Lập trình mạng",
+    "questionCount": 200,
     "category": "materials",
     "fileUrl": "lap-trinh-mang.json",
     "date": "27/12/2026"
@@ -20,7 +20,7 @@
   {
     "id": "java-di-dong-2",
     "title": "Công nghệ Java cho di động 2",
-    "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2 (Android)",
+    "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2",
     "questionCount": 295,
     "category": "materials",
     "fileUrl": "java-di-dong-2.json",

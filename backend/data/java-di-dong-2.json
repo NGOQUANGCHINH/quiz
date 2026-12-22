@@ -2,13 +2,21 @@
   "id": "java-di-dong-2",
   "title": "Công nghệ Java cho di động 2",
   "category": "materials",
-  "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2 (Android)",
+  "description": "295 câu trắc nghiệm Công nghệ Java cho di động 2",
   "questions": [
     {
       "id": "j2-q001",
       "stt": 1,
       "nhan": "Câu 1",
       "question": "Lớp cơ sở nào cho tất cả các lớp Android?",
+      "keywords": [
+        "Lớp cơ sở",
+        "tất cả",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Object"
+      ],
       "answers": [
         {
           "id": "j2-q001-a",
@@ -34,6 +42,12 @@
       "stt": 2,
       "nhan": "Câu 2",
       "question": "Bạn có thể sử dụng trực tiếp nguồn tài nguyên nào sau đây từ những tài nguyên sẵn có?",
+      "keywords": [
+        "tài nguyên"
+      ],
+      "answerKeywords": [
+        "style"
+      ],
       "answers": [
         {
           "id": "j2-q002-a",
@@ -59,6 +73,14 @@
       "stt": 3,
       "nhan": "Câu 3",
       "question": "Tệp nào sau đây mô tả ứng dụng đang được xây dựng và những thành phần nào – hoạt động, dịch vụ, v.v. – đang được ứng dụng đó cung cấp?",
+      "keywords": [
+        "Tệp",
+        "xây dựng",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "AndroidManifest.xml"
+      ],
       "answers": [
         {
           "id": "j2-q003-a",
@@ -84,6 +106,12 @@
       "stt": 4,
       "nhan": "Câu 4",
       "question": "Tập lệnh nào sau đây được sử dụng để xây dựng ứng dụng và cài đặt nó trên thiết bị?",
+      "keywords": [
+        "xây dựng"
+      ],
+      "answerKeywords": [
+        "build.xml"
+      ],
       "answers": [
         {
           "id": "j2-q004-a",
@@ -109,6 +137,12 @@
       "stt": 5,
       "nhan": "Câu 5",
       "question": "Điều nào sau đây chứa ứng dụng sau khi nó được biên dịch?",
+      "keywords": [
+        "biên dịch"
+      ],
+      "answerKeywords": [
+        "bin/"
+      ],
       "answers": [
         {
           "id": "j2-q005-a",
@@ -134,6 +168,13 @@
       "stt": 6,
       "nhan": "Câu 6",
       "question": "Câu nào sau đây chứa mã nguồn Java của ứng dụng?",
+      "keywords": [
+        "mã nguồn",
+        "Java"
+      ],
+      "answerKeywords": [
+        "src/"
+      ],
       "answers": [
         {
           "id": "j2-q006-a",
@@ -159,6 +200,12 @@
       "stt": 7,
       "nhan": "Câu 7",
       "question": "res/ holds là thành phần nào?",
+      "keywords": [
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "resources"
+      ],
       "answers": [
         {
           "id": "j2-q007-a",
@@ -184,6 +231,12 @@
       "stt": 8,
       "nhan": "Câu 8",
       "question": "assets/ holds là thành phần nào?",
+      "keywords": [
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "static files"
+      ],
       "answers": [
         {
           "id": "j2-q008-a",
@@ -209,6 +262,12 @@
       "stt": 9,
       "nhan": "Câu 9",
       "question": "Tiện ích đơn giản nhất là label, trong Android được gọi là _____",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "TextView"
+      ],
       "answers": [
         {
           "id": "j2-q009-a",
@@ -234,6 +293,13 @@
       "stt": 10,
       "nhan": "Câu 10",
       "question": "Tiện ích nào sau đây giúp bạn nhúng hình ảnh vào hoạt động của mình?",
+      "keywords": [
+        "hình ảnh",
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Cả A và B"
+      ],
       "answers": [
         {
           "id": "j2-q010-a",
@@ -259,6 +325,12 @@
       "stt": 11,
       "nhan": "Câu 11",
       "question": "Trường _____ cung cấp hỗ trợ chính tả tự động.",
+      "keywords": [
+        "chính tả tự động"
+      ],
+      "answerKeywords": [
+        "Android:autoText"
+      ],
       "answers": [
         {
           "id": "j2-q011-a",
@@ -284,6 +356,12 @@
       "stt": 12,
       "nhan": "Câu 12",
       "question": "Trường _____ chỉ chấp nhận một số chữ số nhất định.",
+      "keywords": [
+        "chữ số"
+      ],
+      "answerKeywords": [
+        "Android:digits"
+      ],
       "answers": [
         {
           "id": "j2-q012-a",
@@ -309,6 +387,12 @@
       "stt": 13,
       "nhan": "Câu 13",
       "question": "Trường _____ được sử dụng cho đầu vào một dòng hoặc đầu vào nhiều dòng.",
+      "keywords": [
+        "đầu vào"
+      ],
+      "answerKeywords": [
+        "Android:singleLine"
+      ],
       "answers": [
         {
           "id": "j2-q013-a",
@@ -334,6 +418,12 @@
       "stt": 14,
       "nhan": "Câu 14",
       "question": "Chúng ta sử dụng phương pháp nào sau đây để lấy gốc của cây?",
+      "keywords": [
+        "gốc của cây"
+      ],
+      "answerKeywords": [
+        "getRootView()"
+      ],
       "answers": [
         {
           "id": "j2-q014-a",
@@ -359,6 +449,12 @@
       "stt": 15,
       "nhan": "Câu 15",
       "question": "Nếu bạn muốn tăng khoảng trắng giữa các widget, bạn sẽ cần sử dụng thuộc tính ______:",
+      "keywords": [
+        "khoảng trắng"
+      ],
+      "answerKeywords": [
+        "Android:padding"
+      ],
       "answers": [
         {
           "id": "j2-q015-a",
@@ -384,6 +480,13 @@
       "stt": 16,
       "nhan": "Câu 16",
       "question": "Thuộc tính Android:layout_alignParentTop nhận một giá trị:",
+      "keywords": [
+        "Android",
+        "giá trị"
+      ],
+      "answerKeywords": [
+        "Boolean"
+      ],
       "answers": [
         {
           "id": "j2-q016-a",
@@ -409,6 +512,14 @@
       "stt": 17,
       "nhan": "Câu 17",
       "question": "Hệ điều hành di động của Android dựa trên phiên bản sửa đổi của:",
+      "keywords": [
+        "Hệ điều hành",
+        "Android",
+        "phiên bản"
+      ],
+      "answerKeywords": [
+        "Linux kernel"
+      ],
       "answers": [
         {
           "id": "j2-q017-a",
@@ -434,6 +545,12 @@
       "stt": 18,
       "nhan": "Câu 18",
       "question": "Có những lớp gói nào giúp truy cập mạng trong Android?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "android.net"
+      ],
       "answers": [
         {
           "id": "j2-q018-a",
@@ -459,6 +576,13 @@
       "stt": 19,
       "nhan": "Câu 19",
       "question": "Ứng dụng Android được viết bằng ngôn ngữ lập trình nào?",
+      "keywords": [
+        "Android",
+        "ngôn ngữ"
+      ],
+      "answerKeywords": [
+        "java"
+      ],
       "answers": [
         {
           "id": "j2-q019-a",
@@ -484,6 +608,12 @@
       "stt": 20,
       "nhan": "Câu 20",
       "question": "Để thao tác với Ngày/Giờ, gói nào được sử dụng trong android?",
+      "keywords": [
+        "android"
+      ],
+      "answerKeywords": [
+        "util"
+      ],
       "answers": [
         {
           "id": "j2-q020-a",
@@ -509,6 +639,13 @@
       "stt": 21,
       "nhan": "Câu 21",
       "question": "Để tạo giao diện người dùng trên Android, bạn phải sử dụng:",
+      "keywords": [
+        "giao diện người dùng",
+        "Android"
+      ],
+      "answerKeywords": [
+        "java and XML"
+      ],
       "answers": [
         {
           "id": "j2-q021-a",
@@ -533,7 +670,15 @@
       "id": "j2-q022",
       "stt": 22,
       "nhan": "Câu 22",
-      "question": "Dịch vụ nào sau đây được cung cấp bởi hệ điều hành Android?\nLocation\nsensor reading\nWiFi\ncloud computing",
+      "question": "Dịch vụ nào sau đây được cung cấp bởi hệ điều hành Android?\n(1) Location\n(2) sensor reading\n(3) WiFi\n(4) cloud computing",
+      "keywords": [
+        "Dịch vụ",
+        "hệ điều hành",
+        "Android"
+      ],
+      "answerKeywords": [
+        "1,2,3 và hơn thế nữa"
+      ],
       "answers": [
         {
           "id": "j2-q022-a",
@@ -559,6 +704,12 @@
       "stt": 23,
       "nhan": "Câu 23",
       "question": "Tại thời điểm thực hiện cuộc gọi mạng, giao diện người dùng bị chậm hoặc bị treo do:",
+      "keywords": [
+        "giao diện người dùng"
+      ],
+      "answerKeywords": [
+        "Network latency (độ trễ mạng)"
+      ],
       "answers": [
         {
           "id": "j2-q023-a",
@@ -584,6 +735,14 @@
       "stt": 24,
       "nhan": "Câu 24",
       "question": "Sự thật buồn cười về sự khởi đầu của Android là…",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Phiên bản",
+        "Android",
+        "đầu tiên"
+      ],
       "answers": [
         {
           "id": "j2-q024-a",
@@ -609,6 +768,12 @@
       "stt": 25,
       "nhan": "Câu 25",
       "question": "_____ lập danh sách dữ liệu ứng dụng phù hợp cho các ứng dụng khác.",
+      "keywords": [
+        "danh sách"
+      ],
+      "answerKeywords": [
+        "content provider (nhà cung cấp nội dung)"
+      ],
       "answers": [
         {
           "id": "j2-q025-a",
@@ -633,7 +798,15 @@
       "id": "j2-q026",
       "stt": 26,
       "nhan": "Câu 26",
-      "question": "Loại thông báo nào sau đây có sẵn trên Android?\nTest notification (Thông báo lớn nhất)\nStatus bar notification (Thông báo trên thanh trạng thái)\nDialog notification (Thông báo hộp thoại)\nalert notification (Thông báo cảnh báo)",
+      "question": "Loại thông báo nào sau đây có sẵn trên Android?\n(1) Test notification (Thông báo lớn nhất)\n(2) Status bar notification (Thông báo trên thanh trạng thái)\n(3) Dialog notification (Thông báo hộp thoại)\n(4) alert notification (Thông báo cảnh báo)",
+      "keywords": [
+        "thông báo",
+        "Android",
+        "1"
+      ],
+      "answerKeywords": [
+        "1,2,3"
+      ],
       "answers": [
         {
           "id": "j2-q026-a",
@@ -659,6 +832,12 @@
       "stt": 27,
       "nhan": "Câu 27",
       "question": "Android cung cấp một số chủ đề tiêu chuẩn, được liệt kê trong:",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "R.style"
+      ],
       "answers": [
         {
           "id": "j2-q027-a",
@@ -684,6 +863,13 @@
       "stt": 28,
       "nhan": "Câu 28",
       "question": "Có thể viết mã Android bằng c/c++ không?",
+      "keywords": [
+        "Android",
+        "không"
+      ],
+      "answerKeywords": [
+        "Có"
+      ],
       "answers": [
         {
           "id": "j2-q028-a",
@@ -701,6 +887,12 @@
       "stt": 29,
       "nhan": "Câu 29",
       "question": "Để viết mã Android bằng c/c++, bạn cần sử dụng:",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "NDK"
+      ],
       "answers": [
         {
           "id": "j2-q029-a",
@@ -725,7 +917,15 @@
       "id": "j2-q030",
       "stt": 30,
       "nhan": "Câu 30",
-      "question": "Sử dụng nhà cung cấp nội dung, thao tác nào sau đây có thể thực hiện được?\ncreate\nread\nupdate\ndelete",
+      "question": "Sử dụng nhà cung cấp nội dung, thao tác nào sau đây có thể thực hiện được?\n(1) create\n(2) read\n(3) update\n(4) delete",
+      "keywords": [
+        "nhà cung cấp nội dung",
+        "1",
+        "2"
+      ],
+      "answerKeywords": [
+        "Tất cả 1,2,3,4"
+      ],
       "answers": [
         {
           "id": "j2-q030-a",
@@ -751,6 +951,12 @@
       "stt": 31,
       "nhan": "Câu 31",
       "question": "Để cập nhật nội dung của nhà cung cấp nội dung bằng cách sử dụng con trỏ và cam kết, bạn cần gọi:",
+      "keywords": [
+        "nhà cung cấp nội dung"
+      ],
+      "answerKeywords": [
+        "commitUpdates()"
+      ],
       "answers": [
         {
           "id": "j2-q031-a",
@@ -775,7 +981,15 @@
       "id": "j2-q032",
       "stt": 32,
       "nhan": "Câu 32",
-      "question": "Để chèn dữ liệu vào nhà cung cấp nội dung, bạn cần sử dụng:\nInsert()\nBulkInsert()\ngetContentProvider()\nupdate()",
+      "question": "Để chèn dữ liệu vào nhà cung cấp nội dung, bạn cần sử dụng:\n(1) Insert()\n(2) BulkInsert()\n(3) getContentProvider()\n(4) update()",
+      "keywords": [
+        "nhà cung cấp nội dung",
+        "1",
+        "Insert()"
+      ],
+      "answerKeywords": [
+        "1 and 2"
+      ],
       "answers": [
         {
           "id": "j2-q032-a",
@@ -801,6 +1015,12 @@
       "stt": 33,
       "nhan": "Câu 33",
       "question": "BLOB nghĩa là gì?",
+      "keywords": [
+        "BLOB"
+      ],
+      "answerKeywords": [
+        "Binary large objects (Đối tượng lớn nhị phân)"
+      ],
       "answers": [
         {
           "id": "j2-q033-a",
@@ -826,6 +1046,12 @@
       "stt": 34,
       "nhan": "Câu 34",
       "question": "Android sử dụng cả nội dung ______ và loại ______ làm cách để xác định nội dung trên thiết bị.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Uri, MIME"
+      ],
       "answers": [
         {
           "id": "j2-q034-a",
@@ -851,6 +1077,14 @@
       "stt": 35,
       "nhan": "Câu 35",
       "question": "Yêu cầu sử dụng dữ liệu hoặc dịch vụ của ứng dụng khác yêu cầu phải thêm thành phần quyền của người dùng vào tệp ______ của bạn.",
+      "keywords": [
+        "dịch vụ",
+        "thành phần",
+        "quyền"
+      ],
+      "answerKeywords": [
+        "AndroidManifest.xml"
+      ],
       "answers": [
         {
           "id": "j2-q035-a",
@@ -876,6 +1110,12 @@
       "stt": 36,
       "nhan": "Câu 36",
       "question": "Ứng dụng ______ là một ứng dụng giám sát email.",
+      "keywords": [
+        "giám sát email"
+      ],
+      "answerKeywords": [
+        "MailBuzz"
+      ],
       "answers": [
         {
           "id": "j2-q036-a",
@@ -901,6 +1141,13 @@
       "stt": 37,
       "nhan": "Câu 37",
       "question": "IPC là viết tắt của",
+      "keywords": [
+        "IPC",
+        "viết tắt"
+      ],
+      "answerKeywords": [
+        "Inter process communication"
+      ],
       "answers": [
         {
           "id": "j2-q037-a",
@@ -926,6 +1173,14 @@
       "stt": 38,
       "nhan": "Câu 38",
       "question": "Intent là phương tiện tương tác với các hoạt động hoặc các thành phần Android khác.",
+      "keywords": [
+        "Intent",
+        "hoạt động",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "IPC"
+      ],
       "answers": [
         {
           "id": "j2-q038-a",
@@ -951,6 +1206,13 @@
       "stt": 39,
       "nhan": "Câu 39",
       "question": "Trong Android, bạn có thể đưa ra thông báo qua",
+      "keywords": [
+        "Android",
+        "thông báo"
+      ],
+      "answerKeywords": [
+        "NotificationManager"
+      ],
       "answers": [
         {
           "id": "j2-q039-a",
@@ -976,6 +1238,13 @@
       "stt": 40,
       "nhan": "Câu 40",
       "question": "Trình quản lý thông báo (NotificationManager) là gì:",
+      "keywords": [
+        "thông báo",
+        "NotificationManager"
+      ],
+      "answerKeywords": [
+        "system service (dịch vụ hệ thống)"
+      ],
       "answers": [
         {
           "id": "j2-q040-a",
@@ -1001,6 +1270,12 @@
       "stt": 41,
       "nhan": "Câu 41",
       "question": "Sau khi được cài đặt trên thiết bị, mỗi ứng dụng Android sẽ tồn tại trong?:",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "security sandbox (Hộp cát bảo mật)"
+      ],
       "answers": [
         {
           "id": "j2-q041-a",
@@ -1026,6 +1301,12 @@
       "stt": 42,
       "nhan": "Câu 42",
       "question": "Lớp hoạt động gốc?",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "ContextThemeWrapper"
+      ],
       "answers": [
         {
           "id": "j2-q042-a",
@@ -1051,6 +1332,12 @@
       "stt": 43,
       "nhan": "Câu 43",
       "question": "Các lớp con Trực tiếp, gián tiếp của Dịch vụ là gì?",
+      "keywords": [
+        "Dịch vụ"
+      ],
+      "answerKeywords": [
+        "InputMethodService"
+      ],
       "answers": [
         {
           "id": "j2-q043-a",
@@ -1076,6 +1363,12 @@
       "stt": 44,
       "nhan": "Câu 44",
       "question": "Các lớp con Trực tiếp của Hoạt động là gì?",
+      "keywords": [
+        "Hoạt động"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q044-a",
@@ -1109,6 +1402,12 @@
       "stt": 45,
       "nhan": "Câu 45",
       "question": "Các lớp con Trực tiếp, gián tiếp của Hoạt động là gì?",
+      "keywords": [
+        "Hoạt động"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q045-a",
@@ -1134,6 +1433,12 @@
       "stt": 46,
       "nhan": "Câu 46",
       "question": "Loại dịch vụ gốc?",
+      "keywords": [
+        "dịch vụ"
+      ],
+      "answerKeywords": [
+        "ContextWrapper"
+      ],
       "answers": [
         {
           "id": "j2-q046-a",
@@ -1159,6 +1464,14 @@
       "stt": 47,
       "nhan": "Câu 47",
       "question": "Thành phần nào không được kích hoạt bởi Intent?",
+      "keywords": [
+        "Thành phần",
+        "không được",
+        "Intent"
+      ],
+      "answerKeywords": [
+        "ContentProvider"
+      ],
       "answers": [
         {
           "id": "j2-q047-a",
@@ -1184,6 +1497,12 @@
       "stt": 48,
       "nhan": "Câu 48",
       "question": "Khi nào nhà cung cấp nội dung sẽ được kích hoạt?",
+      "keywords": [
+        "nhà cung cấp nội dung"
+      ],
+      "answerKeywords": [
+        "Using ContentResolver"
+      ],
       "answers": [
         {
           "id": "j2-q048-a",
@@ -1209,6 +1528,12 @@
       "stt": 49,
       "nhan": "Câu 49",
       "question": "Đặc điểm quan trọng nào của thiết bị mà bạn nên xem xét khi thiết kế và phát triển ứng dụng của mình?",
+      "keywords": [
+        "Đặc điểm"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q049-a",
@@ -1238,6 +1563,14 @@
       "stt": 50,
       "nhan": "Câu 50",
       "question": "Kích thước màn hình trong Android là bao nhiêu?",
+      "keywords": [
+        "Kích thước",
+        "màn hình",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q050-a",
@@ -1267,6 +1600,14 @@
       "stt": 51,
       "nhan": "Câu 51",
       "question": "Mật độ màn hình trong Android là bao nhiêu?",
+      "keywords": [
+        "Mật độ",
+        "màn hình",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q051-a",
@@ -1296,6 +1637,13 @@
       "stt": 52,
       "nhan": "Câu 52",
       "question": "Bạn có thể tắt một hoạt động bằng cách gọi phương thức ______ của nó:",
+      "keywords": [
+        "hoạt động",
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "finish()"
+      ],
       "answers": [
         {
           "id": "j2-q052-a",
@@ -1321,6 +1669,14 @@
       "stt": 53,
       "nhan": "Câu 53",
       "question": "Sự khác biệt giữa bối cảnh hoạt động và bối cảnh ứng dụng là gì?",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Phiên bản",
+        "Hoạt động",
+        "vòng đời"
+      ],
       "answers": [
         {
           "id": "j2-q053-a",
@@ -1346,6 +1702,12 @@
       "stt": 54,
       "nhan": "Câu 54",
       "question": "Cái nào KHÔNG liên quan đến lớp mảnh?",
+      "keywords": [
+        "KHÔNG"
+      ],
+      "answerKeywords": [
+        "CursorFragment"
+      ],
       "answers": [
         {
           "id": "j2-q054-a",
@@ -1371,6 +1733,14 @@
       "stt": 55,
       "nhan": "Câu 55",
       "question": "Định nghĩa của Loader (Trình tải)?",
+      "keywords": [
+        "Loader"
+      ],
+      "answerKeywords": [
+        "không",
+        "đồng bộ",
+        "hoạt động"
+      ],
       "answers": [
         {
           "id": "j2-q055-a",
@@ -1396,6 +1766,12 @@
       "stt": 56,
       "nhan": "Câu 56",
       "question": "Đặc điểm của Loaders?",
+      "keywords": [
+        "Đặc điểm"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q056-a",
@@ -1425,6 +1801,12 @@
       "stt": 57,
       "nhan": "Câu 57",
       "question": "Có bao nhiêu cách để bắt đầu dịch vụ?",
+      "keywords": [
+        "dịch vụ"
+      ],
+      "answerKeywords": [
+        "a & b"
+      ],
       "answers": [
         {
           "id": "j2-q057-a",
@@ -1450,6 +1832,13 @@
       "stt": 58,
       "nhan": "Câu 58",
       "question": "Nếu dịch vụ của bạn là riêng tư đối với ứng dụng của riêng bạn và chạy trong cùng quy trình với ứng dụng khách, bạn nên tạo giao diện của mình bằng cách mở rộng lớp ______?",
+      "keywords": [
+        "dịch vụ",
+        "giao diện"
+      ],
+      "answerKeywords": [
+        "Binder"
+      ],
       "answers": [
         {
           "id": "j2-q058-a",
@@ -1475,6 +1864,14 @@
       "stt": 59,
       "nhan": "Câu 59",
       "question": "Nếu bạn cần giao diện của mình hoạt động trên nhiều quy trình khác nhau, bạn có thể tạo giao diện cho dịch vụ bằng ______?",
+      "keywords": [
+        "giao diện",
+        "hoạt động",
+        "dịch vụ"
+      ],
+      "answerKeywords": [
+        "b or c"
+      ],
       "answers": [
         {
           "id": "j2-q059-a",
@@ -1500,6 +1897,14 @@
       "stt": 60,
       "nhan": "Câu 60",
       "question": "Async Task cho phép bạn thực hiện công việc không đồng bộ trên giao diện người dùng của mình. Nó thực hiện các hoạt động chặn trong một luồng công việc và sau đó xuất bản kết quả trên luồng UI.",
+      "keywords": [
+        "không",
+        "đồng bộ",
+        "giao diện người dùng"
+      ],
+      "answerKeywords": [
+        "true"
+      ],
       "answers": [
         {
           "id": "j2-q060-a",
@@ -1517,6 +1922,12 @@
       "stt": 61,
       "nhan": "Câu 61",
       "question": "Chúng ta cần sử dụng gói nào để viết các trường hợp kiểm thử Android?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "test"
+      ],
       "answers": [
         {
           "id": "j2-q061-a",
@@ -1542,6 +1953,14 @@
       "stt": 62,
       "nhan": "Câu 62",
       "question": "Bạn nhận được phiên bản TabSpec từ máy chủ thông qua:",
+      "keywords": [
+        "phiên bản",
+        "TabSpec",
+        "máy chủ"
+      ],
+      "answerKeywords": [
+        "newTabSpec()"
+      ],
       "answers": [
         {
           "id": "j2-q062-a",
@@ -1567,6 +1986,12 @@
       "stt": 63,
       "nhan": "Câu 63",
       "question": "ExpandableListView được sử dụng cho",
+      "keywords": [
+        "ExpandableListView"
+      ],
+      "answerKeywords": [
+        "Tree creation"
+      ],
       "answers": [
         {
           "id": "j2-q063-a",
@@ -1592,6 +2017,12 @@
       "stt": 64,
       "nhan": "Câu 64",
       "question": "Để nhận một instance của Menu, chúng ta phải sử dụng",
+      "keywords": [
+        "instance"
+      ],
+      "answerKeywords": [
+        "onCreateOptionsMenu()"
+      ],
       "answers": [
         {
           "id": "j2-q064-a",
@@ -1617,6 +2048,13 @@
       "stt": 65,
       "nhan": "Câu 65",
       "question": "Nếu bạn cung cấp _____, mã định danh lựa chọn của bạn (tham số thứ hai) có thể là 0.",
+      "keywords": [
+        "tham số",
+        "0"
+      ],
+      "answerKeywords": [
+        "Runnable"
+      ],
       "answers": [
         {
           "id": "j2-q065-a",
@@ -1642,6 +2080,12 @@
       "stt": 66,
       "nhan": "Câu 66",
       "question": "Menu có thể được đặt ở chế độ phím tắt theo bảng chữ cái bằng cách gọi:",
+      "keywords": [
+        "phím tắt"
+      ],
+      "answerKeywords": [
+        "setQwertyMode()"
+      ],
       "answers": [
         {
           "id": "j2-q066-a",
@@ -1667,6 +2111,12 @@
       "stt": 67,
       "nhan": "Câu 67",
       "question": "Thông thường loại MIME sẽ là",
+      "keywords": [
+        "MIME"
+      ],
+      "answerKeywords": [
+        "Text/HTML"
+      ],
       "answers": [
         {
           "id": "j2-q067-a",
@@ -1692,6 +2142,13 @@
       "stt": 68,
       "nhan": "Câu 68",
       "question": "Đối với tài liệu MIME Text/Html, mã hóa sẽ ở _____",
+      "keywords": [
+        "MIME",
+        "mã hóa"
+      ],
+      "answerKeywords": [
+        "UTF-8"
+      ],
       "answers": [
         {
           "id": "j2-q068-a",
@@ -1717,6 +2174,14 @@
       "stt": 69,
       "nhan": "Câu 69",
       "question": "Cấu hình cổng nối tiếp Bluetooth có được Android hỗ trợ không?",
+      "keywords": [
+        "cổng",
+        "Android",
+        "không"
+      ],
+      "answerKeywords": [
+        "yes"
+      ],
       "answers": [
         {
           "id": "j2-q069-a",
@@ -1734,6 +2199,12 @@
       "stt": 70,
       "nhan": "Câu 70",
       "question": "Android là gì?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "mobile operating system"
+      ],
       "answers": [
         {
           "id": "j2-q070-a",
@@ -1759,6 +2230,13 @@
       "stt": 71,
       "nhan": "Câu 71",
       "question": "Định dạng nào sau đây không được Android hỗ trợ?",
+      "keywords": [
+        "không được",
+        "Android"
+      ],
+      "answerKeywords": [
+        "AVI"
+      ],
       "answers": [
         {
           "id": "j2-q071-a",
@@ -1784,6 +2262,12 @@
       "stt": 72,
       "nhan": "Câu 72",
       "question": "Các trình duyệt có sẵn cho Android đều dựa trên:",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "open source webkit"
+      ],
       "answers": [
         {
           "id": "j2-q072-a",
@@ -1809,6 +2293,12 @@
       "stt": 73,
       "nhan": "Câu 73",
       "question": "Tập đoàn nào sau đây đã mua Android?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "google"
+      ],
       "answers": [
         {
           "id": "j2-q073-a",
@@ -1834,6 +2324,12 @@
       "stt": 74,
       "nhan": "Câu 74",
       "question": "Tính năng nào sau đây được Android hỗ trợ?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q074-a",
@@ -1859,6 +2355,12 @@
       "stt": 75,
       "nhan": "Câu 75",
       "question": "Ý nghĩa của localization là?",
+      "keywords": [
+        "Ý nghĩa"
+      ],
+      "answerKeywords": [
+        "đại diện cho người dân bằng các ngôn ngữ khác nhau"
+      ],
       "answers": [
         {
           "id": "j2-q075-a",
@@ -1884,6 +2386,12 @@
       "stt": 76,
       "nhan": "Câu 76",
       "question": "APK là gì?",
+      "keywords": [
+        "APK"
+      ],
+      "answerKeywords": [
+        "Android package kit"
+      ],
       "answers": [
         {
           "id": "j2-q076-a",
@@ -1909,6 +2417,13 @@
       "stt": 77,
       "nhan": "Câu 77",
       "question": "ADB là viết tắt của",
+      "keywords": [
+        "ADB",
+        "viết tắt"
+      ],
+      "answerKeywords": [
+        "Android Debug Bridge"
+      ],
       "answers": [
         {
           "id": "j2-q077-a",
@@ -1934,6 +2449,14 @@
       "stt": 78,
       "nhan": "Câu 78",
       "question": "Android có đưa ra giả định về kích thước màn hình, độ phân giải hoặc chipset của thiết bị không?",
+      "keywords": [
+        "Android",
+        "kích thước",
+        "màn hình"
+      ],
+      "answerKeywords": [
+        "no"
+      ],
       "answers": [
         {
           "id": "j2-q078-a",
@@ -1951,6 +2474,14 @@
       "stt": 79,
       "nhan": "Câu 79",
       "question": "Đối với _____, mã được Android sử dụng không phải là mã nguồn mở.",
+      "keywords": [
+        "Android",
+        "không phải là",
+        "mã nguồn"
+      ],
+      "answerKeywords": [
+        "WiFi driver"
+      ],
       "answers": [
         {
           "id": "j2-q079-a",
@@ -1976,6 +2507,13 @@
       "stt": 80,
       "nhan": "Câu 80",
       "question": "Trình biên dịch nào được sử dụng để biên dịch mã Android?",
+      "keywords": [
+        "biên dịch",
+        "Android"
+      ],
+      "answerKeywords": [
+        "AIC"
+      ],
       "answers": [
         {
           "id": "j2-q080-a",
@@ -2001,6 +2539,14 @@
       "stt": 81,
       "nhan": "Câu 82",
       "question": "Android có hỗ trợ AWT và Swing không?",
+      "keywords": [
+        "Android",
+        "AWT",
+        "không"
+      ],
+      "answerKeywords": [
+        "No"
+      ],
       "answers": [
         {
           "id": "j2-q082-a",
@@ -2018,6 +2564,14 @@
       "stt": 82,
       "nhan": "Câu 83",
       "question": "Có thể chạy mã nguồn java trực tiếp trên Android không?",
+      "keywords": [
+        "mã nguồn",
+        "java",
+        "Android"
+      ],
+      "answerKeywords": [
+        "No"
+      ],
       "answers": [
         {
           "id": "j2-q083-a",
@@ -2035,6 +2589,13 @@
       "stt": 83,
       "nhan": "Câu 84",
       "question": "AVD là viết tắt của",
+      "keywords": [
+        "AVD",
+        "viết tắt"
+      ],
+      "answerKeywords": [
+        "Android Virtual Device"
+      ],
       "answers": [
         {
           "id": "j2-q084-a",
@@ -2059,7 +2620,15 @@
       "id": "j2-q085",
       "stt": 84,
       "nhan": "Câu 85",
-      "question": "Tệp nào sau đây được sử dụng để cung cấp bố cục cho màn hình của bạn?\nStrings XML\nR file\nManifest\nLayout file",
+      "question": "Tệp nào sau đây được sử dụng để cung cấp bố cục cho màn hình của bạn?\n(1) Strings XML\n(2) R file\n(3) Manifest\n(4) Layout file",
+      "keywords": [
+        "Tệp",
+        "bố cục",
+        "màn hình"
+      ],
+      "answerKeywords": [
+        "4"
+      ],
       "answers": [
         {
           "id": "j2-q085-a",
@@ -2085,6 +2654,12 @@
       "stt": 85,
       "nhan": "Câu 86",
       "question": "Tệp nào sau đây giải thích ứng dụng bao gồm những gì?",
+      "keywords": [
+        "Tệp"
+      ],
+      "answerKeywords": [
+        "Manifest"
+      ],
       "answers": [
         {
           "id": "j2-q086-a",
@@ -2110,6 +2685,14 @@
       "stt": 86,
       "nhan": "Câu 87",
       "question": "Ứng dụng Android sử dụng mã nguồn nào sau đây và chuyển đổi nó thành tệp thực thi Delvik?",
+      "keywords": [
+        "Android",
+        "mã nguồn",
+        "tệp"
+      ],
+      "answerKeywords": [
+        "java source code"
+      ],
       "answers": [
         {
           "id": "j2-q087-a",
@@ -2134,7 +2717,15 @@
       "id": "j2-q088",
       "stt": 87,
       "nhan": "Câu 88",
-      "question": "Nhà phát triển sử dụng công cụ nào sau đây để kiểm thử ứng dụng?\nđiện thoại Android vật lý\nSDK\nTrình mô phỏng bên thứ ba\nJDK\nwinrunner",
+      "question": "Nhà phát triển sử dụng công cụ nào sau đây để kiểm thử ứng dụng?\n(1) điện thoại Android vật lý\n(2) SDK\n(3) Trình mô phỏng bên thứ ba\n(4) JDK\n(5) winrunner",
+      "keywords": [
+        "công cụ",
+        "1",
+        "Android"
+      ],
+      "answerKeywords": [
+        "1,2,3"
+      ],
       "answers": [
         {
           "id": "j2-q088-a",
@@ -2160,6 +2751,12 @@
       "stt": 88,
       "nhan": "Câu 89",
       "question": "Eclipse là:",
+      "keywords": [
+        "Eclipse"
+      ],
+      "answerKeywords": [
+        "IDE"
+      ],
       "answers": [
         {
           "id": "j2-q089-a",
@@ -2185,6 +2782,13 @@
       "stt": 89,
       "nhan": "Câu 90",
       "question": "Thư mục con 'values' có ______ xác định giá trị không đổi.",
+      "keywords": [
+        "giá trị",
+        "không"
+      ],
+      "answerKeywords": [
+        "XML file"
+      ],
       "answers": [
         {
           "id": "j2-q090-a",
@@ -2210,6 +2814,12 @@
       "stt": 90,
       "nhan": "Câu 91",
       "question": "Tệp R tạo………..",
+      "keywords": [
+        "Tệp"
+      ],
+      "answerKeywords": [
+        "Automatically"
+      ],
       "answers": [
         {
           "id": "j2-q091-a",
@@ -2235,6 +2845,13 @@
       "stt": 91,
       "nhan": "Câu 92",
       "question": "Cần có SDK Android để phát triển ứng dụng cho Android.",
+      "keywords": [
+        "SDK",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Yes"
+      ],
       "answers": [
         {
           "id": "j2-q092-a",
@@ -2252,6 +2869,12 @@
       "stt": 92,
       "nhan": "Câu 93",
       "question": "Tệp _____ nào sau đây chứa văn bản mà ứng dụng của bạn đã sử dụng?",
+      "keywords": [
+        "Tệp"
+      ],
+      "answerKeywords": [
+        "string.xml"
+      ],
       "answers": [
         {
           "id": "j2-q093-a",
@@ -2277,6 +2900,14 @@
       "stt": 93,
       "nhan": "Câu 94",
       "question": "Cái nào sau đây không có bất kỳ thành phần UI nào và chạy dưới dạng tiến trình nền?",
+      "keywords": [
+        "không có",
+        "thành phần",
+        "UI"
+      ],
+      "answerKeywords": [
+        "services"
+      ],
       "answers": [
         {
           "id": "j2-q094-a",
@@ -2302,6 +2933,13 @@
       "stt": 94,
       "nhan": "Câu 95",
       "question": "Một màn hình duy nhất mà người dùng nhìn thấy trên thiết bị cùng một lúc, được gọi là ______",
+      "keywords": [
+        "màn hình",
+        "duy nhất"
+      ],
+      "answerKeywords": [
+        "activity"
+      ],
       "answers": [
         {
           "id": "j2-q095-a",
@@ -2327,6 +2965,12 @@
       "stt": 95,
       "nhan": "Câu 96",
       "question": "Nếu Đoạn và hoạt động đang chạy và hoạt động bị hủy thì ảnh hưởng đến đoạn đó là gì?",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Fragment is destroyed"
+      ],
       "answers": [
         {
           "id": "j2-q096-a",
@@ -2351,7 +2995,15 @@
       "id": "j2-q097",
       "stt": 96,
       "nhan": "Câu 97",
-      "question": "Các trạng thái trong vòng đời sử dụng là gì?\nbắt đầu - starting\ntạm dừng - paused\nđang chạy - running\nbị hủy - destroyed\nchờ - wait\nkết thúc - yield",
+      "question": "Các trạng thái trong vòng đời sử dụng là gì?\n(1) bắt đầu - starting\n(2) tạm dừng - paused\n(3) đang chạy - running\n(4) bị hủy - destroyed\n(5) chờ - wait\n(6) kết thúc - yield",
+      "keywords": [
+        "trạng thái",
+        "vòng đời",
+        "1"
+      ],
+      "answerKeywords": [
+        "1,3,4"
+      ],
       "answers": [
         {
           "id": "j2-q097-a",
@@ -2377,6 +3029,12 @@
       "stt": 97,
       "nhan": "Câu 98",
       "question": "Trong ______, người gửi chỉ định loại người nhận.",
+      "keywords": [
+        "người nhận"
+      ],
+      "answerKeywords": [
+        "Implicit intent"
+      ],
       "answers": [
         {
           "id": "j2-q098-a",
@@ -2402,6 +3060,15 @@
       "stt": 98,
       "nhan": "Câu 99",
       "question": "Ở trạng thái tạm dừng - pause",
+      "keywords": [
+        "trạng thái",
+        "tạm dừng"
+      ],
+      "answerKeywords": [
+        "hoạt động",
+        "không được",
+        "màn hình"
+      ],
       "answers": [
         {
           "id": "j2-q099-a",
@@ -2431,6 +3098,12 @@
       "stt": 99,
       "nhan": "Câu 100",
       "question": "______ có số dữ liệu được Android tự động cung cấp cho bạn.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "SQLite"
+      ],
       "answers": [
         {
           "id": "j2-q100-a",
@@ -2456,6 +3129,13 @@
       "stt": 100,
       "nhan": "Câu 101",
       "question": "Bố cục trong android?",
+      "keywords": [
+        "Bố cục",
+        "android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q101-a",
@@ -2485,6 +3165,12 @@
       "stt": 101,
       "nhan": "Câu 102",
       "question": "Các lớp hộp thoại trong Android?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án"
+      ],
       "answers": [
         {
           "id": "j2-q102-a",
@@ -2514,6 +3200,12 @@
       "stt": 102,
       "nhan": "Câu 103",
       "question": "Nếu bạn muốn chia sẻ dữ liệu trên tất cả các ứng dụng, bạn nên chọn?",
+      "keywords": [
+        "tất cả"
+      ],
+      "answerKeywords": [
+        "content provider"
+      ],
       "answers": [
         {
           "id": "j2-q103-a",
@@ -2539,6 +3231,14 @@
       "stt": 103,
       "nhan": "Câu 104",
       "question": "Sự khác biệt giữa api android và api google?",
+      "keywords": [
+        "android"
+      ],
+      "answerKeywords": [
+        "API",
+        "Google Maps",
+        "thư viện"
+      ],
       "answers": [
         {
           "id": "j2-q104-a",
@@ -2560,6 +3260,12 @@
       "stt": 104,
       "nhan": "Câu 105",
       "question": "adb được sử dụng để làm gì?",
+      "keywords": [
+        "adb"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q105-a",
@@ -2584,7 +3290,15 @@
       "id": "j2-q106",
       "stt": 105,
       "nhan": "Câu 106",
-      "question": "Dịch vụ tiền cảnh?\nbắt đầu khi bạn gọi start foreground()\ncó thể hoặc không thể cung cấp thông báo cho thanh trạng thái\nthông báo không thể bị loại bỏ trừ khi dịch vụ bị dừng hoặc bị xóa khỏi nền trước",
+      "question": "Dịch vụ tiền cảnh?\n(1) bắt đầu khi bạn gọi start foreground()\n(2) có thể hoặc không thể cung cấp thông báo cho thanh trạng thái\n(3) thông báo không thể bị loại bỏ trừ khi dịch vụ bị dừng hoặc bị xóa khỏi nền trước",
+      "keywords": [
+        "Dịch vụ",
+        "1",
+        "foreground()"
+      ],
+      "answerKeywords": [
+        "Cả 1 và 3"
+      ],
       "answers": [
         {
           "id": "j2-q106-a",
@@ -2610,6 +3324,14 @@
       "stt": 106,
       "nhan": "Câu 107",
       "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó, A1-A4-A2--A3. A4 gọi A2 với cờ ý định FLAG_ACTIVITY_NO_HISTORY. Khi phương thức kết thúc được gọi trên A3, dòng điện đang chạy sẽ như thế nào hoạt động?",
+      "keywords": [
+        "hoạt động",
+        "FLAG_ACTIVITY_NO_HISTORY",
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "A4"
+      ],
       "answers": [
         {
           "id": "j2-q107-a",
@@ -2635,6 +3357,14 @@
       "stt": 107,
       "nhan": "Câu 108",
       "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó, A1-A2-A4--A3. A2 gọi A4 với cờ ý định FLAG_ACTIVITY_CLEAR_TOP. Khi phương thức finish() được gọi trên A3, kết quả sẽ là gì hoạt động đang chạy hiện tại?",
+      "keywords": [
+        "hoạt động",
+        "FLAG_ACTIVITY_CLEAR_TOP",
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "A4"
+      ],
       "answers": [
         {
           "id": "j2-q108-a",
@@ -2660,6 +3390,14 @@
       "stt": 108,
       "nhan": "Câu 109",
       "question": "A1,A2,A3 và A4 là các hoạt động được gọi bằng cách sử dụng ý định. Sau đó là A1-A2-A3-A4. A3 gọi A4 không có cờ ý định, khi phương thức finish() được gọi trên A4. Hoạt động đang chạy hiện tại sẽ là gì?",
+      "keywords": [
+        "hoạt động",
+        "không có",
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "A3"
+      ],
       "answers": [
         {
           "id": "j2-q109-a",
@@ -2685,6 +3423,12 @@
       "stt": 109,
       "nhan": "Câu 110",
       "question": "Dấu cộng (+) có nghĩa là trong câu lệnh android:id=@+id/my_id?",
+      "keywords": [
+        "android"
+      ],
+      "answerKeywords": [
+        "Tạo id mới và thêm vào tài nguyên"
+      ],
       "answers": [
         {
           "id": "j2-q110-a",
@@ -2710,6 +3454,12 @@
       "stt": 110,
       "nhan": "Câu 111",
       "question": "Khi bạn muốn hệ thống chạy dịch vụ vô thời hạn, bằng cách khởi động lại dịch vụ khi bị dừng, hãy sử dụng",
+      "keywords": [
+        "dịch vụ"
+      ],
+      "answerKeywords": [
+        "START_STICKY"
+      ],
       "answers": [
         {
           "id": "j2-q111-a",
@@ -2735,6 +3485,12 @@
       "stt": 111,
       "nhan": "Câu 112",
       "question": "Hệ thống Android sử dụng ý định để",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả đáp án trên"
+      ],
       "answers": [
         {
           "id": "j2-q112-a",
@@ -2760,6 +3516,12 @@
       "stt": 112,
       "nhan": "Câu 113",
       "question": "\"Màn hình đã tắt\" là một ví dụ",
+      "keywords": [
+        "Màn hình"
+      ],
+      "answerKeywords": [
+        "Normal broadcast – Phát sóng bình thường"
+      ],
       "answers": [
         {
           "id": "j2-q113-a",
@@ -2785,6 +3547,12 @@
       "stt": 113,
       "nhan": "Câu 114",
       "question": "Nếu bạn cố gắng truy cập vào column nhưng không tồn tại, hệ thống sẽ ném:",
+      "keywords": [
+        "không"
+      ],
+      "answerKeywords": [
+        "illegalArgumentException"
+      ],
       "answers": [
         {
           "id": "j2-q114-a",
@@ -2810,6 +3578,14 @@
       "stt": 114,
       "nhan": "Câu 115",
       "question": "Kết quả tối đa được trả về bởi phương thức getFromLocationName() có thể là",
+      "keywords": [
+        "Kết quả",
+        "tối đa",
+        "trả về"
+      ],
+      "answerKeywords": [
+        "5"
+      ],
       "answers": [
         {
           "id": "j2-q115-a",
@@ -2835,6 +3611,14 @@
       "stt": 115,
       "nhan": "Câu 116",
       "question": "Các phương thức startForeground() và stopForeground() được giới thiệu ở cấp độ API nào.",
+      "keywords": [
+        "phương thức",
+        "startForeground()",
+        "stopForeground()"
+      ],
+      "answerKeywords": [
+        "2.0"
+      ],
       "answers": [
         {
           "id": "j2-q116-a",
@@ -2860,6 +3644,13 @@
       "stt": 116,
       "nhan": "Câu 117",
       "question": "Trước tiên, hãy luôn kiểm tra tính khả dụng của hiệu ứng âm thanh bằng cách gọi phương thức sau trên lớp hiệu ứng âm thanh tương ứng.",
+      "keywords": [
+        "âm thanh",
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "ischeckable()"
+      ],
       "answers": [
         {
           "id": "j2-q117-a",
@@ -2885,6 +3676,13 @@
       "stt": 117,
       "nhan": "Câu 118",
       "question": "Các ứng dụng yêu cầu lọc dựa trên kích thước màn hình có thể sử dụng các thuộc tính.",
+      "keywords": [
+        "kích thước",
+        "màn hình"
+      ],
+      "answerKeywords": [
+        "<supports-screens>"
+      ],
       "answers": [
         {
           "id": "j2-q118-a",
@@ -2910,6 +3708,13 @@
       "stt": 118,
       "nhan": "Câu 119",
       "question": "Điều gì sai đối với onBind()?",
+      "keywords": [
+        "sai",
+        "onBind()"
+      ],
+      "answerKeywords": [
+        "gọi startService() dẫn đến gọi tới onBind()"
+      ],
       "answers": [
         {
           "id": "j2-q119-a",
@@ -2935,6 +3740,13 @@
       "stt": 119,
       "nhan": "Câu 120",
       "question": "Android được cấp phép theo giấy phép cấp phép nguồn mở nào?",
+      "keywords": [
+        "Android",
+        "nguồn mở"
+      ],
+      "answerKeywords": [
+        "Apache/MIT"
+      ],
       "answers": [
         {
           "id": "j2-q120-a",
@@ -2960,6 +3772,14 @@
       "stt": 120,
       "nhan": "Câu 121",
       "question": "Mặc dù hầu hết mọi người nghĩ đến Android đầu tiên là Google, nhưng thực tế Android không thuộc quyền sở hữu của Google. Ai sở hữu nền tảng Android?",
+      "keywords": [
+        "Android",
+        "đầu tiên",
+        "không"
+      ],
+      "answerKeywords": [
+        "Open Handset Alliance"
+      ],
       "answers": [
         {
           "id": "j2-q121-a",
@@ -2985,6 +3805,14 @@
       "stt": 121,
       "nhan": "Câu 122",
       "question": "Là một lập trình viên Android, bạn nên sử dụng phiên bản Android nào làm mục tiêu phát triển tối thiểu của mình?",
+      "keywords": [
+        "Android",
+        "phiên bản",
+        "tối thiểu"
+      ],
+      "answerKeywords": [
+        "Versions 1.6 or 2.0"
+      ],
       "answers": [
         {
           "id": "j2-q122-a",
@@ -3010,6 +3838,12 @@
       "stt": 122,
       "nhan": "Câu 123",
       "question": "Động lực kinh doanh chính của Google khi hỗ trợ Android là gì?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Để cho phép họ quảng cáo nhiều hơn"
+      ],
       "answers": [
         {
           "id": "j2-q123-a",
@@ -3035,6 +3869,14 @@
       "stt": 123,
       "nhan": "Câu 124",
       "question": "Chiếc điện thoại đầu tiên chạy hệ điều hành Android là gì?",
+      "keywords": [
+        "đầu tiên",
+        "hệ điều hành",
+        "Android"
+      ],
+      "answerKeywords": [
+        "T-Mobile G1"
+      ],
       "answers": [
         {
           "id": "j2-q124-a",
@@ -3060,6 +3902,12 @@
       "stt": 124,
       "nhan": "Câu 125",
       "question": "Từ quan điểm của một nhà sản xuất điện thoại, điều gì khiến Android trở nên tuyệt vời đến vậy?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "hoạt động"
+      ],
       "answers": [
         {
           "id": "j2-q125-a",
@@ -3085,6 +3933,14 @@
       "stt": 125,
       "nhan": "Câu 126",
       "question": "Sự thật thú vị về sự khởi đầu của Android là gì?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Phiên bản",
+        "Android",
+        "đầu tiên"
+      ],
       "answers": [
         {
           "id": "j2-q126-a",
@@ -3110,6 +3966,12 @@
       "stt": 126,
       "nhan": "Câu 127",
       "question": "Liên minh thiết bị cầm tay mở được công bố vào năm nào?",
+      "keywords": [
+        "thiết bị cầm tay mở"
+      ],
+      "answerKeywords": [
+        "2007"
+      ],
       "answers": [
         {
           "id": "j2-q127-a",
@@ -3135,6 +3997,12 @@
       "stt": 127,
       "nhan": "Câu 128",
       "question": "Cần có thiết bị cài đặt Android để phát triển ứng dụng cho Android.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "False"
+      ],
       "answers": [
         {
           "id": "j2-q128-a",
@@ -3152,6 +4020,14 @@
       "stt": 128,
       "nhan": "Câu 129",
       "question": "Android cố gắng hết sức để _____ các thành phần cấp thấp, chẳng hạn như ngăn xếp phần mềm, với các giao diện sao cho mã dành riêng cho nhà cung cấp có thể được quản lý dễ dàng.",
+      "keywords": [
+        "Android",
+        "thành phần",
+        "giao diện"
+      ],
+      "answerKeywords": [
+        "trừu tượng"
+      ],
       "answers": [
         {
           "id": "j2-q129-a",
@@ -3177,6 +4053,12 @@
       "stt": 129,
       "nhan": "Câu 130",
       "question": "Google đã cấp phép cho một số ứng dụng độc quyền.",
+      "keywords": [
+        "quyền"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q130-a",
@@ -3194,6 +4076,13 @@
       "stt": 130,
       "nhan": "Câu 131",
       "question": "Phần nào của nền tảng Android là nguồn mở?",
+      "keywords": [
+        "Android",
+        "nguồn mở"
+      ],
+      "answerKeywords": [
+        "Tất cả"
+      ],
       "answers": [
         {
           "id": "j2-q131-a",
@@ -3223,6 +4112,12 @@
       "stt": 131,
       "nhan": "Câu 132",
       "question": "Google mua Android khi nào?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "2005"
+      ],
       "answers": [
         {
           "id": "j2-q132-a",
@@ -3248,6 +4143,14 @@
       "stt": 132,
       "nhan": "Câu 133",
       "question": "Các bản phát hành Android kể từ phiên bản 1.5 đã được đặt biệt danh bắt nguồn như thế nào?",
+      "keywords": [
+        "Android",
+        "phiên bản",
+        "1.5"
+      ],
+      "answerKeywords": [
+        "Food"
+      ],
       "answers": [
         {
           "id": "j2-q133-a",
@@ -3273,6 +4176,14 @@
       "stt": 133,
       "nhan": "Câu 134",
       "question": "Cái nào không phải là biệt danh của một phiên bản Android?",
+      "keywords": [
+        "không phải là",
+        "phiên bản",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Muffin"
+      ],
       "answers": [
         {
           "id": "j2-q134-a",
@@ -3298,6 +4209,14 @@
       "stt": 134,
       "nhan": "Câu 135",
       "question": "Android không đưa ra bất kỳ giả định nào về kích thước màn hình, độ phân giải hoặc chipset của thiết bị.",
+      "keywords": [
+        "Android",
+        "không",
+        "kích thước"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q135-a",
@@ -3315,6 +4234,14 @@
       "stt": 135,
       "nhan": "Câu 136",
       "question": "Phiên bản Android nào có thị phần lớn nhất tính đến tháng 1 năm 2011?",
+      "keywords": [
+        "Phiên bản",
+        "Android",
+        "1"
+      ],
+      "answerKeywords": [
+        "1.5"
+      ],
       "answers": [
         {
           "id": "j2-q136-a",
@@ -3340,6 +4267,14 @@
       "stt": 136,
       "nhan": "Câu 137",
       "question": "Đoạn mã nào được sử dụng trong Android không phải là mã nguồn mở?",
+      "keywords": [
+        "Android",
+        "không phải là",
+        "mã nguồn"
+      ],
+      "answerKeywords": [
+        "WiFi driver"
+      ],
       "answers": [
         {
           "id": "j2-q137-a",
@@ -3365,6 +4300,14 @@
       "stt": 137,
       "nhan": "Câu 138",
       "question": "Android được xây dựng dựa trên phiên bản Java Micro Edition (J2ME) của Java.",
+      "keywords": [
+        "Android",
+        "xây dựng",
+        "phiên bản"
+      ],
+      "answerKeywords": [
+        "False"
+      ],
       "answers": [
         {
           "id": "j2-q138-a",
@@ -3382,6 +4325,12 @@
       "stt": 138,
       "nhan": "Câu 139",
       "question": "Android dựa trên Linux vì lý do sau.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Tất cả"
+      ],
       "answers": [
         {
           "id": "j2-q139-a",
@@ -3407,6 +4356,14 @@
       "stt": 139,
       "nhan": "Câu 140",
       "question": "Trình biên dịch Dex biên dịch và chuyển đổi mã nguồn thành mã byte có tên:",
+      "keywords": [
+        "biên dịch",
+        "mã nguồn",
+        "mã byte"
+      ],
+      "answerKeywords": [
+        "Delvik byte code"
+      ],
       "answers": [
         {
           "id": "j2-q140-a",
@@ -3432,6 +4389,14 @@
       "stt": 140,
       "nhan": "Câu 141",
       "question": "Tại sao JVM được thay thế bằng DVM khi bắt đầu phát triển Android?",
+      "keywords": [
+        "JVM",
+        "DVM",
+        "Android"
+      ],
+      "answerKeywords": [
+        "JVM was not free"
+      ],
       "answers": [
         {
           "id": "j2-q141-a",
@@ -3457,6 +4422,14 @@
       "stt": 141,
       "nhan": "Câu 142",
       "question": "Thành phần nào sau đây là thành phần của tệp APK?",
+      "keywords": [
+        "Thành phần",
+        "thành phần",
+        "tệp"
+      ],
+      "answerKeywords": [
+        "1 và 2"
+      ],
       "answers": [
         {
           "id": "j2-q142-a",
@@ -3482,6 +4455,15 @@
       "stt": 142,
       "nhan": "Câu 156",
       "question": "Ở trạng thái tạm dừng",
+      "keywords": [
+        "trạng thái",
+        "tạm dừng"
+      ],
+      "answerKeywords": [
+        "hoạt động",
+        "không được",
+        "màn hình"
+      ],
       "answers": [
         {
           "id": "j2-q156-a",
@@ -3500,13 +4482,19 @@
           "text": "hoạt động được tập trung, không hiển thị trên màn hình"
         }
       ],
-      "correctAnswerId": null
+      "correctAnswerId": "j2-q156-a"
     },
     {
       "id": "j2-q160",
       "stt": 143,
       "nhan": "Câu 160",
       "question": "Ứng dụng không được công nhận",
+      "keywords": [
+        "không được"
+      ],
+      "answerKeywords": [
+        "Application Not Responding"
+      ],
       "answers": [
         {
           "id": "j2-q160-a",
@@ -3528,6 +4516,12 @@
       "stt": 144,
       "nhan": "Câu 161",
       "question": "AIDL nghĩa là gì?",
+      "keywords": [
+        "AIDL"
+      ],
+      "answerKeywords": [
+        "Android Interface Definition Language"
+      ],
       "answers": [
         {
           "id": "j2-q161-a",
@@ -3552,7 +4546,15 @@
       "id": "j2-q162",
       "stt": 145,
       "nhan": "Câu 162",
-      "question": "Loại dữ liệu nào sau đây được AIDL hỗ trợ?\nchuỗi – string\ndanh sách - list\nbản đồ - map\nTất cả kiểu dữ liệu java gốc - All native java datatype",
+      "question": "Loại dữ liệu nào sau đây được AIDL hỗ trợ?\n(1) chuỗi – string\n(2) danh sách - list\n(3) bản đồ - map\n(4) Tất cả kiểu dữ liệu java gốc - All native java datatype",
+      "keywords": [
+        "AIDL",
+        "1",
+        "chuỗi"
+      ],
+      "answerKeywords": [
+        "Tất cả"
+      ],
       "answers": [
         {
           "id": "j2-q162-a",
@@ -3577,7 +4579,15 @@
       "id": "j2-q163",
       "stt": 146,
       "nhan": "Câu 163",
-      "question": "Ngoại lệ nào sau đây được Android hỗ trợ?\nInflateException\nSurface.OutOfResourceException\nSurfaceHolder.BadSurfaceTypeException\nWindowManager.BadTokenException",
+      "question": "Ngoại lệ nào sau đây được Android hỗ trợ?\n(1) InflateException\n(2) Surface.OutOfResourceException\n(3) SurfaceHolder.BadSurfaceTypeException\n(4) WindowManager.BadTokenException",
+      "keywords": [
+        "Ngoại lệ",
+        "Android",
+        "1"
+      ],
+      "answerKeywords": [
+        "Tất cả"
+      ],
       "answers": [
         {
           "id": "j2-q163-a",
@@ -3602,7 +4612,15 @@
       "id": "j2-q165",
       "stt": 147,
       "nhan": "Câu 165",
-      "question": "Cái nào sau đây là biệt hiệu của (các) phiên bản Android?\ncupcake\nmuffin\nhoneycomb\ngingerbread",
+      "question": "Cái nào sau đây là biệt hiệu của (các) phiên bản Android?\n(1) cupcake\n(2) muffin\n(3) honeycomb\n(4) gingerbread",
+      "keywords": [
+        "phiên bản",
+        "Android",
+        "1"
+      ],
+      "answerKeywords": [
+        "2,3,4"
+      ],
       "answers": [
         {
           "id": "j2-q165-a",
@@ -3619,15 +4637,27 @@
         {
           "id": "j2-q165-d",
           "text": "1,2,4"
+        },
+        {
+          "id": "j2-q165-e",
+          "text": "[Đáp án đúng: C]"
         }
       ],
-      "correctAnswerId": "j2-q165-c"
+      "correctAnswerId": "j2-q165-b"
     },
     {
       "id": "j2-q167",
       "stt": 148,
       "nhan": "Câu 167",
-      "question": "Điều nào sau đây là một phần của thư viện gốc Android?\nwebkit\nopenGL\nSQLite\nopenUX\nDalvik",
+      "question": "Điều nào sau đây là một phần của thư viện gốc Android?\n(1) webkit\n(2) openGL\n(3) SQLite\n(4) openUX\n(5) Dalvik",
+      "keywords": [
+        "thư viện",
+        "Android",
+        "1"
+      ],
+      "answerKeywords": [
+        "1,2,3"
+      ],
       "answers": [
         {
           "id": "j2-q167-a",
@@ -3653,6 +4683,14 @@
       "stt": 149,
       "nhan": "Câu 170",
       "question": "Hệ điều hành nào được sử dụng làm nền tảng cho hệ điều hành Android?",
+      "keywords": [
+        "Hệ điều hành",
+        "hệ điều hành",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Linux"
+      ],
       "answers": [
         {
           "id": "j2-q170-a",
@@ -3678,6 +4716,13 @@
       "stt": 150,
       "nhan": "Câu 171",
       "question": "Việc phát triển máy áo Dalvik bắt đầu vào năm nào?",
+      "keywords": [
+        "Dalvik",
+        "đầu vào"
+      ],
+      "answerKeywords": [
+        "2005"
+      ],
       "answers": [
         {
           "id": "j2-q171-a",
@@ -3693,41 +4738,55 @@
         },
         {
           "id": "j2-q171-d",
-          "text": "2006\nCâu hỏi 172: (1 đáp án)"
+          "text": "2006"
         }
       ],
       "correctAnswerId": "j2-q171-b"
     },
     {
-      "id": "j2-q172",
+      "id": "j2-q172a",
       "stt": 151,
-      "nhan": "Câu 172",
-      "question": "Sự khác biệt chính giữa việc phân phối ứng dụng cho thiết bị dựa trên Android so với các ứng dụng nền tảng thiết bị di động khác là gì?Android",
+      "nhan": "Câu 172a",
+      "question": "Sự khác biệt chính giữa việc phân phối ứng dụng cho thiết bị dựa trên Android so với các ứng dụng nền tảng thiết bị di động khác là gì?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Ứng dụng được phân phối bởi"
+      ],
       "answers": [
         {
-          "id": "j2-q172-a",
+          "id": "j2-q172a-a",
           "text": "Các ứng dụng chỉ được phân phối bởi Android Market."
         },
         {
-          "id": "j2-q172-b",
+          "id": "j2-q172a-b",
           "text": "Các ứng dụng chỉ được phân phối bởi Apple App Store"
         },
         {
-          "id": "j2-q172-c",
+          "id": "j2-q172a-c",
           "text": "Các ứng dụng được phân phối bởi nhiều nhà cung cấp với các chính sách giống hệt nhau về ứng dụng."
         },
         {
-          "id": "j2-q172-d",
+          "id": "j2-q172a-d",
           "text": "Ứng dụng được phân phối bởi nhiều nhà cung cấp với các chính sách khác nhau về ứng dụng."
         }
       ],
-      "correctAnswerId": "j2-q172-d"
+      "correctAnswerId": "j2-q172a-d"
     },
     {
       "id": "j2-q172",
       "stt": 152,
       "nhan": "Câu 172",
       "question": "Khi phát triển cho hệ điều hành Android, mã byte Java được biên dịch thành gì?",
+      "keywords": [
+        "hệ điều hành",
+        "Android",
+        "mã byte"
+      ],
+      "answerKeywords": [
+        "Dalvik byte code"
+      ],
       "answers": [
         {
           "id": "j2-q172-a",
@@ -3753,6 +4812,12 @@
       "stt": 153,
       "nhan": "Câu 173",
       "question": "Phần mở rộng .apk có nghĩa là gì?",
+      "keywords": [
+        "Phần mở rộng"
+      ],
+      "answerKeywords": [
+        "Android Package"
+      ],
       "answers": [
         {
           "id": "j2-q173-a",
@@ -3778,6 +4843,14 @@
       "stt": 154,
       "nhan": "Câu 174",
       "question": "Tên chương trình chuyển đổi mã byte Java thành mã byte Dalvik là gì?",
+      "keywords": [
+        "chương trình",
+        "mã byte",
+        "Java"
+      ],
+      "answerKeywords": [
+        "Dex compiler"
+      ],
       "answers": [
         {
           "id": "j2-q174-a",
@@ -3803,6 +4876,13 @@
       "stt": 155,
       "nhan": "Câu 175",
       "question": "Khi bạn phân phối ứng dụng của mình về mặt thương mại, bạn sẽ muốn ký nó bằng khóa riêng của mình.",
+      "keywords": [
+        "thương mại",
+        "khóa riêng"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q175-a",
@@ -3820,6 +4900,12 @@
       "stt": 156,
       "nhan": "Câu 176",
       "question": "Google kiểm tra phần mềm độc hại trên Android Market bằng cách nào?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Người dùng báo cáo phần mềm độc hài cho Google"
+      ],
       "answers": [
         {
           "id": "j2-q176-a",
@@ -3845,6 +4931,14 @@
       "stt": 157,
       "nhan": "Câu 177",
       "question": "Thành phần nào trong số này không phải là một trong ba thành phần chính của APK?",
+      "keywords": [
+        "Thành phần",
+        "không phải là",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "Webkit"
+      ],
       "answers": [
         {
           "id": "j2-q177-a",
@@ -3870,6 +4964,12 @@
       "stt": 158,
       "nhan": "Câu 179",
       "question": "Ứng dụng Android phải được ký.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Trước khi chứng được cài đặt"
+      ],
       "answers": [
         {
           "id": "j2-q179-a",
@@ -3895,6 +4995,14 @@
       "stt": 159,
       "nhan": "Câu 180",
       "question": "Thành phần nào sau đây không phải là thành phần của tệp APK?",
+      "keywords": [
+        "Thành phần",
+        "không phải là",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "All of these are components of the APK"
+      ],
       "answers": [
         {
           "id": "j2-q180-a",
@@ -3920,6 +5028,14 @@
       "stt": 160,
       "nhan": "Câu 181",
       "question": "Thư viện AWT và Swing đã bị xóa khỏi bộ thư viện Android.",
+      "keywords": [
+        "Thư viện",
+        "AWT",
+        "thư viện"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q181-a",
@@ -3937,6 +5053,14 @@
       "stt": 161,
       "nhan": "Câu 182",
       "question": "Tệp R.java là nơi bạn chỉnh sửa tài nguyên cho dự án của mình.",
+      "keywords": [
+        "Tệp",
+        "java",
+        "tài nguyên"
+      ],
+      "answerKeywords": [
+        "False"
+      ],
       "answers": [
         {
           "id": "j2-q182-a",
@@ -3954,6 +5078,12 @@
       "stt": 162,
       "nhan": "Câu 183",
       "question": "Có gì trong tệp kê khai xml?",
+      "keywords": [
+        "tệp"
+      ],
+      "answerKeywords": [
+        "Các quyền mà ứng dụng yêu cầu"
+      ],
       "answers": [
         {
           "id": "j2-q183-a",
@@ -3979,6 +5109,14 @@
       "stt": 163,
       "nhan": "Câu 184",
       "question": "Trong file XML Bố cục có những gì?",
+      "keywords": [
+        "XML",
+        "Bố cục"
+      ],
+      "answerKeywords": [
+        "bố cục",
+        "màn hình"
+      ],
       "answers": [
         {
           "id": "j2-q184-a",
@@ -4004,6 +5142,12 @@
       "stt": 164,
       "nhan": "Câu 185",
       "question": "Thiết bị giả lập cho android.",
+      "keywords": [
+        "android"
+      ],
+      "answerKeywords": [
+        "Chạy cơ sở mã giống như"
+      ],
       "answers": [
         {
           "id": "j2-q185-a",
@@ -4029,6 +5173,14 @@
       "stt": 165,
       "nhan": "Câu 186",
       "question": "Mã nguồn Java của bạn là mã được chạy trực tiếp trên thiết bị Android.",
+      "keywords": [
+        "Mã nguồn",
+        "Java",
+        "Android"
+      ],
+      "answerKeywords": [
+        "False"
+      ],
       "answers": [
         {
           "id": "j2-q186-a",
@@ -4046,6 +5198,12 @@
       "stt": 166,
       "nhan": "Câu 187",
       "question": "Trình giả lập giống hệt như chạy điện thoại thật NGOẠI TRỪ khi giả lập/mô phỏng cái gì?",
+      "keywords": [
+        "NGOẠI TRỪ"
+      ],
+      "answerKeywords": [
+        "Sensors"
+      ],
       "answers": [
         {
           "id": "j2-q187-a",
@@ -4071,6 +5229,13 @@
       "stt": 167,
       "nhan": "Câu 188",
       "question": "Trình mô phỏng (simulator) khác với emulator?",
+      "keywords": [
+        "simulator",
+        "emulator"
+      ],
+      "answerKeywords": [
+        "emulator"
+      ],
       "answers": [
         {
           "id": "j2-q188-a",
@@ -4096,6 +5261,12 @@
       "stt": 168,
       "nhan": "Câu 189",
       "question": "Một hoạt động có thể được coi là tương ứng với cái gì?",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "A Java class"
+      ],
       "answers": [
         {
           "id": "j2-q189-a",
@@ -4121,6 +5292,13 @@
       "stt": 169,
       "nhan": "Câu 190",
       "question": "Tệp R là một tệp được tạo",
+      "keywords": [
+        "Tệp",
+        "tệp"
+      ],
+      "answerKeywords": [
+        "Automatically"
+      ],
       "answers": [
         {
           "id": "j2-q190-a",
@@ -4146,6 +5324,12 @@
       "stt": 170,
       "nhan": "Câu 191",
       "question": "Để tạo trình giả lập, bạn cần có AVD. nó đứng để làm gì?",
+      "keywords": [
+        "AVD"
+      ],
+      "answerKeywords": [
+        "Android Virtual Device – Thiết bị ảo Android"
+      ],
       "answers": [
         {
           "id": "j2-q191-a",
@@ -4171,6 +5355,13 @@
       "stt": 171,
       "nhan": "Câu 192",
       "question": "SDK Android đi kèm với trình mô phỏng.",
+      "keywords": [
+        "SDK",
+        "Android"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q192-a",
@@ -4188,6 +5379,14 @@
       "stt": 172,
       "nhan": "Câu 193",
       "question": "Tệp ______ chỉ định bố cục màn hình của bạn.",
+      "keywords": [
+        "Tệp",
+        "bố cục",
+        "màn hình"
+      ],
+      "answerKeywords": [
+        "Layout file"
+      ],
       "answers": [
         {
           "id": "j2-q193-a",
@@ -4213,6 +5412,12 @@
       "stt": 173,
       "nhan": "Câu 194",
       "question": "Bản kê khai giải thích ứng dụng bao gồm những gì và gắn kết mọi thứ lại với nhau.",
+      "keywords": [
+        "Bản kê khai"
+      ],
+      "answerKeywords": [
+        "True"
+      ],
       "answers": [
         {
           "id": "j2-q194-a",
@@ -4230,6 +5435,12 @@
       "stt": 174,
       "nhan": "Câu 195",
       "question": "Điều này phát ra một hành động bất cứ khi nào thiết bị được kết nối hoặc ngắt kết nối khỏi nguồn điện.",
+      "keywords": [
+        "kết nối"
+      ],
+      "answerKeywords": [
+        "BatteryManager – Trình quản lý pin"
+      ],
       "answers": [
         {
           "id": "j2-q195-a",
@@ -4255,6 +5466,12 @@
       "stt": 175,
       "nhan": "Câu 196",
       "question": "Trong hầu hết các trường hợp, điều này sẽ cung cấp băng thông lớn hơn với chi phí pin thấp hơn đáng kể.",
+      "keywords": [
+        "băng thông"
+      ],
+      "answerKeywords": [
+        "Wi-Fi radio"
+      ],
       "answers": [
         {
           "id": "j2-q196-a",
@@ -4280,6 +5497,12 @@
       "stt": 176,
       "nhan": "Câu 197",
       "question": "Đánh giá thành phần đã đăng ký",
+      "keywords": [
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "TD(1,4)= Account"
+      ],
       "answers": [
         {
           "id": "j2-q197-a",
@@ -4305,6 +5528,12 @@
       "stt": 177,
       "nhan": "Câu 198",
       "question": "Hành động này được sử dụng để giữ nội dung văn bản từ hoạt động này sang hoạt động khác.",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "ACTION_SEND"
+      ],
       "answers": [
         {
           "id": "j2-q198-a",
@@ -4330,6 +5559,12 @@
       "stt": 178,
       "nhan": "Câu 199",
       "question": "Android framework có một tập hợp lớn các lớp này để tương tác với người dùng và hiển thị nhiều loại dữ liệu khác nhau.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "View"
+      ],
       "answers": [
         {
           "id": "j2-q199-a",
@@ -4355,6 +5590,13 @@
       "stt": 179,
       "nhan": "Câu 200",
       "question": "Điều này bao gồm các công cụ giúp bạn xác định các vấn đề về hiệu suất bố cục của mình.",
+      "keywords": [
+        "công cụ",
+        "bố cục"
+      ],
+      "answerKeywords": [
+        "Android SDK"
+      ],
       "answers": [
         {
           "id": "j2-q200-a",
@@ -4380,6 +5622,13 @@
       "stt": 180,
       "nhan": "Câu 201",
       "question": "Callback method: Hoạt động không còn hiển thị khi nào?",
+      "keywords": [
+        "Hoạt động",
+        "không"
+      ],
+      "answerKeywords": [
+        "onStop()"
+      ],
       "answers": [
         {
           "id": "j2-q201-a",
@@ -4405,6 +5654,13 @@
       "stt": 181,
       "nhan": "Câu 202",
       "question": "Đây là lớp chính mà qua đó ứng dụng của bạn có thể truy cập các dịch vụ định vị trên Android.",
+      "keywords": [
+        "dịch vụ",
+        "Android"
+      ],
+      "answerKeywords": [
+        "LocationManager"
+      ],
       "answers": [
         {
           "id": "j2-q202-a",
@@ -4430,6 +5686,13 @@
       "stt": 182,
       "nhan": "Câu 203",
       "question": "Bạn có thể lấy lại các tài nguyên cần thiết và tiếp tục các hành động bị gián đoạn. Những chuyển đổi trạng thái này đều là một phần của:",
+      "keywords": [
+        "tài nguyên",
+        "trạng thái"
+      ],
+      "answerKeywords": [
+        "When the activity resumes"
+      ],
       "answers": [
         {
           "id": "j2-q203-a",
@@ -4455,6 +5718,13 @@
       "stt": 183,
       "nhan": "Câu 204",
       "question": "Nó được sử dụng để chuyển đổi trạng thái kích hoạt trên bất kỳ thành phần nào được xác định trong bảng kê khai - bao gồm bất kỳ bộ thu phát sóng nào bạn muốn bật hoặc tắt.",
+      "keywords": [
+        "trạng thái",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "PackageManager"
+      ],
       "answers": [
         {
           "id": "j2-q204-a",
@@ -4480,6 +5750,12 @@
       "stt": 184,
       "nhan": "Câu 205",
       "question": "Đây là bộ quy tắc để mã hóa tài liệu ở dạng máy có thể đọc được.",
+      "keywords": [
+        "mã hóa"
+      ],
+      "answerKeywords": [
+        "Extensible Markup Language (XML)"
+      ],
       "answers": [
         {
           "id": "j2-q205-a",
@@ -4505,6 +5781,14 @@
       "stt": 185,
       "nhan": "Câu 206",
       "question": "Bạn có thể đặt bố cục làm giao diện người dùng cho hoạt động của mình bằng cách chuyển ID tài nguyên cho bố cục.",
+      "keywords": [
+        "bố cục",
+        "giao diện người dùng",
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Widgets"
+      ],
       "answers": [
         {
           "id": "j2-q206-a",
@@ -4530,6 +5814,12 @@
       "stt": 186,
       "nhan": "Câu 207",
       "question": "Cái nào thường tiêu thụ nhiều năng lượng hơn 3G - do đó đất hơn 2G.",
+      "keywords": [
+        "năng lượng"
+      ],
+      "answerKeywords": [
+        "LTE"
+      ],
       "answers": [
         {
           "id": "j2-q207-a",
@@ -4555,6 +5845,12 @@
       "stt": 187,
       "nhan": "Câu 208",
       "question": "Gọi Direct component trong Android.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Explicit intent"
+      ],
       "answers": [
         {
           "id": "j2-q208-a",
@@ -4580,6 +5876,12 @@
       "stt": 188,
       "nhan": "Câu 209",
       "question": "Lớp này là cơ sở để xử lý các cử chỉ ném kiểu bánh đà.",
+      "keywords": [
+        "cử chỉ"
+      ],
+      "answerKeywords": [
+        "Scroller"
+      ],
       "answers": [
         {
           "id": "j2-q209-a",
@@ -4605,6 +5907,12 @@
       "stt": 189,
       "nhan": "Câu 210",
       "question": "Lớp này định nghĩa các phương thức vẽ văn bản (drawing text) - dòng (lines) - bitmap - và nhiều đồ họa nguyên thủy khác.",
+      "keywords": [
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "Canvas"
+      ],
       "answers": [
         {
           "id": "j2-q210-a",
@@ -4630,6 +5938,13 @@
       "stt": 190,
       "nhan": "Câu 211",
       "question": "Tạo đối tượng vẽ trong phương pháp này làm giảm đáng kể hiệu suất và có thể làm cho giao diện người dùng của bạn trông chậm chạp.",
+      "keywords": [
+        "đối tượng",
+        "giao diện người dùng"
+      ],
+      "answerKeywords": [
+        "onDraw()"
+      ],
       "answers": [
         {
           "id": "j2-q211-a",
@@ -4655,6 +5970,13 @@
       "stt": 191,
       "nhan": "Câu 212",
       "question": "Lớp này hiển thị một số phương thức để ứng dụng nhận cập nhật vị trí.",
+      "keywords": [
+        "phương thức",
+        "vị trí"
+      ],
+      "answerKeywords": [
+        "LocationManager"
+      ],
       "answers": [
         {
           "id": "j2-q212-a",
@@ -4680,6 +6002,12 @@
       "stt": 192,
       "nhan": "Câu 213",
       "question": "Chia sẻ dữ liệu trong Android được thực hiện thông qua_____",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Service Content Provider"
+      ],
       "answers": [
         {
           "id": "j2-q213-a",
@@ -4705,6 +6033,13 @@
       "stt": 193,
       "nhan": "Câu 214",
       "question": "Phương thức gọi lại: Hoạt động sắp bị hủy.",
+      "keywords": [
+        "Phương thức",
+        "Hoạt động"
+      ],
+      "answerKeywords": [
+        "onDestroy()"
+      ],
       "answers": [
         {
           "id": "j2-q214-a",
@@ -4730,6 +6065,12 @@
       "stt": 194,
       "nhan": "Câu 215",
       "question": "Điều này được sử dụng để đăng ký và hủy đăng ký bộ thu sự kiện nút phương tiện của bạn.",
+      "keywords": [
+        "sự kiện"
+      ],
+      "answerKeywords": [
+        "AudioManager"
+      ],
       "answers": [
         {
           "id": "j2-q215-a",
@@ -4755,6 +6096,14 @@
       "stt": 195,
       "nhan": "Câu 216",
       "question": "Tính năng tìm kiếm này được giới thiệu trong Android 3.0 và có thể duy trì khả năng tương thích ngược với các phiên bản Android cũ hơn bằng cách sử dụng hộp thoại tìm kiếm mặc định do hệ thống cung cấp.",
+      "keywords": [
+        "Android",
+        "3.0",
+        "phiên bản"
+      ],
+      "answerKeywords": [
+        "SearchView"
+      ],
       "answers": [
         {
           "id": "j2-q216-a",
@@ -4780,6 +6129,13 @@
       "stt": 196,
       "nhan": "Câu 217",
       "question": "Công cụ cần thiết để phát triển ứng dụng Android.",
+      "keywords": [
+        "Công cụ",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Android SDK"
+      ],
       "answers": [
         {
           "id": "j2-q217-a",
@@ -4805,6 +6161,12 @@
       "stt": 197,
       "nhan": "Câu 218",
       "question": "Ngăn xếp lui tuân theo cơ chế ngăn xếp vào sau - ra trước cơ bản - vì vậy - khi người dùng hoàn thành hoạt động hiện tại và nhấn nút Quay Lại - nó sẽ được bật ra khỏi ngăn xếp (và ____) và hoạt động ____ Lại tiếp tục.",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Destroyed - previous"
+      ],
       "answers": [
         {
           "id": "j2-q218-a",
@@ -4830,6 +6192,12 @@
       "stt": 198,
       "nhan": "Câu 219",
       "question": "Khi một hoạt động mới bắt đầu - nó được đẩy lên ___ và lấy sự tập trung của người dùng.",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Back stack"
+      ],
       "answers": [
         {
           "id": "j2-q219-a",
@@ -4855,6 +6223,12 @@
       "stt": 199,
       "nhan": "Câu 220",
       "question": "Một nhóm nguồn mở do Google dẫn đầu.",
+      "keywords": [
+        "nguồn mở"
+      ],
+      "answerKeywords": [
+        "Open Handset Alliance"
+      ],
       "answers": [
         {
           "id": "j2-q220-a",
@@ -4880,6 +6254,14 @@
       "stt": 200,
       "nhan": "Câu 221",
       "question": "Phương thức gọi lại này của trình nghe thay đổi tiêu điểm âm thanh mà bạn đã đăng ký khi yêu cầu tiêu điểm âm thanh sẽ nhận được một tham số mô tả sự kiện thay đổi tiêu điểm.",
+      "keywords": [
+        "Phương thức",
+        "âm thanh",
+        "tham số"
+      ],
+      "answerKeywords": [
+        "onAudioFocusChange()"
+      ],
       "answers": [
         {
           "id": "j2-q221-a",
@@ -4905,6 +6287,12 @@
       "stt": 201,
       "nhan": "Câu 222",
       "question": "Điều này có thể được sử dụng để xem bản xem trước về những gì cảm biến máy ảnh đang thu nhận.",
+      "keywords": [
+        "cảm biến"
+      ],
+      "answerKeywords": [
+        "SurfaceView"
+      ],
       "answers": [
         {
           "id": "j2-q222-a",
@@ -4930,6 +6318,12 @@
       "stt": 202,
       "nhan": "Câu 223",
       "question": "Điều này được sử dụng cho nhu cầu kiểm soát tốt hơn các thông số bố cục của chế độ xem của bạn.",
+      "keywords": [
+        "bố cục"
+      ],
+      "answerKeywords": [
+        "onMeasure()"
+      ],
       "answers": [
         {
           "id": "j2-q223-a",
@@ -4955,6 +6349,12 @@
       "stt": 203,
       "nhan": "Câu 224",
       "question": "Mỗi lần một hoạt động mới bắt đầu - hoạt động trước đó bị dừng - nhưng hệ thống sẽ duy trì hoạt động đó trong:",
+      "keywords": [
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Stack - back stack"
+      ],
       "answers": [
         {
           "id": "j2-q224-a",
@@ -4980,6 +6380,14 @@
       "stt": 204,
       "nhan": "Câu 225",
       "question": "Điều này xác định cách SearchView hoạt động và được xác định trong tệp res/xml/searchable.xml.",
+      "keywords": [
+        "SearchView",
+        "hoạt động",
+        "tệp"
+      ],
+      "answerKeywords": [
+        "searchable configuration"
+      ],
       "answers": [
         {
           "id": "j2-q225-a",
@@ -5005,6 +6413,14 @@
       "stt": 205,
       "nhan": "Câu 226",
       "question": "PieChart hiển thị một sự kiện tùy chỉnh để thông báo cho người nghe rằng người dùng đã xoay biểu đồ hình tròn để tập trung vào một lát bánh mới.",
+      "keywords": [
+        "PieChart",
+        "sự kiện",
+        "thông báo"
+      ],
+      "answerKeywords": [
+        "OnCurrentItemChanged"
+      ],
       "answers": [
         {
           "id": "j2-q226-a",
@@ -5030,6 +6446,12 @@
       "stt": 206,
       "nhan": "Câu 227",
       "question": "Tiện ích này dưới dạng một mục trong thanh hành động là cách ưa thích để cung cấp tìm kiếm trong ứng dụng của bạn.",
+      "keywords": [
+        "thanh hành động"
+      ],
+      "answerKeywords": [
+        "SearchView"
+      ],
       "answers": [
         {
           "id": "j2-q227-a",
@@ -5055,6 +6477,14 @@
       "stt": 207,
       "nhan": "Câu 228",
       "question": "Nói chung, một trong các APK của bạn hỗ trợ định dạng kết cấu này là một ý tưởng hay vì nó được hỗ trợ bởi tất cả các thiết bị chạy Android hỗ trợ thông số OpenGL ES 2.0.",
+      "keywords": [
+        "APK",
+        "tất cả",
+        "Android"
+      ],
+      "answerKeywords": [
+        "ETC1"
+      ],
       "answers": [
         {
           "id": "j2-q228-a",
@@ -5080,6 +6510,12 @@
       "stt": 208,
       "nhan": "Câu 229",
       "question": "Cách tiêu chuẩn công nghiệp để xử lý việc xác thực đối với các dịch vụ của bên thứ ba.",
+      "keywords": [
+        "dịch vụ"
+      ],
+      "answerKeywords": [
+        "OAuth2 protocol"
+      ],
       "answers": [
         {
           "id": "j2-q229-a",
@@ -5105,6 +6541,13 @@
       "stt": 209,
       "nhan": "Câu 230",
       "question": "Mô tả trạng thái của giao diện mạng thuộc loại nhất định (hiện tại là Di động hoặc Wi-Fi).",
+      "keywords": [
+        "trạng thái",
+        "giao diện"
+      ],
+      "answerKeywords": [
+        "NetworkInfo"
+      ],
       "answers": [
         {
           "id": "j2-q230-a",
@@ -5130,6 +6573,14 @@
       "stt": 210,
       "nhan": "Câu 231",
       "question": "Đây là chế độ xem nhẹ, không có kích thước và không vẽ bất cứ thứ gì hoặc tham gia vào bố cục.",
+      "keywords": [
+        "không có",
+        "kích thước",
+        "không"
+      ],
+      "answerKeywords": [
+        "ViewStub"
+      ],
       "answers": [
         {
           "id": "j2-q231-a",
@@ -5155,6 +6606,12 @@
       "stt": 211,
       "nhan": "Câu 232",
       "question": "Nơi Android hiện đang được phát triển chủ yếu.",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Google"
+      ],
       "answers": [
         {
           "id": "j2-q232-a",
@@ -5180,6 +6637,14 @@
       "stt": 212,
       "nhan": "Câu 233",
       "question": "Nó cung cấp một giá trị duy nhất - được gọi là mã thông báo xác thực đại diện cho cả danh tính của người dùng và ủy quyền của ứng dụng để hành động thay mặt người dùng.",
+      "keywords": [
+        "giá trị",
+        "duy nhất",
+        "thông báo"
+      ],
+      "answerKeywords": [
+        "OAuth2"
+      ],
       "answers": [
         {
           "id": "j2-q233-a",
@@ -5205,6 +6670,13 @@
       "stt": 213,
       "nhan": "Câu 234",
       "question": "Nó thông báo cho hệ thống biết ý định mà thành phần ứng dụng sẵn sàng chấp nhận.",
+      "keywords": [
+        "thông báo",
+        "thành phần"
+      ],
+      "answerKeywords": [
+        "Intent filters"
+      ],
       "answers": [
         {
           "id": "j2-q234-a",
@@ -5230,6 +6702,12 @@
       "stt": 214,
       "nhan": "Câu 235",
       "question": "Các lớp này đơn giản hóa các bước cần thiết để nâng cao ứng dụng của bạn bằng các tính năng nền tảng mạnh mẽ hoặc tối ưu hóa hiệu suất ứng dụng của bạn một cách hiệu quả.",
+      "keywords": [
+        "nâng cao ứng dụng"
+      ],
+      "answerKeywords": [
+        "Advanced Training"
+      ],
       "answers": [
         {
           "id": "j2-q235-a",
@@ -5255,6 +6733,14 @@
       "stt": 215,
       "nhan": "Câu 236",
       "question": "Trạng thái trung gian sử dụng khoảng 50% năng lượng pin ở trạng thái đầy.",
+      "keywords": [
+        "Trạng thái",
+        "50",
+        "năng lượng"
+      ],
+      "answerKeywords": [
+        "Low power"
+      ],
       "answers": [
         {
           "id": "j2-q236-a",
@@ -5280,6 +6766,13 @@
       "stt": 216,
       "nhan": "Câu 237",
       "question": "Điều này được sử dụng để kiểm tra xem bạn có thực sự kết nối với Internet hay không và loại kết nối nào đang được áp dụng.",
+      "keywords": [
+        "kết nối",
+        "không"
+      ],
+      "answerKeywords": [
+        "ConnectivityManager"
+      ],
       "answers": [
         {
           "id": "j2-q237-a",
@@ -5305,6 +6798,14 @@
       "stt": 217,
       "nhan": "Câu 238",
       "question": "Nếu bạn muốn APK của mình hiển thị trên TV là thiết bị không có màn hình cảm ứng, bạn nên thêm APK này vào bảng kê khai của mình.",
+      "keywords": [
+        "APK",
+        "TV",
+        "không có"
+      ],
+      "answerKeywords": [
+        "android.hardware.touchscreen"
+      ],
       "answers": [
         {
           "id": "j2-q238-a",
@@ -5330,6 +6831,14 @@
       "stt": 218,
       "nhan": "Câu 239",
       "question": "Converts XML Document to XML DOM (1 trong 2 cái :XD)",
+      "keywords": [
+        "XML",
+        "DOM",
+        "1"
+      ],
+      "answerKeywords": [
+        "TD(1,2)= HttpURLConnection"
+      ],
       "answers": [
         {
           "id": "j2-q239-a",
@@ -5355,6 +6864,12 @@
       "stt": 219,
       "nhan": "Câu 240",
       "question": "Sử dụng công cụ này để vẽ văn bản.",
+      "keywords": [
+        "công cụ"
+      ],
+      "answerKeywords": [
+        "drawText()"
+      ],
       "answers": [
         {
           "id": "j2-q240-a",
@@ -5380,6 +6895,14 @@
       "stt": 220,
       "nhan": "Câu 241",
       "question": "Khi một hoạt động bị dừng do một hoạt động mới bắt đầu - nó được thông báo về sự thay đổi trạng thái này thông qua ______ của hoạt động.",
+      "keywords": [
+        "hoạt động",
+        "thông báo",
+        "trạng thái"
+      ],
+      "answerKeywords": [
+        "Lifecycle callback methods"
+      ],
       "answers": [
         {
           "id": "j2-q241-a",
@@ -5395,7 +6918,7 @@
         },
         {
           "id": "j2-q241-d",
-          "text": "ConnectivityManager\nCâu hỏi thêm"
+          "text": "ConnectivityManager"
         }
       ],
       "correctAnswerId": "j2-q241-b"
@@ -5405,6 +6928,13 @@
       "stt": 221,
       "nhan": "Câu 242",
       "question": "Nếu ListView không hiển thị dữ liệu, nguyên nhân thường gặp nhất là gì?",
+      "keywords": [
+        "ListView",
+        "không"
+      ],
+      "answerKeywords": [
+        "Chưa gán Adapter cho ListView"
+      ],
       "answers": [
         {
           "id": "j2-q242-a",
@@ -5430,6 +6960,14 @@
       "stt": 222,
       "nhan": "Câu 243",
       "question": "Muốn hiển thị hình ảnh từ URL trong ImageView, cần:",
+      "keywords": [
+        "hình ảnh",
+        "URL",
+        "ImageView"
+      ],
+      "answerKeywords": [
+        "Dùng thư viện như Glide hoặc Picasso"
+      ],
       "answers": [
         {
           "id": "j2-q243-a",
@@ -5455,6 +6993,13 @@
       "stt": 223,
       "nhan": "Câu 244",
       "question": "Khi Menu không hiển thị trên thanh công cụ, cách khắc phục là:",
+      "keywords": [
+        "không",
+        "công cụ"
+      ],
+      "answerKeywords": [
+        "Tất cả các đáp án"
+      ],
       "answers": [
         {
           "id": "j2-q244-a",
@@ -5480,6 +7025,14 @@
       "stt": 224,
       "nhan": "Câu 245",
       "question": "Khi sử dụng RadioGroup, lỗi thường gặp nếu không đặt android:id cho từng RadioButton là gì?",
+      "keywords": [
+        "RadioGroup",
+        "lỗi",
+        "không"
+      ],
+      "answerKeywords": [
+        "Không thể xác định nút nào được chọn trong code"
+      ],
       "answers": [
         {
           "id": "j2-q245-a",
@@ -5505,6 +7058,12 @@
       "stt": 225,
       "nhan": "Câu 246",
       "question": "Trong ImageButton, thuộc tính contentDescription dùng để?",
+      "keywords": [
+        "ImageButton"
+      ],
+      "answerKeywords": [
+        "Mô tả chức năng cho người khiếm thị (Accessibility)"
+      ],
       "answers": [
         {
           "id": "j2-q246-a",
@@ -5530,6 +7089,12 @@
       "stt": 226,
       "nhan": "Câu 247",
       "question": "Thuộc tính nào của EditText cho phép hiển thị gợi ý khi người dùng nhập?",
+      "keywords": [
+        "EditText"
+      ],
+      "answerKeywords": [
+        "hint"
+      ],
       "answers": [
         {
           "id": "j2-q247-a",
@@ -5555,6 +7120,14 @@
       "stt": 227,
       "nhan": "Câu 248",
       "question": "Khi DatePickerDialog không hiển thị ngày tháng, cần kiểm tra gì đầu tiên?",
+      "keywords": [
+        "DatePickerDialog",
+        "không",
+        "đầu tiên"
+      ],
+      "answerKeywords": [
+        "Context truyền vào không hợp lệ"
+      ],
       "answers": [
         {
           "id": "j2-q248-a",
@@ -5580,6 +7153,14 @@
       "stt": 228,
       "nhan": "Câu 249",
       "question": "Nếu GridView hiển thị sai kích thước item, thuộc tính cần chỉnh là:",
+      "keywords": [
+        "GridView",
+        "sai",
+        "kích thước"
+      ],
+      "answerKeywords": [
+        "android:numColumns"
+      ],
       "answers": [
         {
           "id": "j2-q249-a",
@@ -5605,6 +7186,12 @@
       "stt": 229,
       "nhan": "Câu 250",
       "question": "Khi muốn tạo menu phụ trong ứng dụng, bạn nên dùng:",
+      "keywords": [
+        "menu phụ"
+      ],
+      "answerKeywords": [
+        "SubMenu"
+      ],
       "answers": [
         {
           "id": "j2-q250-a",
@@ -5630,6 +7217,14 @@
       "stt": 230,
       "nhan": "Câu 251",
       "question": "Khi CheckBox không phản hồi sự kiện, khả năng cao bạn quên:",
+      "keywords": [
+        "CheckBox",
+        "không",
+        "sự kiện"
+      ],
+      "answerKeywords": [
+        "setOnCheckedChangeListener()"
+      ],
       "answers": [
         {
           "id": "j2-q251-a",
@@ -5655,6 +7250,12 @@
       "stt": 231,
       "nhan": "Câu 252",
       "question": "Trong file menu XML, phần tử gốc luôn là gì?",
+      "keywords": [
+        "XML"
+      ],
+      "answerKeywords": [
+        "<menu>"
+      ],
       "answers": [
         {
           "id": "j2-q252-a",
@@ -5680,6 +7281,16 @@
       "stt": 232,
       "nhan": "Câu 253",
       "question": "Khi code giao diện bằng XML, lỗi \"Binary XML file line XX: Error inflating class ...\" thường do:",
+      "keywords": [
+        "giao diện",
+        "XML",
+        "lỗi"
+      ],
+      "answerKeywords": [
+        "Sai",
+        "class",
+        "layout"
+      ],
       "answers": [
         {
           "id": "j2-q253-a",
@@ -5705,6 +7316,12 @@
       "stt": 233,
       "nhan": "Câu 254",
       "question": "View nào cho phép chọn nhiều lựa chọn cùng lúc?",
+      "keywords": [
+        "View"
+      ],
+      "answerKeywords": [
+        "CheckBox"
+      ],
       "answers": [
         {
           "id": "j2-q254-a",
@@ -5730,6 +7347,13 @@
       "stt": 234,
       "nhan": "Câu 255",
       "question": "Nếu bạn muốn kết hợp ListView và ImageView trong cùng item, giải pháp tốt nhất là:",
+      "keywords": [
+        "ListView",
+        "ImageView"
+      ],
+      "answerKeywords": [
+        "Custom Adapter với layout riêng (CustomListView)"
+      ],
       "answers": [
         {
           "id": "j2-q255-a",
@@ -5755,6 +7379,13 @@
       "stt": 235,
       "nhan": "Câu 256",
       "question": "Thành phần nào dùng để hiển thị danh sách theo dạng lưới?",
+      "keywords": [
+        "Thành phần",
+        "danh sách"
+      ],
+      "answerKeywords": [
+        "GridView"
+      ],
       "answers": [
         {
           "id": "j2-q256-a",
@@ -5780,6 +7411,14 @@
       "stt": 236,
       "nhan": "Câu 257",
       "question": "Khi ứng dụng hiển thị ảnh quá lớn, bạn nên tối ưu bằng cách nào?",
+      "keywords": [
+        "ảnh quá lớn"
+      ],
+      "answerKeywords": [
+        "inSampleSize",
+        "kích thước",
+        "bộ nhớ"
+      ],
       "answers": [
         {
           "id": "j2-q257-a",
@@ -5805,6 +7444,12 @@
       "stt": 237,
       "nhan": "Câu 258",
       "question": "Một sinh viên muốn tạo form đăng ký có nhập tên, chọn giới tính, chọn ngày sinh. View nào nên dùng?",
+      "keywords": [
+        "View"
+      ],
+      "answerKeywords": [
+        "EditText, RadioButton, DatePicker"
+      ],
       "answers": [
         {
           "id": "j2-q258-a",
@@ -5830,6 +7475,13 @@
       "stt": 238,
       "nhan": "Câu 259",
       "question": "AutoCompleteTextView cần đối tượng nào để gợi ý dữ liệu?",
+      "keywords": [
+        "AutoCompleteTextView",
+        "đối tượng"
+      ],
+      "answerKeywords": [
+        "Adapter"
+      ],
       "answers": [
         {
           "id": "j2-q259-a",
@@ -5855,6 +7507,14 @@
       "stt": 239,
       "nhan": "Câu 260",
       "question": "Thành phần nào trong Android dùng để hiển thị hình ảnh?",
+      "keywords": [
+        "Thành phần",
+        "Android",
+        "hình ảnh"
+      ],
+      "answerKeywords": [
+        "ImageView"
+      ],
       "answers": [
         {
           "id": "j2-q260-a",
@@ -5880,6 +7540,12 @@
       "stt": 240,
       "nhan": "Câu 261",
       "question": "Khi muốn giới hạn người dùng chỉ nhập số, nên dùng thuộc tính nào trong EditText?",
+      "keywords": [
+        "EditText"
+      ],
+      "answerKeywords": [
+        "android:inputType=\"number\""
+      ],
       "answers": [
         {
           "id": "j2-q261-a",
@@ -5905,6 +7571,14 @@
       "stt": 241,
       "nhan": "Câu 262",
       "question": "Tại sao BroadcastReceiver static có thể nhận sự kiện khi app đang tắt?",
+      "keywords": [
+        "BroadcastReceiver",
+        "static",
+        "sự kiện"
+      ],
+      "answerKeywords": [
+        "Do Manifest định nghĩa receiver để hệ thống quản lý"
+      ],
       "answers": [
         {
           "id": "j2-q262-a",
@@ -5930,6 +7604,12 @@
       "stt": 242,
       "nhan": "Câu 263",
       "question": "Bạn thiết kế ứng dụng phát nhạc nền + điều khiển Play/Pause trong Activity. Cấu trúc tối ưu?",
+      "keywords": [
+        "Activity"
+      ],
+      "answerKeywords": [
+        "Service + Started Service kết hợp"
+      ],
       "answers": [
         {
           "id": "j2-q263-a",
@@ -5955,6 +7635,13 @@
       "stt": 243,
       "nhan": "Câu 264",
       "question": "Bạn muốn mở trình duyệt tới link \"google.com\". Dùng Intent nào?",
+      "keywords": [
+        "Intent"
+      ],
+      "answerKeywords": [
+        "Intent",
+        "ACTION_VIEW"
+      ],
       "answers": [
         {
           "id": "j2-q264-a",
@@ -5980,6 +7667,12 @@
       "stt": 244,
       "nhan": "Câu 265",
       "question": "Bound Service dùng khi nào?",
+      "keywords": [
+        "Service"
+      ],
+      "answerKeywords": [
+        "Khi Activity cần giao tiếp hai chiều với Service"
+      ],
       "answers": [
         {
           "id": "j2-q265-a",
@@ -6005,6 +7698,12 @@
       "stt": 245,
       "nhan": "Câu 266",
       "question": "Mở ứng dụng SMS với nội dung ban đầu dùng:",
+      "keywords": [
+        "SMS"
+      ],
+      "answerKeywords": [
+        "ACTION_SENDTO + smsto:"
+      ],
       "answers": [
         {
           "id": "j2-q266-a",
@@ -6030,6 +7729,13 @@
       "stt": 246,
       "nhan": "Câu 267",
       "question": "Intent trong Android dùng để làm gì?",
+      "keywords": [
+        "Intent",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Giao tiếp giữa các component"
+      ],
       "answers": [
         {
           "id": "j2-q267-a",
@@ -6055,6 +7761,12 @@
       "stt": 247,
       "nhan": "Câu 268",
       "question": "Started Service được khởi động bằng:",
+      "keywords": [
+        "Service"
+      ],
+      "answerKeywords": [
+        "startService()"
+      ],
       "answers": [
         {
           "id": "j2-q268-a",
@@ -6080,6 +7792,13 @@
       "stt": 248,
       "nhan": "Câu 269",
       "question": "Vòng đời Service bắt đầu từ hàm:",
+      "keywords": [
+        "Vòng đời",
+        "Service"
+      ],
+      "answerKeywords": [
+        "onCreate()"
+      ],
       "answers": [
         {
           "id": "j2-q269-a",
@@ -6105,6 +7824,12 @@
       "stt": 249,
       "nhan": "Câu 270",
       "question": "App bị crash khi dùng ACTION_CALL. Nguyên nhân?",
+      "keywords": [
+        "ACTION_CALL"
+      ],
+      "answerKeywords": [
+        "Chưa xin quyền CALL_PHONE"
+      ],
       "answers": [
         {
           "id": "j2-q270-a",
@@ -6130,6 +7855,13 @@
       "stt": 250,
       "nhan": "Câu 271",
       "question": "BroadcastReceiver hoạt động thế nào khi app bị đóng?",
+      "keywords": [
+        "BroadcastReceiver",
+        "hoạt động"
+      ],
+      "answerKeywords": [
+        "Tùy loại: Static vẫn nhận, Dynamic thì không"
+      ],
       "answers": [
         {
           "id": "j2-q271-a",
@@ -6155,6 +7887,12 @@
       "stt": 251,
       "nhan": "Câu 272",
       "question": "Nếu Service thực hiện tải dữ liệu thời gian dài, bạn nên:",
+      "keywords": [
+        "Service"
+      ],
+      "answerKeywords": [
+        "Chuyển sang Foreground Service"
+      ],
       "answers": [
         {
           "id": "j2-q272-a",
@@ -6180,6 +7918,14 @@
       "stt": 252,
       "nhan": "Câu 273",
       "question": "Bạn muốn Service luôn hoạt động ngay cả khi Activity bị hủy. Bạn dùng:",
+      "keywords": [
+        "Service",
+        "hoạt động",
+        "Activity"
+      ],
+      "answerKeywords": [
+        "Started Service (startService)"
+      ],
       "answers": [
         {
           "id": "j2-q273-a",
@@ -6205,6 +7951,12 @@
       "stt": 253,
       "nhan": "Câu 274",
       "question": "BroadcastReceiver dùng để:",
+      "keywords": [
+        "BroadcastReceiver"
+      ],
+      "answerKeywords": [
+        "Nhận thông điệp broadcast từ hệ thống/app"
+      ],
       "answers": [
         {
           "id": "j2-q274-a",
@@ -6230,6 +7982,14 @@
       "stt": 254,
       "nhan": "Câu 275",
       "question": "Tại sao nên dùng ACTION_DIAL thay ACTION_CALL để gọi điện?",
+      "keywords": [
+        "ACTION_DIAL",
+        "ACTION_CALL"
+      ],
+      "answerKeywords": [
+        "ACTION_CALL",
+        "quyền"
+      ],
       "answers": [
         {
           "id": "j2-q275-a",
@@ -6255,6 +8015,13 @@
       "stt": 255,
       "nhan": "Câu 276",
       "question": "Tại sao không nên thực hiện tác vụ nặng trong BroadcastReceiver?",
+      "keywords": [
+        "không",
+        "BroadcastReceiver"
+      ],
+      "answerKeywords": [
+        "Do Receiver chỉ chạy vài giây, dễ bị hệ thống kill"
+      ],
       "answers": [
         {
           "id": "j2-q276-a",
@@ -6280,6 +8047,14 @@
       "stt": 256,
       "nhan": "Câu 277",
       "question": "Nếu bạn cần hệ thống gửi thông báo \"LOW BATTERY\", bạn dùng gì?",
+      "keywords": [
+        "thông báo",
+        "LOW",
+        "BATTERY"
+      ],
+      "answerKeywords": [
+        "BroadcastReceiver"
+      ],
       "answers": [
         {
           "id": "j2-q277-a",
@@ -6305,6 +8080,13 @@
       "stt": 257,
       "nhan": "Câu 278",
       "question": "Khi dùng startActivityForResult(), bạn cần xử lý kết quả ở đâu?",
+      "keywords": [
+        "startActivityForResult",
+        "kết quả"
+      ],
+      "answerKeywords": [
+        "onActivityResult()"
+      ],
       "answers": [
         {
           "id": "j2-q278-a",
@@ -6330,6 +8112,12 @@
       "stt": 258,
       "nhan": "Câu 279",
       "question": "Implicit Intent là gì?",
+      "keywords": [
+        "Intent"
+      ],
+      "answerKeywords": [
+        "Intent không chỉ rõ component, hệ thống tự tìm"
+      ],
       "answers": [
         {
           "id": "j2-q279-a",
@@ -6355,6 +8143,14 @@
       "stt": 259,
       "nhan": "Câu 280",
       "question": "Bound Service bị mất kết nối khi Activity xoay màn hình (rotate). Vì sao?",
+      "keywords": [
+        "Service",
+        "kết nối",
+        "Activity"
+      ],
+      "answerKeywords": [
+        "Activity bị destroy → cần bind lại service"
+      ],
       "answers": [
         {
           "id": "j2-q280-a",
@@ -6380,6 +8176,12 @@
       "stt": 260,
       "nhan": "Câu 281",
       "question": "Bạn cần gửi dữ liệu (name, age) từ Activity A sang B. Dùng hàm nào?",
+      "keywords": [
+        "Activity"
+      ],
+      "answerKeywords": [
+        "putExtra()"
+      ],
       "answers": [
         {
           "id": "j2-q281-a",
@@ -6405,6 +8207,12 @@
       "stt": 261,
       "nhan": "Câu 282",
       "question": "Bạn muốn lưu trạng thái đăng nhập (remember me) của người dùng. Nên dùng:",
+      "keywords": [
+        "trạng thái"
+      ],
+      "answerKeywords": [
+        "SharedPreferences"
+      ],
       "answers": [
         {
           "id": "j2-q282-a",
@@ -6430,6 +8238,12 @@
       "stt": 262,
       "nhan": "Câu 283",
       "question": "Dữ liệu Internal Storage được lưu ở đâu?",
+      "keywords": [
+        "Internal Storage"
+      ],
+      "answerKeywords": [
+        "/data/data/<package_name>/files/"
+      ],
       "answers": [
         {
           "id": "j2-q283-a",
@@ -6455,6 +8269,13 @@
       "stt": 263,
       "nhan": "Câu 284",
       "question": "Khi dùng MODE_APPEND trong openFileOutput(), điều gì xảy ra?",
+      "keywords": [
+        "MODE_APPEND",
+        "openFileOutput"
+      ],
+      "answerKeywords": [
+        "Ghi nối tiếp vào cuối file"
+      ],
       "answers": [
         {
           "id": "j2-q284-a",
@@ -6480,6 +8301,12 @@
       "stt": 264,
       "nhan": "Câu 285",
       "question": "Hàm dùng để ghi file trong Internal Storage là:",
+      "keywords": [
+        "Internal Storage"
+      ],
+      "answerKeywords": [
+        "openFileOutput"
+      ],
       "answers": [
         {
           "id": "j2-q285-a",
@@ -6505,6 +8332,12 @@
       "stt": 265,
       "nhan": "Câu 286",
       "question": "Ứng dụng bị crash khi đọc file trong thẻ nhớ. Lý do khả năng cao nhất?",
+      "keywords": [
+        "thẻ nhớ"
+      ],
+      "answerKeywords": [
+        "Thiếu permission hoặc đường dẫn không tồn tại"
+      ],
       "answers": [
         {
           "id": "j2-q286-a",
@@ -6530,6 +8363,12 @@
       "stt": 266,
       "nhan": "Câu 287",
       "question": "Cache files được lưu bằng phương thức:",
+      "keywords": [
+        "phương thức"
+      ],
+      "answerKeywords": [
+        "getCacheDir()"
+      ],
       "answers": [
         {
           "id": "j2-q287-a",
@@ -6555,6 +8394,15 @@
       "stt": 267,
       "nhan": "Câu 288",
       "question": "Vì sao không nên phụ thuộc vào Android để tự dọn cache?",
+      "keywords": [
+        "không",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Android",
+        "không",
+        "đúng"
+      ],
       "answers": [
         {
           "id": "j2-q288-a",
@@ -6580,6 +8428,13 @@
       "stt": 268,
       "nhan": "Câu 289",
       "question": "Phương thức nào dùng để ghi dữ liệu vào SharedPreferences?",
+      "keywords": [
+        "Phương thức",
+        "SharedPreferences"
+      ],
+      "answerKeywords": [
+        "putString(), putBoolean()…"
+      ],
       "answers": [
         {
           "id": "j2-q289-a",
@@ -6605,6 +8460,13 @@
       "stt": 269,
       "nhan": "Câu 290",
       "question": "File trong Internal Storage bị mất sau khi gỡ cài đặt app. Nguyên nhân?",
+      "keywords": [
+        "Internal Storage"
+      ],
+      "answerKeywords": [
+        "Internal Storage",
+        "vòng đời"
+      ],
       "answers": [
         {
           "id": "j2-q290-a",
@@ -6630,6 +8492,14 @@
       "stt": 270,
       "nhan": "Câu 291",
       "question": "Sinh viên cần xây dựng 1 ứng dụng ghi nhật ký (text), yêu cầu: Bảo mật cao, không ai ngoài app đọc được, không mất dữ liệu khi tắt app – Giải pháp tối ưu?",
+      "keywords": [
+        "xây dựng",
+        "1",
+        "Bảo mật"
+      ],
+      "answerKeywords": [
+        "Internal Storage với MODE_PRIVATE"
+      ],
       "answers": [
         {
           "id": "j2-q291-a",
@@ -6655,6 +8525,12 @@
       "stt": 271,
       "nhan": "Câu 292",
       "question": "Bạn cần lưu file tạm trong quá trình tải ảnh lớn từ internet. Nên lưu ở đâu?",
+      "keywords": [
+        "file tạm"
+      ],
+      "answerKeywords": [
+        "getCacheDir()"
+      ],
       "answers": [
         {
           "id": "j2-q292-a",
@@ -6680,6 +8556,13 @@
       "stt": 272,
       "nhan": "Câu 293",
       "question": "Tại sao Android có thể tự xoá cache file?",
+      "keywords": [
+        "Android"
+      ],
+      "answerKeywords": [
+        "Android",
+        "bộ nhớ"
+      ],
       "answers": [
         {
           "id": "j2-q293-a",
@@ -6705,6 +8588,13 @@
       "stt": 273,
       "nhan": "Câu 294",
       "question": "SharedPreferences dùng để lưu trữ loại dữ liệu nào?",
+      "keywords": [
+        "SharedPreferences",
+        "lưu trữ"
+      ],
+      "answerKeywords": [
+        "Key–value dạng nguyên thủy (boolean, int, string…)"
+      ],
       "answers": [
         {
           "id": "j2-q294-a",
@@ -6730,6 +8620,13 @@
       "stt": 274,
       "nhan": "Câu 295",
       "question": "Tại sao Internal Storage có tính bảo mật cao hơn External Storage?",
+      "keywords": [
+        "Internal Storage",
+        "bảo mật"
+      ],
+      "answerKeywords": [
+        "Vì ứng dụng khác không thể truy cập nếu không root"
+      ],
       "answers": [
         {
           "id": "j2-q295-a",
@@ -6755,6 +8652,13 @@
       "stt": 275,
       "nhan": "Câu 296",
       "question": "Bạn cần ghi file vào thẻ nhớ (SD Card). Bạn phải làm gì trước tiên?",
+      "keywords": [
+        "thẻ nhớ",
+        "SD"
+      ],
+      "answerKeywords": [
+        "Xin quyền READ/WRITE_EXTERNAL_STORAGE"
+      ],
       "answers": [
         {
           "id": "j2-q296-a",
@@ -6780,6 +8684,14 @@
       "stt": 276,
       "nhan": "Câu 297",
       "question": "Bạn gọi API nhưng server trả lỗi 404. Hành động phù hợp nhất:",
+      "keywords": [
+        "API",
+        "server",
+        "lỗi"
+      ],
+      "answerKeywords": [
+        "Hiện Toast + ghi log lỗi"
+      ],
       "answers": [
         {
           "id": "j2-q297-a",
@@ -6805,6 +8717,12 @@
       "stt": 277,
       "nhan": "Câu 298",
       "question": "Để hiển thị Google Maps cần sử dụng:",
+      "keywords": [
+        "Google Maps"
+      ],
+      "answerKeywords": [
+        "SupportMapFragment"
+      ],
       "answers": [
         {
           "id": "j2-q298-a",
@@ -6830,6 +8748,13 @@
       "stt": 278,
       "nhan": "Câu 299",
       "question": "Bạn muốn hiển thị danh sách User từ API. Bạn cần:",
+      "keywords": [
+        "danh sách",
+        "API"
+      ],
+      "answerKeywords": [
+        "Retrofit + RecyclerView"
+      ],
       "answers": [
         {
           "id": "j2-q299-a",
@@ -6855,6 +8780,12 @@
       "stt": 279,
       "nhan": "Câu 300",
       "question": "Thư viện Glide dùng để:",
+      "keywords": [
+        "Thư viện"
+      ],
+      "answerKeywords": [
+        "Tải và hiển thị hình ảnh"
+      ],
       "answers": [
         {
           "id": "j2-q300-a",
@@ -6880,6 +8811,12 @@
       "stt": 280,
       "nhan": "Câu 301",
       "question": "Lấy vị trí người dùng rồi hiển thị lên Map:",
+      "keywords": [
+        "vị trí"
+      ],
+      "answerKeywords": [
+        "FusedLocationProvider + Google Maps"
+      ],
       "answers": [
         {
           "id": "j2-q301-a",
@@ -6905,6 +8842,13 @@
       "stt": 281,
       "nhan": "Câu 302",
       "question": "Khi người dùng từ chối quyền GPS, app cần:",
+      "keywords": [
+        "quyền",
+        "GPS"
+      ],
+      "answerKeywords": [
+        "Hiện thông báo yêu cầu cho phép lại"
+      ],
       "answers": [
         {
           "id": "j2-q302-a",
@@ -6930,6 +8874,12 @@
       "stt": 282,
       "nhan": "Câu 303",
       "question": "Permission cần thiết để lấy GPS:",
+      "keywords": [
+        "GPS"
+      ],
+      "answerKeywords": [
+        "ACCESS_FINE_LOCATION"
+      ],
       "answers": [
         {
           "id": "j2-q303-a",
@@ -6955,6 +8905,13 @@
       "stt": 283,
       "nhan": "Câu 304",
       "question": "Khi người dùng bật chế độ tiết kiệm pin, app định vị chậm. Bạn xử lý bằng:",
+      "keywords": [
+        "tiết kiệm pin"
+      ],
+      "answerKeywords": [
+        "getLastLocation",
+        "requestLocationUpdates"
+      ],
       "answers": [
         {
           "id": "j2-q304-a",
@@ -6980,6 +8937,14 @@
       "stt": 284,
       "nhan": "Câu 305",
       "question": "API nào dùng để lấy vị trí GPS chính xác:",
+      "keywords": [
+        "API",
+        "vị trí",
+        "GPS"
+      ],
+      "answerKeywords": [
+        "FusedLocationProvider"
+      ],
       "answers": [
         {
           "id": "j2-q305-a",
@@ -7005,6 +8970,13 @@
       "stt": 285,
       "nhan": "Câu 306",
       "question": "FusedLocationProvider tốt hơn LocationManager vì:",
+      "keywords": [
+        "FusedLocationProvider",
+        "LocationManager"
+      ],
+      "answerKeywords": [
+        "Chính xác hơn – tiết kiệm pin hơn"
+      ],
       "answers": [
         {
           "id": "j2-q306-a",
@@ -7030,6 +9002,12 @@
       "stt": 286,
       "nhan": "Câu 307",
       "question": "Retrofit cần ConverterFactory để làm gì?",
+      "keywords": [
+        "ConverterFactory"
+      ],
+      "answerKeywords": [
+        "Chuyển JSON thành Object"
+      ],
       "answers": [
         {
           "id": "j2-q307-a",
@@ -7055,6 +9033,13 @@
       "stt": 287,
       "nhan": "Câu 308",
       "question": "Thư viện nào thường dùng nhất để gọi Webservice trong Android?",
+      "keywords": [
+        "Thư viện",
+        "Android"
+      ],
+      "answerKeywords": [
+        "Retrofit"
+      ],
       "answers": [
         {
           "id": "j2-q308-a",
@@ -7080,6 +9065,12 @@
       "stt": 288,
       "nhan": "Câu 309",
       "question": "MediaPlayer dùng để làm gì?",
+      "keywords": [
+        "MediaPlayer"
+      ],
+      "answerKeywords": [
+        "Phát nhạc/video"
+      ],
       "answers": [
         {
           "id": "j2-q309-a",
@@ -7105,6 +9096,12 @@
       "stt": 289,
       "nhan": "Câu 310",
       "question": "Phát nhạc nền liên tục dù đổi Activity, bạn cần:",
+      "keywords": [
+        "Activity"
+      ],
+      "answerKeywords": [
+        "Service + MediaPlayer"
+      ],
       "answers": [
         {
           "id": "j2-q310-a",
@@ -7130,6 +9127,13 @@
       "stt": 290,
       "nhan": "Câu 311",
       "question": "Vì sao Google Maps cần API Key?",
+      "keywords": [
+        "Google Maps",
+        "API"
+      ],
+      "answerKeywords": [
+        "Xác thực & giới hạn quyền truy cập"
+      ],
       "answers": [
         {
           "id": "j2-q311-a",
@@ -7155,6 +9159,14 @@
       "stt": 291,
       "nhan": "Câu 312",
       "question": "Dữ liệu API JSON cần được parse bằng thư viện nào?",
+      "keywords": [
+        "API",
+        "JSON",
+        "thư viện"
+      ],
+      "answerKeywords": [
+        "Gson"
+      ],
       "answers": [
         {
           "id": "j2-q312-a",
@@ -7180,6 +9192,12 @@
       "stt": 292,
       "nhan": "Câu 313",
       "question": "Để tải video từ Internet và phát, dùng API nào?",
+      "keywords": [
+        "API"
+      ],
+      "answerKeywords": [
+        "MediaPlayer"
+      ],
       "answers": [
         {
           "id": "j2-q313-a",
@@ -7205,6 +9223,12 @@
       "stt": 293,
       "nhan": "Câu 314",
       "question": "Khi load ảnh lớn trực tiếp vào ImageView, điều gì có thể xảy ra?",
+      "keywords": [
+        "ImageView"
+      ],
+      "answerKeywords": [
+        "OOM (Out Of Memory)"
+      ],
       "answers": [
         {
           "id": "j2-q314-a",
@@ -7230,6 +9254,14 @@
       "stt": 294,
       "nhan": "Câu 315",
       "question": "Tại sao không được gọi API trong Main Thread?",
+      "keywords": [
+        "không được",
+        "API",
+        "Thread"
+      ],
+      "answerKeywords": [
+        "Gây lỗi NetworkOnMainThreadException"
+      ],
       "answers": [
         {
           "id": "j2-q315-a",
@@ -7255,6 +9287,13 @@
       "stt": 295,
       "nhan": "Câu 316",
       "question": "Load ảnh đại diện từ URL trong ListView, bạn dùng:",
+      "keywords": [
+        "URL",
+        "ListView"
+      ],
+      "answerKeywords": [
+        "Glide vào Adapter"
+      ],
       "answers": [
         {
           "id": "j2-q316-a",

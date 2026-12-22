@@ -1,3 +1,4 @@
+import { QuestionHighlightedText } from '../components/QuestionHighlightedText';
 import { useState } from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import type { ProgressData } from '../types';
@@ -229,7 +230,9 @@ function QuizReviewInner({ progress }: { progress: ProgressData }) {
                         {LABELS[aIdx] ?? String.fromCharCode(65 + aIdx)}
                       </div>
                       <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '1px' }}>
-                        {diffHighlighted[aIdx]}
+                        {isActuallyCorrect && q.answerKeywords?.length
+                          ? <QuestionHighlightedText text={ans.text} keywords={q.answerKeywords} />
+                          : diffHighlighted[aIdx]}
                       </div>
                       {icon}
                     </div>
