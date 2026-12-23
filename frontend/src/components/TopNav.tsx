@@ -139,6 +139,15 @@ export const TopNav: React.FC<TopNavProps> = ({
   // QUY TẮC: Bất kỳ tính năng mới nào thêm vào dự án đều phải thêm vào danh sách này để tìm nhanh.
   const megaItems: NavLinkItem[] = [
     {
+      id: "exam-schedule",
+      to: "/?lich-thi=1",
+      label: "Lịch thi HUBT",
+      desc: "Đồng bộ ngày, giờ và phòng thi",
+      icon: Clock,
+      iconTone: "teal",
+      isActive: pathname === "/" && location.search.includes("lich-thi"),
+    },
+    {
       id: "mega-question-search",
       label: "Tra cứu câu hỏi & đáp án",
       desc: "Gõ từ trong câu hỏi/đáp án để tra nhanh (điện thoại)",

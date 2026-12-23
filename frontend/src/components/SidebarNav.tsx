@@ -51,7 +51,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
   onToggleTheme,
   onOpenQuestionSearch
 }) => {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
 
   const closeIfMobile = () => {
     if (window.innerWidth <= 1023 && isExpanded) {
@@ -64,6 +64,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
       title: 'Học tập & Ôn thi',
       items: [
         { id: 'quiz', to: '/', label: 'Ôn tập Quiz', icon: BookOpen, isActive: pathname === '/' },
+        { id: 'exam-schedule', to: '/?lich-thi=1', label: 'Lịch thi HUBT', icon: Clock, isActive: pathname === '/' && search.includes('lich-thi') },
         { id: 'english', to: '/english', label: 'Tài liệu Tiếng Anh', icon: GraduationCap, isActive: pathname === '/english' },
         ...(onOpenQuestionSearch
           ? [

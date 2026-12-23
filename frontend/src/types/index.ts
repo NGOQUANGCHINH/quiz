@@ -44,6 +44,8 @@ export interface QuizSummary {
   category?: 'materials' | 'english';
   description?: string;
   date?: string;
+  examTime?: string;
+  examRoom?: string;
   fileUrl?: string;
 }
 

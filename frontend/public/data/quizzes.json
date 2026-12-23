@@ -15,7 +15,9 @@
     "questionCount": 201,
     "category": "materials",
     "fileUrl": "lap-trinh-mang.json",
-    "date": "27/12/2026"
+    "date": "27/12/2026",
+    "examTime": "08:30",
+    "examRoom": "D801"
   },
   {
     "id": "java-di-dong-2",
@@ -24,7 +26,9 @@
     "questionCount": 295,
     "category": "materials",
     "fileUrl": "java-di-dong-2.json",
-    "date": "25/12/2026"
+    "date": "25/12/2026",
+    "examTime": "08:30",
+    "examRoom": "D802"
   },
   {
     "id": "data-mining",
@@ -33,7 +37,9 @@
     "questionCount": 270,
     "category": "materials",
     "fileUrl": "data-mining.json",
-    "date": "18/12/2026"
+    "date": "18/12/2026",
+    "examTime": "07:30",
+    "examRoom": "D707"
   },
   {
     "id": "lap-trinh-song-song",
@@ -42,7 +48,9 @@
     "questionCount": 228,
     "category": "materials",
     "fileUrl": "lap-trinh-song-song.json",
-    "date": "22/12/2026"
+    "date": "22/12/2026",
+    "examTime": "14:00",
+    "examRoom": "D801"
   },
   {
     "id": "english-family",

@@ -1,8 +1,10 @@
+import { ExamDetails, ScheduleSettings, useExamSchedule } from '../components/ExamSchedule';
+import { examStart } from '../utils/examSchedule';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
 import type { QuizSummary, ProgressData } from '../types';
-import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Clock3, Keyboard, FileSearch, Calendar } from 'lucide-react';
+import { Play, RotateCcw, Plus, Trash2, X, Sparkles, AlertTriangle, Search, Clock, Clock3, Keyboard, FileSearch, LockKeyhole } from 'lucide-react';
 
 interface Props {
   activeTab: 'materials' | 'english';
@@ -10,6 +12,7 @@ interface Props {
 
 export default function Dashboard({ activeTab }: Props) {
   const [quizzes, setQuizzes] = useState<QuizSummary[]>([]);
+  const schedule = useExamSchedule(quizzes, activeTab === 'materials');
   const [progressList, setProgressList] = useState<ProgressData[]>([]);
   const [loading, setLoading] = useState(true);
   const [deleteConfirmId, setDeleteConfirmId] = useState<string | null>(null);
@@ -80,6 +83,10 @@ export default function Dashboard({ activeTab }: Props) {
   if (loading) return <div>Đang tải dữ liệu...</div>;
 
   const materialQuizzes = quizzes.filter(q => q.category !== 'english');
+  const closed = new Set(materialQuizzes.filter(q => {
+    const exam = schedule.examFor(q);
+    return exam && schedule.now >= examStart(exam);
+  }).map(q => q.id));
   const englishDisplayList = quizzes.filter(q => q.category === 'english');
   const validQuizIds = new Set(quizzes.map(q => q.id));
 
@@ -117,6 +124,8 @@ export default function Dashboard({ activeTab }: Props) {
           <Plus /> {activeTab === 'materials' ? 'Thêm bộ đề' : 'Thêm tài liệu'}
         </Link>
       </div>
+
+      {activeTab === 'materials' && <ScheduleSettings state={schedule} />}
 
       {/* Hiển thị bài đang làm riêng cho từng tab (không để chung) */}
       {tabActiveProgress.length > 0 && (
@@ -158,14 +167,16 @@ export default function Dashboard({ activeTab }: Props) {
                   </div>
 
                   <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                    <Link
+                    {closed.has(p.quizId) ? (
+                      <button className="btn btn-outline exam-locked" disabled><LockKeyhole size={16} /> Đã thi</button>
+                    ) : <Link
                       to={`/taking/${p.id}`}
                       state={{ progress: p }}
                       className="btn btn-primary"
                       style={{ flex: 1, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem' }}
                     >
                       <Play size={16} /> Tiếp tục làm
-                    </Link>
+                    </Link>}
                     <button className="btn btn-outline" style={{ padding: '0.5rem 0.75rem' }} onClick={() => setDeleteConfirmId(p.id)} title="Xóa bài dở này">
                       <Trash2 size={16} />
                     </button>
@@ -194,37 +205,40 @@ export default function Dashboard({ activeTab }: Props) {
             </div>
           ) : (
             <div className="dashboard-cards-grid">
-              {materialQuizzes.map(quiz => (
-                <div key={quiz.id} className="card dashboard-quiz-card">
-                  {quiz.date && (
-                    <div className="quiz-date-row">
-                      <span className="quiz-date-badge">
-                        <Calendar size={13} aria-hidden="true" />
-                        <span>{quiz.date}</span>
-                      </span>
-                    </div>
-                  )}
-                  <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem' }}>{quiz.title}</h3>
-                  <p style={{ color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>{quiz.questionCount} câu hỏi</p>
-                  <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
-                    <Link 
-                      to={`/setup/${quiz.id}`}
-                      className="btn btn-primary" 
-                      style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 1rem' }} 
-                    >
-                      <Play size={16} /> Bắt đầu làm
-                    </Link>
-                    <Link
-                      to={`/lookup/${quiz.id}`}
-                      className="btn btn-outline"
-                      style={{ whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem', padding: '0.65rem 0.85rem' }}
-                      title="Mở chế độ Tra câu (xem toàn bộ câu hỏi & đáp án kèm thanh tìm kiếm)"
-                    >
-                      <FileSearch size={16} /> Tra câu
-                    </Link>
+              {materialQuizzes.map(quiz => {
+                const exam = schedule.examFor(quiz);
+                const locked = closed.has(quiz.id);
+                return (
+                  <div key={quiz.id} className={`card dashboard-quiz-card${locked ? ' exam-past' : ''}`}>
+                    <h3 style={{ marginBottom: '0.5rem', fontSize: '1.2rem', textWrap: 'balance' }}>{quiz.title}</h3>
+                    <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem' }}>{quiz.questionCount} câu hỏi</p>
+                    {exam && <ExamDetails exam={exam} now={schedule.now} />}
+                    {locked ? (
+                      <button className="btn btn-outline exam-locked" disabled>
+                        <LockKeyhole size={16} /> Đã thi
+                      </button>
+                    ) : (
+                      <div style={{ display: 'flex', gap: '0.5rem', marginTop: 'auto' }}>
+                        <Link
+                          to={`/setup/${quiz.id}`}
+                          className="btn btn-primary"
+                          style={{ flex: 1, whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.4rem', padding: '0.65rem 1rem' }}
+                        >
+                          <Play size={16} /> Bắt đầu làm
+                        </Link>
+                        <Link
+                          to={`/lookup/${quiz.id}`}
+                          className="btn btn-outline"
+                          style={{ whiteSpace: 'nowrap', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem', padding: '0.65rem 0.85rem' }}
+                          title="Mở chế độ Tra câu (xem toàn bộ câu hỏi & đáp án kèm thanh tìm kiếm)"
+                        >
+                          <FileSearch size={16} /> Tra câu
+                        </Link>
+                      </div>
+                    )}
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           )
         ) : (
