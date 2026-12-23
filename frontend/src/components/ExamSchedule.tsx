@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useLocation, useSearchParams } from 'react-router-dom';
-import { CalendarDays, Clock, MapPin, RefreshCw, ChevronDown, CheckCircle2 } from 'lucide-react';
+import { useSearchParams } from 'react-router-dom';
+import { CalendarDays, Clock, MapPin, RefreshCw, X, CheckCircle2 } from 'lucide-react';
 import type { QuizSummary } from '../types';
 import { examStatus, lookupSchedule, type Exam, type Schedule } from '../utils/examSchedule';
 
@@ -96,41 +96,43 @@ export function useExamSchedule(quizzes: QuizSummary[], enabled: boolean) {
 
 export function ScheduleSettings({ state }: { state: ReturnType<typeof useExamSchedule> }) {
   const [params, setParams] = useSearchParams();
-  const { key: navigationKey } = useLocation();
   const open = params.has('lich-thi');
   const { saved, error, busy, sync, forget } = state;
   const [msv, setMsv] = useState('');
-  const input = useRef<HTMLInputElement>(null);
+  const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
-    if (open) {
-      window.scrollTo({ top: 0, behavior: 'instant' });
-      input.current?.focus({ preventScroll: true });
-    }
-  }, [open, navigationKey]);
-  return <section className="exam-settings">
-    <button type="button" className="exam-toggle" aria-expanded={open}
-      onClick={() => setParams(open ? {} : { 'lich-thi': '1' }, { replace: true })}>
-      <CalendarDays size={20} /> Lịch thi HUBT
-      <span>{busy ? 'Đang cập nhật…' : saved
-        ? `Đã cập nhật ${new Date(saved.updated).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}`
-        : 'Kết nối mã sinh viên'}</span>
-      <ChevronDown size={17} />
-    </button>
-    {error && <p role="alert">{error}</p>}
-    {open && <form onSubmit={e => {
+    if (open) dialog.current?.showModal();
+    else setMsv('');
+  }, [open]);
+
+  if (!open) return null;
+  return <dialog ref={dialog} className="exam-settings" aria-labelledby="exam-heading"
+    onClose={() => {
+      params.delete('lich-thi');
+      setParams(params, { replace: true });
+    }}>
+    <div className="exam-heading">
+      <strong id="exam-heading">Tra lịch thi HUBT</strong>
+      <button type="button" aria-label="Đóng" onClick={() => dialog.current?.close()}><X size={20} /></button>
+    </div>
+    <form onSubmit={e => {
       e.preventDefault();
       const id = msv || saved?.msv;
       if (id) void sync(id).then(() => setMsv(''));
     }}>
+      <span>{busy ? 'Đang cập nhật…' : saved
+        ? `Đã cập nhật ${new Date(saved.updated).toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}`
+        : 'Kết nối mã sinh viên'}</span>
+      {error && <p role="alert">{error}</p>}
       <p>Mã sinh viên được lưu trên trình duyệt này và gửi trực tiếp đến <a href="https://fit.hubt.edu.vn/lichthi/" target="_blank" rel="noreferrer">HUBT</a>. Lịch tự cập nhật mỗi 30 phút khi bạn mở danh sách đề.</p>
-      <input ref={input} aria-label="Mã sinh viên" type="text" inputMode="numeric" pattern="[0-9]{6,15}"
+      <input autoFocus aria-label="Mã sinh viên" type="text" inputMode="numeric" pattern="[0-9]{6,15}"
         required={!saved} value={msv} onChange={e => setMsv(e.target.value.trim())} disabled={busy}
         placeholder={saved ? 'MSV ••••' + saved.msv.slice(-4) : 'Nhập mã sinh viên'} />
       <button className="btn btn-primary" disabled={busy}><RefreshCw size={15} /> {saved && !msv ? 'Cập nhật' : 'Kết nối'}</button>
       {saved && <button type="button" className="btn btn-outline" disabled={busy}
         onClick={() => { forget(); setMsv(''); }}>Quên mã</button>}
-    </form>}
-  </section>;
+    </form>
+  </dialog>;
 }
 
 export function ExamDetails({ exam, now }: { exam: Exam; now: number }) {
