@@ -3982,6 +3982,33 @@ h1, h2, h3, h4 {
   flex-shrink: 0;
 }
 
+.exam-nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--neutral-bg);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.exam-nav-link svg,
+.exam-nav-link:hover,
+.exam-nav-link[aria-current] {
+  color: var(--primary-color);
+}
+.exam-nav-link[aria-current] { border-color: currentColor; }
+.mobile-header-actions .exam-nav-link { height: 40px; }
+@media (max-width: 520px), (min-width: 1024px) and (max-width: 1150px) {
+  .exam-nav-link { width: 40px; padding: 0; }
+  .exam-nav-link span { display: none; }
+}
+
 .top-nav-search-btn {
   display: inline-flex;
   align-items: center;

@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect, useCallback } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   BookOpen,
+  CalendarDays,
   GraduationCap,
   Plus,
   RefreshCw,
@@ -28,6 +29,24 @@ import {
   Keyboard,
   FileSearch,
 } from "lucide-react";
+
+export function ExamNavLink({ onClick }: { onClick?: () => void }) {
+  const { pathname, search } = useLocation();
+  const active = pathname === "/" && new URLSearchParams(search).has("lich-thi");
+  return (
+    <Link
+      to="/?lich-thi=1"
+      className="exam-nav-link"
+      title="Tra lịch thi HUBT"
+      aria-label="Tra lịch thi HUBT"
+      aria-current={active ? "page" : undefined}
+      onClick={onClick}
+    >
+      <CalendarDays size={18} />
+      <span>Tra lịch thi</span>
+    </Link>
+  );
+}
 
 interface TopNavProps {
   isMobileMenuOpen: boolean;
@@ -141,9 +160,9 @@ export const TopNav: React.FC<TopNavProps> = ({
     {
       id: "exam-schedule",
       to: "/?lich-thi=1",
-      label: "Lịch thi HUBT",
+      label: "Tra lịch thi HUBT",
       desc: "Đồng bộ ngày, giờ và phòng thi",
-      icon: Clock,
+      icon: CalendarDays,
       iconTone: "teal",
       isActive: pathname === "/" && location.search.includes("lich-thi"),
     },
@@ -463,6 +482,7 @@ export const TopNav: React.FC<TopNavProps> = ({
 
           {/* Nhóm nút tiện ích bên phải */}
           <div className="top-nav-actions">
+            <ExamNavLink onClick={closeMenus} />
             <button
               type="button"
               className="top-nav-search-btn"

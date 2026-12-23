@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useLocation, useSearchParams } from 'react-router-dom';
 import { CalendarDays, Clock, MapPin, RefreshCw, ChevronDown, CheckCircle2 } from 'lucide-react';
 import type { QuizSummary } from '../types';
 import { examStatus, lookupSchedule, type Exam, type Schedule } from '../utils/examSchedule';
@@ -96,13 +96,17 @@ export function useExamSchedule(quizzes: QuizSummary[], enabled: boolean) {
 
 export function ScheduleSettings({ state }: { state: ReturnType<typeof useExamSchedule> }) {
   const [params, setParams] = useSearchParams();
+  const { key: navigationKey } = useLocation();
   const open = params.has('lich-thi');
   const { saved, error, busy, sync, forget } = state;
   const [msv, setMsv] = useState('');
   const input = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    if (open) input.current?.focus();
-  }, [open]);
+    if (open) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      input.current?.focus({ preventScroll: true });
+    }
+  }, [open, navigationKey]);
   return <section className="exam-settings">
     <button type="button" className="exam-toggle" aria-expanded={open}
       onClick={() => setParams(open ? {} : { 'lich-thi': '1' }, { replace: true })}>

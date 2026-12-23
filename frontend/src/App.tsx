@@ -17,7 +17,7 @@ import PrepositionsPage from './pages/PrepositionsPage';
 import EnglishTimePage from './pages/EnglishTimePage';
 import { Menu, Moon, Sun, Search, FileSearch } from 'lucide-react';
 
-import TopNav from './components/TopNav';
+import TopNav, { ExamNavLink } from './components/TopNav';
 import MobileBottomNav from './components/MobileBottomNav';
 import QuestionSearchSheet from './components/QuestionSearchSheet';
 
@@ -229,6 +229,7 @@ function App() {
           </div>
 
           <div className="mobile-header-actions">
+            <ExamNavLink />
             {!isLookupPage && (
               <button
                 type="button"
