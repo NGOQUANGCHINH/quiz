@@ -6,7 +6,9 @@
     "questionCount": 150,
     "category": "materials",
     "fileUrl": "triet-hoc-mac-lenin.json",
-    "date": "30/12/2026"
+    "date": "30/12/2026",
+    "examTime": "16:00",
+    "examRoom": "D607"
   },
   {
     "id": "lap-trinh-mang",
