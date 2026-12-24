@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -15,6 +15,7 @@ import { buildEntriesForQuiz, resolveImages, searchEntries } from '../utils/ques
 import type { SearchEntry, SearchHit, SearchToken } from '../utils/questionSearch';
 import type { Quiz } from '../types';
 import QuestionLookupCard from '../components/QuestionLookupCard';
+import MobileFloatingSearchBar from '../components/MobileFloatingSearchBar';
 
 const PAGE_SIZE = 35;
 const EMPTY_TOKENS: SearchToken[] = [];
@@ -33,9 +34,17 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
   const [imageFilter, setImageFilter] = useState<'all' | 'with-image' | 'without-image'>('all');
   const [limit, setLimit] = useState(PAGE_SIZE);
   const [showScrollTop, setShowScrollTop] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [highlightIdx, setHighlightIdx] = useState<number | null>(null);
+  const [isMobileKeyboardOpen, setIsMobileKeyboardOpen] = useState(false);
 
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const mobileInputRef = useRef<HTMLInputElement | null>(null);
+  const listRef = useRef<HTMLDivElement | null>(null);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
+  const pendingJumpIdxRef = useRef<number | null>(null);
+  const manualScrollRef = useRef(false);
+  const programmaticTimerRef = useRef<number | null>(null);
   const deferredQuery = useDeferredValue(query);
 
   useEffect(() => {
@@ -59,9 +68,17 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
   useEffect(() => {
     const onScroll = () => {
       setShowScrollTop(window.scrollY > 420);
+      if (programmaticTimerRef.current === null) {
+        manualScrollRef.current = true;
+      }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (programmaticTimerRef.current !== null) {
+        window.clearTimeout(programmaticTimerRef.current);
+      }
+    };
   }, []);
 
   const allEntries = useMemo<SearchEntry[]>(
@@ -122,9 +139,87 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
     return () => observer.disconnect();
   }, [remaining, limit]);
 
+  const scrollToCard = useCallback((idx: number) => {
+    const container = listRef.current;
+    if (!container) return;
+    const card = container.querySelector<HTMLElement>(`[data-lookup-idx="${idx}"]`);
+    if (!card) return;
+    if (programmaticTimerRef.current !== null) {
+      window.clearTimeout(programmaticTimerRef.current);
+    }
+    manualScrollRef.current = false;
+    const headerOffset = window.innerWidth <= 1023 ? 72 : 160;
+    const targetTop = Math.max(0, card.getBoundingClientRect().top + window.scrollY - headerOffset);
+    window.scrollTo({ top: targetTop, behavior: 'smooth' });
+    programmaticTimerRef.current = window.setTimeout(() => {
+      programmaticTimerRef.current = null;
+    }, 650);
+  }, []);
+
+  const getCurrentVisibleCardIdx = useCallback((): number => {
+    const container = listRef.current;
+    if (!container) return 0;
+    const cards = container.querySelectorAll<HTMLElement>('[data-lookup-idx]');
+    const anchorY = window.innerWidth <= 1023 ? 78 : 165;
+    let bestIdx = 0;
+    let bestDist = Number.POSITIVE_INFINITY;
+    for (const el of cards) {
+      const rect = el.getBoundingClientRect();
+      if (rect.bottom < anchorY) continue;
+      const dist = Math.abs(rect.top - anchorY);
+      if (dist < bestDist) {
+        bestDist = dist;
+        bestIdx = Number(el.dataset.lookupIdx || 0);
+      }
+      if (rect.top >= anchorY) break;
+    }
+    return bestIdx;
+  }, []);
+
+  useEffect(() => {
+    if (pendingJumpIdxRef.current !== null && pendingJumpIdxRef.current < visibleEntries.length) {
+      const targetIdx = pendingJumpIdxRef.current;
+      pendingJumpIdxRef.current = null;
+      scrollToCard(targetIdx);
+    }
+  }, [visibleEntries.length, scrollToCard]);
+
+  const stepResult = useCallback(
+    (delta: -1 | 1) => {
+      const total = displayedEntries.length;
+      if (total === 0) return;
+
+      const baseIdx = manualScrollRef.current ? getCurrentVisibleCardIdx() : activeIdx;
+      let nextIdx = baseIdx + delta;
+
+      if (nextIdx >= total) {
+        nextIdx = hasQuery ? 0 : total - 1;
+      } else if (nextIdx < 0) {
+        nextIdx = hasQuery && total <= 250 ? total - 1 : 0;
+      }
+
+      setActiveIdx(nextIdx);
+      setHighlightIdx(nextIdx);
+
+      if (nextIdx >= limit) {
+        pendingJumpIdxRef.current = nextIdx;
+        setLimit(Math.max(limit + PAGE_SIZE, nextIdx + PAGE_SIZE));
+      } else {
+        scrollToCard(nextIdx);
+      }
+    },
+    [displayedEntries.length, activeIdx, hasQuery, limit, getCurrentVisibleCardIdx, scrollToCard],
+  );
+
   const changeQuery = (value: string) => {
     setQuery(value);
     setLimit(PAGE_SIZE);
+    setActiveIdx(0);
+    setHighlightIdx(null);
+    manualScrollRef.current = false;
+    if (window.scrollY > 80) {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    }
   };
 
   if (error) {
@@ -149,10 +244,15 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
   }
 
   const isStale = query !== deferredQuery;
+  const mobileCounterText = hasQuery
+    ? displayedEntries.length === 0
+      ? '0'
+      : `${Math.min(activeIdx + 1, displayedEntries.length)}/${displayedEntries.length}`
+    : null;
 
   return (
     <div className="ql-page">
-      {/* Thanh tiêu đề & tìm kiếm ghim cố định ở trên cùng khi cuộn */}
+      {/* Thanh tiêu đề & bộ lọc (trên máy tính có kèm thanh tìm kiếm ghim trên cùng; trên điện thoại tìm kiếm nổi ở đáy màn hình) */}
       <div className="ql-sticky-bar">
         <div className="ql-top-row">
           <Link to={`/setup/${quiz.id}`} className="ql-back-btn" aria-label="Quay lại cấu hình bài thi">
@@ -167,7 +267,7 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
           </span>
         </div>
 
-        <label className="ql-search-wrap">
+        <label className="ql-search-wrap ql-search-desktop-only">
           <Search size={18} className="qs-input-icon" aria-hidden="true" />
           <input
             ref={inputRef}
@@ -217,6 +317,8 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
                 onClick={() => {
                   setImageFilter(v => (v === 'with-image' ? 'all' : 'with-image'));
                   setLimit(PAGE_SIZE);
+                  setActiveIdx(0);
+                  setHighlightIdx(null);
                 }}
               >
                 <ImageIcon size={14} />
@@ -228,6 +330,8 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
                 onClick={() => {
                   setImageFilter(v => (v === 'without-image' ? 'all' : 'without-image'));
                   setLimit(PAGE_SIZE);
+                  setActiveIdx(0);
+                  setHighlightIdx(null);
                 }}
               >
                 <span>Không hình ({nonImageCount})</span>
@@ -242,6 +346,8 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
               onClick={() => {
                 setHideNeedsReview(v => !v);
                 setLimit(PAGE_SIZE);
+                setActiveIdx(0);
+                setHighlightIdx(null);
               }}
             >
               <AlertTriangle size={14} />
@@ -265,7 +371,7 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
       </div>
 
       {/* Danh sách câu hỏi từ đầu đến cuối — tự động ẩn các câu không khớp thanh tìm kiếm */}
-      <div className={`ql-list ${isStale ? 'stale' : ''}`}>
+      <div ref={listRef} className={`ql-list ${isStale ? 'stale' : ''}`}>
         {hasQuery && searchRes?.isPartialFallback && displayedEntries.length > 0 && (
           <div className="ql-fallback-banner">
             Không có câu khớp đủ 100% từ khóa — đang gợi ý <strong>{displayedEntries.length}</strong> câu gần giống
@@ -295,6 +401,8 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
                   showQuizTag={false}
                   showCorrectAnswer={showCorrectAnswer}
                   matchBadge={matchBadge}
+                  lookupIndex={idx}
+                  isActiveResult={highlightIdx === idx}
                 />
               );
             })}
@@ -315,7 +423,7 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
         )}
       </div>
 
-      {showScrollTop && (
+      {showScrollTop && !isMobileKeyboardOpen && (
         <button
           type="button"
           className="ql-scroll-top"
@@ -326,6 +434,21 @@ function QuizLookupInner({ quizId }: { quizId: string }) {
           <ArrowUp size={20} />
         </button>
       )}
+
+      {/* Thanh tìm kiếm kính mờ nổi ở đáy màn hình cho điện thoại (<= 1023px) */}
+      <MobileFloatingSearchBar
+        value={query}
+        onChange={changeQuery}
+        onClear={() => changeQuery('')}
+        placeholder="Tìm câu hỏi…"
+        ariaLabel="Tìm kiếm câu hỏi trong bộ đề"
+        inputRef={mobileInputRef}
+        counterText={mobileCounterText}
+        canStep={displayedEntries.length > 0}
+        onPrev={() => stepResult(-1)}
+        onNext={() => stepResult(1)}
+        onKeyboardOpenChange={setIsMobileKeyboardOpen}
+      />
     </div>
   );
 }

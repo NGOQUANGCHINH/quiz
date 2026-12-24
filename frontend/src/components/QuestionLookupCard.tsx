@@ -41,6 +41,10 @@ export interface QuestionLookupCardProps {
   matchBadge?: string;
   canJump?: boolean;
   onJump?: (questionId: string) => void;
+  /** Chỉ số thứ tự trong danh sách tra cứu (dùng để điều hướng ^ / v trên điện thoại) */
+  lookupIndex?: number;
+  /** Làm nổi bật nhẹ thẻ đang được chọn khi nhảy bằng nút ^ / v */
+  isActiveResult?: boolean;
 }
 
 export const QuestionLookupCard = memo(function QuestionLookupCard({
@@ -51,6 +55,8 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
   matchBadge,
   canJump = false,
   onJump,
+  lookupIndex,
+  isActiveResult = false,
 }: QuestionLookupCardProps) {
   const q = entry.question;
   const [zoomed, setZoomed] = useState(false);
@@ -59,7 +65,10 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
   const segments = useMemo(() => splitCodeBlocks(entry.plainQuestion), [entry.plainQuestion]);
 
   return (
-    <article className="qs-card">
+    <article
+      className={`qs-card ${isActiveResult ? 'qs-card-active' : ''}`.trim()}
+      data-lookup-idx={lookupIndex}
+    >
       <header className="qs-card-head">
         {showQuizTag ? (
           <span className="qs-quiz-tag">{entry.quizTitle}</span>

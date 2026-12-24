@@ -5276,7 +5276,8 @@ h1, h2, h3, h4 {
    và lớp phủ tra nhanh trên điện thoại (QuestionSearchSheet)
    ============================================================ */
 .qs-overlay,
-.mobile-quiz-search-bar {
+.mobile-quiz-search-bar,
+.mfs-dock {
   display: none;
 }
 
@@ -5396,6 +5397,17 @@ h1, h2, h3, h4 {
   background: var(--surface-color);
   border: 1px solid var(--border-color);
   border-radius: 0.85rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.qs-card-active {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.22);
+}
+
+[data-theme='dark'] .qs-card-active {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.32);
 }
 
 .qs-card-head {
@@ -5861,15 +5873,238 @@ h1, h2, h3, h4 {
    LỚP PHỦ TRA NHANH & THANH TÌM TRONG LÀM BÀI — CHỈ TRÊN ĐIỆN THOẠI (<= 1023px)
    ============================================================ */
 @media (max-width: 1023px) {
+  .ql-page {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+
   .ql-sticky-bar {
-    top: calc(58px + env(safe-area-inset-top));
-    border-radius: 0.8rem;
-    padding: 0.65rem 0.7rem;
+    position: static;
+    top: auto;
+    z-index: auto;
+    border-radius: 0.85rem;
+    padding: 0.65rem 0.75rem;
+    margin-bottom: 0.75rem;
+    box-shadow: none;
+  }
+
+  [data-theme='dark'] .ql-sticky-bar {
+    box-shadow: none;
+  }
+
+  .ql-search-desktop-only {
+    display: none;
+  }
+
+  .ql-scroll-top {
+    right: 0.85rem;
+    bottom: calc(5rem + env(safe-area-inset-bottom));
+    width: 40px;
+    height: 40px;
   }
 
   .mobile-qsearch-btn {
     color: var(--primary-color);
     border-color: var(--primary-color);
+  }
+
+  /* Thanh tìm kiếm kính mờ nổi ở đáy màn hình (phong cách iOS Liquid Glass) */
+  .mfs-dock {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    z-index: 120;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 12px;
+    pointer-events: none;
+    will-change: transform;
+  }
+
+  .mfs-dock.keyboard-open {
+    bottom: 10px;
+  }
+
+  .mfs-dock-sheet {
+    z-index: 1120;
+  }
+
+  .mfs-glass {
+    background: rgba(236, 239, 245, 0.74);
+    backdrop-filter: blur(22px) saturate(190%);
+    -webkit-backdrop-filter: blur(22px) saturate(190%);
+    border: 1px solid rgba(255, 255, 255, 0.78);
+    box-shadow:
+      0 8px 24px rgba(15, 23, 42, 0.14),
+      0 0 0 0.5px rgba(15, 23, 42, 0.1),
+      inset 0 1px 1px rgba(255, 255, 255, 0.88);
+    color: #111827;
+    pointer-events: auto;
+  }
+
+  [data-theme='dark'] .mfs-glass {
+    background: rgba(30, 41, 59, 0.74);
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow:
+      0 10px 28px rgba(0, 0, 0, 0.46),
+      0 0 0 0.5px rgba(255, 255, 255, 0.08),
+      inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    color: #f9fafb;
+  }
+
+  .mfs-circle-btn {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    touch-action: manipulation;
+    color: rgba(17, 24, 39, 0.62);
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.14s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+
+  [data-theme='dark'] .mfs-circle-btn {
+    color: rgba(249, 250, 251, 0.68);
+  }
+
+  .mfs-circle-btn.has-value {
+    color: #dc2626;
+  }
+
+  [data-theme='dark'] .mfs-circle-btn.has-value {
+    color: #f87171;
+  }
+
+  .mfs-circle-btn:active {
+    transform: scale(0.92);
+  }
+
+  .mfs-search-pill {
+    flex: 1;
+    min-width: 0;
+    height: 46px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    gap: 0.42rem;
+    padding: 0 0.78rem;
+    cursor: text;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .mfs-search-pill:focus-within {
+    border-color: rgba(220, 38, 38, 0.58);
+    box-shadow:
+      0 8px 26px rgba(15, 23, 42, 0.16),
+      0 0 0 2px rgba(220, 38, 38, 0.18),
+      inset 0 1px 1px rgba(255, 255, 255, 0.9);
+  }
+
+  [data-theme='dark'] .mfs-search-pill:focus-within {
+    border-color: rgba(239, 68, 68, 0.65);
+    box-shadow:
+      0 10px 30px rgba(0, 0, 0, 0.48),
+      0 0 0 2px rgba(239, 68, 68, 0.25),
+      inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  }
+
+  .mfs-search-icon {
+    flex-shrink: 0;
+    opacity: 0.72;
+  }
+
+  .mfs-input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: inherit;
+    font-size: 16px !important; /* tránh iOS Safari tự phóng to khi gõ */
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .mfs-input::placeholder {
+    color: rgba(55, 65, 81, 0.7);
+  }
+
+  [data-theme='dark'] .mfs-input::placeholder {
+    color: rgba(209, 213, 219, 0.65);
+  }
+
+  .mfs-input::-webkit-search-cancel-button,
+  .mfs-input::-webkit-search-decoration {
+    -webkit-appearance: none;
+    display: none;
+  }
+
+  .mfs-counter {
+    flex-shrink: 0;
+    padding: 0.16rem 0.46rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.08);
+    color: #374151;
+    font-size: 0.72rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  [data-theme='dark'] .mfs-counter {
+    background: rgba(255, 255, 255, 0.14);
+    color: #e5e7eb;
+  }
+
+  .mfs-nav-pill {
+    flex-shrink: 0;
+    height: 46px;
+    border-radius: 9999px;
+    padding: 0 2px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .mfs-nav-btn {
+    width: 39px;
+    height: 42px;
+    border: 0;
+    border-radius: 9999px;
+    background: transparent;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.12s ease, background-color 0.15s ease, opacity 0.15s ease;
+  }
+
+  .qs-overlay:not(.open) .mfs-glass {
+    pointer-events: none;
+  }
+
+  .mfs-nav-btn:active:not(:disabled) {
+    transform: scale(0.9);
+    background: rgba(15, 23, 42, 0.08);
+  }
+
+  [data-theme='dark'] .mfs-nav-btn:active:not(:disabled) {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .mfs-nav-btn:disabled {
+    opacity: 0.32;
+    cursor: default;
   }
 
   /* Thanh tìm kiếm đặt ngay trên thanh công cụ làm bài (chỉ hiện trên điện thoại <= 1023px) */
@@ -5934,6 +6169,27 @@ h1, h2, h3, h4 {
     flex-shrink: 0;
   }
 
+  .qs-topbar-compact {
+    justify-content: space-between;
+    min-height: 48px;
+  }
+
+  .qs-topbar-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .qs-topbar-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .qs-close {
     flex-shrink: 0;
     padding: 0.55rem 0.35rem;
@@ -5968,7 +6224,7 @@ h1, h2, h3, h4 {
     overflow-y: auto;
     overscroll-behavior: contain;
     -webkit-overflow-scrolling: touch;
-    padding: 0.7rem 0.75rem calc(1.5rem + env(safe-area-inset-bottom));
+    padding: 0.7rem 0.75rem calc(6.2rem + env(safe-area-inset-bottom));
     transition: opacity 0.12s ease;
   }
 
