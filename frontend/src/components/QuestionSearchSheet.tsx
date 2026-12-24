@@ -315,7 +315,6 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
     [onJumpToQuestion, onClose],
   );
 
-  const isStale = query !== deferredQuery;
   const counterText = hasQuery
     ? displayedEntries.length === 0
       ? '0'
@@ -375,7 +374,7 @@ export const QuestionSearchSheet: React.FC<QuestionSearchSheetProps> = ({
         </div>
       )}
 
-      <div className={`qs-body ${isStale ? 'stale' : ''}`} ref={bodyRef}>
+      <div className="qs-body" ref={bodyRef}>
         {status === 'loading' && (
           <div className="qs-state">
             <Loader2 size={22} className="qs-spin" />

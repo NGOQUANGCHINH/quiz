@@ -198,7 +198,7 @@ function App() {
   const showMobileBottomNav = !isTakingPage && !isLookupPage;
 
   return (
-    <div className={`app top-nav-layout ${isSetupPage ? 'app-setup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
+    <div className={`app top-nav-layout ${isSetupPage ? 'app-setup-page' : ''} ${isLookupPage ? 'app-lookup-page' : ''} ${showMobileBottomNav ? 'has-mobile-bottom-nav' : ''}`}>
       {/* Thân ứng dụng với thanh điều hướng ngang phía trên */}
       <div className="app-layout">
         <TopNav

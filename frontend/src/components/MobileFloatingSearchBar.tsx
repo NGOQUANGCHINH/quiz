@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { ChevronDown, ChevronUp, Search, X } from 'lucide-react';
 
 export interface MobileFloatingSearchBarProps {
@@ -19,7 +19,6 @@ export interface MobileFloatingSearchBarProps {
   /** Chỉ theo dõi visualViewport khi thanh tìm kiếm đang hiển thị */
   active?: boolean;
   className?: string;
-  onKeyboardOpenChange?: (open: boolean) => void;
 }
 
 export const MobileFloatingSearchBar: React.FC<MobileFloatingSearchBarProps> = ({
@@ -27,7 +26,7 @@ export const MobileFloatingSearchBar: React.FC<MobileFloatingSearchBarProps> = (
   onChange,
   onClear,
   onEmptyClear,
-  placeholder = 'Tìm câu hỏi, đáp án…',
+  placeholder = 'Tìm câu hỏi…',
   ariaLabel = 'Tìm kiếm câu hỏi và đáp án',
   inputRef: externalInputRef,
   counterText,
@@ -36,63 +35,104 @@ export const MobileFloatingSearchBar: React.FC<MobileFloatingSearchBarProps> = (
   onNext,
   active = true,
   className = '',
-  onKeyboardOpenChange,
 }) => {
   const internalInputRef = useRef<HTMLInputElement | null>(null);
   const inputRef = externalInputRef || internalInputRef;
+  const dockRef = useRef<HTMLDivElement | null>(null);
   const wasFocusedRef = useRef(false);
 
-  const [viewportState, setViewportState] = useState<{
-    keyboardOpen: boolean;
-    offsetBottom: number;
-  }>({ keyboardOpen: false, offsetBottom: 0 });
-
-  const isKeyboardOpen = active && viewportState.keyboardOpen;
-  const offsetBottom = active ? viewportState.offsetBottom : 0;
-
+  // Điều khiển vị trí bám phía trên bàn phím ảo hoàn toàn bằng DOM + GPU transform
+  // (không gọi setState để tránh re-render gây giật khựng khi cuộn hoặc bật/tắt bàn phím)
   useEffect(() => {
-    onKeyboardOpenChange?.(isKeyboardOpen);
-  }, [isKeyboardOpen, onKeyboardOpenChange]);
+    const dock = dockRef.current;
+    const rootStyle = document.documentElement.style;
+    const bodyClass = document.body.classList;
 
-  useEffect(() => {
-    if (!active || typeof window === 'undefined') return;
+    const resetDock = () => {
+      if (dock) {
+        dock.classList.remove('keyboard-open', 'mfs-animating');
+        dock.style.transform = '';
+      }
+      rootStyle.setProperty('--mfs-kb-offset', '0px');
+      bodyClass.remove('mfs-kb-open');
+    };
+
+    if (!active || typeof window === 'undefined') {
+      resetDock();
+      return;
+    }
 
     const vv = window.visualViewport;
-    if (!vv) return;
+    if (!vv || !dock) return;
 
     let rafId = 0;
-    const update = () => {
+    let animTimer: number | null = null;
+    let lastKbOpen = false;
+    let lastOffset = 0;
+    let pendingAnimate = false;
+
+    const applyViewport = () => {
       rafId = 0;
       const layoutHeight = window.innerHeight;
       const keyboardHeight = Math.max(0, layoutHeight - vv.height);
-      const keyboardOpen = vv.scale <= 1.05 && keyboardHeight > 100;
-      const nextOffset = keyboardOpen
+      const kbOpen = vv.scale <= 1.05 && keyboardHeight > 100;
+      const offsetBottom = kbOpen
         ? Math.max(0, Math.round(layoutHeight - (vv.height + vv.offsetTop)))
         : 0;
 
-      setViewportState(prev =>
-        prev.keyboardOpen === keyboardOpen && prev.offsetBottom === nextOffset
-          ? prev
-          : { keyboardOpen, offsetBottom: nextOffset },
-      );
-    };
+      // Khi trạng thái bàn phím đóng/mở đổi trên iOS: bật chuyển động lò xo mượt mà;
+      // còn khi chỉ điều chỉnh nhẹ theo cuộn visualViewport: cập nhật tức thì không bị trễ
+      const stateChanged = kbOpen !== lastKbOpen;
+      if (stateChanged || pendingAnimate) {
+        dock.classList.add('mfs-animating');
+        if (animTimer !== null) window.clearTimeout(animTimer);
+        animTimer = window.setTimeout(() => {
+          dock.classList.remove('mfs-animating');
+          animTimer = null;
+        }, 320);
+      }
+      pendingAnimate = false;
 
-    const scheduleUpdate = () => {
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(update);
+      if (stateChanged) {
+        dock.classList.toggle('keyboard-open', kbOpen);
+        bodyClass.toggle('mfs-kb-open', kbOpen);
+        if (kbOpen && window.innerWidth <= 1023 && window.scrollY > 0) {
+          window.scrollTo(0, 0);
+        }
+        lastKbOpen = kbOpen;
+      }
+
+      if (offsetBottom !== lastOffset || stateChanged) {
+        dock.style.transform = offsetBottom > 0
+          ? `translate3d(0, -${offsetBottom}px, 0)`
+          : 'translate3d(0, 0, 0)';
+        rootStyle.setProperty('--mfs-kb-offset', `${offsetBottom}px`);
+        lastOffset = offsetBottom;
       }
     };
 
-    scheduleUpdate();
-    vv.addEventListener('resize', scheduleUpdate);
-    vv.addEventListener('scroll', scheduleUpdate);
-    window.addEventListener('resize', scheduleUpdate);
+    const scheduleUpdate = (shouldAnimate: boolean) => {
+      if (shouldAnimate) pendingAnimate = true;
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(applyViewport);
+      }
+    };
+
+    const onResize = () => scheduleUpdate(true);
+    const onScroll = () => scheduleUpdate(false);
+
+    scheduleUpdate(false);
+    vv.addEventListener('resize', onResize);
+    vv.addEventListener('scroll', onScroll);
+    window.addEventListener('resize', onResize);
 
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
-      vv.removeEventListener('resize', scheduleUpdate);
-      vv.removeEventListener('scroll', scheduleUpdate);
-      window.removeEventListener('resize', scheduleUpdate);
+      if (animTimer !== null) window.clearTimeout(animTimer);
+      vv.removeEventListener('resize', onResize);
+      vv.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onResize);
+      resetDock();
     };
   }, [active]);
 
@@ -138,14 +178,10 @@ export const MobileFloatingSearchBar: React.FC<MobileFloatingSearchBarProps> = (
     }
   };
 
-  const dockStyle: React.CSSProperties | undefined = offsetBottom
-    ? { transform: `translate3d(0, -${offsetBottom}px, 0)` }
-    : undefined;
-
   return (
     <div
-      className={`mfs-dock ${isKeyboardOpen ? 'keyboard-open' : ''} ${className}`.trim()}
-      style={dockStyle}
+      ref={dockRef}
+      className={`mfs-dock ${className}`.trim()}
     >
       <button
         type="button"
