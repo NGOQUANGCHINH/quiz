@@ -873,9 +873,7 @@ function QuizTakingInner({
                           {LABELS[idx] ?? String.fromCharCode(65 + idx)}
                         </div>
                         <div style={{ flex: 1, whiteSpace: 'pre-wrap', marginTop: '3px' }}>
-                          {progress.config.mode === 'practice' && hasAnswered && isActuallyCorrect && currentQuestion.answerKeywords?.length
-                            ? <QuestionHighlightedText text={ans.text} keywords={currentQuestion.answerKeywords} />
-                            : diffHighlighted[idx]}
+                          {diffHighlighted[idx]}
                         </div>
                         {progress.config.mode === 'practice' && hasAnswered && (
                           <>

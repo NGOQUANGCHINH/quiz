@@ -162,9 +162,7 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
                       {isCorrect ? <Check size={14} strokeWidth={3} /> : optLabel}
                     </span>
                     <span className="qs-answer-text">
-                      {isCorrect && q.answerKeywords?.length
-                        ? <QuestionHighlightedText text={a.text} tokens={tokens} keywords={q.answerKeywords} />
-                        : <HighlightedText text={a.text} tokens={tokens} />}
+                      <HighlightedText text={a.text} tokens={tokens} />
                       {isCorrect && <span className="qs-sr-only"> (đáp án đúng)</span>}
                     </span>
                   </li>
