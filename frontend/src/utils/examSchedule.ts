@@ -21,15 +21,21 @@ function normalize(text: string) {
 // HUBT uses Vietnam local time, even when the browser is in another time zone.
 export function examStart({ date, time }: Exam) {
   const [day, month, year] = date.split('/');
-  const start = Date.parse(`${year}-${month}-${day}T${time || '00:00'}:00+07:00`);
+  const start = Date.parse(`${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}T${time || '00:00'}:00+07:00`);
   return time ? start : start + 86400000;
 }
 
+// Chỉ khóa bộ đề sau khi hết ngày thi (23:59 giờ Việt Nam) thay vì khóa ngay lúc bắt đầu giờ thi.
+export function examLockTime({ date }: Exam) {
+  const [day, month, year] = date.split('/');
+  return Date.parse(`${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}T23:59:00+07:00`);
+}
+
 export function examStatus(exam: Exam, now: number) {
-  const start = examStart(exam);
-  if (now >= start) return 'Đã thi';
+  const lockAt = examLockTime(exam);
+  if (now >= lockAt) return 'Đã thi';
   const localDay = (ts: number) => Math.floor((ts + 7 * 3600000) / 86400000);
-  const days = localDay(start - (exam.time ? 0 : 1)) - localDay(now);
+  const days = localDay(lockAt) - localDay(now);
   return days > 0 ? `Còn ${days} ngày` : 'Hôm nay';
 }
 

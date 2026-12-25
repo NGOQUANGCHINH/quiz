@@ -1,5 +1,5 @@
 import { ExamDetails, ScheduleSettings, useExamSchedule } from '../components/ExamSchedule';
-import { examStart } from '../utils/examSchedule';
+import { examLockTime } from '../utils/examSchedule';
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../utils/api';
@@ -85,7 +85,7 @@ export default function Dashboard({ activeTab }: Props) {
   const materialQuizzes = quizzes.filter(q => q.category !== 'english');
   const closed = new Set(materialQuizzes.filter(q => {
     const exam = schedule.examFor(q);
-    return exam && schedule.now >= examStart(exam);
+    return exam && schedule.now >= examLockTime(exam);
   }).map(q => q.id));
   const englishDisplayList = quizzes.filter(q => q.category === 'english');
   const validQuizIds = new Set(quizzes.map(q => q.id));
