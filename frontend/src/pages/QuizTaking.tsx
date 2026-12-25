@@ -1,4 +1,3 @@
-import { QuestionHighlightedText } from '../components/QuestionHighlightedText';
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import type { ProgressData, Question } from '../types';
