@@ -2,7 +2,7 @@
   "id": "lap-trinh-mang",
   "title": "Lập trình mạng",
   "category": "materials",
-  "description": "201 câu trắc nghiệm Lập trình mạng",
+  "description": "201 câu trắc nghiệm Lập trình mạng (175 câu lý thuyết + 26 câu code)",
   "questions": [
     {
       "id": "ltm-q001",
@@ -1038,71 +1038,9 @@
       "correctAnswerId": "ltm-q032-b"
     },
     {
-      "id": "ltm-q033",
+      "id": "ltm-q035",
       "stt": 33,
       "nhan": "Câu 33",
-      "question": "Đoạn Chương trình sau đây làm công việc gì?\n```java\ntry {\nInetAddress myHost = InetAddress.getLocalHost();\nSystem.out.println(myHost.getHostAddress());\n} catch (UnknownHostException e) {\nSystem.out.println(\"Khong tim thay dia chi host\");\n}\n```",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "In ra địa chỉ máy chủ."
-      ],
-      "answers": [
-        {
-          "id": "ltm-q033-a",
-          "text": "In ra địa chỉ máy chủ."
-        },
-        {
-          "id": "ltm-q033-b",
-          "text": "In ra tên máy chủ."
-        },
-        {
-          "id": "ltm-q033-c",
-          "text": "Lấy địa chỉ máy chủ"
-        },
-        {
-          "id": "ltm-q033-d",
-          "text": "Chương trình thông báo lỗi"
-        }
-      ],
-      "correctAnswerId": "ltm-q033-a"
-    },
-    {
-      "id": "ltm-q034",
-      "stt": 34,
-      "nhan": "Câu 34",
-      "question": "Đoạn Chương trình sau đây làm công việc gì?\n```java\ntry {\nSystem.out.println(myHost.getHostName());\n} catch (UnknownHostException e) {\nSystem.out.println(\"Khong tim thay dia chi host\");\n}\n```",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "Chương trình thông báo lỗi"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q034-a",
-          "text": "In ra địa chỉ máy chủ."
-        },
-        {
-          "id": "ltm-q034-b",
-          "text": "In ra tên máy chủ."
-        },
-        {
-          "id": "ltm-q034-c",
-          "text": "Lấy địa chỉ máy chủ"
-        },
-        {
-          "id": "ltm-q034-d",
-          "text": "Chương trình thông báo lỗi"
-        }
-      ],
-      "correctAnswerId": "ltm-q034-d"
-    },
-    {
-      "id": "ltm-q035",
-      "stt": 35,
-      "nhan": "Câu 35",
       "question": "Phương thức nào trả về địa chỉ mà socket kết nối đến?",
       "keywords": [
         "Phương thức",
@@ -1134,8 +1072,8 @@
     },
     {
       "id": "ltm-q036",
-      "stt": 36,
-      "nhan": "Câu 36",
+      "stt": 34,
+      "nhan": "Câu 34",
       "question": "Phương thức nào trả về địa chỉ socket?",
       "keywords": [
         "Phương thức",
@@ -1167,8 +1105,8 @@
     },
     {
       "id": "ltm-q037",
-      "stt": 37,
-      "nhan": "Câu 37",
+      "stt": 35,
+      "nhan": "Câu 35",
       "question": "Phương thức nào trả về địa cổng socket kết nối đến?",
       "keywords": [
         "Phương thức",
@@ -1199,104 +1137,9 @@
       "correctAnswerId": "ltm-q037-a"
     },
     {
-      "id": "ltm-q038",
-      "stt": 38,
-      "nhan": "Câu 38",
-      "question": "Chương trình sau thực hiện công việc gì?\n```java\nfor (int i = 0; i < args.length; i++) {\ntry {\nSocket socket = new Socket(args[i],80);\nSystem.out.print(\"Connected to \" + socket.getInetAddress());\nSystem.out.print(\" on port \" + socket.getPort());\nSystem.out.print(\" from port \" + socket.getLocalPort());\nSystem.out.println(\" of \" + socket.getLocalAddress());\n} catch (UnknownHostException e) {\ne.printStackTrace();\n} catch (SocketException e) {\ne.printStackTrace();\n} catch (IOException e) {\ne.printStackTrace();\n}\n}\n```",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "Kết nối đến một webserver nào đó."
-      ],
-      "answers": [
-        {
-          "id": "ltm-q038-a",
-          "text": "Kết nối đến một webserver nào đó."
-        },
-        {
-          "id": "ltm-q038-b",
-          "text": "Tạo một địa chỉ IP từ mảng byte, chuỗi String."
-        },
-        {
-          "id": "ltm-q038-c",
-          "text": "Cho địa chỉ, tìm tên máy."
-        },
-        {
-          "id": "ltm-q038-d",
-          "text": "Không có đáp án đúng."
-        }
-      ],
-      "correctAnswerId": "ltm-q038-a"
-    },
-    {
-      "id": "ltm-q039",
-      "stt": 39,
-      "nhan": "Câu 39",
-      "question": "Chương trình sau sai ở dòng nào?\n```java\n1. for (int i = 0; i < args.length; i++) {\n2. try {\n3. Socket socket = new Socket(args[i],80);\n4. System.out.print(\"Connected to \" + socket.getInetAddress());\n5. System.out.print(\" on port \" + socket.getPort());\n6. System.out.print(\" from port \" + socket.getLocalPort());\n7. System.out.println(\" of \" + socket.getLocalAddress());\n8. } catch (UnknownHostException e) {\n9. e.printStackTrace();\n10. } catch (SocketException e) {\n11. e.printStackTrace();\n12. } catch (IOException e) {\n13. e.printStackTrace();\n14. }\n15. }\n```",
-      "keywords": [
-        "Chương trình",
-        "sai"
-      ],
-      "answerKeywords": [
-        "Không sai dòng nào"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q039-a",
-          "text": "1,3"
-        },
-        {
-          "id": "ltm-q039-b",
-          "text": "2,8"
-        },
-        {
-          "id": "ltm-q039-c",
-          "text": "6,12"
-        },
-        {
-          "id": "ltm-q039-d",
-          "text": "Không sai dòng nào"
-        }
-      ],
-      "correctAnswerId": "ltm-q039-d"
-    },
-    {
-      "id": "ltm-q040",
-      "stt": 40,
-      "nhan": "Câu 40",
-      "question": "Chương trình sau sai ở dòng nào?\n```java\n1. for (int i = 0; i < args; i++) {\n2. try {\n3. Socket socket = new socket(args[i],80);\n4. System.out.print(\"Connected to \" + socket.getInetAddress());\n5. System.out.print(\" on port\" + socket.getPort());\n6. System.out.print(\" from port \" + socket.getLocalPort());\n7. System.out.println(\" of \" + socket.getLocalAddress());\n8. } catch (UnknownHostException e) {\n9. e.printStackTrace();\n10. } catch (SocketException e) {\n11. e.printStackTrace();\n12. } catch (IOException e) {\n13. e.printStackTrace();\n14. }\n15. }\n```",
-      "keywords": [
-        "Chương trình",
-        "sai"
-      ],
-      "answerKeywords": [
-        "1,3"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q040-a",
-          "text": "1,3"
-        },
-        {
-          "id": "ltm-q040-b",
-          "text": "2,8"
-        },
-        {
-          "id": "ltm-q040-c",
-          "text": "6,12"
-        },
-        {
-          "id": "ltm-q040-d",
-          "text": "Không sai dòng nào"
-        }
-      ],
-      "correctAnswerId": "ltm-q040-a"
-    },
-    {
       "id": "ltm-q041",
-      "stt": 41,
-      "nhan": "Câu 41",
+      "stt": 36,
+      "nhan": "Câu 36",
       "question": "Phương thức accept() của lớp ServerSocket có tác dụng gì?",
       "keywords": [
         "Phương thức",
@@ -1328,303 +1171,9 @@
       "correctAnswerId": "ltm-q041-a"
     },
     {
-      "id": "ltm-q042",
-      "stt": 42,
-      "nhan": "Câu 42",
-      "question": "Đoạn Chương trình sau thực hiện công việc gì?\n```java\n1. ServerSocket server;\n2. Socket connection;\n3. PrintStream p;\n4. try {\n5. server = new ServerSocket(5000);\n6. while (true) {\n7. connection = server.accept();\n8. p = new PrintStream(connection.getOutputStream());\n9. p.println(new Date());\n10. connection.close();\n11. server.close();\n12. }\n13. } catch (IOException e) {\n14. e.printStackTrace();\n}\n```",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "client",
-        "kết nối",
-        "server"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q042-a",
-          "text": "Khi client kết nối đến server trên cổng 5000, server trả về ngày tháng hiện thời của hệ thống."
-        },
-        {
-          "id": "ltm-q042-b",
-          "text": "Khi client kết nối đến server trên cổng 5000, server in ra thông tin của socket kết nối đến."
-        },
-        {
-          "id": "ltm-q042-c",
-          "text": "Khi client kết nối đến server trên cổng 5000, server trả về thông tin về ngày viết Chương trình."
-        },
-        {
-          "id": "ltm-q042-d",
-          "text": "Khi client kết nối đến server trên cổng 5000, server yêu cầu username và password."
-        }
-      ],
-      "correctAnswerId": "ltm-q042-a"
-    },
-    {
-      "id": "ltm-q043",
-      "stt": 43,
-      "nhan": "Câu 43",
-      "question": "Đoạn Chương trình sau thực hiện công việc gì?\n```java\n1. ServerSocket server;\n2. Socket connection;\n3. PrintStream p;\n4. try {\n5. server = new ServerSocket(5000);\n6. while (true) {\n7. connection = server.accept();\n8. p = new PrintStream(connection.getOutputStream());\n9. p.println(\"The program was written on 22th, Dec, 2012\");\n10. connection.close();\n11. server.close();\n12. }\n13. } catch (IOException e) {\n14. e.printStackTrace();\n}\n```",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "client",
-        "kết nối",
-        "server"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q043-a",
-          "text": "Khi client kết nối đến server trên cổng 5000, server trả về ngày tháng hiện thời của hệ thống."
-        },
-        {
-          "id": "ltm-q043-b",
-          "text": "Khi client kết nối đến server trên cổng 5000, server in ra thông tin của socket kết nối đến."
-        },
-        {
-          "id": "ltm-q043-c",
-          "text": "Khi client kết nối đến server trên cổng 5000, server trả về thông tin về ngày viết Chương trình."
-        },
-        {
-          "id": "ltm-q043-d",
-          "text": "Khi client kết nối đến server trên cổng 5000, server yêu cầu username và password."
-        }
-      ],
-      "correctAnswerId": "ltm-q043-c"
-    },
-    {
-      "id": "ltm-q044",
-      "stt": 44,
-      "nhan": "Câu 44",
-      "question": "Cho đoạn Chương trình sau, khi client kết nối vào cổng 5000, nếu gõ lệnh Hello, server có phản ứng gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "Chương trình",
-        "client",
-        "kết nối"
-      ],
-      "answerKeywords": [
-        "Echo Hello"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q044-a",
-          "text": "Echo Hello"
-        },
-        {
-          "id": "ltm-q044-b",
-          "text": "browse net"
-        },
-        {
-          "id": "ltm-q044-c",
-          "text": "calculator"
-        },
-        {
-          "id": "ltm-q044-d",
-          "text": "Hello"
-        }
-      ],
-      "correctAnswerId": "ltm-q044-a"
-    },
-    {
-      "id": "ltm-q045",
-      "stt": 45,
-      "nhan": "Câu 45",
-      "question": "Cho đoạn Chương trình sau, khi client kết nối vào cổng 5000, nếu gõ lệnh browse net, server có phản ứng gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "Chương trình",
-        "client",
-        "kết nối"
-      ],
-      "answerKeywords": [
-        "Mo chuong trinh duyet web"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q045-a",
-          "text": "Echo browse net"
-        },
-        {
-          "id": "ltm-q045-b",
-          "text": "Mo chuong trinh duyet web"
-        },
-        {
-          "id": "ltm-q045-c",
-          "text": "Mo chuong trinh may tinh dien tu"
-        },
-        {
-          "id": "ltm-q045-d",
-          "text": "Thoat chuong trinh"
-        }
-      ],
-      "correctAnswerId": "ltm-q045-b"
-    },
-    {
-      "id": "ltm-q046",
-      "stt": 46,
-      "nhan": "Câu 46",
-      "question": "Khi client kết nối vào cổng 5000, Chương trình sẽ hiển thị cái gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "client",
-        "kết nối",
-        "cổng"
-      ],
-      "answerKeywords": [
-        "Hello! Enter \"exit\" to logout"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q046-a",
-          "text": "Hello! Enter \"exit\" to logout"
-        },
-        {
-          "id": "ltm-q046-b",
-          "text": "Mo chuong trinh duyet web"
-        },
-        {
-          "id": "ltm-q046-c",
-          "text": "Mo chuong trinh may tinh dien tu"
-        },
-        {
-          "id": "ltm-q046-d",
-          "text": "Ngắt kết nối"
-        }
-      ],
-      "correctAnswerId": "ltm-q046-a"
-    },
-    {
-      "id": "ltm-q047",
-      "stt": 47,
-      "nhan": "Câu 47",
-      "question": "Khi client kết nối vào cổng 5000, khi client gửi chuỗi calculator, server phản ứng như thế nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "client",
-        "kết nối",
-        "cổng"
-      ],
-      "answerKeywords": [
-        "Mo chuong trinh may tinh dien tu"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q047-a",
-          "text": "Hello! Enter \"exit\" to logout"
-        },
-        {
-          "id": "ltm-q047-b",
-          "text": "Mo chuong trinh duyet web"
-        },
-        {
-          "id": "ltm-q047-c",
-          "text": "Mo chuong trinh may tinh dien tu"
-        },
-        {
-          "id": "ltm-q047-d",
-          "text": "Ngắt kết nối"
-        }
-      ],
-      "correctAnswerId": "ltm-q047-c"
-    },
-    {
-      "id": "ltm-q048",
-      "stt": 48,
-      "nhan": "Câu 48",
-      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "Chương trình",
-        "sai"
-      ],
-      "answerKeywords": [
-        "Không sai dòng nào"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q048-a",
-          "text": "1, 4, 6"
-        },
-        {
-          "id": "ltm-q048-b",
-          "text": "2, 5, 10"
-        },
-        {
-          "id": "ltm-q048-c",
-          "text": "11, 14, 18"
-        },
-        {
-          "id": "ltm-q048-d",
-          "text": "Không sai dòng nào"
-        }
-      ],
-      "correctAnswerId": "ltm-q048-d"
-    },
-    {
-      "id": "ltm-q049",
-      "stt": 49,
-      "nhan": "Câu 49",
-      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = server.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(outStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
-      "keywords": [
-        "Chương trình",
-        "sai"
-      ],
-      "answerKeywords": [
-        "1, 4, 6"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q049-a",
-          "text": "1, 4, 6"
-        },
-        {
-          "id": "ltm-q049-b",
-          "text": "2, 5, 10"
-        },
-        {
-          "id": "ltm-q049-c",
-          "text": "11, 14, 18"
-        },
-        {
-          "id": "ltm-q049-d",
-          "text": "Không sai dòng nào"
-        }
-      ],
-      "correctAnswerId": "ltm-q049-a"
-    },
-    {
-      "id": "ltm-q050",
-      "stt": 50,
-      "nhan": "Câu 50",
-      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = out.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equal(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close() } catch (IOException e) {}\n```",
-      "keywords": [
-        "Chương trình",
-        "sai"
-      ],
-      "answerKeywords": [
-        "11, 14, 18"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q050-a",
-          "text": "1, 4, 6"
-        },
-        {
-          "id": "ltm-q050-b",
-          "text": "2, 5, 10"
-        },
-        {
-          "id": "ltm-q050-c",
-          "text": "11, 14, 18"
-        },
-        {
-          "id": "ltm-q050-d",
-          "text": "Không sai dòng nào"
-        }
-      ],
-      "correctAnswerId": "ltm-q050-c"
-    },
-    {
       "id": "ltm-q051",
-      "stt": 51,
-      "nhan": "Câu 51",
+      "stt": 37,
+      "nhan": "Câu 37",
       "question": "Truyền dữ liệu theo phương thức UDP là dạng truyền dữ liệu?",
       "keywords": [
         "phương thức",
@@ -1655,8 +1204,8 @@
     },
     {
       "id": "ltm-q052",
-      "stt": 52,
-      "nhan": "Câu 52",
+      "stt": 38,
+      "nhan": "Câu 38",
       "question": "Truyền dữ liệu theo phương thức UDP ?",
       "keywords": [
         "phương thức",
@@ -1687,8 +1236,8 @@
     },
     {
       "id": "ltm-q053",
-      "stt": 53,
-      "nhan": "Câu 53",
+      "stt": 39,
+      "nhan": "Câu 39",
       "question": "Truyền dữ liệu theo phương thức UDP được sử dụng trong ứng dụng?",
       "keywords": [
         "phương thức",
@@ -1719,8 +1268,8 @@
     },
     {
       "id": "ltm-q054",
-      "stt": 54,
-      "nhan": "Câu 54",
+      "stt": 40,
+      "nhan": "Câu 40",
       "question": "UDP là viết tắt của?",
       "keywords": [
         "UDP",
@@ -1751,8 +1300,8 @@
     },
     {
       "id": "ltm-q055",
-      "stt": 55,
-      "nhan": "Câu 55",
+      "stt": 41,
+      "nhan": "Câu 41",
       "question": "UDP sử dụng các lớp là?",
       "keywords": [
         "UDP"
@@ -1782,8 +1331,8 @@
     },
     {
       "id": "ltm-q056",
-      "stt": 56,
-      "nhan": "Câu 56",
+      "stt": 42,
+      "nhan": "Câu 42",
       "question": "UDP sử dụng mô hình mạng nào?",
       "keywords": [
         "UDP"
@@ -1813,8 +1362,8 @@
     },
     {
       "id": "ltm-q057",
-      "stt": 57,
-      "nhan": "Câu 57",
+      "stt": 43,
+      "nhan": "Câu 43",
       "question": "DatagramSocket được dùng để truyền và nhận các?",
       "keywords": [
         "DatagramSocket"
@@ -1844,8 +1393,8 @@
     },
     {
       "id": "ltm-q058",
-      "stt": 58,
-      "nhan": "Câu 58",
+      "stt": 44,
+      "nhan": "Câu 44",
       "question": "Chiều dài dữ liệu tối đa có thể đưa vào DatagramPacket là khoảng?",
       "keywords": [
         "tối đa",
@@ -1876,8 +1425,8 @@
     },
     {
       "id": "ltm-q059",
-      "stt": 59,
-      "nhan": "Câu 59",
+      "stt": 45,
+      "nhan": "Câu 45",
       "question": "Trên cùng một máy tính, cổng trong giao thức TCP và UDP có thể trùng nhau hay không?",
       "keywords": [
         "cổng",
@@ -1909,8 +1458,8 @@
     },
     {
       "id": "ltm-q060",
-      "stt": 60,
-      "nhan": "Câu 60",
+      "stt": 46,
+      "nhan": "Câu 46",
       "question": "Khi nhận được một DatagramPacket từ một quá trình khác gửi đến, ta có thể lấy thông tin địa chỉ máy gửi trên DatagramPacket này bằng phương thức?",
       "keywords": [
         "DatagramPacket",
@@ -1942,8 +1491,8 @@
     },
     {
       "id": "ltm-q061",
-      "stt": 61,
-      "nhan": "Câu 61",
+      "stt": 47,
+      "nhan": "Câu 47",
       "question": "Khi nhận được một DatagramPacket từ một quá trình khác gửi đến, ta có thể lấy thông tin cổng của quá trình gửi trên DatagramPacket này bằng phương thức?",
       "keywords": [
         "DatagramPacket",
@@ -1975,8 +1524,8 @@
     },
     {
       "id": "ltm-q062",
-      "stt": 62,
-      "nhan": "Câu 62",
+      "stt": 48,
+      "nhan": "Câu 48",
       "question": "Khi nhận được một DatagramPacket từ một quá trình khác gửi đến, ta có thể lấy thông tin dữ liệu từ gói tin trên DatagramPacket này bằng phương thức?",
       "keywords": [
         "DatagramPacket",
@@ -2008,8 +1557,8 @@
     },
     {
       "id": "ltm-q063",
-      "stt": 63,
-      "nhan": "Câu 63",
+      "stt": 49,
+      "nhan": "Câu 49",
       "question": "Khi nhận được một DatagramPacket từ một quá trình khác gửi đến, ta có thể lấy thông tin chiều dài của dữ liệu trong gói tin trên DatagramPacket này bằng phương thức?",
       "keywords": [
         "DatagramPacket",
@@ -2041,8 +1590,8 @@
     },
     {
       "id": "ltm-q064",
-      "stt": 64,
-      "nhan": "Câu 64",
+      "stt": 50,
+      "nhan": "Câu 50",
       "question": "Trước khi gửi một DatagramPacket đi, ta có thể đặt thông tin địa chỉ máy nhận trên DatagramPacket này bằng phương thức ?",
       "keywords": [
         "DatagramPacket",
@@ -2074,8 +1623,8 @@
     },
     {
       "id": "ltm-q065",
-      "stt": 65,
-      "nhan": "Câu 65",
+      "stt": 51,
+      "nhan": "Câu 51",
       "question": "Trước khi gửi một DatagramPacket đi, ta có thể đặt cổng quá trình nhận trên DatagramPacket này bằng phương thức ?",
       "keywords": [
         "DatagramPacket",
@@ -2107,8 +1656,8 @@
     },
     {
       "id": "ltm-q066",
-      "stt": 66,
-      "nhan": "Câu 66",
+      "stt": 52,
+      "nhan": "Câu 52",
       "question": "Trước khi gửi một DatagramPacket đi, ta có thể đặt dữ liệu gửi đi trên DatagramPacket này bằng phương thức ?",
       "keywords": [
         "DatagramPacket",
@@ -2139,8 +1688,8 @@
     },
     {
       "id": "ltm-q067",
-      "stt": 67,
-      "nhan": "Câu 67",
+      "stt": 53,
+      "nhan": "Câu 53",
       "question": "Trước khi gửi một DatagramPacket đi, ta có thể đặt chiều dài dữ liệu gửi trên DatagramPacket này bằng phương thức ?",
       "keywords": [
         "DatagramPacket",
@@ -2171,8 +1720,8 @@
     },
     {
       "id": "ltm-q068",
-      "stt": 68,
-      "nhan": "Câu 68",
+      "stt": 54,
+      "nhan": "Câu 54",
       "question": "Trong lớp DatagramSocket phương thức khởi dựng để tạo kết nối UDP là?",
       "keywords": [
         "DatagramSocket",
@@ -2204,8 +1753,8 @@
     },
     {
       "id": "ltm-q069",
-      "stt": 69,
-      "nhan": "Câu 69",
+      "stt": 55,
+      "nhan": "Câu 55",
       "question": "Trong lớp DatagramSocket phương thức khởi dựng để tạo kết nối UDP với số hiệu cổng là?",
       "keywords": [
         "DatagramSocket",
@@ -2239,8 +1788,8 @@
     },
     {
       "id": "ltm-q070",
-      "stt": 70,
-      "nhan": "Câu 70",
+      "stt": 56,
+      "nhan": "Câu 56",
       "question": "Trong lớp DatagramSocket phương thức gửi gói dữ liệu đi là?",
       "keywords": [
         "DatagramSocket",
@@ -2274,8 +1823,8 @@
     },
     {
       "id": "ltm-q071",
-      "stt": 71,
-      "nhan": "Câu 71",
+      "stt": 57,
+      "nhan": "Câu 57",
       "question": "Trong lớp DatagramSocket phương thức nhận gói dữ liệu về là?",
       "keywords": [
         "DatagramSocket",
@@ -2309,8 +1858,8 @@
     },
     {
       "id": "ltm-q072",
-      "stt": 72,
-      "nhan": "Câu 72",
+      "stt": 58,
+      "nhan": "Câu 58",
       "question": "Trong lớp DatagramPacket, phương thức khởi tạo ra gói tin có dữ liệu trong bộ nhớ đệm và chiều dài gói dữ liệu là?",
       "keywords": [
         "DatagramPacket",
@@ -2342,8 +1891,8 @@
     },
     {
       "id": "ltm-q073",
-      "stt": 73,
-      "nhan": "Câu 73",
+      "stt": 59,
+      "nhan": "Câu 59",
       "question": "Trong lớp DatagramPacket, phương thức khởi tạo ra gói tin có dữ liệu trong bộ nhớ đệm cùng với chiều dài gói dữ liệu địa chỉ máy đích và số hiệu cổng?",
       "keywords": [
         "DatagramPacket",
@@ -2377,8 +1926,8 @@
     },
     {
       "id": "ltm-q074",
-      "stt": 74,
-      "nhan": "Câu 74",
+      "stt": 60,
+      "nhan": "Câu 60",
       "question": "Trong DatagramSocket phương thức dùng để đóng kết nối là?",
       "keywords": [
         "DatagramSocket",
@@ -2410,8 +1959,8 @@
     },
     {
       "id": "ltm-q075",
-      "stt": 75,
-      "nhan": "Câu 75",
+      "stt": 61,
+      "nhan": "Câu 61",
       "question": "Để tạo đối tượng kết nối Socket theo giao thức UDP tại cổng 1234 ta chọn cách sau?",
       "keywords": [
         "đối tượng",
@@ -2444,8 +1993,8 @@
     },
     {
       "id": "ltm-q076",
-      "stt": 76,
-      "nhan": "Câu 76",
+      "stt": 62,
+      "nhan": "Câu 62",
       "question": "Phạm vi truy cập của một đối tượng khi được khai báo public là gì?",
       "keywords": [
         "đối tượng",
@@ -2477,8 +2026,8 @@
     },
     {
       "id": "ltm-q077",
-      "stt": 77,
-      "nhan": "Câu 77",
+      "stt": 63,
+      "nhan": "Câu 63",
       "question": "Java Virtual Machine là gì?",
       "keywords": [
         "Java"
@@ -2510,8 +2059,8 @@
     },
     {
       "id": "ltm-q078",
-      "stt": 78,
-      "nhan": "Câu 78",
+      "stt": 64,
+      "nhan": "Câu 64",
       "question": "Khi biên dịch gặp lỗi Exception in thread main java.lang.NoClassDefFoundError: myprogram. Lỗi này có nghĩa gì?",
       "keywords": [
         "biên dịch",
@@ -2543,8 +2092,8 @@
     },
     {
       "id": "ltm-q079",
-      "stt": 79,
-      "nhan": "Câu 79",
+      "stt": 65,
+      "nhan": "Câu 65",
       "question": "Thứ tự các từ khóa public và static khi khai báo như thế nào?",
       "keywords": [
         "public",
@@ -2576,8 +2125,8 @@
     },
     {
       "id": "ltm-q080",
-      "stt": 80,
-      "nhan": "Câu 80",
+      "stt": 66,
+      "nhan": "Câu 66",
       "question": "Lệnh java có tác dụng gì?",
       "keywords": [
         "java"
@@ -2607,8 +2156,8 @@
     },
     {
       "id": "ltm-q081",
-      "stt": 81,
-      "nhan": "Câu 81",
+      "stt": 67,
+      "nhan": "Câu 67",
       "question": "Lệnh javac có tác dụng gì?",
       "keywords": [
         "javac"
@@ -2638,8 +2187,8 @@
     },
     {
       "id": "ltm-q082",
-      "stt": 82,
-      "nhan": "Câu 82",
+      "stt": 68,
+      "nhan": "Câu 68",
       "question": "Phạm vi truy cập của một đối tượng khi khai báo private là gì?",
       "keywords": [
         "đối tượng",
@@ -2672,8 +2221,8 @@
     },
     {
       "id": "ltm-q083",
-      "stt": 83,
-      "nhan": "Câu 83",
+      "stt": 69,
+      "nhan": "Câu 69",
       "question": "Một Chương trình có bao nhiêu phương thức main?",
       "keywords": [
         "Chương trình",
@@ -2704,8 +2253,8 @@
     },
     {
       "id": "ltm-q084",
-      "stt": 84,
-      "nhan": "Câu 84",
+      "stt": 70,
+      "nhan": "Câu 70",
       "question": "Câu nào sau đây là sai?",
       "keywords": [
         "sai"
@@ -2735,8 +2284,8 @@
     },
     {
       "id": "ltm-q085",
-      "stt": 85,
-      "nhan": "Câu 85",
+      "stt": 71,
+      "nhan": "Câu 71",
       "question": "Công nghệ J2ME là công nghệ gì?",
       "keywords": [
         "J2ME"
@@ -2766,8 +2315,8 @@
     },
     {
       "id": "ltm-q086",
-      "stt": 86,
-      "nhan": "Câu 86",
+      "stt": 72,
+      "nhan": "Câu 72",
       "question": "Câu lệnh khai báo chuẩn cho phương thức main như thế nào?",
       "keywords": [
         "khai báo",
@@ -2798,8 +2347,8 @@
     },
     {
       "id": "ltm-q087",
-      "stt": 87,
-      "nhan": "Câu 87",
+      "stt": 73,
+      "nhan": "Câu 73",
       "question": "Lớp là gì?",
       "keywords": [
         "Lớp là gì"
@@ -2829,8 +2378,8 @@
     },
     {
       "id": "ltm-q088",
-      "stt": 88,
-      "nhan": "Câu 88",
+      "stt": 74,
+      "nhan": "Câu 74",
       "question": "Để khai báo lớp Xedap1 kế thừa lớp Xedap phải làm như thế nào?",
       "keywords": [
         "khai báo",
@@ -2861,8 +2410,8 @@
     },
     {
       "id": "ltm-q089",
-      "stt": 89,
-      "nhan": "Câu 89",
+      "stt": 75,
+      "nhan": "Câu 75",
       "question": "File chứa mã nguồn java sau khi được biên dịch có đuôi là gì ?",
       "keywords": [
         "mã nguồn",
@@ -2894,8 +2443,8 @@
     },
     {
       "id": "ltm-q090",
-      "stt": 90,
-      "nhan": "Câu 90",
+      "stt": 76,
+      "nhan": "Câu 76",
       "question": "Cách đặt tên nào sau đây là sai?",
       "keywords": [
         "sai"
@@ -2925,8 +2474,8 @@
     },
     {
       "id": "ltm-q091",
-      "stt": 91,
-      "nhan": "Câu 91",
+      "stt": 77,
+      "nhan": "Câu 77",
       "question": "Ngôn ngữ lập trình Java cung cấp các tính năng nào sau đây?",
       "keywords": [
         "Ngôn ngữ",
@@ -2957,8 +2506,8 @@
     },
     {
       "id": "ltm-q092",
-      "stt": 92,
-      "nhan": "Câu 92",
+      "stt": 78,
+      "nhan": "Câu 78",
       "question": "Phạm vi truy cập của một đối tượng khi được khai báo protected là gì?",
       "keywords": [
         "đối tượng",
@@ -2989,8 +2538,8 @@
     },
     {
       "id": "ltm-q093",
-      "stt": 93,
-      "nhan": "Câu 93",
+      "stt": 79,
+      "nhan": "Câu 79",
       "question": "Java chạy trên hệ điều hành nào sau đây:",
       "keywords": [
         "Java",
@@ -3021,8 +2570,8 @@
     },
     {
       "id": "ltm-q094",
-      "stt": 94,
-      "nhan": "Câu 94",
+      "stt": 80,
+      "nhan": "Câu 80",
       "question": "Cách đặt tên nào sau đây là không chính xác?",
       "keywords": [
         "không"
@@ -3052,8 +2601,8 @@
     },
     {
       "id": "ltm-q095",
-      "stt": 95,
-      "nhan": "Câu 95",
+      "stt": 81,
+      "nhan": "Câu 81",
       "question": "Để chuyển đổi giá trị của một biến boolean, ta dùng toán tử nào?",
       "keywords": [
         "giá trị"
@@ -3083,8 +2632,8 @@
     },
     {
       "id": "ltm-q096",
-      "stt": 96,
-      "nhan": "Câu 96",
+      "stt": 82,
+      "nhan": "Câu 82",
       "question": "phương thức hasNext() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3117,8 +2666,8 @@
     },
     {
       "id": "ltm-q097",
-      "stt": 97,
-      "nhan": "Câu 97",
+      "stt": 83,
+      "nhan": "Câu 83",
       "question": "Lệnh if CONDITION { Khối lệnh } có tác dụng gì?",
       "keywords": [
         "CONDITION"
@@ -3150,8 +2699,8 @@
     },
     {
       "id": "ltm-q098",
-      "stt": 98,
-      "nhan": "Câu 98",
+      "stt": 84,
+      "nhan": "Câu 84",
       "question": "Lệnh khai báo Scanner in = new Scanner(System.in); có tác dụng gì?",
       "keywords": [
         "khai báo"
@@ -3183,8 +2732,8 @@
     },
     {
       "id": "ltm-q099",
-      "stt": 99,
-      "nhan": "Câu 99",
+      "stt": 85,
+      "nhan": "Câu 85",
       "question": "Kiểu dữ liệu byte có phạm vi trong khoảng:",
       "keywords": [
         "Kiểu dữ liệu",
@@ -3214,42 +2763,9 @@
       "correctAnswerId": "ltm-q099-a"
     },
     {
-      "id": "ltm-q100",
-      "stt": 100,
-      "nhan": "Câu 100",
-      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
-      "keywords": [
-        "class",
-        "khởi tạo",
-        "2"
-      ],
-      "answerKeywords": [
-        "0"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q100-a",
-          "text": "0"
-        },
-        {
-          "id": "ltm-q100-b",
-          "text": "1"
-        },
-        {
-          "id": "ltm-q100-c",
-          "text": "2"
-        },
-        {
-          "id": "ltm-q100-d",
-          "text": "Không có giá trị đúng"
-        }
-      ],
-      "correctAnswerId": "ltm-q100-a"
-    },
-    {
       "id": "ltm-q101",
-      "stt": 101,
-      "nhan": "Câu 101",
+      "stt": 86,
+      "nhan": "Câu 86",
       "question": "phương thức nextInt() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3280,8 +2796,8 @@
     },
     {
       "id": "ltm-q102",
-      "stt": 102,
-      "nhan": "Câu 102",
+      "stt": 87,
+      "nhan": "Câu 87",
       "question": "phương thức hasNextLine() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3312,8 +2828,8 @@
     },
     {
       "id": "ltm-q103",
-      "stt": 103,
-      "nhan": "Câu 103",
+      "stt": 88,
+      "nhan": "Câu 88",
       "question": "Lệnh charAt(n) có tác dụng gì?",
       "keywords": [
         "charAt"
@@ -3342,74 +2858,9 @@
       "correctAnswerId": "ltm-q103-d"
     },
     {
-      "id": "ltm-q104",
-      "stt": 104,
-      "nhan": "Câu 104",
-      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
-      "keywords": [
-        "class",
-        "KiemTra",
-        "khởi tạo"
-      ],
-      "answerKeywords": [
-        "1"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q104-a",
-          "text": "0"
-        },
-        {
-          "id": "ltm-q104-b",
-          "text": "Không có giá trị đúng"
-        },
-        {
-          "id": "ltm-q104-c",
-          "text": "2"
-        },
-        {
-          "id": "ltm-q104-d",
-          "text": "1"
-        }
-      ],
-      "correctAnswerId": "ltm-q104-d"
-    },
-    {
-      "id": "ltm-q105",
-      "stt": 105,
-      "nhan": "Câu 105",
-      "question": "Lệnh sau trả về kết quả là bao nhiêu?\n```java\nString greetings = \"Hello\";\nchar letter = greetings.charAt(0);\n```",
-      "keywords": [
-        "trả về",
-        "kết quả"
-      ],
-      "answerKeywords": [
-        "H"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q105-a",
-          "text": "e"
-        },
-        {
-          "id": "ltm-q105-b",
-          "text": "H"
-        },
-        {
-          "id": "ltm-q105-c",
-          "text": "1"
-        },
-        {
-          "id": "ltm-q105-d",
-          "text": "o"
-        }
-      ],
-      "correctAnswerId": "ltm-q105-b"
-    },
-    {
       "id": "ltm-q106",
-      "stt": 106,
-      "nhan": "Câu 106",
+      "stt": 89,
+      "nhan": "Câu 89",
       "question": "Lệnh result = condition ? value1 : value2 có nghĩa gì?",
       "keywords": [
         "condition"
@@ -3440,42 +2891,9 @@
       "correctAnswerId": "ltm-q106-d"
     },
     {
-      "id": "ltm-q107",
-      "stt": 107,
-      "nhan": "Câu 107",
-      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId = 1;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n```",
-      "keywords": [
-        "class",
-        "KiemTra",
-        "khởi tạo"
-      ],
-      "answerKeywords": [
-        "Chương trình báo lỗi"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q107-a",
-          "text": "0"
-        },
-        {
-          "id": "ltm-q107-b",
-          "text": "Chương trình báo lỗi"
-        },
-        {
-          "id": "ltm-q107-c",
-          "text": "2"
-        },
-        {
-          "id": "ltm-q107-d",
-          "text": "1"
-        }
-      ],
-      "correctAnswerId": "ltm-q107-b"
-    },
-    {
       "id": "ltm-q108",
-      "stt": 108,
-      "nhan": "Câu 108",
+      "stt": 90,
+      "nhan": "Câu 90",
       "question": "Biểu thức nào sau đây không hợp lệ:",
       "keywords": [
         "không"
@@ -3505,8 +2923,8 @@
     },
     {
       "id": "ltm-q109",
-      "stt": 109,
-      "nhan": "Câu 109",
+      "stt": 91,
+      "nhan": "Câu 91",
       "question": "Cách khai báo mảng nào sau đây là đúng?",
       "keywords": [
         "khai báo",
@@ -3538,8 +2956,8 @@
     },
     {
       "id": "ltm-q110",
-      "stt": 110,
-      "nhan": "Câu 110",
+      "stt": 92,
+      "nhan": "Câu 92",
       "question": "phương thức hasNextInt() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3570,8 +2988,8 @@
     },
     {
       "id": "ltm-q111",
-      "stt": 111,
-      "nhan": "Câu 111",
+      "stt": 93,
+      "nhan": "Câu 93",
       "question": "Để kiểm tra 2 chuỗi có bằng nhau hay không, sử dụng phương thức nào?",
       "keywords": [
         "2",
@@ -3603,8 +3021,8 @@
     },
     {
       "id": "ltm-q112",
-      "stt": 112,
-      "nhan": "Câu 112",
+      "stt": 94,
+      "nhan": "Câu 94",
       "question": "phương thức nextLine() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3635,8 +3053,8 @@
     },
     {
       "id": "ltm-q113",
-      "stt": 113,
-      "nhan": "Câu 113",
+      "stt": 95,
+      "nhan": "Câu 95",
       "question": "Việc dịch và thực thi một Chương trình viết bằng Java có thể tóm tắt qua các bước sau:\n(1) Viết mã nguồn\n(2) Biên dịch ra mã máy ảo\n(3) Đưa mã Java Bytecode vào bộ nhớ\n(4) Kiểm tra mã Java Bytecode\n(5) Thông dịch và thực thi",
       "keywords": [
         "Chương trình",
@@ -3667,41 +3085,9 @@
       "correctAnswerId": "ltm-q113-b"
     },
     {
-      "id": "ltm-q114",
-      "stt": 114,
-      "nhan": "Câu 114",
-      "question": "Cho đoạn Chương trình sau: Kết quả khi chạy Chương trình là:\n```java\npublic class vd111 {\npublic static void main(String[] args) {\nint a=7,b=5;\ndouble x;\nx=-a/b;\nSystem.out.print(\"Nghiem la: \" + x);\n}\n}\n```",
-      "keywords": [
-        "Chương trình",
-        "Kết quả"
-      ],
-      "answerKeywords": [
-        "Nghiệm là: -1.0"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q114-a",
-          "text": "Nghiệm là: -1.4"
-        },
-        {
-          "id": "ltm-q114-b",
-          "text": "Nghiệm là: -1.0"
-        },
-        {
-          "id": "ltm-q114-c",
-          "text": "Nghiệm là: + x"
-        },
-        {
-          "id": "ltm-q114-d",
-          "text": "Chương trình báo lỗi"
-        }
-      ],
-      "correctAnswerId": "ltm-q114-b"
-    },
-    {
       "id": "ltm-q115",
-      "stt": 115,
-      "nhan": "Câu 115",
+      "stt": 96,
+      "nhan": "Câu 96",
       "question": "Phạm vi truy cập của một đối tượng khi khai báo không có từ khóa điều khiển phạm vi là gì",
       "keywords": [
         "đối tượng",
@@ -3733,8 +3119,8 @@
     },
     {
       "id": "ltm-q116",
-      "stt": 116,
-      "nhan": "Câu 116",
+      "stt": 97,
+      "nhan": "Câu 97",
       "question": "phương thức next() trong lớp Scanner có tác dụng?",
       "keywords": [
         "phương thức",
@@ -3764,110 +3150,9 @@
       "correctAnswerId": "ltm-q116-d"
     },
     {
-      "id": "ltm-q117",
-      "stt": 117,
-      "nhan": "Câu 117",
-      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng A có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
-      "keywords": [
-        "class",
-        "khởi tạo",
-        "2"
-      ],
-      "answerKeywords": [
-        "0"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q117-a",
-          "text": "2"
-        },
-        {
-          "id": "ltm-q117-b",
-          "text": "1"
-        },
-        {
-          "id": "ltm-q117-c",
-          "text": "0"
-        },
-        {
-          "id": "ltm-q117-d",
-          "text": "Không có giá trị đúng"
-        }
-      ],
-      "correctAnswerId": "ltm-q117-c"
-    },
-    {
-      "id": "ltm-q118",
-      "stt": 118,
-      "nhan": "Câu 118",
-      "question": "Cho đoạn Chương trình sau:",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "Chương trình báo lỗi."
-      ],
-      "answers": [
-        {
-          "id": "ltm-q118-a",
-          "text": "Nghiệm là: 4"
-        },
-        {
-          "id": "ltm-q118-b",
-          "text": "Nghiệm là: 7"
-        },
-        {
-          "id": "ltm-q118-c",
-          "text": "Chương trình báo lỗi."
-        },
-        {
-          "id": "ltm-q118-d",
-          "text": "Nghiệm là: 7.0"
-        }
-      ],
-      "correctAnswerId": "ltm-q118-c",
-      "images": [
-        "img-lap-trinh-mang/cau_118_1.jpg"
-      ]
-    },
-    {
-      "id": "ltm-q119",
-      "stt": 119,
-      "nhan": "Câu 119",
-      "question": "Cho đoạn Chương trình sau:",
-      "keywords": [
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "Nghiệm là: 4.0"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q119-a",
-          "text": "Nghiệm là: 7.0"
-        },
-        {
-          "id": "ltm-q119-b",
-          "text": "Nghiệm là: 7"
-        },
-        {
-          "id": "ltm-q119-c",
-          "text": "Nghiệm là: 4"
-        },
-        {
-          "id": "ltm-q119-d",
-          "text": "Nghiệm là: 4.0"
-        }
-      ],
-      "correctAnswerId": "ltm-q119-d",
-      "images": [
-        "img-lap-trinh-mang/cau_119_1.jpg"
-      ]
-    },
-    {
       "id": "ltm-q120",
-      "stt": 120,
-      "nhan": "Câu 120",
+      "stt": 98,
+      "nhan": "Câu 98",
       "question": "Mảng là gì?",
       "keywords": [
         "Mảng"
@@ -3898,8 +3183,8 @@
     },
     {
       "id": "ltm-q121",
-      "stt": 121,
-      "nhan": "Câu 121",
+      "stt": 99,
+      "nhan": "Câu 99",
       "question": "Mô hình Client - Server là mô hình như nào?",
       "keywords": [
         "Client",
@@ -3932,8 +3217,8 @@
     },
     {
       "id": "ltm-q122",
-      "stt": 122,
-      "nhan": "Câu 122",
+      "stt": 100,
+      "nhan": "Câu 100",
       "question": "Socket là gì?",
       "keywords": [
         "Socket"
@@ -3963,8 +3248,8 @@
     },
     {
       "id": "ltm-q123",
-      "stt": 123,
-      "nhan": "Câu 123",
+      "stt": 101,
+      "nhan": "Câu 101",
       "question": "TCP service là gì?",
       "keywords": [
         "TCP",
@@ -3997,8 +3282,8 @@
     },
     {
       "id": "ltm-q124",
-      "stt": 124,
-      "nhan": "Câu 124",
+      "stt": 102,
+      "nhan": "Câu 102",
       "question": "UDP sử dụng các lớp là?",
       "keywords": [
         "UDP"
@@ -4028,8 +3313,8 @@
     },
     {
       "id": "ltm-q125",
-      "stt": 125,
-      "nhan": "Câu 125",
+      "stt": 103,
+      "nhan": "Câu 103",
       "question": "UDP sử dụng mô hình mạng nào?",
       "keywords": [
         "UDP"
@@ -4059,8 +3344,8 @@
     },
     {
       "id": "ltm-q127",
-      "stt": 126,
-      "nhan": "Câu 127",
+      "stt": 104,
+      "nhan": "Câu 104",
       "question": "Khai báo sau có ý nghĩa gì: public static ArrayList objE = new ArrayList();",
       "keywords": [
         "Khai báo",
@@ -4094,8 +3379,8 @@
     },
     {
       "id": "ltm-q128",
-      "stt": 127,
-      "nhan": "Câu 128",
+      "stt": 105,
+      "nhan": "Câu 105",
       "question": "Giả sử có khai báo sau: public static ArrayList objE = new ArrayList(); để thêm một đối tượng vào mảng các đối tượng đã khai báo ở trên ta dùng lệnh:",
       "keywords": [
         "khai báo",
@@ -4122,42 +3407,9 @@
       "correctAnswerId": "ltm-q128-a"
     },
     {
-      "id": "ltm-q129",
-      "stt": 128,
-      "nhan": "Câu 129",
-      "question": "Cho đoạn chương trình sau:  Kết quả khi chạy Chương trình là:\n```java\npublic class vd222 {\npublic static void main(String[] args) { int a = 7, b = 4; int x = (a < b)?a:b;\nSystem.out.print(\"Nghiem la: \" + x);\n}\n}\n```",
-      "keywords": [
-        "chương trình",
-        "Kết quả",
-        "Chương trình"
-      ],
-      "answerKeywords": [
-        "Nghiệm là: 4"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q129-a",
-          "text": "Nghiệm là: 7.0"
-        },
-        {
-          "id": "ltm-q129-b",
-          "text": "Nghiệm là: 7"
-        },
-        {
-          "id": "ltm-q129-c",
-          "text": "Nghiệm là: 4.0"
-        },
-        {
-          "id": "ltm-q129-d",
-          "text": "Nghiệm là: 4"
-        }
-      ],
-      "correctAnswerId": "ltm-q129-d"
-    },
-    {
       "id": "ltm-q130",
-      "stt": 129,
-      "nhan": "Câu 130",
+      "stt": 106,
+      "nhan": "Câu 106",
       "question": "Mục đích chính của các câu lệnh import là….",
       "keywords": [
         "Mục đích"
@@ -4187,8 +3439,8 @@
     },
     {
       "id": "ltm-q131",
-      "stt": 130,
-      "nhan": "Câu 131",
+      "stt": 107,
+      "nhan": "Câu 107",
       "question": "Biên dịch có lỗi và đưa ra thông báo lỗi \"Duplicate main() method declaration\"",
       "keywords": [
         "Biên dịch",
@@ -4218,8 +3470,8 @@
     },
     {
       "id": "ltm-q132",
-      "stt": 131,
-      "nhan": "Câu 132",
+      "stt": 108,
+      "nhan": "Câu 108",
       "question": "Cho đoạn mã: int a = 9/0. Kết quả của đoạn mã là gì?",
       "keywords": [
         "int",
@@ -4251,8 +3503,8 @@
     },
     {
       "id": "ltm-q133",
-      "stt": 132,
-      "nhan": "Câu 133",
+      "stt": 109,
+      "nhan": "Câu 109",
       "question": "Lớp DatagramPacket trong lập trình mạng được sử dụng với mục đích gì",
       "keywords": [
         "DatagramPacket",
@@ -4285,8 +3537,8 @@
     },
     {
       "id": "ltm-q134",
-      "stt": 133,
-      "nhan": "Câu 134",
+      "stt": 110,
+      "nhan": "Câu 110",
       "question": "Thư viện cần thiết được dùng để lập trình mạng",
       "keywords": [
         "Thư viện"
@@ -4316,8 +3568,8 @@
     },
     {
       "id": "ltm-q135",
-      "stt": 134,
-      "nhan": "Câu 135",
+      "stt": 111,
+      "nhan": "Câu 111",
       "question": "Phương thức getFile( ) trong lớp URL có ý nghĩa gì",
       "keywords": [
         "Phương thức",
@@ -4349,8 +3601,8 @@
     },
     {
       "id": "ltm-q136",
-      "stt": 135,
-      "nhan": "Câu 136",
+      "stt": 112,
+      "nhan": "Câu 112",
       "question": "Phương thức receive( DatagramPacket p) trong lớp DatagramSocket được sử dụng với mục đích gì",
       "keywords": [
         "Phương thức",
@@ -4382,8 +3634,8 @@
     },
     {
       "id": "ltm-q137",
-      "stt": 136,
-      "nhan": "Câu 137",
+      "stt": 113,
+      "nhan": "Câu 113",
       "question": "Các máy tính trên Internet giao tiếp với nhau thông qua giao thức gì",
       "keywords": [
         "giao thức"
@@ -4413,8 +3665,8 @@
     },
     {
       "id": "ltm-q138",
-      "stt": 137,
-      "nhan": "Câu 138",
+      "stt": 114,
+      "nhan": "Câu 114",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf[], ……. len, InetAddress host, int port) trong lớp DatagramPacket",
       "keywords": [
         "DatagramPacket",
@@ -4446,8 +3698,8 @@
     },
     {
       "id": "ltm-q139",
-      "stt": 138,
-      "nhan": "Câu 139",
+      "stt": 115,
+      "nhan": "Câu 115",
       "question": "Khi chạy ứng dụng theo mô hình Client/Server, thì chương trình nào phải chạy trước",
       "keywords": [
         "Client",
@@ -4479,8 +3731,8 @@
     },
     {
       "id": "ltm-q140",
-      "stt": 139,
-      "nhan": "Câu 140",
+      "stt": 116,
+      "nhan": "Câu 116",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( …… buf[], int len, InetAddress host, int port) trong lớp DatagramPacket",
       "keywords": [
         "DatagramPacket",
@@ -4512,8 +3764,8 @@
     },
     {
       "id": "ltm-q141",
-      "stt": 140,
-      "nhan": "Câu 141",
+      "stt": 117,
+      "nhan": "Câu 117",
       "question": "Phương thức DatagramPacket( byte buf[], int len, InetAddress host, int port) trong lớp DatagramPacket được sử dụng với mục đích gì",
       "keywords": [
         "Phương thức",
@@ -4543,8 +3795,8 @@
     },
     {
       "id": "ltm-q142",
-      "stt": 141,
-      "nhan": "Câu 142",
+      "stt": 118,
+      "nhan": "Câu 118",
       "question": "Multicast là gì?",
       "keywords": [
         "Multicast"
@@ -4574,8 +3826,8 @@
     },
     {
       "id": "ltm-q143",
-      "stt": 142,
-      "nhan": "Câu 143",
+      "stt": 119,
+      "nhan": "Câu 119",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.1 là nhóm gì?",
       "keywords": [
         "multicast",
@@ -4607,8 +3859,8 @@
     },
     {
       "id": "ltm-q144",
-      "stt": 143,
-      "nhan": "Câu 144",
+      "stt": 120,
+      "nhan": "Câu 120",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.2 là nhóm gì?",
       "keywords": [
         "multicast",
@@ -4640,8 +3892,8 @@
     },
     {
       "id": "ltm-q145",
-      "stt": 144,
-      "nhan": "Câu 145",
+      "stt": 121,
+      "nhan": "Câu 121",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.4 là nhóm gì?",
       "keywords": [
         "multicast",
@@ -4674,8 +3926,8 @@
     },
     {
       "id": "ltm-q146",
-      "stt": 145,
-      "nhan": "Câu 146",
+      "stt": 122,
+      "nhan": "Câu 122",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.5 là nhóm gì?",
       "keywords": [
         "multicast",
@@ -4708,8 +3960,8 @@
     },
     {
       "id": "ltm-q147",
-      "stt": 146,
-      "nhan": "Câu 147",
+      "stt": 123,
+      "nhan": "Câu 123",
       "question": "Có một số nhóm multicast đặc biệt gọi là well-known multicast. Trong đó nhóm 224.0.0.13 là nhóm gì?",
       "keywords": [
         "multicast",
@@ -4742,8 +3994,8 @@
     },
     {
       "id": "ltm-q148",
-      "stt": 147,
-      "nhan": "Câu 148",
+      "stt": 124,
+      "nhan": "Câu 124",
       "question": "Việc chọn một giá trị time-to-live (TTL) tốt trên các gói tin multicast là khó xác định. Giá trị hợp lệ của TTL nằm trong khoảng nào?",
       "keywords": [
         "giá trị",
@@ -4775,8 +4027,8 @@
     },
     {
       "id": "ltm-q149",
-      "stt": 148,
-      "nhan": "Câu 149",
+      "stt": 125,
+      "nhan": "Câu 125",
       "question": "Lớp java.net.MulticastSocket được sử dụng như thế nào?",
       "keywords": [
         "java",
@@ -4807,8 +4059,8 @@
     },
     {
       "id": "ltm-q150",
-      "stt": 149,
-      "nhan": "Câu 150",
+      "stt": 126,
+      "nhan": "Câu 126",
       "question": "Multicast là gì?",
       "keywords": [
         "Multicast"
@@ -4838,8 +4090,8 @@
     },
     {
       "id": "ltm-q151",
-      "stt": 150,
-      "nhan": "Câu 151",
+      "stt": 127,
+      "nhan": "Câu 127",
       "question": "Địa chỉ Multicast là dải địa chỉ nào?",
       "keywords": [
         "Địa chỉ",
@@ -4871,8 +4123,8 @@
     },
     {
       "id": "ltm-q152",
-      "stt": 151,
-      "nhan": "Câu 152",
+      "stt": 128,
+      "nhan": "Câu 128",
       "question": "Một nhóm multicast là một tập hợp các host cùng chia sẻ một địa chỉ multicast. Để tạo một nhóm multicast ta làm như thế nào?",
       "keywords": [
         "multicast",
@@ -4904,8 +4156,8 @@
     },
     {
       "id": "ltm-q153",
-      "stt": 152,
-      "nhan": "Câu 153",
+      "stt": 129,
+      "nhan": "Câu 129",
       "question": "Lớp java.net.MulticastSocket là lớp con của lớp nào?",
       "keywords": [
         "java",
@@ -4936,8 +4188,8 @@
     },
     {
       "id": "ltm-q154",
-      "stt": 153,
-      "nhan": "Câu 154",
+      "stt": 130,
+      "nhan": "Câu 130",
       "question": "Một Multicast API không hỗ trợ hoạt động nào?",
       "keywords": [
         "Multicast",
@@ -4973,8 +4225,8 @@
     },
     {
       "id": "ltm-q155",
-      "stt": 154,
-      "nhan": "Câu 155",
+      "stt": 131,
+      "nhan": "Câu 131",
       "question": "Sự khác nhau cơ bản giữa truyền thông multicast và truyền thông broadcast là gì?",
       "keywords": [
         "multicast",
@@ -5010,8 +4262,8 @@
     },
     {
       "id": "ltm-q156",
-      "stt": 155,
-      "nhan": "Câu 156",
+      "stt": 132,
+      "nhan": "Câu 132",
       "question": "Giao thức nào sử dụng địa chỉ IP là 224.0.0.5 và 224.0.0.6 cho truyền thông multicast?",
       "keywords": [
         "Giao thức",
@@ -5043,8 +4295,8 @@
     },
     {
       "id": "ltm-q157",
-      "stt": 156,
-      "nhan": "Câu 157",
+      "stt": 133,
+      "nhan": "Câu 133",
       "question": "Sử dụng Internet Group Management Protocol version 2 (IGMPv2), một nút mạng làm thế nào để thoát ra hoặc ngừng tham gia vào một nhóm multicast?",
       "keywords": [
         "Protocol",
@@ -5076,8 +4328,8 @@
     },
     {
       "id": "ltm-q158",
-      "stt": 157,
-      "nhan": "Câu 158",
+      "stt": 134,
+      "nhan": "Câu 134",
       "question": "Sử dụng Internet Group Management Protocol version 1 (IGMPv1), một nút mạng làm thế nào để thoát ra hoặc ngừng tham gia vào một nhóm multicast?",
       "keywords": [
         "Protocol",
@@ -5109,8 +4361,8 @@
     },
     {
       "id": "ltm-q159",
-      "stt": 158,
-      "nhan": "Câu 159",
+      "stt": 135,
+      "nhan": "Câu 135",
       "question": "Giao thức multicast thực hiện trong lớp nào của mô hình OSI?",
       "keywords": [
         "Giao thức",
@@ -5150,8 +4402,8 @@
     },
     {
       "id": "ltm-q160",
-      "stt": 159,
-      "nhan": "Câu 160",
+      "stt": 136,
+      "nhan": "Câu 136",
       "question": "Constructor là gì?",
       "keywords": [
         "Constructor"
@@ -5182,8 +4434,8 @@
     },
     {
       "id": "ltm-q161",
-      "stt": 160,
-      "nhan": "Câu 161",
+      "stt": 137,
+      "nhan": "Câu 137",
       "question": "Đâu là cách khai báo tạo ra chuỗi ký tự",
       "keywords": [
         "khai báo",
@@ -5214,8 +4466,8 @@
     },
     {
       "id": "ltm-q162",
-      "stt": 161,
-      "nhan": "Câu 162",
+      "stt": 138,
+      "nhan": "Câu 138",
       "question": "Phương thức getInetAddress() trong lớp Socket được dùng để làm gì ?",
       "keywords": [
         "Phương thức",
@@ -5249,8 +4501,8 @@
     },
     {
       "id": "ltm-q163",
-      "stt": 162,
-      "nhan": "Câu 163",
+      "stt": 139,
+      "nhan": "Câu 139",
       "question": "Phương thức replaceFirst(char old, char new) được dùng để làm gì ?",
       "keywords": [
         "Phương thức"
@@ -5281,8 +4533,8 @@
     },
     {
       "id": "ltm-q164",
-      "stt": 163,
-      "nhan": "Câu 164",
+      "stt": 140,
+      "nhan": "Câu 140",
       "question": "Cho đoạn chương trình, Chọn phát biểu đúng: int[] x = new int[25];",
       "keywords": [
         "chương trình",
@@ -5314,8 +4566,8 @@
     },
     {
       "id": "ltm-q165",
-      "stt": 164,
-      "nhan": "Câu 165",
+      "stt": 141,
+      "nhan": "Câu 141",
       "question": "Mô hình Client - Server thỏa mãn điều kiện nào?",
       "keywords": [
         "Client",
@@ -5346,8 +4598,8 @@
     },
     {
       "id": "ltm-q166",
-      "stt": 165,
-      "nhan": "Câu 166",
+      "stt": 142,
+      "nhan": "Câu 142",
       "question": "Chương trình được viết bằng ngôn ngữ Java có thể chạy trên bất kỳ nền nào bởi vì…",
       "keywords": [
         "Chương trình",
@@ -5379,8 +4631,8 @@
     },
     {
       "id": "ltm-q167",
-      "stt": 166,
-      "nhan": "Câu 167",
+      "stt": 143,
+      "nhan": "Câu 143",
       "question": "Phương thức getPort() trong lớp URL có ý nghĩa gì ?",
       "keywords": [
         "Phương thức",
@@ -5414,8 +4666,8 @@
     },
     {
       "id": "ltm-q168",
-      "stt": 167,
-      "nhan": "Câu 168",
+      "stt": 144,
+      "nhan": "Câu 144",
       "question": "Phương thức getData() trong lớp DatagramPacket được sử dụng với mục đích gì ?",
       "keywords": [
         "Phương thức",
@@ -5447,75 +4699,9 @@
       "correctAnswerId": "ltm-q168-b"
     },
     {
-      "id": "ltm-q169",
-      "stt": 168,
-      "nhan": "Câu 169",
-      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
-      "keywords": [
-        "chuỗi",
-        "địa chỉ",
-        "URL"
-      ],
-      "answerKeywords": [
-        "The protocol is http"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q169-a",
-          "text": "The protocol is mail.google.com"
-        },
-        {
-          "id": "ltm-q169-b",
-          "text": "The protocol is http"
-        },
-        {
-          "id": "ltm-q169-c",
-          "text": "The protocol is /mail/trinhxuan"
-        },
-        {
-          "id": "ltm-q169-d",
-          "text": "The protocol is -1"
-        }
-      ],
-      "correctAnswerId": "ltm-q169-b"
-    },
-    {
-      "id": "ltm-q170",
-      "stt": 169,
-      "nhan": "Câu 170",
-      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
-      "keywords": [
-        "chuỗi",
-        "địa chỉ",
-        "URL"
-      ],
-      "answerKeywords": [
-        "The protocol is http"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q170-a",
-          "text": "The protocol is mail.google.com"
-        },
-        {
-          "id": "ltm-q170-b",
-          "text": "The protocol is http"
-        },
-        {
-          "id": "ltm-q170-c",
-          "text": "The protocol is /mail/trinhxuan"
-        },
-        {
-          "id": "ltm-q170-d",
-          "text": "The protocol is -1"
-        }
-      ],
-      "correctAnswerId": "ltm-q170-b"
-    },
-    {
       "id": "ltm-q171",
-      "stt": 170,
-      "nhan": "Câu 171",
+      "stt": 145,
+      "nhan": "Câu 145",
       "question": "Phương thức getPort() trong lớp DatagramPacket được sử dụng với mục đích gì ?",
       "keywords": [
         "Phương thức",
@@ -5547,8 +4733,8 @@
     },
     {
       "id": "ltm-q172",
-      "stt": 171,
-      "nhan": "Câu 172",
+      "stt": 146,
+      "nhan": "Câu 146",
       "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, ...., và số cổng\"",
       "keywords": [
         "gói dữ liệu",
@@ -5579,8 +4765,8 @@
     },
     {
       "id": "ltm-q173",
-      "stt": 172,
-      "nhan": "Câu 173",
+      "stt": 147,
+      "nhan": "Câu 147",
       "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin:..., chiều dài gói, địa chỉ IP, và số cổng\"",
       "keywords": [
         "gói dữ liệu",
@@ -5612,8 +4798,8 @@
     },
     {
       "id": "ltm-q174",
-      "stt": 173,
-      "nhan": "Câu 174",
+      "stt": 148,
+      "nhan": "Câu 148",
       "question": "Điền vào phần …… cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, ……, địa chỉ IP, và số cổng\"",
       "keywords": [
         "gói dữ liệu",
@@ -5645,8 +4831,8 @@
     },
     {
       "id": "ltm-q175",
-      "stt": 174,
-      "nhan": "Câu 175",
+      "stt": 149,
+      "nhan": "Câu 149",
       "question": "Điền vào phần ... cho phát biểu sau: \"Mỗi gói dữ liệu chứa các thông tin: Dữ liệu, chiều dài gói, địa chỉ IP , và ....\"",
       "keywords": [
         "gói dữ liệu",
@@ -5678,8 +4864,8 @@
     },
     {
       "id": "ltm-q176",
-      "stt": 175,
-      "nhan": "Câu 176",
+      "stt": 150,
+      "nhan": "Câu 150",
       "question": "Các định nghĩa phương thức sau đây định nghĩa nào sai:",
       "keywords": [
         "phương thức",
@@ -5710,8 +4896,8 @@
     },
     {
       "id": "ltm-q177",
-      "stt": 176,
-      "nhan": "Câu 177",
+      "stt": 151,
+      "nhan": "Câu 151",
       "question": "Trong cùng một máy có nhiều ứng dụng mạng cùng chạy, để phân biệt các ứng dụng với nhau thường dùng thông số nào sau đây?",
       "keywords": [
         "phân biệt"
@@ -5741,8 +4927,8 @@
     },
     {
       "id": "ltm-q178",
-      "stt": 177,
-      "nhan": "Câu 178",
+      "stt": 152,
+      "nhan": "Câu 152",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau DatagramPacket( …… buf[], int len) trong lớp DatagramPacket",
       "keywords": [
         "DatagramPacket",
@@ -5773,8 +4959,8 @@
     },
     {
       "id": "ltm-q179",
-      "stt": 178,
-      "nhan": "Câu 179",
+      "stt": 153,
+      "nhan": "Câu 153",
       "question": "Package là tập hợp của:",
       "keywords": [
         "Package"
@@ -5804,8 +4990,8 @@
     },
     {
       "id": "ltm-q180",
-      "stt": 179,
-      "nhan": "Câu 180",
+      "stt": 154,
+      "nhan": "Câu 154",
       "question": "Mỗi gói dữ liệu trong lập trình mạng chứa thông tin gì",
       "keywords": [
         "gói dữ liệu"
@@ -5835,8 +5021,8 @@
     },
     {
       "id": "ltm-q181",
-      "stt": 180,
-      "nhan": "Câu 181",
+      "stt": 155,
+      "nhan": "Câu 155",
       "question": "Phương thức writeBytes( String v) trong lớp DataOutputStream được sử dụng với mục đích gì",
       "keywords": [
         "Phương thức",
@@ -5868,8 +5054,8 @@
     },
     {
       "id": "ltm-q182",
-      "stt": 181,
-      "nhan": "Câu 182",
+      "stt": 156,
+      "nhan": "Câu 156",
       "question": "Phương thức getPort( ) trong lớp Socket được dùng để làm gì",
       "keywords": [
         "Phương thức",
@@ -5900,8 +5086,8 @@
     },
     {
       "id": "ltm-q183",
-      "stt": 182,
-      "nhan": "Câu 183",
+      "stt": 157,
+      "nhan": "Câu 157",
       "question": "Phương thức ServerSocket(int port, int count) trong lớp ServerSocket được sử dụng với mục đích gì",
       "keywords": [
         "Phương thức",
@@ -5935,8 +5121,8 @@
     },
     {
       "id": "ltm-q184",
-      "stt": 183,
-      "nhan": "Câu 184",
+      "stt": 158,
+      "nhan": "Câu 158",
       "question": "Lớp Socket trong lập trình mạng được sử dụng khi viết chương trình bên phía máy nào trong lập trình theo mô hình Client/Server:",
       "keywords": [
         "Socket",
@@ -5968,8 +5154,8 @@
     },
     {
       "id": "ltm-q185",
-      "stt": 184,
-      "nhan": "Câu 185",
+      "stt": 159,
+      "nhan": "Câu 159",
       "question": "Phương thức writeInt( int v) trong lớp DataOutputStream được sử dụng với mục đích gì ?",
       "keywords": [
         "Phương thức",
@@ -6001,8 +5187,8 @@
     },
     {
       "id": "ltm-q186",
-      "stt": 185,
-      "nhan": "Câu 186",
+      "stt": 160,
+      "nhan": "Câu 160",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf..., int len) trong lớp DatagramPacket",
       "keywords": [
         "DatagramPacket",
@@ -6034,8 +5220,8 @@
     },
     {
       "id": "ltm-q187",
-      "stt": 186,
-      "nhan": "Câu 187",
+      "stt": 161,
+      "nhan": "Câu 161",
       "question": "Điền phần còn thiếu cho cú pháp hàm sau: DatagramPacket( byte buf[], ...len) trong lớp DatagramPacket",
       "keywords": [
         "DatagramPacket",
@@ -6066,8 +5252,8 @@
     },
     {
       "id": "ltm-q188",
-      "stt": 187,
-      "nhan": "Câu 188",
+      "stt": 162,
+      "nhan": "Câu 162",
       "question": "Lệnh str.charAt(n) có tác dụng gì?",
       "keywords": [
         "charAt"
@@ -6097,8 +5283,8 @@
     },
     {
       "id": "ltm-q189",
-      "stt": 188,
-      "nhan": "Câu 189",
+      "stt": 163,
+      "nhan": "Câu 163",
       "question": "Socket API dùng cơ chế gì?",
       "keywords": [
         "Socket",
@@ -6129,8 +5315,8 @@
     },
     {
       "id": "ltm-q190",
-      "stt": 189,
-      "nhan": "Câu 190",
+      "stt": 164,
+      "nhan": "Câu 164",
       "question": "Việc gửi dữ liệu multicast gồm các đặc điểm nào?\nTruyền thông là không cần kết nối trước (1).\nCần phải tạo ra một MulticastSocket (2).\nCần phải thiết lập giá trị time-to-live đúng cho datagram (3).\nLà các UDP datagram gửi cho một địa chỉ multicast (4).",
       "keywords": [
         "multicast",
@@ -6158,8 +5344,8 @@
     },
     {
       "id": "ltm-q191",
-      "stt": 190,
-      "nhan": "Câu 191",
+      "stt": 165,
+      "nhan": "Câu 165",
       "question": "Có 4 lớp chính trong Multicast API là các lớp nào?\nInetAddress (1).\nDatagramPacket (2).\nDatagramSocket (3).\nMulticastSocket (4).\nSocketAddress (5).",
       "keywords": [
         "4",
@@ -6187,8 +5373,8 @@
     },
     {
       "id": "ltm-q192",
-      "stt": 191,
-      "nhan": "Câu 192",
+      "stt": 166,
+      "nhan": "Câu 166",
       "question": "Phát biểu nào đúng về multicasting?",
       "keywords": [
         "đúng"
@@ -6219,8 +5405,8 @@
     },
     {
       "id": "ltm-q193",
-      "stt": 192,
-      "nhan": "Câu 193",
+      "stt": 167,
+      "nhan": "Câu 167",
       "question": "Trong giao thức IGMPv1, một nút mạng có phải chờ một khoảng thời gian truy vấn để xác nhận thành viên trước khi gia nhập một nhóm multicast hay không?",
       "keywords": [
         "giao thức",
@@ -6254,8 +5440,8 @@
     },
     {
       "id": "ltm-q194",
-      "stt": 193,
-      "nhan": "Câu 194",
+      "stt": 168,
+      "nhan": "Câu 168",
       "question": "IP multicasting được định nghĩa là gì?\nIP multicasting là một loạt các giao thức thường được sử dụng với các broadcast cơ bản để gửi đi các thông điệp đến ngắn (1).\nIP multicasting là một loạt các giao thức cho phép lựa chọn chuyển tiếp lưu lượng dựa trên lớp 2 và lớp 3 của mạng để chọn nhóm các nút mạng (2).\nIP multicasting về cơ bản giống như IP broadcasting nhưng với một số chức năng bổ sung của lớp 3 của mạng (3).\nIP multicasting là một công nghệ và hàng loạt các giao thức cho phép các broadcast lựa chọn xuyên qua lớp 3 để định tuyến các biên mạng theo các thông số multicast cụ thể (4).",
       "keywords": [
         "IP",
@@ -6283,8 +5469,8 @@
     },
     {
       "id": "ltm-q195",
-      "stt": 194,
-      "nhan": "Câu 195",
+      "stt": 169,
+      "nhan": "Câu 169",
       "question": "Hành động nào phải được thực hiện bởi một máy chủ nếu muốn tham gia vào một nhóm multicast?",
       "keywords": [
         "máy chủ",
@@ -6315,8 +5501,8 @@
     },
     {
       "id": "ltm-q196",
-      "stt": 195,
-      "nhan": "Câu 196",
+      "stt": 170,
+      "nhan": "Câu 170",
       "question": "Địa chỉ IP nào dành riêng được sử dụng bởi Internet Group Management Protocol (IGMP) để khám phá và/ hoặc cung cấp dịch vụ keep-alive cho nút mạng tham gia multicast?",
       "keywords": [
         "Địa chỉ",
@@ -6348,8 +5534,8 @@
     },
     {
       "id": "ltm-q197",
-      "stt": 196,
-      "nhan": "Câu 197",
+      "stt": 171,
+      "nhan": "Câu 171",
       "question": "Chọn câu trả lời chính xác nhất trong các câu trả lời sau:",
       "keywords": [
         "chính xác nhất"
@@ -6379,42 +5565,9 @@
       "correctAnswerId": "ltm-q197-a"
     },
     {
-      "id": "ltm-q198",
-      "stt": 197,
-      "nhan": "Câu 198",
-      "question": "Cho đoạn chương trình bên phía Server, chương trình giao tiếp qua mạng dùng cơ chế TCP. Chọn câu lệnh đúng nhất điền vào câu lệnh còn thiếu?\n```java\nServerSocket ssk = new ServerSocket( 1234);\nSocket sk = ……………………… ;\nInputStream is = sk.getInputStream();\nOutputStream os = sk.getOutputStream();\n```",
-      "keywords": [
-        "chương trình",
-        "Server",
-        "TCP"
-      ],
-      "answerKeywords": [
-        "sk.accept()"
-      ],
-      "answers": [
-        {
-          "id": "ltm-q198-a",
-          "text": "sk.accept()"
-        },
-        {
-          "id": "ltm-q198-b",
-          "text": "sk.listen()"
-        },
-        {
-          "id": "ltm-q198-c",
-          "text": "ssk.accept()"
-        },
-        {
-          "id": "ltm-q198-d",
-          "text": "ssk.listen()"
-        }
-      ],
-      "correctAnswerId": "ltm-q198-a"
-    },
-    {
       "id": "ltm-q199",
-      "stt": 198,
-      "nhan": "Câu 199",
+      "stt": 172,
+      "nhan": "Câu 172",
       "question": "Số hiệu cổng nào không được sử dụng khi lập trình",
       "keywords": [
         "Số hiệu cổng",
@@ -6445,8 +5598,8 @@
     },
     {
       "id": "ltm-q200",
-      "stt": 199,
-      "nhan": "Câu 200",
+      "stt": 173,
+      "nhan": "Câu 173",
       "question": "Giá trị màu nào là sai trong các màu liệt kê sau khi dùng để thay đổi màu vẽ trên Applet",
       "keywords": [
         "Giá trị",
@@ -6477,8 +5630,8 @@
     },
     {
       "id": "ltm-q201",
-      "stt": 200,
-      "nhan": "Câu 201",
+      "stt": 174,
+      "nhan": "Câu 174",
       "question": "Một địa chỉ URL để định dạng một file tài nguyên gồm mấy phần:",
       "keywords": [
         "địa chỉ",
@@ -6510,8 +5663,8 @@
     },
     {
       "id": "ltm-q202",
-      "stt": 201,
-      "nhan": "Câu 202",
+      "stt": 175,
+      "nhan": "Câu 175",
       "question": "Lớp Socket được dùng trong cơ chế lập trình nào sau đây?",
       "keywords": [
         "Socket"
@@ -6538,6 +5691,853 @@
         }
       ],
       "correctAnswerId": "ltm-q202-c"
+    },
+    {
+      "id": "ltm-q033",
+      "stt": 176,
+      "nhan": "Câu 176",
+      "question": "Đoạn Chương trình sau đây làm công việc gì?\n```java\ntry {\nInetAddress myHost = InetAddress.getLocalHost();\nSystem.out.println(myHost.getHostAddress());\n} catch (UnknownHostException e) {\nSystem.out.println(\"Khong tim thay dia chi host\");\n}\n```",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "In ra địa chỉ máy chủ."
+      ],
+      "answers": [
+        {
+          "id": "ltm-q033-a",
+          "text": "In ra địa chỉ máy chủ."
+        },
+        {
+          "id": "ltm-q033-b",
+          "text": "In ra tên máy chủ."
+        },
+        {
+          "id": "ltm-q033-c",
+          "text": "Lấy địa chỉ máy chủ"
+        },
+        {
+          "id": "ltm-q033-d",
+          "text": "Chương trình thông báo lỗi"
+        }
+      ],
+      "correctAnswerId": "ltm-q033-a"
+    },
+    {
+      "id": "ltm-q034",
+      "stt": 177,
+      "nhan": "Câu 177",
+      "question": "Đoạn Chương trình sau đây làm công việc gì?\n```java\ntry {\nSystem.out.println(myHost.getHostName());\n} catch (UnknownHostException e) {\nSystem.out.println(\"Khong tim thay dia chi host\");\n}\n```",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "Chương trình thông báo lỗi"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q034-a",
+          "text": "In ra địa chỉ máy chủ."
+        },
+        {
+          "id": "ltm-q034-b",
+          "text": "In ra tên máy chủ."
+        },
+        {
+          "id": "ltm-q034-c",
+          "text": "Lấy địa chỉ máy chủ"
+        },
+        {
+          "id": "ltm-q034-d",
+          "text": "Chương trình thông báo lỗi"
+        }
+      ],
+      "correctAnswerId": "ltm-q034-d"
+    },
+    {
+      "id": "ltm-q038",
+      "stt": 178,
+      "nhan": "Câu 178",
+      "question": "Chương trình sau thực hiện công việc gì?\n```java\nfor (int i = 0; i < args.length; i++) {\ntry {\nSocket socket = new Socket(args[i],80);\nSystem.out.print(\"Connected to \" + socket.getInetAddress());\nSystem.out.print(\" on port \" + socket.getPort());\nSystem.out.print(\" from port \" + socket.getLocalPort());\nSystem.out.println(\" of \" + socket.getLocalAddress());\n} catch (UnknownHostException e) {\ne.printStackTrace();\n} catch (SocketException e) {\ne.printStackTrace();\n} catch (IOException e) {\ne.printStackTrace();\n}\n}\n```",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "Kết nối đến một webserver nào đó."
+      ],
+      "answers": [
+        {
+          "id": "ltm-q038-a",
+          "text": "Kết nối đến một webserver nào đó."
+        },
+        {
+          "id": "ltm-q038-b",
+          "text": "Tạo một địa chỉ IP từ mảng byte, chuỗi String."
+        },
+        {
+          "id": "ltm-q038-c",
+          "text": "Cho địa chỉ, tìm tên máy."
+        },
+        {
+          "id": "ltm-q038-d",
+          "text": "Không có đáp án đúng."
+        }
+      ],
+      "correctAnswerId": "ltm-q038-a"
+    },
+    {
+      "id": "ltm-q039",
+      "stt": 179,
+      "nhan": "Câu 179",
+      "question": "Chương trình sau sai ở dòng nào?\n```java\n1. for (int i = 0; i < args.length; i++) {\n2. try {\n3. Socket socket = new Socket(args[i],80);\n4. System.out.print(\"Connected to \" + socket.getInetAddress());\n5. System.out.print(\" on port \" + socket.getPort());\n6. System.out.print(\" from port \" + socket.getLocalPort());\n7. System.out.println(\" of \" + socket.getLocalAddress());\n8. } catch (UnknownHostException e) {\n9. e.printStackTrace();\n10. } catch (SocketException e) {\n11. e.printStackTrace();\n12. } catch (IOException e) {\n13. e.printStackTrace();\n14. }\n15. }\n```",
+      "keywords": [
+        "Chương trình",
+        "sai"
+      ],
+      "answerKeywords": [
+        "Không sai dòng nào"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q039-a",
+          "text": "1,3"
+        },
+        {
+          "id": "ltm-q039-b",
+          "text": "2,8"
+        },
+        {
+          "id": "ltm-q039-c",
+          "text": "6,12"
+        },
+        {
+          "id": "ltm-q039-d",
+          "text": "Không sai dòng nào"
+        }
+      ],
+      "correctAnswerId": "ltm-q039-d"
+    },
+    {
+      "id": "ltm-q040",
+      "stt": 180,
+      "nhan": "Câu 180",
+      "question": "Chương trình sau sai ở dòng nào?\n```java\n1. for (int i = 0; i < args; i++) {\n2. try {\n3. Socket socket = new socket(args[i],80);\n4. System.out.print(\"Connected to \" + socket.getInetAddress());\n5. System.out.print(\" on port\" + socket.getPort());\n6. System.out.print(\" from port \" + socket.getLocalPort());\n7. System.out.println(\" of \" + socket.getLocalAddress());\n8. } catch (UnknownHostException e) {\n9. e.printStackTrace();\n10. } catch (SocketException e) {\n11. e.printStackTrace();\n12. } catch (IOException e) {\n13. e.printStackTrace();\n14. }\n15. }\n```",
+      "keywords": [
+        "Chương trình",
+        "sai"
+      ],
+      "answerKeywords": [
+        "1,3"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q040-a",
+          "text": "1,3"
+        },
+        {
+          "id": "ltm-q040-b",
+          "text": "2,8"
+        },
+        {
+          "id": "ltm-q040-c",
+          "text": "6,12"
+        },
+        {
+          "id": "ltm-q040-d",
+          "text": "Không sai dòng nào"
+        }
+      ],
+      "correctAnswerId": "ltm-q040-a"
+    },
+    {
+      "id": "ltm-q042",
+      "stt": 181,
+      "nhan": "Câu 181",
+      "question": "Đoạn Chương trình sau thực hiện công việc gì?\n```java\n1. ServerSocket server;\n2. Socket connection;\n3. PrintStream p;\n4. try {\n5. server = new ServerSocket(5000);\n6. while (true) {\n7. connection = server.accept();\n8. p = new PrintStream(connection.getOutputStream());\n9. p.println(new Date());\n10. connection.close();\n11. server.close();\n12. }\n13. } catch (IOException e) {\n14. e.printStackTrace();\n}\n```",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "client",
+        "kết nối",
+        "server"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q042-a",
+          "text": "Khi client kết nối đến server trên cổng 5000, server trả về ngày tháng hiện thời của hệ thống."
+        },
+        {
+          "id": "ltm-q042-b",
+          "text": "Khi client kết nối đến server trên cổng 5000, server in ra thông tin của socket kết nối đến."
+        },
+        {
+          "id": "ltm-q042-c",
+          "text": "Khi client kết nối đến server trên cổng 5000, server trả về thông tin về ngày viết Chương trình."
+        },
+        {
+          "id": "ltm-q042-d",
+          "text": "Khi client kết nối đến server trên cổng 5000, server yêu cầu username và password."
+        }
+      ],
+      "correctAnswerId": "ltm-q042-a"
+    },
+    {
+      "id": "ltm-q043",
+      "stt": 182,
+      "nhan": "Câu 182",
+      "question": "Đoạn Chương trình sau thực hiện công việc gì?\n```java\n1. ServerSocket server;\n2. Socket connection;\n3. PrintStream p;\n4. try {\n5. server = new ServerSocket(5000);\n6. while (true) {\n7. connection = server.accept();\n8. p = new PrintStream(connection.getOutputStream());\n9. p.println(\"The program was written on 22th, Dec, 2012\");\n10. connection.close();\n11. server.close();\n12. }\n13. } catch (IOException e) {\n14. e.printStackTrace();\n}\n```",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "client",
+        "kết nối",
+        "server"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q043-a",
+          "text": "Khi client kết nối đến server trên cổng 5000, server trả về ngày tháng hiện thời của hệ thống."
+        },
+        {
+          "id": "ltm-q043-b",
+          "text": "Khi client kết nối đến server trên cổng 5000, server in ra thông tin của socket kết nối đến."
+        },
+        {
+          "id": "ltm-q043-c",
+          "text": "Khi client kết nối đến server trên cổng 5000, server trả về thông tin về ngày viết Chương trình."
+        },
+        {
+          "id": "ltm-q043-d",
+          "text": "Khi client kết nối đến server trên cổng 5000, server yêu cầu username và password."
+        }
+      ],
+      "correctAnswerId": "ltm-q043-c"
+    },
+    {
+      "id": "ltm-q044",
+      "stt": 183,
+      "nhan": "Câu 183",
+      "question": "Cho đoạn Chương trình sau, khi client kết nối vào cổng 5000, nếu gõ lệnh Hello, server có phản ứng gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "Chương trình",
+        "client",
+        "kết nối"
+      ],
+      "answerKeywords": [
+        "Echo Hello"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q044-a",
+          "text": "Echo Hello"
+        },
+        {
+          "id": "ltm-q044-b",
+          "text": "browse net"
+        },
+        {
+          "id": "ltm-q044-c",
+          "text": "calculator"
+        },
+        {
+          "id": "ltm-q044-d",
+          "text": "Hello"
+        }
+      ],
+      "correctAnswerId": "ltm-q044-a"
+    },
+    {
+      "id": "ltm-q045",
+      "stt": 184,
+      "nhan": "Câu 184",
+      "question": "Cho đoạn Chương trình sau, khi client kết nối vào cổng 5000, nếu gõ lệnh browse net, server có phản ứng gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "Chương trình",
+        "client",
+        "kết nối"
+      ],
+      "answerKeywords": [
+        "Mo chuong trinh duyet web"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q045-a",
+          "text": "Echo browse net"
+        },
+        {
+          "id": "ltm-q045-b",
+          "text": "Mo chuong trinh duyet web"
+        },
+        {
+          "id": "ltm-q045-c",
+          "text": "Mo chuong trinh may tinh dien tu"
+        },
+        {
+          "id": "ltm-q045-d",
+          "text": "Thoat chuong trinh"
+        }
+      ],
+      "correctAnswerId": "ltm-q045-b"
+    },
+    {
+      "id": "ltm-q046",
+      "stt": 185,
+      "nhan": "Câu 185",
+      "question": "Khi client kết nối vào cổng 5000, Chương trình sẽ hiển thị cái gì?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "client",
+        "kết nối",
+        "cổng"
+      ],
+      "answerKeywords": [
+        "Hello! Enter \"exit\" to logout"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q046-a",
+          "text": "Hello! Enter \"exit\" to logout"
+        },
+        {
+          "id": "ltm-q046-b",
+          "text": "Mo chuong trinh duyet web"
+        },
+        {
+          "id": "ltm-q046-c",
+          "text": "Mo chuong trinh may tinh dien tu"
+        },
+        {
+          "id": "ltm-q046-d",
+          "text": "Ngắt kết nối"
+        }
+      ],
+      "correctAnswerId": "ltm-q046-a"
+    },
+    {
+      "id": "ltm-q047",
+      "stt": 186,
+      "nhan": "Câu 186",
+      "question": "Khi client kết nối vào cổng 5000, khi client gửi chuỗi calculator, server phản ứng như thế nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "client",
+        "kết nối",
+        "cổng"
+      ],
+      "answerKeywords": [
+        "Mo chuong trinh may tinh dien tu"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q047-a",
+          "text": "Hello! Enter \"exit\" to logout"
+        },
+        {
+          "id": "ltm-q047-b",
+          "text": "Mo chuong trinh duyet web"
+        },
+        {
+          "id": "ltm-q047-c",
+          "text": "Mo chuong trinh may tinh dien tu"
+        },
+        {
+          "id": "ltm-q047-d",
+          "text": "Ngắt kết nối"
+        }
+      ],
+      "correctAnswerId": "ltm-q047-c"
+    },
+    {
+      "id": "ltm-q048",
+      "stt": 187,
+      "nhan": "Câu 187",
+      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "Chương trình",
+        "sai"
+      ],
+      "answerKeywords": [
+        "Không sai dòng nào"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q048-a",
+          "text": "1, 4, 6"
+        },
+        {
+          "id": "ltm-q048-b",
+          "text": "2, 5, 10"
+        },
+        {
+          "id": "ltm-q048-c",
+          "text": "11, 14, 18"
+        },
+        {
+          "id": "ltm-q048-d",
+          "text": "Không sai dòng nào"
+        }
+      ],
+      "correctAnswerId": "ltm-q048-d"
+    },
+    {
+      "id": "ltm-q049",
+      "stt": 188,
+      "nhan": "Câu 188",
+      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = server.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(outStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = in.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equals(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close(); } catch (IOException e) {}\n```",
+      "keywords": [
+        "Chương trình",
+        "sai"
+      ],
+      "answerKeywords": [
+        "1, 4, 6"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q049-a",
+          "text": "1, 4, 6"
+        },
+        {
+          "id": "ltm-q049-b",
+          "text": "2, 5, 10"
+        },
+        {
+          "id": "ltm-q049-c",
+          "text": "11, 14, 18"
+        },
+        {
+          "id": "ltm-q049-d",
+          "text": "Không sai dòng nào"
+        }
+      ],
+      "correctAnswerId": "ltm-q049-a"
+    },
+    {
+      "id": "ltm-q050",
+      "stt": 189,
+      "nhan": "Câu 189",
+      "question": "Đoạn Chương trình sau sai ở dòng nào?\n```java\n1. try {\n2. ServerSocket server = new ServerSocket(5000);\n3. Socket client = server.accept();\n4. InputStream inStream = client.getInputStream();\n5. OutputStream outStream = client.getOutputStream();\n6. Scanner in = new Scanner(inStream);\n7. PrintWriter out = new PrintWriter(outStream,true);\n8. out.println(\"Hello! Enter \"exit\" to logout\");\n9. boolean done = false;\n10. while (!done && in.hasNextLine()) {\n11. String line = out.nextLine();\n12. if (line.equals(\"browse web\")) {\n13. out.println(\"Mo chuong trinh duyet web\");\n14. } else if (line.equal(\"calculator\"))\n15. out.println(\"Mo chuong trinh may tinh dien tu\");\n16. else { out.println(\"Echo \" + line); }\n17. if (line.trim().equals(\"exit\")) { done = true;}\n18. }client.close() } catch (IOException e) {}\n```",
+      "keywords": [
+        "Chương trình",
+        "sai"
+      ],
+      "answerKeywords": [
+        "11, 14, 18"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q050-a",
+          "text": "1, 4, 6"
+        },
+        {
+          "id": "ltm-q050-b",
+          "text": "2, 5, 10"
+        },
+        {
+          "id": "ltm-q050-c",
+          "text": "11, 14, 18"
+        },
+        {
+          "id": "ltm-q050-d",
+          "text": "Không sai dòng nào"
+        }
+      ],
+      "correctAnswerId": "ltm-q050-c"
+    },
+    {
+      "id": "ltm-q100",
+      "stt": 190,
+      "nhan": "Câu 190",
+      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
+      "keywords": [
+        "class",
+        "khởi tạo",
+        "2"
+      ],
+      "answerKeywords": [
+        "0"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q100-a",
+          "text": "0"
+        },
+        {
+          "id": "ltm-q100-b",
+          "text": "1"
+        },
+        {
+          "id": "ltm-q100-c",
+          "text": "2"
+        },
+        {
+          "id": "ltm-q100-d",
+          "text": "Không có giá trị đúng"
+        }
+      ],
+      "correctAnswerId": "ltm-q100-a"
+    },
+    {
+      "id": "ltm-q104",
+      "stt": 191,
+      "nhan": "Câu 191",
+      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
+      "keywords": [
+        "class",
+        "KiemTra",
+        "khởi tạo"
+      ],
+      "answerKeywords": [
+        "1"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q104-a",
+          "text": "0"
+        },
+        {
+          "id": "ltm-q104-b",
+          "text": "Không có giá trị đúng"
+        },
+        {
+          "id": "ltm-q104-c",
+          "text": "2"
+        },
+        {
+          "id": "ltm-q104-d",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "ltm-q104-d"
+    },
+    {
+      "id": "ltm-q105",
+      "stt": 192,
+      "nhan": "Câu 192",
+      "question": "Lệnh sau trả về kết quả là bao nhiêu?\n```java\nString greetings = \"Hello\";\nchar letter = greetings.charAt(0);\n```",
+      "keywords": [
+        "trả về",
+        "kết quả"
+      ],
+      "answerKeywords": [
+        "H"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q105-a",
+          "text": "e"
+        },
+        {
+          "id": "ltm-q105-b",
+          "text": "H"
+        },
+        {
+          "id": "ltm-q105-c",
+          "text": "1"
+        },
+        {
+          "id": "ltm-q105-d",
+          "text": "o"
+        }
+      ],
+      "correctAnswerId": "ltm-q105-b"
+    },
+    {
+      "id": "ltm-q107",
+      "stt": 193,
+      "nhan": "Câu 193",
+      "question": "Cho class như sau: class KiemTra Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng B có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate static int nextId = 1;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n```",
+      "keywords": [
+        "class",
+        "KiemTra",
+        "khởi tạo"
+      ],
+      "answerKeywords": [
+        "Chương trình báo lỗi"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q107-a",
+          "text": "0"
+        },
+        {
+          "id": "ltm-q107-b",
+          "text": "Chương trình báo lỗi"
+        },
+        {
+          "id": "ltm-q107-c",
+          "text": "2"
+        },
+        {
+          "id": "ltm-q107-d",
+          "text": "1"
+        }
+      ],
+      "correctAnswerId": "ltm-q107-b"
+    },
+    {
+      "id": "ltm-q114",
+      "stt": 194,
+      "nhan": "Câu 194",
+      "question": "Cho đoạn Chương trình sau: Kết quả khi chạy Chương trình là:\n```java\npublic class vd111 {\npublic static void main(String[] args) {\nint a=7,b=5;\ndouble x;\nx=-a/b;\nSystem.out.print(\"Nghiem la: \" + x);\n}\n}\n```",
+      "keywords": [
+        "Chương trình",
+        "Kết quả"
+      ],
+      "answerKeywords": [
+        "Nghiệm là: -1.0"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q114-a",
+          "text": "Nghiệm là: -1.4"
+        },
+        {
+          "id": "ltm-q114-b",
+          "text": "Nghiệm là: -1.0"
+        },
+        {
+          "id": "ltm-q114-c",
+          "text": "Nghiệm là: + x"
+        },
+        {
+          "id": "ltm-q114-d",
+          "text": "Chương trình báo lỗi"
+        }
+      ],
+      "correctAnswerId": "ltm-q114-b"
+    },
+    {
+      "id": "ltm-q117",
+      "stt": 195,
+      "nhan": "Câu 195",
+      "question": "Cho class như sau: Nếu khởi tạo 2 đối tượng class A extends KiemTra và class B extends KiemTra, id của đối tượng A có giá trị là ?\n```java\nclass KiemTra {\nprivate int i;\nprivate int nextId;\npublic void setId() {\nid = nextId;\nnextId++;\n}\n}\n```",
+      "keywords": [
+        "class",
+        "khởi tạo",
+        "2"
+      ],
+      "answerKeywords": [
+        "0"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q117-a",
+          "text": "2"
+        },
+        {
+          "id": "ltm-q117-b",
+          "text": "1"
+        },
+        {
+          "id": "ltm-q117-c",
+          "text": "0"
+        },
+        {
+          "id": "ltm-q117-d",
+          "text": "Không có giá trị đúng"
+        }
+      ],
+      "correctAnswerId": "ltm-q117-c"
+    },
+    {
+      "id": "ltm-q118",
+      "stt": 196,
+      "nhan": "Câu 196",
+      "question": "Cho đoạn Chương trình sau:",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "Chương trình báo lỗi."
+      ],
+      "answers": [
+        {
+          "id": "ltm-q118-a",
+          "text": "Nghiệm là: 4"
+        },
+        {
+          "id": "ltm-q118-b",
+          "text": "Nghiệm là: 7"
+        },
+        {
+          "id": "ltm-q118-c",
+          "text": "Chương trình báo lỗi."
+        },
+        {
+          "id": "ltm-q118-d",
+          "text": "Nghiệm là: 7.0"
+        }
+      ],
+      "correctAnswerId": "ltm-q118-c",
+      "images": [
+        "img-lap-trinh-mang/cau_118_1.jpg"
+      ]
+    },
+    {
+      "id": "ltm-q119",
+      "stt": 197,
+      "nhan": "Câu 197",
+      "question": "Cho đoạn Chương trình sau:",
+      "keywords": [
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "Nghiệm là: 4.0"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q119-a",
+          "text": "Nghiệm là: 7.0"
+        },
+        {
+          "id": "ltm-q119-b",
+          "text": "Nghiệm là: 7"
+        },
+        {
+          "id": "ltm-q119-c",
+          "text": "Nghiệm là: 4"
+        },
+        {
+          "id": "ltm-q119-d",
+          "text": "Nghiệm là: 4.0"
+        }
+      ],
+      "correctAnswerId": "ltm-q119-d",
+      "images": [
+        "img-lap-trinh-mang/cau_119_1.jpg"
+      ]
+    },
+    {
+      "id": "ltm-q129",
+      "stt": 198,
+      "nhan": "Câu 198",
+      "question": "Cho đoạn chương trình sau:  Kết quả khi chạy Chương trình là:\n```java\npublic class vd222 {\npublic static void main(String[] args) { int a = 7, b = 4; int x = (a < b)?a:b;\nSystem.out.print(\"Nghiem la: \" + x);\n}\n}\n```",
+      "keywords": [
+        "chương trình",
+        "Kết quả",
+        "Chương trình"
+      ],
+      "answerKeywords": [
+        "Nghiệm là: 4"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q129-a",
+          "text": "Nghiệm là: 7.0"
+        },
+        {
+          "id": "ltm-q129-b",
+          "text": "Nghiệm là: 7"
+        },
+        {
+          "id": "ltm-q129-c",
+          "text": "Nghiệm là: 4.0"
+        },
+        {
+          "id": "ltm-q129-d",
+          "text": "Nghiệm là: 4"
+        }
+      ],
+      "correctAnswerId": "ltm-q129-d"
+    },
+    {
+      "id": "ltm-q169",
+      "stt": 199,
+      "nhan": "Câu 199",
+      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
+      "keywords": [
+        "chuỗi",
+        "địa chỉ",
+        "URL"
+      ],
+      "answerKeywords": [
+        "The protocol is http"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q169-a",
+          "text": "The protocol is mail.google.com"
+        },
+        {
+          "id": "ltm-q169-b",
+          "text": "The protocol is http"
+        },
+        {
+          "id": "ltm-q169-c",
+          "text": "The protocol is /mail/trinhxuan"
+        },
+        {
+          "id": "ltm-q169-d",
+          "text": "The protocol is -1"
+        }
+      ],
+      "correctAnswerId": "ltm-q169-b"
+    },
+    {
+      "id": "ltm-q170",
+      "stt": 200,
+      "nhan": "Câu 200",
+      "question": "Cho chuỗi địa chỉ URL được tạo ra bằng lệnh sau: Kết quả in ra màn hình khi thực hiện lệnh:\n```java\nURL u = new URL(\"http://mail.google.com/mail/trinhxuan#inbox \");\nSystem.out.println(\"The protocol is \"+u.getProtocol());\n```",
+      "keywords": [
+        "chuỗi",
+        "địa chỉ",
+        "URL"
+      ],
+      "answerKeywords": [
+        "The protocol is http"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q170-a",
+          "text": "The protocol is mail.google.com"
+        },
+        {
+          "id": "ltm-q170-b",
+          "text": "The protocol is http"
+        },
+        {
+          "id": "ltm-q170-c",
+          "text": "The protocol is /mail/trinhxuan"
+        },
+        {
+          "id": "ltm-q170-d",
+          "text": "The protocol is -1"
+        }
+      ],
+      "correctAnswerId": "ltm-q170-b"
+    },
+    {
+      "id": "ltm-q198",
+      "stt": 201,
+      "nhan": "Câu 201",
+      "question": "Cho đoạn chương trình bên phía Server, chương trình giao tiếp qua mạng dùng cơ chế TCP. Chọn câu lệnh đúng nhất điền vào câu lệnh còn thiếu?\n```java\nServerSocket ssk = new ServerSocket( 1234);\nSocket sk = ……………………… ;\nInputStream is = sk.getInputStream();\nOutputStream os = sk.getOutputStream();\n```",
+      "keywords": [
+        "chương trình",
+        "Server",
+        "TCP"
+      ],
+      "answerKeywords": [
+        "sk.accept()"
+      ],
+      "answers": [
+        {
+          "id": "ltm-q198-a",
+          "text": "sk.accept()"
+        },
+        {
+          "id": "ltm-q198-b",
+          "text": "sk.listen()"
+        },
+        {
+          "id": "ltm-q198-c",
+          "text": "ssk.accept()"
+        },
+        {
+          "id": "ltm-q198-d",
+          "text": "ssk.listen()"
+        }
+      ],
+      "correctAnswerId": "ltm-q198-a"
     }
   ]
 }

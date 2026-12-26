@@ -13,7 +13,7 @@
   {
     "id": "lap-trinh-mang",
     "title": "Lập trình mạng",
-    "description": "201 câu trắc nghiệm Lập trình mạng",
+    "description": "201 câu trắc nghiệm Lập trình mạng (175 câu lý thuyết + 26 câu code)",
     "questionCount": 201,
     "category": "materials",
     "fileUrl": "lap-trinh-mang.json",
