@@ -1,5 +1,16 @@
 [
   {
+    "id": "triet-hoc-mac-lenin-le-thanh-dat",
+    "title": "Triết học Mác – Lênin (Đề cương Lê Thành Đạt)",
+    "description": "160 câu trắc nghiệm Triết học Mác – Lênin – Đề cương Lê Thành Đạt (100 câu Trung bình + 60 câu Khó)",
+    "questionCount": 160,
+    "category": "materials",
+    "fileUrl": "triet-hoc-mac-lenin-le-thanh-dat.json",
+    "date": "30/12/2026",
+    "examTime": "16:00",
+    "examRoom": "D607"
+  },
+  {
     "id": "triet-hoc-mac-lenin",
     "title": "Triết học Mác – Lênin",
     "description": "150 câu trắc nghiệm Triết học Mác – Lênin (100 câu Trung bình + 50 câu Khó)",

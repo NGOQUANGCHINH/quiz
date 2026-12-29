@@ -12,6 +12,7 @@ const aliases: Record<string, string[]> = {
   'lap-trinh-song-song': ['Khái quát về giải thuật song song', 'Lập trình song song'],
   'data-mining': ['Datamining', 'Khai phá dữ liệu', 'Data mining'],
   'triet-hoc-mac-lenin': ['Triết học Mác Lênin'],
+  'triet-hoc-mac-lenin-le-thanh-dat': ['Triết học Mác Lênin'],
 };
 
 function normalize(text: string) {
@@ -52,10 +53,16 @@ export async function lookupSchedule(msv: string, quizzes: QuizSummary[], signal
   // Inert template: never mount the returned page or persist personal details/grades.
   const template = document.createElement('template');
   template.innerHTML = html;
-  const byName = new Map<string, string>();
+  const byName = new Map<string, string[]>();
   for (const quiz of quizzes.filter(q => q.category !== 'english')) {
     for (const name of [quiz.title, ...(aliases[quiz.id] ?? [])]) {
-      byName.set(normalize(name), quiz.id);
+      const key = normalize(name);
+      const list = byName.get(key);
+      if (list) {
+        if (!list.includes(quiz.id)) list.push(quiz.id);
+      } else {
+        byName.set(key, [quiz.id]);
+      }
     }
   }
 
@@ -67,16 +74,18 @@ export async function lookupSchedule(msv: string, quizzes: QuizSummary[], signal
     const room = headings.indexOf('phong');
     if (subject < 0 || slot < 0 || room < 0) continue;
     for (const row of Array.from(table.rows).slice(1)) {
-      const id = byName.get(normalize(row.cells[subject]?.textContent ?? ''));
+      const ids = byName.get(normalize(row.cells[subject]?.textContent ?? ''));
       const text = row.cells[slot]?.textContent ?? '';
       const date = text.match(/\d{2}\/\d{2}\/\d{4}/)?.[0];
-      if (!id || !date) continue;
+      if (!ids?.length || !date) continue;
       const exam = {
         date, time: text.match(/(?:[01]\d|2[0-3]):[0-5]\d/)?.[0],
         room: row.cells[room]?.textContent.trim() || undefined,
       };
       if (!Number.isFinite(examStart(exam))) continue;
-      if (!schedule[id] || examStart(exam) > examStart(schedule[id])) schedule[id] = exam;
+      for (const id of ids) {
+        if (!schedule[id] || examStart(exam) > examStart(schedule[id])) schedule[id] = exam;
+      }
     }
   }
   return schedule;
