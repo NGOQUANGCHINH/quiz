@@ -847,6 +847,7 @@ export interface DisplayAnswer {
   id: string;
   text: string;
   correct: boolean;
+  keywords?: string[];
 }
 
 export const getDisplayAnswers = (question: Question): DisplayAnswer[] =>
@@ -854,6 +855,7 @@ export const getDisplayAnswers = (question: Question): DisplayAnswer[] =>
     id: a?.id || `ans-${idx}`,
     text: stripMarkup(a?.text || ''),
     correct: Boolean(question?.correctAnswerId) && a?.id === question.correctAnswerId,
+    keywords: a?.keywords,
   }));
 
 export const resolveImages = (question: Question): string[] => {

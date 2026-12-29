@@ -1,4 +1,5 @@
 import React from 'react';
+import { findKeywordRanges } from './questionKeywords';
 
 const TOKEN_RE = /(\s+|<=|>=|!=|==|-->|->|→|≠|≤|≥|[.,;:!?(){}[\]=+\-*/<>"'–—|])/;
 const WORD_OR_NUM_RE = /[\p{L}\p{N}]/u;
@@ -78,14 +79,45 @@ const matchIndices = (tokens: string[], common: string[]): Set<number> => {
 const countWordTokens = (tokens: string[]): number =>
   tokens.reduce((acc, t) => acc + (WORD_OR_NUM_RE.test(t) ? 1 : 0), 0);
 
+const renderAnswerKeywords = (text: string, keywords?: string[]): React.ReactNode => {
+  if (!keywords || keywords.length === 0) return text;
+  const ranges = findKeywordRanges(text, keywords);
+  if (ranges.length === 0) return text;
+
+  const nodes: React.ReactNode[] = [];
+  let pos = 0;
+  ranges.forEach(([start, end], i) => {
+    if (start > pos) {
+      nodes.push(<React.Fragment key={`t-${i}`}>{text.slice(pos, start)}</React.Fragment>);
+    }
+    nodes.push(
+      <mark key={`k-${i}`} className="answer-diff-highlight">
+        {text.slice(start, end)}
+      </mark>,
+    );
+    pos = end;
+  });
+  if (pos < text.length) {
+    nodes.push(<React.Fragment key="t-end">{text.slice(pos)}</React.Fragment>);
+  }
+  return nodes;
+};
+
 /**
  * Tự động phát hiện và bôi điểm nhấn các đoạn khác nhau giữa các đáp án
- * khi các đáp án có cấu trúc gần giống nhau (dùng LCS theo thứ tự từ).
+ * khi các đáp án có cấu trúc gần giống nhau (dùng LCS theo thứ tự từ),
+ * hoặc bôi theo danh sách từ khóa riêng (answer.keywords) nếu bộ đề đã gắn sẵn.
  * Trả về mảng ReactNode an toàn (không dùng dangerouslySetInnerHTML).
  */
-export const highlightAnswerDiffs = (answers: { id: string; text: string }[]): React.ReactNode[] => {
+export const highlightAnswerDiffs = (
+  answers: { id: string; text: string; keywords?: string[] }[],
+): React.ReactNode[] => {
   const k = answers.length;
-  if (k < 2) return answers.map(a => a.text);
+  if (k < 2) return answers.map(a => renderAnswerKeywords(a.text, a.keywords));
+
+  if (answers.some(a => a.keywords && a.keywords.length > 0)) {
+    return answers.map(a => renderAnswerKeywords(a.text, a.keywords));
+  }
 
   const allRaw = answers.map(a => tokenize(a.text));
   const allNonWs: string[][] = [];

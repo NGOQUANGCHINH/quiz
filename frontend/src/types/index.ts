@@ -1,6 +1,7 @@
 export interface Answer {
   id: string;
   text: string;
+  keywords?: string[];
 }
 
 export interface Question {

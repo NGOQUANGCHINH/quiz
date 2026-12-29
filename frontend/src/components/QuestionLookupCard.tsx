@@ -7,6 +7,7 @@ import {
   splitCodeBlocks,
 } from '../utils/questionSearch';
 import { QuestionHighlightedText } from './QuestionHighlightedText';
+import { highlightAnswerDiffs } from '../utils/highlightDiffs';
 import type { SearchEntry, SearchToken } from '../utils/questionSearch';
 
 const OPTION_LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
@@ -62,6 +63,10 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
   const [zoomed, setZoomed] = useState(false);
   const images = useMemo(() => resolveImages(q), [q]);
   const answers = useMemo(() => (entry.isVocab ? [] : getDisplayAnswers(q)), [entry.isVocab, q]);
+  const diffHighlighted = useMemo(
+    () => (tokens.length === 0 && answers.length > 0 ? highlightAnswerDiffs(answers) : null),
+    [tokens.length, answers],
+  );
   const segments = useMemo(() => splitCodeBlocks(entry.plainQuestion), [entry.plainQuestion]);
 
   return (
@@ -162,7 +167,7 @@ export const QuestionLookupCard = memo(function QuestionLookupCard({
                       {isCorrect ? <Check size={14} strokeWidth={3} /> : optLabel}
                     </span>
                     <span className="qs-answer-text">
-                      <HighlightedText text={a.text} tokens={tokens} />
+                      {diffHighlighted ? diffHighlighted[idx] : <HighlightedText text={a.text} tokens={tokens} />}
                       {isCorrect && <span className="qs-sr-only"> (đáp án đúng)</span>}
                     </span>
                   </li>
